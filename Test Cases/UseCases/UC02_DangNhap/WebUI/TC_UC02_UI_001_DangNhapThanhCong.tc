@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Use case: UC02 - Đăng nhập
+&#xd;
+&#xd;
+Mục tiêu:
+Kiểm tra người dùng đăng nhập thành công và được chuyển
+đến khu vực làm việc phù hợp với vai trò.
+&#xd;
+&#xd;
+Tiền điều kiện:
+&#xd;
+- Người dùng có tài khoản hợp lệ.
+&#xd;
+- Tài khoản không bị khóa hoặc ngưng sử dụng.
+&#xd;
+- Tài khoản đã đáp ứng các yêu cầu xác thực.
+&#xd;
+&#xd;
+Kết quả mong đợi:
+&#xd;
+Đăng nhập thành công và truy cập đúng khu vực theo quyền.</description>
+   <name>TC_UC02_UI_001_DangNhapThanhCong</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Đỗ Bảo Ân</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Đỗ Bảo Ân</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>0eac1a04-8358-4cfa-9ed4-cd2a3e19c16d</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>0eac1a04-8358-4cfa-9ed4-cd2a3e19c16d</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>315cea93-6919-4d81-b638-f963adea71fc</testCaseGuid>
+</TestCaseEntity>
