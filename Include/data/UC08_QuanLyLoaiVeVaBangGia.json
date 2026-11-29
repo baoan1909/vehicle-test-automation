@@ -1,0 +1,323 @@
+[
+  {
+    "id": "TC_UC08_API_001_DocLoaiVe",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner Admin đọc LoaiVe",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/ticket-types",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_001_DocLoaiVe",
+    "guid": "081df924-d352-587b-8ed6-86eab6803b7c"
+  },
+  {
+    "id": "TC_UC08_API_002_KhachHangKhongDuocQuanLyLoaiVe",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng không được quản trị LoaiVe",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/ticket-types",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_002_KhachHangKhongDuocQuanLyLoaiVe",
+    "guid": "e0fae8d0-b680-5e76-a070-684fedaddb33"
+  },
+  {
+    "id": "TC_UC08_API_003_DocKeHoachGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner Admin đọc KeHoachGia",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/price-plans",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_003_DocKeHoachGia",
+    "guid": "200611fb-b261-564b-bbfc-53901dd9398a"
+  },
+  {
+    "id": "TC_UC08_API_004_KhachHangKhongDuocQuanLyKeHoachGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng không được quản trị KeHoachGia",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/price-plans",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_004_KhachHangKhongDuocQuanLyKeHoachGia",
+    "guid": "3f6b6945-385d-51df-a253-1576f0d28e72"
+  },
+  {
+    "id": "TC_UC08_API_005_DocQuyTacGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner Admin đọc QuyTacGia",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/price-rules",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_005_DocQuyTacGia",
+    "guid": "043f5395-3b45-5ef8-89a6-4407f1b6f63c"
+  },
+  {
+    "id": "TC_UC08_API_006_KhachHangKhongDuocQuanLyQuyTacGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng không được quản trị QuyTacGia",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/price-rules",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_006_KhachHangKhongDuocQuanLyQuyTacGia",
+    "guid": "b3cfb55c-4da7-57da-bd1a-54f436da3cb3"
+  },
+  {
+    "id": "TC_UC08_API_007_LoaiVeKhongHoTro",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Loại vé phải dùng mã nghiệp vụ được hỗ trợ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/catalog/ticket-types",
+    "payload": {
+      "code": "UNSUPPORTED_QA",
+      "name": "QA Unsupported Ticket"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_007_LoaiVeKhongHoTro",
+    "guid": "f2217f47-4693-58ac-ac6c-989880a8ba56"
+  },
+  {
+    "id": "TC_UC08_API_008_LoaiVeTrungMa",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Không tạo trùng mã loại vé đã có trong tổ chức",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/catalog/ticket-types",
+    "payload": {
+      "code": "DAILY",
+      "name": "QA Duplicate Daily"
+    },
+    "expected": {
+      "status": 409,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_008_LoaiVeTrungMa",
+    "guid": "0e338bee-1952-5088-81f2-dfe9242c019e"
+  },
+  {
+    "id": "TC_UC08_API_009_BangGiaThieuThongTin",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Kế hoạch giá thiếu thông tin bắt buộc",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/catalog/price-plans",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_009_BangGiaThieuThongTin",
+    "guid": "54e03928-654d-59ee-8556-dea01fafd917"
+  },
+  {
+    "id": "TC_UC08_API_010_NgayKetThucTruocNgayBatDau",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Ngày kết thúc kế hoạch giá trước ngày bắt đầu",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/catalog/price-plans",
+    "payload": {
+      "code": "${unique}",
+      "name": "QA Price Plan",
+      "description": "Isolated validation fixture",
+      "appliesTo": "VISITOR",
+      "effectiveFrom": "2030-01-01",
+      "effectiveTo": "2029-12-31"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_010_NgayKetThucTruocNgayBatDau",
+    "guid": "01e51272-275d-53cc-b64c-ef447a994a40"
+  },
+  {
+    "id": "TC_UC08_API_011_DoiTuongApDungKhongHopLe",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Đối tượng áp dụng ngoài enum",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/catalog/price-plans",
+    "payload": {
+      "code": "${unique}",
+      "name": "QA Price Plan",
+      "description": "Isolated validation fixture",
+      "appliesTo": "UNKNOWN",
+      "effectiveFrom": "2030-01-01",
+      "effectiveTo": "2030-12-31"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_011_DoiTuongApDungKhongHopLe",
+    "guid": "12fbabe6-9a9b-53a2-b5ab-87c0ead2163c"
+  },
+  {
+    "id": "TC_UC08_API_012_BangGiaKhongTonTai",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "api",
+    "title": "Không trả kế hoạch giá không tồn tại",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/catalog/price-plans/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_012_BangGiaKhongTonTai",
+    "guid": "5d697564-7792-50e9-93e7-08b30c6b5997"
+  },
+  {
+    "id": "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo và kích hoạt quy tắc giá trên bãi QA riêng",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "pricingLifecycle",
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+    "guid": "77860d62-e788-5e57-8c24-36f0464dcd2f"
+  },
+  {
+    "id": "TC_UC08_API_014_TuChoiPhiAmVaKhungGioSai",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Chặn phí âm, mức ưu tiên âm và khung giờ không hợp lệ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "invalidPriceRule",
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_014_TuChoiPhiAmVaKhungGioSai",
+    "guid": "7c8cf104-2284-5649-91d5-4de20d919fb1"
+  },
+  {
+    "id": "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo/sửa/ngưng kế hoạch giá, chặn mã trùng và kỳ hiệu lực chồng lấn",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "pricePlanLifecycle",
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia",
+    "guid": "fb43ee4a-dbae-5eb0-ba97-509636233b68"
+  },
+  {
+    "id": "TC_UC08_UI_001_MoQuanLyKeHoachGia",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Partner Admin mở quản lý kế hoạch giá",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/price-plans",
+    "texts": [
+      "Kế hoạch giá"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/TC_UC08_UI_001_MoQuanLyKeHoachGia",
+    "guid": "c9893bd8-d793-5bc0-b3d3-41651d30b8b2"
+  },
+  {
+    "id": "TC_UC08_UI_002_MoQuanLyQuyTacGia",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Parking Manager mở quản lý quy tắc giá",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/price-rules",
+    "texts": [
+      "Quy tắc giá"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/TC_UC08_UI_002_MoQuanLyQuyTacGia",
+    "guid": "2d9e54f7-def2-5166-94cf-76663f971699"
+  }
+]

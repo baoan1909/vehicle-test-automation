@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC02 - DangNhap
+Mục tiêu: Khách chưa đăng nhập bị chuyển đến trang xác thực
+Tác nhân: anonymous
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC02_DangNhap.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: Khách chưa đăng nhập bị chuyển đến trang xác thực.</description>
+   <name>TC_UC02_UI_007_BaoVeTrangQuanTri</name>
+   <tag>uc02,ui,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a3aae5a2-6753-579d-a7d1-3c3041b8fd51</testCaseGuid>
+</TestCaseEntity>

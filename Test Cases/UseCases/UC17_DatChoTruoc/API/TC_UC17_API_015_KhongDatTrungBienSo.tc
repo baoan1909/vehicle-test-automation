@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC17 – Đặt chỗ trước
+Mục tiêu: Không tạo hai đặt chỗ cho cùng biển số và khu vực
+Phân loại: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Tạo đặt chỗ QA.
+2. Gửi lại biển số và khu vực.
+3. Kiểm tra xung đột; dọn tài nguyên.
+Kết quả mong đợi: Yêu cầu trùng 409; dọn chỗ QA bằng luồng hủy đã trả phí local.
+Định nghĩa: Include/data/UC17_DatChoTruoc.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC17_API_015_KhongDatTrungBienSo</name>
+   <tag>uc17,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>634675e1-3f92-5639-acd6-55123e066d16</testCaseGuid>
+</TestCaseEntity>

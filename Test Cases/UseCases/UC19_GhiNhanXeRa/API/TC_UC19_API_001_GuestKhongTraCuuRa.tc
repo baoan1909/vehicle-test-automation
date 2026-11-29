@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC19 – Ghi nhận xe ra
+Mục tiêu: Guest không tra cứu xe ra
+Phân loại: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC19_GhiNhanXeRa.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC19_API_001_GuestKhongTraCuuRa</name>
+   <tag>uc19,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f0979729-9d39-5aea-93e9-fc31df9bf8be</testCaseGuid>
+</TestCaseEntity>

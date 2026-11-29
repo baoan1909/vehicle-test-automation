@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC03 - QuanLyTaiKhoanNguoiDung
+Mục tiêu: Tìm kiếm tài khoản không có kết quả
+Tác nhân: partner_admin
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC03_QuanLyTaiKhoanNguoiDung.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 200, các điều kiện trong expected.</description>
+   <name>TC_UC03_API_007_TimTaiKhoanKhongTonTai</name>
+   <tag>uc03,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a59145ed-4605-5094-bb7c-9ae7e8682f67</testCaseGuid>
+</TestCaseEntity>

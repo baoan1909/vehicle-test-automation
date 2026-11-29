@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC05 - DangKyTroThanhDoiTac
+Mục tiêu: Hồ sơ đối tác dùng email đã tồn tại
+Tác nhân: anonymous
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC05_DangKyTroThanhDoiTac.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 409, các điều kiện trong expected.</description>
+   <name>TC_UC05_API_007_TrungEmailTaiKhoan</name>
+   <tag>uc05,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>234a1bca-e874-541d-b071-675dfe33d238</testCaseGuid>
+</TestCaseEntity>

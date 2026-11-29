@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC13 – Quản lý phương tiện khách hàng
+Mục tiêu: Từ chối ID xe sai UUID
+Phân loại: VALIDATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi GET /people/customer-vehicles/bad-id.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC13_QuanLyPhuongTienKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC13_API_007_UUIDSai</name>
+   <tag>uc13,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9f7a74a-be3a-530f-bbba-d9fbe54831fc</testCaseGuid>
+</TestCaseEntity>

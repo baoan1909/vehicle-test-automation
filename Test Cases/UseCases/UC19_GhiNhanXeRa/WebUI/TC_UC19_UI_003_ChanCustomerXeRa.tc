@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC19 – Ghi nhận xe ra
+Mục tiêu: Customer không mở giao diện xe ra
+Phân loại: AUTHORIZATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/swipe?mode=check-out.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: AdminRouteGate từ chối chức năng hoặc chuyển sang trang được cấp quyền.
+Định nghĩa: Include/data/UC19_GhiNhanXeRa.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC19_UI_003_ChanCustomerXeRa</name>
+   <tag>uc19,ui,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e42fabea-014a-5dac-bda2-495af755d8d8</testCaseGuid>
+</TestCaseEntity>

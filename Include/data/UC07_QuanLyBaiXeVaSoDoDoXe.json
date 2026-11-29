@@ -1,0 +1,313 @@
+[
+  {
+    "id": "TC_UC07_API_001_DocBaiXe_partner_admin",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc bãi xe đúng phạm vi partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_001_DocBaiXe_partner_admin",
+    "guid": "38930940-0446-5236-8d38-658d24ebe4a5"
+  },
+  {
+    "id": "TC_UC07_API_002_DocBaiXe_parking_manager",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc bãi xe đúng phạm vi parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_002_DocBaiXe_parking_manager",
+    "guid": "a13c80c5-522e-598b-b63c-764733860622"
+  },
+  {
+    "id": "TC_UC07_API_003_TuChoiQuanLyBai_anonymous",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền quản lý bãi xe đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_003_TuChoiQuanLyBai_anonymous",
+    "guid": "a37ec0b7-96a4-576c-a03a-a3f29cd6050e"
+  },
+  {
+    "id": "TC_UC07_API_004_TuChoiQuanLyBai_customer",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền quản lý bãi xe đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_004_TuChoiQuanLyBai_customer",
+    "guid": "566b5025-0f87-5053-ad61-fdd2da93e6b1"
+  },
+  {
+    "id": "TC_UC07_API_005_DocChiTietBaiXe",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc chi tiết bãi xe được phân quyền",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots/${lot}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "required": [
+        "parkingLotId",
+        "organizationId",
+        "status"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_005_DocChiTietBaiXe",
+    "guid": "69e0b3c9-d5df-5248-b5b5-c16697c925bc"
+  },
+  {
+    "id": "TC_UC07_API_006_ChanDocBaiNgoaiPhanCong",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Parking Manager không được đọc bãi ngoài phân công",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots/${foreignLot}",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_006_ChanDocBaiNgoaiPhanCong",
+    "guid": "8dbfdf97-4732-5568-bc3e-ab7678c54a39"
+  },
+  {
+    "id": "TC_UC07_API_007_BaiXeKhongTonTai",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Không trả bãi xe với UUID không tồn tại",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/parking/parking-lots/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_007_BaiXeKhongTonTai",
+    "guid": "f4d0a4a1-086a-5fb3-99e3-fdb5c4019748"
+  },
+  {
+    "id": "TC_UC07_API_008_SucChuaAm",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Không chấp nhận sức chứa âm",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/parking/parking-lots",
+    "payload": {
+      "organizationId": "${organization}",
+      "name": "QA ${unique}",
+      "addressInputScheme": "CURRENT",
+      "addressDisplay": "QA Automation Address",
+      "currentWardCode": "26824",
+      "latitude": 10.85,
+      "longitude": 106.77,
+      "totalCapacity": -1
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_008_SucChuaAm",
+    "guid": "1d0cde03-6f81-56b4-a606-611916ea9e88"
+  },
+  {
+    "id": "TC_UC07_API_009_ThieuTenBai",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Tên bãi xe bắt buộc",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/parking/parking-lots",
+    "payload": {
+      "organizationId": "${organization}",
+      "name": "",
+      "addressInputScheme": "CURRENT",
+      "addressDisplay": "QA Automation Address",
+      "currentWardCode": "26824",
+      "latitude": 10.85,
+      "longitude": 106.77,
+      "totalCapacity": 0
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_009_ThieuTenBai",
+    "guid": "4df0b330-233a-579b-8211-9a7b0480081f"
+  },
+  {
+    "id": "TC_UC07_API_010_ViDoVuotGioiHan",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Vĩ độ ngoài khoảng cho phép",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/parking/parking-lots",
+    "payload": {
+      "organizationId": "${organization}",
+      "name": "QA ${unique}",
+      "addressInputScheme": "CURRENT",
+      "addressDisplay": "QA Automation Address",
+      "currentWardCode": "26824",
+      "latitude": 91,
+      "longitude": 106.77,
+      "totalCapacity": 0
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_010_ViDoVuotGioiHan",
+    "guid": "b06aa246-52c6-574d-a85d-b6faa739e634"
+  },
+  {
+    "id": "TC_UC07_API_011_DiaChiCuThieuMaPhuong",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "api",
+    "title": "Địa chỉ theo hệ cũ thiếu mã phường cũ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/parking/parking-lots",
+    "payload": {
+      "organizationId": "${organization}",
+      "name": "QA ${unique}",
+      "addressInputScheme": "LEGACY",
+      "addressDisplay": "QA Automation Address",
+      "currentWardCode": "26824",
+      "latitude": 10.85,
+      "longitude": 106.77,
+      "totalCapacity": 0,
+      "legacyWardCode": null
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_011_DiaChiCuThieuMaPhuong",
+    "guid": "c0462af7-6912-5b40-88f1-ce866dacad09"
+  },
+  {
+    "id": "TC_UC07_API_012_TaoCauTrucBaiTangKhuCongLan",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo bãi SETUP, tầng, khu, cổng, làn và kiểm tra quan hệ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "parkingStructure",
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_012_TaoCauTrucBaiTangKhuCongLan",
+    "guid": "71998e3e-bd95-5227-a591-62b5d93a4ac0"
+  },
+  {
+    "id": "TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Lưu draft, từ chối revision cũ, giữ dữ liệu và hủy bản nháp",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "parkingLayout",
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo",
+    "guid": "c907f210-15d6-51d1-ac00-374337247517"
+  },
+  {
+    "id": "TC_UC07_UI_001_MoTongQuanBaiXe",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Partner Admin xem tổng quan bãi xe",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/parking-lots",
+    "texts": [
+      "Mức độ hoàn thiện cấu hình"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_001_MoTongQuanBaiXe",
+    "guid": "5c3e4bed-5db1-59da-af29-f1ffdf078ead"
+  },
+  {
+    "id": "TC_UC07_UI_002_MoCauTrucBaiXe",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Parking Manager mở cấu trúc bãi xe được phân công",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/parking-structure",
+    "texts": [
+      "Cấu trúc bãi xe"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_002_MoCauTrucBaiXe",
+    "guid": "9f877aa5-6a01-5714-b256-d0fec27613ad"
+  }
+]

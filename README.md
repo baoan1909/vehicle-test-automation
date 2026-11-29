@@ -83,8 +83,6 @@ VehicleManagement_Automation/
 
 Cây trên mô tả cấu trúc đích và một số test case minh họa. Có thể tạo dần các thư mục khi triển khai từng use case.
 
-Tại thời điểm khởi tạo README, project đã có `Profiles/local.glbl`, thư mục `UC02_DangNhap/WebUI`, `UC02_DangNhap/API` và test case `TC_UC02_UI_001_DangNhapThanhCong`. Test case này đang ở dạng khung, chưa có lệnh thao tác Web UI.
-
 ### 3.2. Vai trò của từng thư mục
 
 | Thư mục | Nội dung và cách sử dụng |
@@ -298,10 +296,34 @@ Khi đánh giá bao phủ, đối chiếu cả luồng chính, ngoại lệ và 
 
 Với UC29 và UC30, cần bổ sung yêu cầu chi tiết làm cơ sở cho kết quả mong đợi: quyền thao tác, dữ liệu hợp lệ, điều kiện được thực hiện và trạng thái sau thao tác. Riêng test xóa tài khoản sử dụng tài khoản kiểm thử có thể tạo lại để bảo đảm khả năng chạy lặp.
 
-## 11. Lộ trình triển khai ban đầu
+<!-- uc01-uc10-automation:start -->
+## Bộ automation UC01 đến UC10
 
-1. Hoàn thiện `TC_UC02_UI_001_DangNhapThanhCong` để làm quen với object, thao tác và kiểm tra kết quả.
-2. Thêm các trường hợp đăng nhập không thành công theo đặc tả.
-3. Tạo TC API công khai và API được bảo vệ để làm quen với request/response.
-4. Gom các TC quan trọng vào suite Smoke.
-5. Mở rộng theo danh sách 30 UC, cập nhật mô tả và kết quả khi yêu cầu thay đổi.
+Đã dựng 144 TC gốc Katalon: 118 API/nghiệp vụ và 26 Web UI, cùng 3 suite chạy tuần tự trong `Test Suites/UC01_UC10`. Logic dùng chung nằm trong `Keywords/qa`, định nghĩa từng ca nằm trong `Include/data/UCxx_*.json`.
+
+- [Hướng dẫn cấu hình và chạy](docs/RUN_GUIDE.md)
+- [Kế hoạch và truy vết 10 use case](docs/UC01_UC10_TEST_PLAN.md)
+- [Danh mục 144 test case](docs/TEST_CASE_CATALOG.md)
+- [Kết quả kiểm chứng thực tế](docs/VERIFICATION.md)
+- [Lỗi ứng dụng, vấn đề môi trường và dữ liệu còn thiếu](docs/FINDINGS.md)
+
+Chạy `TS_UC01_UC10_Smoke` trước, sau đó chạy lần lượt suite API và WebUI với profile `local`. Các TC BLOCKED cần được xử lý tiền điều kiện trước khi kết luận đạt. Một số ca đang tái hiện lỗi thật của ứng dụng; xem báo cáo thay vì kỳ vọng toàn bộ suite xanh.
+
+Thông tin đăng nhập cục bộ, driver Chrome và kết quả riêng nằm trong `.local/`, đã được loại khỏi Git. Bản mẫu tài khoản để chia sẻ nằm trong `Include/config/accounts.example.json`.
+<!-- uc01-uc10-automation:end -->
+
+<!-- template-report:start -->
+## Báo cáo CSV và PDF theo mẫu test case
+
+Đã bổ sung bộ xuất theo bố cục phiếu test case trong workbook tham chiếu, với màu xanh/xám và trạng thái riêng. Sau mỗi Test Suite, listener tạo `TemplateReport/TestCases.csv`, `TestCases.pdf` và các CSV riêng cho từng TC bên trong thư mục report của lần chạy.
+
+Xem [hướng dẫn báo cáo theo mẫu](docs/TEMPLATE_REPORT.md) để cấu hình người tạo/duyệt, tìm file hoặc xuất lại kết quả cũ. Có thể xuất lại bằng `tools/Export-TemplateReport.ps1`.
+
+CSV giữ dữ liệu và vị trí hàng/cột; PDF giữ bố cục và màu. Kết quả hiện ở mức toàn TC, chưa suy ra kết quả riêng cho từng thao tác.
+<!-- template-report:end -->
+
+## Bộ UC11 đến UC20
+
+Đã bổ sung 182 TC (153 API/nghiệp vụ và 29 WebUI), phân loại riêng từng UC. Xem [kế hoạch và cách chạy](docs/UC11_UC20_TEST_PLAN.md), [danh mục TC](docs/UC11_UC20_TEST_CASE_CATALOG.md), [đối chiếu nguồn](docs/UC11_UC20_TRACEABILITY.md) và [kết quả kiểm chứng](docs/UC11_UC20_VERIFICATION.md). Mở `Test Suites/UC11_UC20` để chạy toàn bộ hoặc chọn từng UC.
+
+PDF/CSV theo mẫu được xuất tại `Reports/Latest_TemplateReport.*`; báo cáo từng UC ở `Reports/Latest_ByUseCase/UCxx/`. UI tự phục hồi FE local khi mất kết nối, giữ lỗi lần đầu và chỉ retry một lần.

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC17 – Đặt chỗ trước
+Mục tiêu: Guest không đọc chi tiết khi thiếu access token
+Phân loại: OWNERSHIP
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/parking/reservations/${uuid}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC17_DatChoTruoc.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC17_API_011_TokenGuestBatBuoc</name>
+   <tag>uc17,api,ownership,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>935c33d2-8201-5891-9259-e404d68d02be</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC13 – Quản lý phương tiện khách hàng
+Mục tiêu: Mỗi khách hàng chỉ có một xe mặc định
+Phân loại: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Ghi nhận xe mặc định ban đầu.
+2. Tạo hai xe QA và lần lượt đặt mặc định.
+3. Đếm số xe mặc định; khôi phục và dọn dữ liệu.
+Kết quả mong đợi: Chỉ xe được chọn sau cùng là mặc định; khôi phục mặc định trước test nếu có.
+Định nghĩa: Include/data/UC13_QuanLyPhuongTienKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC13_API_018_MotXeMacDinh</name>
+   <tag>uc13,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25c54ab3-d61b-545c-9529-abcdef0c0a1b</testCaseGuid>
+</TestCaseEntity>

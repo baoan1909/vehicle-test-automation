@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC17 – Đặt chỗ trước
+Mục tiêu: Guest xem lựa chọn đặt chỗ phù hợp
+Phân loại: HAPPY_PATH
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/parking/reservations/options?parkingLotId=${publicLot}&amp;vehicleTypeId=${vehicleType}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC17_DatChoTruoc.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC17_API_001_LuaChonCongKhai</name>
+   <tag>uc17,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c3206296-5bca-5161-9ee1-0e0c50579ec2</testCaseGuid>
+</TestCaseEntity>

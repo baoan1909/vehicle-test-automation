@@ -1,0 +1,759 @@
+[
+  {
+    "id": "TC_UC11_API_001_DocDanhSach_system_admin",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "system_admin xem khách hàng trong phạm vi",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_001_DocDanhSach_system_admin",
+    "guid": "79a30b43-5b96-57ed-a29f-f947ea4c9ded",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_002_DocDanhSach_partner_admin",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin xem khách hàng trong phạm vi",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_002_DocDanhSach_partner_admin",
+    "guid": "f209b233-c520-5b85-ad86-ad882af6bc55",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_003_DocDanhSach_parking_manager",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager xem khách hàng trong phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_003_DocDanhSach_parking_manager",
+    "guid": "ee644b8f-e823-5132-9df5-def6704fc62d",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_004_DocDanhSach_employee",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "employee xem khách hàng trong phạm vi",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_004_DocDanhSach_employee",
+    "guid": "eabc7c46-0c32-544f-ae87-7a86565634c8",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_005_ChuaDangNhap",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Chưa đăng nhập không đọc được khách hàng",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_005_ChuaDangNhap",
+    "guid": "33733cf1-2843-5f35-abae-c860cce68887",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC11_API_006_KhachHangKhongDocQuanTri",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không được đọc danh sách quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customers.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_006_KhachHangKhongDocQuanTri",
+    "guid": "7189f42e-f342-5d40-8878-991a1df7d1af",
+    "method": "GET",
+    "path": "/people/customers",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC11_API_007_TimKhongThay",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ khóa không tồn tại trả danh sách rỗng",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /people/customers?keyword=qa_no_customer_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_007_TimKhongThay",
+    "guid": "11dc4e85-a72e-5b25-95fe-30814d844500",
+    "method": "GET",
+    "path": "/people/customers?keyword=qa_no_customer_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_008_LocKhachHangActive",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc khách hàng ACTIVE",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /people/customers?status=ACTIVE.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_008_LocKhachHangActive",
+    "guid": "5706a7aa-b549-5eb1-bff2-30e5a65a9464",
+    "method": "GET",
+    "path": "/people/customers?status=ACTIVE",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "ACTIVE"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC11_API_009_TrangThaiKhongHopLe",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối trạng thái khách hàng không hợp lệ",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /people/customers?status=UNKNOWN.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_009_TrangThaiKhongHopLe",
+    "guid": "7b934088-2f95-51b3-9bf3-0d66e70ce91e",
+    "method": "GET",
+    "path": "/people/customers?status=UNKNOWN",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC11_API_010_UUIDKhongHopLe",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối mã khách hàng sai UUID",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /people/customers/invalid-id.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_010_UUIDKhongHopLe",
+    "guid": "b74ec8f8-af76-5564-b431-ad63667cb649",
+    "method": "GET",
+    "path": "/people/customers/invalid-id",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC11_API_011_KhachHangKhongTonTai",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng không tồn tại trả 404",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /people/customers/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_011_KhachHangKhongTonTai",
+    "guid": "65dc53ec-be87-5cd2-872d-a6e5900768b3",
+    "method": "GET",
+    "path": "/people/customers/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC11_API_012_XemHoSoTrongPhamVi",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc chi tiết khách hàng được phân quyền",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /people/customers/${scopedCustomer}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_012_XemHoSoTrongPhamVi",
+    "guid": "30f36d71-d0a1-578e-8a65-ef2be85f1ed0",
+    "method": "GET",
+    "path": "/people/customers/${scopedCustomer}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "customerId"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC11_API_013_BaiNgoaiPhamVi",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối lọc khách hàng bằng bãi ngoài phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /people/customers?parkingLotId=${foreignLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_013_BaiNgoaiPhamVi",
+    "guid": "633a4a2c-8799-5bec-8101-2e9e329bbe10",
+    "method": "GET",
+    "path": "/people/customers?parkingLotId=${foreignLot}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC11_API_014_NguoiVanHanhKhongSuaHoSo",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner không cập nhật hồ sơ do nền tảng quản lý",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi PUT /people/customers/${scopedCustomer}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_014_NguoiVanHanhKhongSuaHoSo",
+    "guid": "81f46def-e277-5245-b4e7-330027c7750b",
+    "method": "PUT",
+    "path": "/people/customers/${scopedCustomer}",
+    "payload": {
+      "userProfile": {
+        "fullName": "QA Not Applied"
+      },
+      "customer": {
+        "customerType": "REGISTERED"
+      }
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC11_API_015_KhongDuyetOnboarding",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không được duyệt onboarding của người khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi PATCH /operations/approval-requests/customer-onboarding/${uuid}/approve.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_015_KhongDuyetOnboarding",
+    "guid": "2c444a1d-0a4e-5fd9-853e-8cf0b1705ed4",
+    "method": "PATCH",
+    "path": "/operations/approval-requests/customer-onboarding/${uuid}/approve",
+    "payload": {
+      "note": "QA"
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC11_API_016_DuyetKhongTonTai",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin duyệt yêu cầu không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PATCH /operations/approval-requests/customer-onboarding/${uuid}/approve.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_016_DuyetKhongTonTai",
+    "guid": "9c2605bf-919c-58cb-b05f-93e92326ac4c",
+    "method": "PATCH",
+    "path": "/operations/approval-requests/customer-onboarding/${uuid}/approve",
+    "payload": {
+      "note": "QA"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC11_API_017_PhamViDanhSach",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Đối chiếu khách hàng theo phạm vi các vai trò",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đọc danh sách platform.",
+      "Đọc theo partner, quản lý và nhân viên.",
+      "Đối chiếu các tập ID."
+    ],
+    "expectedResults": [
+      "Danh sách có phân quyền; ID khách hàng đều tồn tại trong danh sách nền tảng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_017_PhamViDanhSach",
+    "guid": "40d5b46c-ce70-51c8-94ae-1ed2f68931f8",
+    "workflow": "customerScope"
+  },
+  {
+    "id": "TC_UC11_API_018_CapNhatVaKhoiPhucHoSo",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Admin sửa, ngưng và kích hoạt đúng tài khoản customer kiểm thử rồi khôi phục",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Chọn đúng customer theo tài khoản kiểm thử người dùng cung cấp; lưu snapshot riêng.",
+      "System admin sửa tên hiển thị và đọc lại.",
+      "Ngưng rồi kích hoạt khách hàng đã được duyệt.",
+      "Khôi phục snapshot trong finally, xác minh tên và trạng thái."
+    ],
+    "expectedResults": [
+      "Đọc lại đúng thay đổi; INACTIVE rồi ACTIVE; khôi phục đầy đủ hồ sơ và trạng thái ban đầu trong finally."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_018_CapNhatVaKhoiPhucHoSo",
+    "guid": "4afe81b0-b72c-510d-855b-ca39c1b88045",
+    "workflow": "customerProvidedAccountLifecycle"
+  },
+  {
+    "id": "TC_UC11_UI_001_DanhSachKhachHang",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở quản lý khách hàng",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/customer.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Khách hàng",
+      "Hiển thị: Danh sách khách hàng"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/TC_UC11_UI_001_DanhSachKhachHang",
+    "guid": "ca376a52-57da-5be0-bde4-839bf4877a15",
+    "route": "/admin/customer",
+    "texts": [
+      "Khách hàng",
+      "Danh sách khách hàng"
+    ],
+    "selectors": [
+      "input[placeholder=\"Tìm tên, mã KH, biển số...\"]"
+    ]
+  },
+  {
+    "id": "TC_UC11_UI_002_TimKhachHangKhongCo",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Tìm khách hàng không tồn tại trên UI",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/customer.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Danh sách khách hàng"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/TC_UC11_UI_002_TimKhachHangKhongCo",
+    "guid": "1f7f31c9-32c8-5a30-b886-0994dce905fb",
+    "route": "/admin/customer",
+    "texts": [
+      "Danh sách khách hàng"
+    ],
+    "searchSelector": "input[placeholder=\"Tìm tên, mã KH, biển số...\"]",
+    "emptyText": "Không có khách hàng"
+  },
+  {
+    "id": "TC_UC11_UI_003_ChanKhachHangVaoQuanTri",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer bị chặn trang quản lý khách hàng",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 11, bảng XML 132; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/CustomerOnboardingApprovalController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/customer.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Route bị chặn hoặc chuyển đến trang được cấp quyền; không hiển thị control quản lý khách hàng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/TC_UC11_UI_003_ChanKhachHangVaoQuanTri",
+    "guid": "b121cbad-8558-5817-a757-3f705ee32962",
+    "route": "/admin/customer",
+    "texts": [],
+    "expectDenied": true,
+    "deniedSelectors": [
+      "input[placeholder=\"Tìm tên, mã KH, biển số...\"]"
+    ]
+  }
+]

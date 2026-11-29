@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC14 – Đăng ký vé tháng hoặc vé dài hạn
+Mục tiêu: Guest không đăng ký vé
+Phân loại: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi POST /access-control/subscriptions/me.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC14_DangKyVeThangHoacVeDaiHan.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC14_API_002_GuestKhongDangKy</name>
+   <tag>uc14,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7aef1fbf-489f-5402-a2dc-9d7ce22716dd</testCaseGuid>
+</TestCaseEntity>

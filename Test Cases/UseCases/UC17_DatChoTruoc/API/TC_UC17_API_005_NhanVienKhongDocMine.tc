@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC17 – Đặt chỗ trước
+Mục tiêu: Nhân viên không đọc endpoint đặt chỗ own
+Phân loại: AUTHORIZATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi GET /parking/reservations/mine.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC17_DatChoTruoc.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC17_API_005_NhanVienKhongDocMine</name>
+   <tag>uc17,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de5f28cb-f6d4-5bd1-a76f-5d29ccf14159</testCaseGuid>
+</TestCaseEntity>

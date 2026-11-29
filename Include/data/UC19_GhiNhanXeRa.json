@@ -1,0 +1,559 @@
+[
+  {
+    "id": "TC_UC19_API_001_GuestKhongTraCuuRa",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không tra cứu xe ra",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_001_GuestKhongTraCuuRa",
+    "guid": "f0979729-9d39-5aea-93e9-fc31df9bf8be",
+    "method": "GET",
+    "path": "/parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC19_API_002_CustomerKhongXeRa",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không vận hành xe ra",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_002_CustomerKhongXeRa",
+    "guid": "9bfbe6d9-2185-5e9f-afd3-e4dfac29d106",
+    "method": "GET",
+    "path": "/parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC19_API_003_ThieuMaThe",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu xe ra bắt buộc mã thẻ",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions/open-by-card.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_003_ThieuMaThe",
+    "guid": "8348e98a-0143-55fa-87e1-8ef2dc58e1e5",
+    "method": "GET",
+    "path": "/parking/parking-sessions/open-by-card",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC19_API_004_TheKhongCo",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Không tìm thấy thẻ hoặc phiên xe ra",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_004_TheKhongCo",
+    "guid": "50bd5d74-6bd2-5c98-986e-d7808619c1fb",
+    "method": "GET",
+    "path": "/parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC19_API_005_QRThieuBai",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu xe ra bằng QR thiếu bãi",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /parking/parking-sessions/open-by-subscription-qr.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_005_QRThieuBai",
+    "guid": "e8e05b15-8c78-5c74-aa1c-242896648daa",
+    "method": "POST",
+    "path": "/parking/parking-sessions/open-by-subscription-qr",
+    "payload": {
+      "subscriptionQrPayload": "qa-invalid"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC19_API_006_QRKhongHopLe",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu xe ra bằng QR giả không mở phiên",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi POST /parking/parking-sessions/open-by-subscription-qr.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 409; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_006_QRKhongHopLe",
+    "guid": "c48caf0d-6b88-5b96-b895-ffaba9b4ce0d",
+    "method": "POST",
+    "path": "/parking/parking-sessions/open-by-subscription-qr",
+    "payload": {
+      "subscriptionQrPayload": "qa-invalid",
+      "parkingLotId": "${publicLot}"
+    },
+    "expected": {
+      "status": 409
+    }
+  },
+  {
+    "id": "TC_UC19_API_007_HoaDonKhongTonTai",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu checkout theo hóa đơn không tồn tại",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_007_HoaDonKhongTonTai",
+    "guid": "178b1d19-5600-5b80-8820-9f82738d2095",
+    "method": "GET",
+    "path": "/parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC19_API_008_ThieuAnh",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Check-out thiếu bằng chứng ảnh",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /parking/parking-sessions/check-out.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_008_ThieuAnh",
+    "guid": "0000bc35-893d-509a-b6e5-246f6adabb36",
+    "method": "POST",
+    "path": "/parking/parking-sessions/check-out",
+    "payload": {},
+    "expected": {
+      "status": 400
+    },
+    "transport": "multipart",
+    "multipart": {
+      "images": []
+    }
+  },
+  {
+    "id": "TC_UC19_API_009_JSONHong",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Check-out request JSON bị hỏng",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /parking/parking-sessions/check-out.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_009_JSONHong",
+    "guid": "af38b774-1862-5bee-861c-d045e9a6c9b1",
+    "method": "POST",
+    "path": "/parking/parking-sessions/check-out",
+    "payload": {},
+    "expected": {
+      "status": 400
+    },
+    "transport": "multipart",
+    "multipart": {
+      "rawRequest": "{invalid"
+    }
+  },
+  {
+    "id": "TC_UC19_API_010_AnhRong",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Check-out không nhận ảnh rỗng",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /parking/parking-sessions/check-out.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_010_AnhRong",
+    "guid": "82dd0d6a-5867-5db6-a955-1fbcfe2a3168",
+    "method": "POST",
+    "path": "/parking/parking-sessions/check-out",
+    "payload": {},
+    "expected": {
+      "status": 400
+    },
+    "transport": "multipart",
+    "multipart": {
+      "emptyImages": true
+    }
+  },
+  {
+    "id": "TC_UC19_API_011_ThieuRequest",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "api",
+    "title": "Check-out thiếu request JSON",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /parking/parking-sessions/check-out.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_011_ThieuRequest",
+    "guid": "af10e775-8f25-5681-b487-4b48e7833084",
+    "method": "POST",
+    "path": "/parking/parking-sessions/check-out",
+    "payload": {},
+    "expected": {
+      "status": 400
+    },
+    "transport": "multipart",
+    "multipart": {
+      "includeRequest": false
+    }
+  },
+  {
+    "id": "TC_UC19_API_012_DongPhienGuiXe",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Tra cứu và hoàn tất phiên QA bằng QR vé đã trả",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Ghi nhận xe QA vào.",
+      "Tra cứu phiên bằng QR.",
+      "Gửi bằng chứng xe ra.",
+      "Đọc lại phiên CLOSED."
+    ],
+    "expectedResults": [
+      "Tra cứu đúng ID phiên; checkout 200; phiên chuyển CLOSED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_012_DongPhienGuiXe",
+    "guid": "e8e39a0a-735f-5f08-9ba3-f847983b6823",
+    "workflow": "checkOutLifecycle"
+  },
+  {
+    "id": "TC_UC19_API_013_BienSoRaKhongKhop",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Không hoàn tất xe ra khi biển số không khớp",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Ghi nhận xe QA vào.",
+      "Gửi biển số khác khi xe ra.",
+      "Đọc lại trạng thái và dọn phiên QA."
+    ],
+    "expectedResults": [
+      "Sai biển số HTTP 409; phiên vẫn OPEN; teardown checkout bằng biển đúng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_013_BienSoRaKhongKhop",
+    "guid": "14dfa985-da4b-5ebe-98b3-04a2dd0d8eea",
+    "workflow": "checkOutMismatch"
+  },
+  {
+    "id": "TC_UC19_UI_001_MoManHinhXeRa",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Nhân viên mở màn hình xe ra",
+    "role": "employee",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/swipe?mode=check-out.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vận hành vào / ra bãi",
+      "Hiển thị: Check-out"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/TC_UC19_UI_001_MoManHinhXeRa",
+    "guid": "1a0ec40f-87c9-5998-8730-f4f964d5d156",
+    "route": "/admin/swipe?mode=check-out",
+    "texts": [
+      "Vận hành vào / ra bãi",
+      "Check-out"
+    ]
+  },
+  {
+    "id": "TC_UC19_UI_002_ChuyenCheDoXeRa",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Alias xe ra chuyển đúng màn hình vận hành",
+    "role": "employee",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/swipe/swipeout.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vận hành vào / ra bãi",
+      "Hiển thị: Check-out"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/TC_UC19_UI_002_ChuyenCheDoXeRa",
+    "guid": "4e36a9a7-e1d5-5dda-b4bd-34caef0b6206",
+    "route": "/admin/swipe/swipeout",
+    "texts": [
+      "Vận hành vào / ra bãi",
+      "Check-out"
+    ],
+    "expectedPath": "/admin/swipe"
+  },
+  {
+    "id": "TC_UC19_UI_003_ChanCustomerXeRa",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer không mở giao diện xe ra",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 19, bảng XML 148; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/swipe?mode=check-out.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "AdminRouteGate từ chối chức năng hoặc chuyển sang trang được cấp quyền."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/TC_UC19_UI_003_ChanCustomerXeRa",
+    "guid": "e42fabea-014a-5dac-bda2-495af755d8d8",
+    "route": "/admin/swipe?mode=check-out",
+    "texts": [],
+    "expectDenied": true
+  }
+]

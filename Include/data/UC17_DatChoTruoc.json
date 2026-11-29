@@ -1,0 +1,625 @@
+[
+  {
+    "id": "TC_UC17_API_001_LuaChonCongKhai",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest xem lựa chọn đặt chỗ phù hợp",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_001_LuaChonCongKhai",
+    "guid": "c3206296-5bca-5161-9ee1-0e0c50579ec2",
+    "method": "GET",
+    "path": "/public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC17_API_002_LuaChonKhachHang",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer xem lựa chọn đặt chỗ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_002_LuaChonKhachHang",
+    "guid": "d06c4ae8-2524-586a-9f06-d584209d427b",
+    "method": "GET",
+    "path": "/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC17_API_003_DatChoCuaToi",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer xem đặt chỗ của mình",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/reservations/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_003_DatChoCuaToi",
+    "guid": "b2215115-5c5b-56a9-b63d-7bbaebdf7a65",
+    "method": "GET",
+    "path": "/parking/reservations/mine",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC17_API_004_GuestKhongDocMine",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc đặt chỗ cá nhân",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /parking/reservations/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_004_GuestKhongDocMine",
+    "guid": "4b97a35d-55bf-5b41-8af3-ccb95c781fcb",
+    "method": "GET",
+    "path": "/parking/reservations/mine",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC17_API_005_NhanVienKhongDocMine",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên không đọc endpoint đặt chỗ own",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/reservations/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_005_NhanVienKhongDocMine",
+    "guid": "de5f28cb-f6d4-5bd1-a76f-5d29ccf14159",
+    "method": "GET",
+    "path": "/parking/reservations/mine",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC17_API_006_ThieuLoaiXe",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Options thiếu loại xe bị từ chối",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking/reservations/options?parkingLotId=${publicLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_006_ThieuLoaiXe",
+    "guid": "e5144eb8-2f3d-509f-a806-19b55bbd9729",
+    "method": "GET",
+    "path": "/public/parking/reservations/options?parkingLotId=${publicLot}",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC17_API_007_BaiKhongTonTai",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Options bãi không tồn tại",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_007_BaiKhongTonTai",
+    "guid": "42a54364-e6e9-5c36-bd58-3e8284074fad",
+    "method": "GET",
+    "path": "/public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC17_API_008_ChuaChapNhanChinhSach",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Chưa chấp nhận chính sách không hoàn tiền",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/parking/reservations.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_008_ChuaChapNhanChinhSach",
+    "guid": "fb1f0803-8502-5585-a19b-156f9e9dbccc",
+    "method": "POST",
+    "path": "/public/parking/reservations",
+    "payload": {
+      "policyAccepted": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC17_API_009_DatChoThieuBai",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Đặt chỗ thiếu bãi hoặc loại xe",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/parking/reservations.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_009_DatChoThieuBai",
+    "guid": "3d013410-6c98-5d02-84d8-2afc6ef3a74b",
+    "method": "POST",
+    "path": "/public/parking/reservations",
+    "payload": {
+      "policyAccepted": true
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC17_API_010_DatChoKhongTonTai",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc đặt chỗ không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/reservations/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_010_DatChoKhongTonTai",
+    "guid": "faf9a905-b22c-5402-88a7-e20340f24ed3",
+    "method": "GET",
+    "path": "/parking/reservations/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC17_API_011_TokenGuestBatBuoc",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc chi tiết khi thiếu access token",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking/reservations/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_011_TokenGuestBatBuoc",
+    "guid": "935c33d2-8201-5891-9259-e404d68d02be",
+    "method": "GET",
+    "path": "/public/parking/reservations/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC17_API_012_TraCuuThieuBienSo",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu guest bắt buộc biển số",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking/reservations/lookup.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_012_TraCuuThieuBienSo",
+    "guid": "298b5802-3ae0-59f7-9038-c389ea979b46",
+    "method": "GET",
+    "path": "/public/parking/reservations/lookup",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Đặt chỗ customer, trả phí local và hủy chỗ chưa dùng",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Chọn vị trí còn trống.",
+      "Tạo đặt chỗ QA và kiểm tra trạng thái.",
+      "Ghi nhận tiền mặt giả lập cho hóa đơn QA.",
+      "Hủy trước sử dụng."
+    ],
+    "expectedResults": [
+      "PENDING_PAYMENT trước trả; HELD sau trả; hủy chuyển CANCELLED và giải phóng vị trí."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "guid": "57557feb-493e-5ac9-b045-12a3abe1090c",
+    "workflow": "reservationCustomerLifecycle"
+  },
+  {
+    "id": "TC_UC17_API_014_DatChoGuestBaoVeToken",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Guest đặt chỗ, bảo vệ token truy cập và hủy",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo đặt chỗ guest QA.",
+      "Đọc bằng token sai và đúng.",
+      "Thanh toán tiền mặt QA local và hủy."
+    ],
+    "expectedResults": [
+      "Token sai bị từ chối; token đúng đọc được; chỗ QA được giải phóng khi hủy."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_014_DatChoGuestBaoVeToken",
+    "guid": "843cf71a-9100-574f-8a54-bb7e2ae26b7c",
+    "workflow": "reservationGuestLifecycle"
+  },
+  {
+    "id": "TC_UC17_API_015_KhongDatTrungBienSo",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Không tạo hai đặt chỗ cho cùng biển số và khu vực",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo đặt chỗ QA.",
+      "Gửi lại biển số và khu vực.",
+      "Kiểm tra xung đột; dọn tài nguyên."
+    ],
+    "expectedResults": [
+      "Yêu cầu trùng 409; dọn chỗ QA bằng luồng hủy đã trả phí local."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_015_KhongDatTrungBienSo",
+    "guid": "634675e1-3f92-5639-acd6-55123e066d16",
+    "workflow": "reservationDuplicate"
+  },
+  {
+    "id": "TC_UC17_UI_001_MoDatChoCuaToi",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở giao diện đặt chỗ cá nhân",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/reservations.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Đặt chỗ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_001_MoDatChoCuaToi",
+    "guid": "fb416603-a841-5425-9fb5-1f95893941e9",
+    "route": "/customer/reservations",
+    "texts": [
+      "Đặt chỗ"
+    ]
+  },
+  {
+    "id": "TC_UC17_UI_002_FormDatChoGuest",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Guest mở form đặt chỗ theo bãi",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt chưa đăng nhập.",
+      "Truy cập /parking-lots/${publicLot}/reserve.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Đặt chỗ trước"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_002_FormDatChoGuest",
+    "guid": "9504a70f-5de1-5b96-9270-5fa5abfe3ecd",
+    "route": "/parking-lots/${publicLot}/reserve",
+    "texts": [
+      "Đặt chỗ trước"
+    ],
+    "selectors": [
+      "button[aria-label=\"Loại xe đặt chỗ\"]"
+    ]
+  },
+  {
+    "id": "TC_UC17_UI_003_DatChoDaLuu",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Guest mở mục đặt chỗ đã lưu",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 17, bảng XML 144; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt chưa đăng nhập.",
+      "Truy cập /reservations.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Đặt chỗ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_003_DatChoDaLuu",
+    "guid": "f97e35ac-bbe0-5c54-b137-2199e2dfa0cb",
+    "route": "/reservations",
+    "texts": [
+      "Đặt chỗ"
+    ]
+  }
+]

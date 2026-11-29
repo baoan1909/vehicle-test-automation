@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC11 – Quản lý khách hàng
+Mục tiêu: Customer bị chặn trang quản lý khách hàng
+Phân loại: AUTHORIZATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/customer.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Route bị chặn hoặc chuyển đến trang được cấp quyền; không hiển thị control quản lý khách hàng.
+Định nghĩa: Include/data/UC11_QuanLyKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC11_UI_003_ChanKhachHangVaoQuanTri</name>
+   <tag>uc11,ui,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b121cbad-8558-5817-a757-3f705ee32962</testCaseGuid>
+</TestCaseEntity>

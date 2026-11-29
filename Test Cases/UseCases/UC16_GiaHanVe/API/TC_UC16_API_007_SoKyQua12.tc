@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC16 – Gia hạn vé
+Mục tiêu: Số kỳ gia hạn ngoài khoảng 1–12
+Phân loại: VALIDATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC16_GiaHanVe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC16_API_007_SoKyQua12</name>
+   <tag>uc16,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c40a937f-a4fd-5d10-b656-d2aa1f1de5e8</testCaseGuid>
+</TestCaseEntity>

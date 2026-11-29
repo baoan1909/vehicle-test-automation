@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC16 – Gia hạn vé
+Mục tiêu: Không quote gia hạn vé của người khác
+Phân loại: OWNERSHIP
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC16_GiaHanVe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC16_API_008_VeNguoiKhac</name>
+   <tag>uc16,api,ownership,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>552598d1-4c3a-51ad-adfd-6b49adad3281</testCaseGuid>
+</TestCaseEntity>

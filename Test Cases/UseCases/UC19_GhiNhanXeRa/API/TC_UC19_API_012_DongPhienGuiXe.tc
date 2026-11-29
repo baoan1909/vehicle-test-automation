@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC19 – Ghi nhận xe ra
+Mục tiêu: Tra cứu và hoàn tất phiên QA bằng QR vé đã trả
+Phân loại: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Ghi nhận xe QA vào.
+2. Tra cứu phiên bằng QR.
+3. Gửi bằng chứng xe ra.
+4. Đọc lại phiên CLOSED.
+Kết quả mong đợi: Tra cứu đúng ID phiên; checkout 200; phiên chuyển CLOSED.
+Định nghĩa: Include/data/UC19_GhiNhanXeRa.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC19_API_012_DongPhienGuiXe</name>
+   <tag>uc19,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e8e39a0a-735f-5f08-9ba3-f847983b6823</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC08 - QuanLyLoaiVeVaBangGia
+Mục tiêu: Kế hoạch giá thiếu thông tin bắt buộc
+Tác nhân: partner_admin
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC08_QuanLyLoaiVeVaBangGia.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 400, các điều kiện trong expected.</description>
+   <name>TC_UC08_API_009_BangGiaThieuThongTin</name>
+   <tag>uc08,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>54e03928-654d-59ee-8556-dea01fafd917</testCaseGuid>
+</TestCaseEntity>

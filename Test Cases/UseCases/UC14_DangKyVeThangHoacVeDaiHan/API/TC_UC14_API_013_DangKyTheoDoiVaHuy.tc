@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC14 – Đăng ký vé tháng hoặc vé dài hạn
+Mục tiêu: Đăng ký vé chờ duyệt, đọc lại và hủy
+Phân loại: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Tạo xe QA riêng.
+2. Gửi đăng ký với vé tháng và bãi hợp lệ.
+3. Đọc lại và hủy yêu cầu chưa duyệt.
+Kết quả mong đợi: POST 201 PENDING; đọc đúng xe; hủy chuyển CANCELLED.
+Định nghĩa: Include/data/UC14_DangKyVeThangHoacVeDaiHan.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC14_API_013_DangKyTheoDoiVaHuy</name>
+   <tag>uc14,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>781fca3b-7fba-5d89-8038-4471d3dbe6ea</testCaseGuid>
+</TestCaseEntity>

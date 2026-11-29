@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC12 – Tìm kiếm và xem thông tin bãi xe
+Mục tiêu: Danh bạ có tọa độ, trạng thái và không lộ actor nội bộ
+Phân loại: STATE_TRANSITION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đọc directory không đăng nhập.
+2. Đối chiếu trạng thái, tọa độ và các trường bị ẩn.
+Kết quả mong đợi: Chỉ có bãi ACTIVE; có tọa độ và ID; không có organizationId/createdBy/updatedBy.
+Định nghĩa: Include/data/UC12_TimKiemVaXemThongTinBaiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC12_API_017_KiemTraDuLieuCongBo</name>
+   <tag>uc12,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9e7a1b3d-700d-56a7-ad71-498947510a39</testCaseGuid>
+</TestCaseEntity>

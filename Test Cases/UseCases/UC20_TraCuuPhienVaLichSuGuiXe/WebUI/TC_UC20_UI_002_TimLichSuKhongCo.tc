@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC20 – Tra cứu phiên và lịch sử gửi xe
+Mục tiêu: Tìm lịch sử không tồn tại trên giao diện
+Phân loại: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /customer/parking-history.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Lịch sử gửi xe
+Định nghĩa: Include/data/UC20_TraCuuPhienVaLichSuGuiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC20_UI_002_TimLichSuKhongCo</name>
+   <tag>uc20,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ec70994-e262-5b9f-8d77-19d28ae0fa30</testCaseGuid>
+</TestCaseEntity>

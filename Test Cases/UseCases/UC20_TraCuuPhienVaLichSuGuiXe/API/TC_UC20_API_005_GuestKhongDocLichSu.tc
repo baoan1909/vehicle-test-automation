@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC20 – Tra cứu phiên và lịch sử gửi xe
+Mục tiêu: Guest không xem lịch sử cá nhân
+Phân loại: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /parking/parking-sessions/me.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC20_TraCuuPhienVaLichSuGuiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC20_API_005_GuestKhongDocLichSu</name>
+   <tag>uc20,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>db285e49-173d-5fd3-b6d0-35a3c90e7779</testCaseGuid>
+</TestCaseEntity>

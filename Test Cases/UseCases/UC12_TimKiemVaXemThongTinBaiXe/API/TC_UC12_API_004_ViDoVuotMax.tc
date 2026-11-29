@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC12 – Tìm kiếm và xem thông tin bãi xe
+Mục tiêu: Từ chối tham số tìm kiếm: ViDoVuotMax
+Phân loại: VALIDATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/parking-lots/nearby?latitude=91&amp;longitude=106.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC12_TimKiemVaXemThongTinBaiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC12_API_004_ViDoVuotMax</name>
+   <tag>uc12,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9b5aba7b-0b5c-559a-a63a-3fa33b5eab42</testCaseGuid>
+</TestCaseEntity>

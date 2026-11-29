@@ -1,0 +1,246 @@
+[
+  {
+    "id": "TC_UC04_API_001_DocVaiTro",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "System Admin đọc danh sách vai trò",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/roles",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_001_DocVaiTro",
+    "guid": "fcb707c2-25ea-5a75-87e0-744839c50767"
+  },
+  {
+    "id": "TC_UC04_API_002_DocDanhMucQuyen",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "System Admin đọc danh mục quyền",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/permissions",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_002_DocDanhMucQuyen",
+    "guid": "1d4ec180-32d9-5147-adaa-a49f8c2293bc"
+  },
+  {
+    "id": "TC_UC04_API_003_TuChoiQuanLyVaiTro_anonymous",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý vai trò đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/roles",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_003_TuChoiQuanLyVaiTro_anonymous",
+    "guid": "48cddc26-c236-5c78-974b-8d32dc6bb077"
+  },
+  {
+    "id": "TC_UC04_API_004_TuChoiQuanLyVaiTro_customer",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý vai trò đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/roles",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_004_TuChoiQuanLyVaiTro_customer",
+    "guid": "705ce210-00a7-5cd0-bb9b-3768ddb7d60c"
+  },
+  {
+    "id": "TC_UC04_API_005_TuChoiQuanLyVaiTro_partner_admin",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý vai trò đối với partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/roles",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_005_TuChoiQuanLyVaiTro_partner_admin",
+    "guid": "8ed9b137-ae91-51b1-a0a7-10ad97d6649f"
+  },
+  {
+    "id": "TC_UC04_API_006_TaoVaiTroThieuThongTin",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Vai trò thiếu mã và tên",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/roles",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_006_TaoVaiTroThieuThongTin",
+    "guid": "cf0615c9-5db3-5d09-ae2f-b423c4a7c0f2"
+  },
+  {
+    "id": "TC_UC04_API_007_MaVaiTroSaiDinhDang",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Mã vai trò chứa ký tự không hợp lệ",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/roles",
+    "payload": {
+      "code": "BAD<CODE>",
+      "name": "QA Role"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_007_MaVaiTroSaiDinhDang",
+    "guid": "a9a1434e-68a5-52e6-9698-4e89e6d0eb5d"
+  },
+  {
+    "id": "TC_UC04_API_008_VaiTroKhongTonTai",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Không trả vai trò với UUID không tồn tại",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/roles/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_008_VaiTroKhongTonTai",
+    "guid": "a601ca31-8a77-5124-95d4-6d5f89b3e0c9"
+  },
+  {
+    "id": "TC_UC04_API_009_DocQuyenCuaVaiTro",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc quyền đang gán cho vai trò khách hàng",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/roles/${role}/permissions",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "required": [
+        "roleId",
+        "permissions"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_009_DocQuyenCuaVaiTro",
+    "guid": "bd9f54d4-36bd-5298-a881-bb99ef1d084f"
+  },
+  {
+    "id": "TC_UC04_API_010_DoiTacKhongDuocGanQuyen",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner Admin không được gán quyền vai trò",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "PUT",
+    "path": "/roles/${role}/permissions",
+    "payload": {
+      "permissionIds": []
+    },
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_010_DoiTacKhongDuocGanQuyen",
+    "guid": "c79b0c48-44f0-5b2a-99c5-ecec2cae8916"
+  },
+  {
+    "id": "TC_UC04_API_011_TaoSuaGanThuHoiQuyenVaNgungVaiTro",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo/sửa vai trò riêng, gán đúng tập quyền, thu hồi và ngưng vai trò",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "roleLifecycle",
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_011_TaoSuaGanThuHoiQuyenVaNgungVaiTro",
+    "guid": "133cc878-4f13-531d-85be-c8e89af2532b"
+  },
+  {
+    "id": "TC_UC04_API_012_BaoVeVaiTroHeThong",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Không sửa hoặc ngưng vai trò hệ thống",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "protectedSystemRole",
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_012_BaoVeVaiTroHeThong",
+    "guid": "76950a9c-55c0-5fc5-9a10-874347430bc9"
+  },
+  {
+    "id": "TC_UC04_UI_001_MoQuanLyVaiTro",
+    "uc": "UC04",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Hiển thị chức năng quản lý vai trò",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/role",
+    "texts": [
+      "Phân quyền vai trò"
+    ],
+    "selectors": [
+      "input[placeholder=\"Tìm vai trò...\"]"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/TC_UC04_UI_001_MoQuanLyVaiTro",
+    "guid": "970095b0-6d8d-569a-9a36-7284ba25ef84"
+  }
+]

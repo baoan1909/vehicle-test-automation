@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC12 – Tìm kiếm và xem thông tin bãi xe
+Mục tiêu: Đọc mức giá công khai của bãi đã chọn
+Phân loại: HAPPY_PATH
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/pricing/price-rules?parkingLotId=${publicLot}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC12_TimKiemVaXemThongTinBaiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC12_API_015_GiaCongKhaiTheoBai</name>
+   <tag>uc12,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c13fa83c-0c19-5e08-92c4-2a2f0ab9b5d4</testCaseGuid>
+</TestCaseEntity>

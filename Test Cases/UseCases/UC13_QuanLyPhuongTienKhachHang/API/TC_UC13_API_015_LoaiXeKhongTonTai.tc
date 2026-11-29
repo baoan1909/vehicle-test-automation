@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC13 – Quản lý phương tiện khách hàng
+Mục tiêu: Loại xe không tồn tại không tạo phương tiện
+Phân loại: VALIDATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi POST /people/customer-vehicles/me.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC13_QuanLyPhuongTienKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC13_API_015_LoaiXeKhongTonTai</name>
+   <tag>uc13,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30971024-3d00-5d22-b279-4599b742f3fa</testCaseGuid>
+</TestCaseEntity>

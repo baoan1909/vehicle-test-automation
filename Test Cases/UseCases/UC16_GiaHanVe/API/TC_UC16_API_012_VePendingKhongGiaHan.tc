@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC16 – Gia hạn vé
+Mục tiêu: Vé đang chờ duyệt không được gia hạn
+Phân loại: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Tạo vé QA chờ duyệt.
+2. Gửi quote gia hạn.
+3. Kiểm tra 409 và hủy yêu cầu QA.
+Kết quả mong đợi: HTTP 409; trạng thái PENDING và thời hạn không đổi.
+Định nghĩa: Include/data/UC16_GiaHanVe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC16_API_012_VePendingKhongGiaHan</name>
+   <tag>uc16,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4dec5e55-fbd2-5e11-936e-b0d3ff6a3a71</testCaseGuid>
+</TestCaseEntity>

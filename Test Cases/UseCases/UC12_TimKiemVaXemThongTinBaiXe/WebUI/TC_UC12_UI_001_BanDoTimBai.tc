@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC12 – Tìm kiếm và xem thông tin bãi xe
+Mục tiêu: Mở tìm bãi xe khi chưa đăng nhập
+Phân loại: HAPPY_PATH
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt chưa đăng nhập.
+2. Truy cập /parking-lots/nearby.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Tìm bãi xe gần bạn trong vài giây
+Định nghĩa: Include/data/UC12_TimKiemVaXemThongTinBaiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC12_UI_001_BanDoTimBai</name>
+   <tag>uc12,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3c5b8ef4-576d-589a-b5c6-44c245052034</testCaseGuid>
+</TestCaseEntity>

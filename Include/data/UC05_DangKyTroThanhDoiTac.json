@@ -1,0 +1,290 @@
+[
+  {
+    "id": "TC_UC05_API_001_ThieuThongTinDangKy",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Hồ sơ đối tác thiếu dữ liệu",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_001_ThieuThongTinDangKy",
+    "guid": "186791d8-aaad-5176-a811-99f34dcf6128"
+  },
+  {
+    "id": "TC_UC05_API_002_EmailKhongHopLe",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Email đăng ký đối tác không hợp lệ",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester",
+      "organizationCode": "${unique}",
+      "organizationName": "QA Automation Organization",
+      "phoneNumber": "0912345678"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_002_EmailKhongHopLe",
+    "guid": "b4c44eca-0d77-500b-89c6-6e8bdaf26c07"
+  },
+  {
+    "id": "TC_UC05_API_003_SoDienThoaiKhongHopLe",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Số điện thoại đối tác chứa chữ",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester",
+      "organizationCode": "${unique}",
+      "organizationName": "QA Automation Organization",
+      "phoneNumber": "phone-invalid"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_003_SoDienThoaiKhongHopLe",
+    "guid": "61d06324-437b-5208-af8f-789ebb411867"
+  },
+  {
+    "id": "TC_UC05_API_004_MaDonViKhongHopLe",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Mã đơn vị chứa ký tự không hợp lệ",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester",
+      "organizationCode": "BAD<CODE>",
+      "organizationName": "QA Automation Organization",
+      "phoneNumber": "0912345678"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_004_MaDonViKhongHopLe",
+    "guid": "64d6a064-6a9e-5c8b-a51d-234c119e1575"
+  },
+  {
+    "id": "TC_UC05_API_005_ThieuTenDonVi",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Hồ sơ thiếu tên đơn vị",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester",
+      "organizationCode": "${unique}",
+      "organizationName": "",
+      "phoneNumber": "0912345678"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_005_ThieuTenDonVi",
+    "guid": "f7b1d6e1-8418-518f-a1d2-0dd338d2333a"
+  },
+  {
+    "id": "TC_UC05_API_006_MatKhauYeu",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký đối tác với mật khẩu yếu",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "weak",
+      "fullName": "Automation Tester",
+      "organizationCode": "${unique}",
+      "organizationName": "QA Automation Organization",
+      "phoneNumber": "0912345678"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_006_MatKhauYeu",
+    "guid": "19bb4d07-833d-5e08-a321-f0bf5edd6009"
+  },
+  {
+    "id": "TC_UC05_API_007_TrungEmailTaiKhoan",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "api",
+    "title": "Hồ sơ đối tác dùng email đã tồn tại",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/partner-registrations",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "${customerEmail}",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester",
+      "organizationCode": "${unique}",
+      "organizationName": "QA Automation Organization",
+      "phoneNumber": "0912345678"
+    },
+    "expected": {
+      "status": 409,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_007_TrungEmailTaiKhoan",
+    "guid": "234a1bca-e874-541d-b071-675dfe33d238"
+  },
+  {
+    "id": "TC_UC05_API_008_DangKyDoiTacChoXacThucVaXetDuyet",
+    "uc": "UC05",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo đối tác PENDING và kiểm tra request đã được lưu",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "partnerRegistration",
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/API/TC_UC05_API_008_DangKyDoiTacChoXacThucVaXetDuyet",
+    "guid": "8b3f622a-77d5-54e3-995b-c70838fbe4bc"
+  },
+  {
+    "id": "TC_UC05_UI_001_HienThiFormDangKyDoiTac",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Hiển thị trường tài khoản và thông tin tổ chức",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/become-a-partner",
+    "texts": [
+      "Đăng ký tài khoản đối tác"
+    ],
+    "selectors": [
+      "#partnerFullName",
+      "#partnerUsername",
+      "#partnerEmail",
+      "#partnerPassword",
+      "#partnerConfirmPassword",
+      "#phoneNumber",
+      "#organizationCode",
+      "#organizationName"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/TC_UC05_UI_001_HienThiFormDangKyDoiTac",
+    "guid": "cd00718f-b12e-5ec9-b17d-b809ad3d4fc1"
+  },
+  {
+    "id": "TC_UC05_UI_002_BoTrongHoSoDoiTac",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Đánh dấu các trường bắt buộc của hồ sơ đối tác",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/become-a-partner",
+    "texts": [
+      "Vui lòng kiểm tra các thông tin được đánh dấu bên dưới."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/TC_UC05_UI_002_BoTrongHoSoDoiTac",
+    "guid": "7be10c88-93e4-5236-bc40-5d11a7fa0a7e"
+  },
+  {
+    "id": "TC_UC05_UI_003_ChuaDongYDieuKhoanDoiTac",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Đăng ký đối tác yêu cầu đồng ý điều khoản",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/become-a-partner",
+    "fill": {
+      "#partnerFullName": "Automation Tester",
+      "#partnerUsername": "qa${unique}",
+      "#partnerEmail": "qa${unique}@example.invalid",
+      "#partnerPassword": "Qa!7${uuid}",
+      "#partnerConfirmPassword": "Qa!7${uuid}",
+      "#phoneNumber": "0912345678",
+      "#organizationCode": "${unique}",
+      "#organizationName": "QA Organization"
+    },
+    "texts": [
+      "Vui lòng đồng ý Điều khoản sử dụng và Chính sách bảo mật."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/TC_UC05_UI_003_ChuaDongYDieuKhoanDoiTac",
+    "guid": "adf180ce-4882-5759-af97-f04fb4ab8870"
+  },
+  {
+    "id": "TC_UC05_UI_004_MatKhauDoiTacKhongKhop",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Mật khẩu xác nhận của đối tác không khớp",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/become-a-partner",
+    "fill": {
+      "#partnerFullName": "Automation Tester",
+      "#partnerUsername": "qa${unique}",
+      "#partnerEmail": "qa${unique}@example.invalid",
+      "#partnerPassword": "Qa!7${uuid}",
+      "#partnerConfirmPassword": "Different!7Qa",
+      "#phoneNumber": "0912345678",
+      "#organizationCode": "${unique}",
+      "#organizationName": "QA Organization"
+    },
+    "texts": [
+      "Vui lòng kiểm tra các thông tin được đánh dấu bên dưới."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/TC_UC05_UI_004_MatKhauDoiTacKhongKhop",
+    "guid": "19ff6d83-c103-55ea-835a-fb471d5d72e6"
+  }
+]

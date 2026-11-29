@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC15 – Xét duyệt vé và cấp thẻ
+Mục tiêu: Quản lý từ chối vé không tồn tại
+Phân loại: VALIDATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi PATCH /access-control/subscriptions/${uuid}/reject.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC15_XetDuyetVeVaCapThe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC15_API_008_TuChoiVeKhongCo</name>
+   <tag>uc15,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7fa374d8-7865-52a8-8184-696499e56be7</testCaseGuid>
+</TestCaseEntity>

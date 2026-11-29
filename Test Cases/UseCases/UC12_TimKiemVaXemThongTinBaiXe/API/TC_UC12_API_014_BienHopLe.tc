@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC12 – Tìm kiếm và xem thông tin bãi xe
+Mục tiêu: Chấp nhận biên latitude, longitude và radius
+Phân loại: BOUNDARY
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/parking-lots/nearby?latitude=-90&amp;longitude=180&amp;radiusKm=50&amp;limit=1.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC12_TimKiemVaXemThongTinBaiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC12_API_014_BienHopLe</name>
+   <tag>uc12,api,boundary,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>742bcae5-8b53-5ee4-a929-79820e059dcf</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC11 – Quản lý khách hàng
+Mục tiêu: system_admin xem khách hàng trong phạm vi
+Phân loại: AUTHORIZATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi GET /people/customers.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC11_QuanLyKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC11_API_001_DocDanhSach_system_admin</name>
+   <tag>uc11,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>79a30b43-5b96-57ed-a29f-f947ea4c9ded</testCaseGuid>
+</TestCaseEntity>

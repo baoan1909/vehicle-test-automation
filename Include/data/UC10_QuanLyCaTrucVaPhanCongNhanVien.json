@@ -1,0 +1,269 @@
+[
+  {
+    "id": "TC_UC10_API_001_DocCaTruc_partner_admin",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc danh sách ca trực theo quyền partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_001_DocCaTruc_partner_admin",
+    "guid": "9419aaa6-5fa5-530c-80ba-718a22a1473a"
+  },
+  {
+    "id": "TC_UC10_API_002_DocCaTruc_parking_manager",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc danh sách ca trực theo quyền parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_002_DocCaTruc_parking_manager",
+    "guid": "40855a56-e86e-5065-8876-702666651aa7"
+  },
+  {
+    "id": "TC_UC10_API_003_NhanVienDocLichCuaMinh",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Employee chỉ đọc lịch được phân công",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shift-assignments/me",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_003_NhanVienDocLichCuaMinh",
+    "guid": "cf273b9a-568d-5603-b770-998cffbd8f91"
+  },
+  {
+    "id": "TC_UC10_API_004_TuChoiDocToanBoCa_anonymous",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền đọc toàn bộ ca trực đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_004_TuChoiDocToanBoCa_anonymous",
+    "guid": "a51851f1-5107-5405-b2f9-d520607e5bb4"
+  },
+  {
+    "id": "TC_UC10_API_005_TuChoiDocToanBoCa_customer",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền đọc toàn bộ ca trực đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_005_TuChoiDocToanBoCa_customer",
+    "guid": "a13c25b6-4017-5edd-b49d-0f3dbd9284db"
+  },
+  {
+    "id": "TC_UC10_API_006_TuChoiDocToanBoCa_employee",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền đọc toàn bộ ca trực đối với employee",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_006_TuChoiDocToanBoCa_employee",
+    "guid": "24a4db9f-5015-5e2d-85f5-fd31b07cc82e"
+  },
+  {
+    "id": "TC_UC10_API_007_CaTrucKhongTonTai",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Không trả ca trực không tồn tại",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_007_CaTrucKhongTonTai",
+    "guid": "5da30355-416e-5faf-9b2e-c39b1ee67d1f"
+  },
+  {
+    "id": "TC_UC10_API_008_TaoLichThieuThongTin",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Sinh lịch thiếu bãi và ngày bắt đầu tuần",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/operations/work-schedules/generate-week",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_008_TaoLichThieuThongTin",
+    "guid": "5a30a74c-c3a8-5217-8470-b4c06f334f81"
+  },
+  {
+    "id": "TC_UC10_API_009_TuanKhongBatDauThuHai",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Tuần làm việc phải bắt đầu vào thứ Hai",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/operations/work-schedules/generate-week",
+    "payload": {
+      "parkingLotId": "${lot}",
+      "weekStartDate": "2030-01-01"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_009_TuanKhongBatDauThuHai",
+    "guid": "f6ad08e6-6ab5-5b69-baf9-0975a0e75b28"
+  },
+  {
+    "id": "TC_UC10_API_010_KhongSinhLichTrongQuaKhu",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Không sinh lịch cho tuần đã qua",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/operations/work-schedules/generate-week",
+    "payload": {
+      "parkingLotId": "${lot}",
+      "weekStartDate": "2020-01-06"
+    },
+    "expected": {
+      "status": 409,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_010_KhongSinhLichTrongQuaKhu",
+    "guid": "12d2aea2-507f-5637-85ce-5183b7d89e34"
+  },
+  {
+    "id": "TC_UC10_API_011_KhoangNgayKhongHopLe",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Ngày bắt đầu sau ngày kết thúc khi lọc ca trực",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/operations/shifts?fromDate=2030-01-10&toDate=2030-01-01",
+    "payload": null,
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_011_KhoangNgayKhongHopLe",
+    "guid": "cd9fe72c-f8e2-5cc6-8d9b-f4e08e3e8754"
+  },
+  {
+    "id": "TC_UC10_API_012_KhachHangKhongDuocSinhLich",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng không được sinh lịch làm việc",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/operations/work-schedules/generate-week",
+    "payload": {
+      "parkingLotId": "${lot}",
+      "weekStartDate": "${monday}"
+    },
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_012_KhachHangKhongDuocSinhLich",
+    "guid": "85432de0-6ea0-51f8-b65e-e674c70d0727"
+  },
+  {
+    "id": "TC_UC10_API_013_Sinh21CaVaBaoVeTrangThaiLich",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Sinh đủ 21 ca DRAFT, chặn trùng tuần, chặn duyệt thiếu người và mở ca DRAFT",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "shiftGeneration",
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_013_Sinh21CaVaBaoVeTrangThaiLich",
+    "guid": "f548cbfd-c350-5af1-b93a-cbdd03d4830f"
+  },
+  {
+    "id": "TC_UC10_UI_001_MoLichCaTruc",
+    "uc": "UC10",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Partner Admin mở lịch ca trực và phân công",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/shifts",
+    "texts": [
+      "Tổng quan tuần"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/TC_UC10_UI_001_MoLichCaTruc",
+    "guid": "a683ee21-705c-580e-a9b0-008543de3c56"
+  }
+]

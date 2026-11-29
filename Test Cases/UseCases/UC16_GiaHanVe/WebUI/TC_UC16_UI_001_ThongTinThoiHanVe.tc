@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC16 – Gia hạn vé
+Mục tiêu: Trang vé hiển thị thông tin và lịch sử cho gia hạn
+Phân loại: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /customer/subscriptions.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Vé tháng của tôi; Hiển thị: Lịch sử đăng ký
+Định nghĩa: Include/data/UC16_GiaHanVe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC16_UI_001_ThongTinThoiHanVe</name>
+   <tag>uc16,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>42139c2b-c646-56d9-9848-9ea34075a26d</testCaseGuid>
+</TestCaseEntity>

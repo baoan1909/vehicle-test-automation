@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC18 – Ghi nhận xe vào
+Mục tiêu: Nhân viên mở màn hình xe vào
+Phân loại: HAPPY_PATH
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/swipe?mode=check-in.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Vận hành vào / ra bãi; Hiển thị: Check-in
+Định nghĩa: Include/data/UC18_GhiNhanXeVao.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC18_UI_001_MoManHinhXeVao</name>
+   <tag>uc18,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>41f29e48-a673-55a6-bdb1-2c5ee8257da4</testCaseGuid>
+</TestCaseEntity>

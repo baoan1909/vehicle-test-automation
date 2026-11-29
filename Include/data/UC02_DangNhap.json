@@ -1,0 +1,271 @@
+[
+  {
+    "id": "TC_UC02_API_001_PhienDangNhap_customer",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên xác thực đúng vai trò customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "fields": {
+        "roleCode": "CUSTOMER",
+        "accountStatus": "ACTIVE",
+        "accessState": "ACTIVE"
+      },
+      "required": [
+        "accountId",
+        "permissionCodes",
+        "roleId"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_001_PhienDangNhap_customer",
+    "guid": "7979e6a0-3ff8-5d82-8555-0d04d23a2158"
+  },
+  {
+    "id": "TC_UC02_API_002_PhienDangNhap_employee",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên xác thực đúng vai trò employee",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "fields": {
+        "roleCode": "EMPLOYEE",
+        "accountStatus": "ACTIVE",
+        "accessState": "ACTIVE"
+      },
+      "required": [
+        "accountId",
+        "permissionCodes",
+        "roleId"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_002_PhienDangNhap_employee",
+    "guid": "cfb46113-16d6-5b93-986d-6da4ac6f77d9"
+  },
+  {
+    "id": "TC_UC02_API_003_PhienDangNhap_parking_manager",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên xác thực đúng vai trò parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "fields": {
+        "roleCode": "PARKING_MANAGER",
+        "accountStatus": "ACTIVE",
+        "accessState": "ACTIVE"
+      },
+      "required": [
+        "accountId",
+        "permissionCodes",
+        "roleId"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_003_PhienDangNhap_parking_manager",
+    "guid": "2a49642b-9d78-5db0-b12f-edf632ef7733"
+  },
+  {
+    "id": "TC_UC02_API_004_PhienDangNhap_partner_admin",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên xác thực đúng vai trò partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "fields": {
+        "roleCode": "PARTNER_ADMIN",
+        "accountStatus": "ACTIVE",
+        "accessState": "ACTIVE"
+      },
+      "required": [
+        "accountId",
+        "permissionCodes",
+        "roleId"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_004_PhienDangNhap_partner_admin",
+    "guid": "d5252825-f0c5-553b-8f01-ff0f40a3f1cf"
+  },
+  {
+    "id": "TC_UC02_API_005_PhienDangNhap_system_admin",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên xác thực đúng vai trò system_admin",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "map",
+      "fields": {
+        "roleCode": "SYSTEM_ADMIN",
+        "accountStatus": "ACTIVE",
+        "accessState": "ACTIVE"
+      },
+      "required": [
+        "accountId",
+        "permissionCodes",
+        "roleId"
+      ]
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_005_PhienDangNhap_system_admin",
+    "guid": "04c331a8-09f4-5dde-8d4a-11f3cd675a51"
+  },
+  {
+    "id": "TC_UC02_API_006_TuChoiPhienChuaXacThuc",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Thiếu access token không được đọc trạng thái tài khoản",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_006_TuChoiPhienChuaXacThuc",
+    "guid": "3dd4fc7e-0202-557d-8979-643b3039aa22"
+  },
+  {
+    "id": "TC_UC02_API_007_TuChoiTokenKhongHopLe",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "api",
+    "title": "Token không hợp lệ không tạo được phiên",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/current-access",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "bearerOverride": "invalid-automation-token",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_007_TuChoiTokenKhongHopLe",
+    "guid": "5b1c9682-2ea3-5440-ab8b-13cd390365ca"
+  },
+  {
+    "id": "TC_UC02_UI_001_DangNhapThanhCong",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiLogin",
+    "title": "Đăng nhập giao diện và xác nhận phiên customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_001_DangNhapThanhCong",
+    "guid": "315cea93-6919-4d81-b638-f963adea71fc"
+  },
+  {
+    "id": "TC_UC02_UI_002_DangNhapNhanVien",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiLogin",
+    "title": "Đăng nhập giao diện và xác nhận phiên employee",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_002_DangNhapNhanVien",
+    "guid": "adb12a04-accf-5e08-b6c9-295b5a144aff"
+  },
+  {
+    "id": "TC_UC02_UI_003_DangNhapQuanLyBai",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiLogin",
+    "title": "Đăng nhập giao diện và xác nhận phiên parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_003_DangNhapQuanLyBai",
+    "guid": "fa380d64-339e-5873-b75f-d72de875727b"
+  },
+  {
+    "id": "TC_UC02_UI_004_DangNhapQuanTriDoiTac",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiLogin",
+    "title": "Đăng nhập giao diện và xác nhận phiên partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_004_DangNhapQuanTriDoiTac",
+    "guid": "7248e2ec-62e5-55fb-aaf9-757edf0dee0c"
+  },
+  {
+    "id": "TC_UC02_UI_005_DangNhapQuanTriHeThong",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiLogin",
+    "title": "Đăng nhập giao diện và xác nhận phiên system_admin",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_005_DangNhapQuanTriHeThong",
+    "guid": "fa301917-be69-567f-9fb8-989faf4ab477"
+  },
+  {
+    "id": "TC_UC02_UI_006_DangNhapSaiThongTin",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiInvalidLogin",
+    "title": "Thông tin sai phải hiển thị lỗi xác thực",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_006_DangNhapSaiThongTin",
+    "guid": "717ea4b7-5898-5a7c-bfa0-172c037f4611"
+  },
+  {
+    "id": "TC_UC02_UI_007_BaoVeTrangQuanTri",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiProtected",
+    "title": "Khách chưa đăng nhập bị chuyển đến trang xác thực",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/account",
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_007_BaoVeTrangQuanTri",
+    "guid": "a3aae5a2-6753-579d-a7d1-3c3041b8fd51"
+  }
+]

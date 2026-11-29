@@ -1,0 +1,7 @@
+{
+  "customer": {"username": "", "password": ""},
+  "employee": {"username": "", "password": ""},
+  "parking_manager": {"username": "", "password": ""},
+  "partner_admin": {"username": "", "password": ""},
+  "system_admin": {"username": "", "password": ""}
+}

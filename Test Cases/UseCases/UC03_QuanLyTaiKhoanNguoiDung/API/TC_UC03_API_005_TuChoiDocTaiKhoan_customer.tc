@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC03 - QuanLyTaiKhoanNguoiDung
+Mục tiêu: Từ chối danh sách tài khoản đối với customer
+Tác nhân: customer
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC03_QuanLyTaiKhoanNguoiDung.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 403, các điều kiện trong expected.</description>
+   <name>TC_UC03_API_005_TuChoiDocTaiKhoan_customer</name>
+   <tag>uc03,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f915f2f2-4cf0-50d5-8c0f-b3c0d0d674a8</testCaseGuid>
+</TestCaseEntity>

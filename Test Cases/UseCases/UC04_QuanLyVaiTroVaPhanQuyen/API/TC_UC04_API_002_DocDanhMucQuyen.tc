@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC04 - QuanLyVaiTroVaPhanQuyen
+Mục tiêu: System Admin đọc danh mục quyền
+Tác nhân: system_admin
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC04_QuanLyVaiTroVaPhanQuyen.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 200, các điều kiện trong expected.</description>
+   <name>TC_UC04_API_002_DocDanhMucQuyen</name>
+   <tag>uc04,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d4ec180-32d9-5147-adaa-a49f8c2293bc</testCaseGuid>
+</TestCaseEntity>

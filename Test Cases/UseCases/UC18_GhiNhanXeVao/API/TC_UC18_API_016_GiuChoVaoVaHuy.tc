@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC18 – Ghi nhận xe vào
+Mục tiêu: Tạo hold trước xe vào và hủy hold
+Phân loại: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Lấy QR QA.
+2. Tạo hold ở làn IN.
+3. Hủy hold trước check-in.
+Kết quả mong đợi: Hold HELD có ID; hủy thành công và giải phóng chỗ.
+Định nghĩa: Include/data/UC18_GhiNhanXeVao.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC18_API_016_GiuChoVaoVaHuy</name>
+   <tag>uc18,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69cc9dbd-43b8-5e0e-8ac6-e4565753543a</testCaseGuid>
+</TestCaseEntity>

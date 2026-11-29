@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC19 – Ghi nhận xe ra
+Mục tiêu: Không tìm thấy thẻ hoặc phiên xe ra
+Phân loại: VALIDATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC19_GhiNhanXeRa.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC19_API_004_TheKhongCo</name>
+   <tag>uc19,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50bd5d74-6bd2-5c98-986e-d7808619c1fb</testCaseGuid>
+</TestCaseEntity>

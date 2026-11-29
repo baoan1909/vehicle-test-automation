@@ -1,0 +1,770 @@
+[
+  {
+    "id": "TC_UC13_API_001_XeCuaToi",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng xem phương tiện của mình",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_001_XeCuaToi",
+    "guid": "a6ccccfc-56d0-5e06-a255-6cd6fefbb360",
+    "method": "GET",
+    "path": "/people/customer-vehicles/me",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "everyAbsent": [
+        "createdBy",
+        "updatedBy",
+        "customerId"
+      ],
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC13_API_002_ChuaDangNhap",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc phương tiện cá nhân",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_002_ChuaDangNhap",
+    "guid": "96c16f26-9450-5c0e-815a-26843821af61",
+    "method": "GET",
+    "path": "/people/customer-vehicles/me",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC13_API_003_NhanVienKhongCoOwn",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên không sử dụng endpoint xe của customer",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_003_NhanVienKhongCoOwn",
+    "guid": "10267d8f-e1b0-520e-92bc-de990ea60d62",
+    "method": "GET",
+    "path": "/people/customer-vehicles/me",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC13_API_004_TimXeKhongCo",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm phương tiện không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles?keyword=qa_absent_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_004_TimXeKhongCo",
+    "guid": "57e9228f-55fd-56e5-ac07-cd7865a82a5c",
+    "method": "GET",
+    "path": "/people/customer-vehicles?keyword=qa_absent_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC13_API_005_LocXeActive",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Bộ lọc xe ACTIVE không lẫn trạng thái",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles?status=ACTIVE.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_005_LocXeActive",
+    "guid": "3837cef9-aabf-5010-8666-c9087b87e6bf",
+    "method": "GET",
+    "path": "/people/customer-vehicles?status=ACTIVE",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "ACTIVE"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC13_API_006_TrangThaiSai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối enum trạng thái xe sai",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_006_TrangThaiSai",
+    "guid": "a8ae9dac-bde8-555f-a278-9602a75b3ad7",
+    "method": "GET",
+    "path": "/people/customer-vehicles?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_007_UUIDSai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối ID xe sai UUID",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles/bad-id.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_007_UUIDSai",
+    "guid": "d9f7a74a-be3a-530f-bbba-d9fbe54831fc",
+    "method": "GET",
+    "path": "/people/customer-vehicles/bad-id",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_008_XeKhongTonTai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Xe không tồn tại trả 404",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_008_XeKhongTonTai",
+    "guid": "87f4fe45-430d-56fe-a3ed-7f03e1adc69f",
+    "method": "GET",
+    "path": "/people/customer-vehicles/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC13_API_009_KhongDocXeNguoiKhac",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc được xe người khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles/${foreignVehicle}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac",
+    "guid": "8f241ef9-3581-50da-8ade-82b5f0663494",
+    "method": "GET",
+    "path": "/people/customer-vehicles/${foreignVehicle}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC13_API_010_ThieuLoaiXe",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Bắt buộc có loại xe",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_010_ThieuLoaiXe",
+    "guid": "57c4765d-c6d3-5784-a32a-83a91d227935",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": null,
+      "licensePlate": "${plate}",
+      "brand": "QA Automation",
+      "color": "Blue",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_011_ThieuBienSo",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Xe máy bắt buộc có biển số",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_011_ThieuBienSo",
+    "guid": "b4dacf11-781a-5492-ac97-c4c0b719e939",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": "${canonicalVehicleType}",
+      "licensePlate": " ",
+      "brand": "QA Automation",
+      "color": "Blue",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_012_BienSoKyTuDieuKhien",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối ký tự điều khiển trong biển số",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_012_BienSoKyTuDieuKhien",
+    "guid": "4dc0d4da-f465-597e-89ee-9f96985df308",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": "${canonicalVehicleType}",
+      "licensePlate": "59A\u0001112345",
+      "brand": "QA Automation",
+      "color": "Blue",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_013_HangXeQuaDai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Giới hạn hãng xe 80 ký tự",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_013_HangXeQuaDai",
+    "guid": "8a6f6c8d-fd8d-585d-af4f-7e17023e884a",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": "${canonicalVehicleType}",
+      "licensePlate": "${plate}",
+      "brand": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "color": "Blue",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_014_MauXeQuaDai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Giới hạn màu xe 50 ký tự",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_014_MauXeQuaDai",
+    "guid": "2b2581f3-b777-5048-ba3c-780a7234655a",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": "${canonicalVehicleType}",
+      "licensePlate": "${plate}",
+      "brand": "QA Automation",
+      "color": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC13_API_015_LoaiXeKhongTonTai",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "api",
+    "title": "Loại xe không tồn tại không tạo phương tiện",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /people/customer-vehicles/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_015_LoaiXeKhongTonTai",
+    "guid": "30971024-3d00-5d22-b279-4599b742f3fa",
+    "method": "POST",
+    "path": "/people/customer-vehicles/me",
+    "payload": {
+      "vehicleTypeId": "${uuid}",
+      "licensePlate": "${plate}",
+      "brand": "QA Automation",
+      "color": "Blue",
+      "isDefault": false
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC13_API_016_VongDoiPhuongTien",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Thêm, sửa, ngưng, kích hoạt, mặc định và xóa mềm xe QA",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo xe có biển số QA riêng.",
+      "Sửa màu và đọc lại.",
+      "Kiểm tra chuyển trạng thái và mặc định.",
+      "Xóa mềm và xác minh."
+    ],
+    "expectedResults": [
+      "Lưu đúng thông tin; xe ngưng không được mặc định; xóa chuyển INACTIVE."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_016_VongDoiPhuongTien",
+    "guid": "4756c6f6-3fac-5edb-b6a8-301ebae006e1",
+    "workflow": "vehicleLifecycle"
+  },
+  {
+    "id": "TC_UC13_API_017_TrungBienSo",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Ngăn tạo hai xe cùng biển số",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo xe QA.",
+      "Gửi lại cùng biển số.",
+      "Xác minh 409 và dọn xe QA."
+    ],
+    "expectedResults": [
+      "Yêu cầu trùng bị từ chối HTTP 409."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_017_TrungBienSo",
+    "guid": "128109a7-7a00-5b9e-b597-1d93c2ac45e7",
+    "workflow": "vehicleDuplicate"
+  },
+  {
+    "id": "TC_UC13_API_018_MotXeMacDinh",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Mỗi khách hàng chỉ có một xe mặc định",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Ghi nhận xe mặc định ban đầu.",
+      "Tạo hai xe QA và lần lượt đặt mặc định.",
+      "Đếm số xe mặc định; khôi phục và dọn dữ liệu."
+    ],
+    "expectedResults": [
+      "Chỉ xe được chọn sau cùng là mặc định; khôi phục mặc định trước test nếu có."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_018_MotXeMacDinh",
+    "guid": "25c54ab3-d61b-545c-9529-abcdef0c0a1b",
+    "workflow": "vehicleDefaultUniqueness"
+  },
+  {
+    "id": "TC_UC13_UI_001_MoXeCuaToi",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở danh sách và form xe cá nhân",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/vehicles.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Xe của tôi"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/TC_UC13_UI_001_MoXeCuaToi",
+    "guid": "8499f149-c92b-56c4-b7c7-56084dd5564e",
+    "route": "/customer/vehicles",
+    "texts": [
+      "Xe của tôi"
+    ],
+    "selectors": [
+      "input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"]",
+      "button[aria-label=\"Chọn loại xe\"]"
+    ]
+  },
+  {
+    "id": "TC_UC13_UI_002_TimXeKhongCo",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Lọc xe không tồn tại bằng UI",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/vehicles.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Xe của tôi"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/TC_UC13_UI_002_TimXeKhongCo",
+    "guid": "90ab0382-9e85-548a-a9f3-61062ea1b518",
+    "route": "/customer/vehicles",
+    "texts": [
+      "Xe của tôi"
+    ],
+    "searchSelector": "input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"]",
+    "emptyText": "Chưa có xe phù hợp với bộ lọc."
+  },
+  {
+    "id": "TC_UC13_UI_003_FormBienSoBatBuoc",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Form thêm xe máy yêu cầu biển số",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 13, bảng XML 136; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/vehicles.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Xe của tôi"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/TC_UC13_UI_003_FormBienSoBatBuoc",
+    "guid": "4486ea45-857f-5d18-abc2-f7194163ae88",
+    "route": "/customer/vehicles",
+    "texts": [
+      "Xe của tôi"
+    ],
+    "actions": [
+      {
+        "op": "click",
+        "selector": "button[aria-label=\"Chọn loại xe\"]"
+      },
+      {
+        "op": "clickText",
+        "value": "Xe máy"
+      },
+      {
+        "op": "clickText",
+        "value": "Lưu xe"
+      }
+    ],
+    "finalTexts": [
+      "Vui lòng nhập biển số xe."
+    ]
+  }
+]

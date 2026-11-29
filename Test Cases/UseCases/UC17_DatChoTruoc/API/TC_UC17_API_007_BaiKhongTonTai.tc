@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC17 – Đặt chỗ trước
+Mục tiêu: Options bãi không tồn tại
+Phân loại: VALIDATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/parking/reservations/options?parkingLotId=${uuid}&amp;vehicleTypeId=${vehicleType}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC17_DatChoTruoc.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC17_API_007_BaiKhongTonTai</name>
+   <tag>uc17,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>42a54364-e6e9-5c36-bd58-3e8284074fad</testCaseGuid>
+</TestCaseEntity>

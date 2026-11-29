@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC11 – Quản lý khách hàng
+Mục tiêu: Đọc chi tiết khách hàng được phân quyền
+Phân loại: HAPPY_PATH
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi GET /people/customers/${scopedCustomer}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC11_QuanLyKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC11_API_012_XemHoSoTrongPhamVi</name>
+   <tag>uc11,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30f36d71-d0a1-578e-8a65-ef2be85f1ed0</testCaseGuid>
+</TestCaseEntity>

@@ -1,27 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <TestCaseEntity>
-   <description>Use case: UC02 - Đăng nhập
-&#xd;
-&#xd;
-Mục tiêu:
-Kiểm tra người dùng đăng nhập thành công và được chuyển
-đến khu vực làm việc phù hợp với vai trò.
-&#xd;
-&#xd;
-Tiền điều kiện:
-&#xd;
-- Người dùng có tài khoản hợp lệ.
-&#xd;
-- Tài khoản không bị khóa hoặc ngưng sử dụng.
-&#xd;
-- Tài khoản đã đáp ứng các yêu cầu xác thực.
-&#xd;
-&#xd;
-Kết quả mong đợi:
-&#xd;
-Đăng nhập thành công và truy cập đúng khu vực theo quyền.</description>
+   <description>Use case: UC02 - DangNhap
+Mục tiêu: Đăng nhập giao diện và xác nhận phiên customer
+Tác nhân: customer
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC02_DangNhap.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: Đăng nhập giao diện và xác nhận phiên customer.</description>
    <name>TC_UC02_UI_001_DangNhapThanhCong</name>
-   <tag></tag>
+   <tag>uc02,ui,p1</tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
       <properties>
@@ -44,7 +33,7 @@ Kết quả mong đợi:
       </properties>
       <type>TESTCASE</type>
    </integratedEntity>
-   <comment></comment>
+   <comment />
    <recordOption>OTHER</recordOption>
    <testCaseGuid>315cea93-6919-4d81-b638-f963adea71fc</testCaseGuid>
 </TestCaseEntity>

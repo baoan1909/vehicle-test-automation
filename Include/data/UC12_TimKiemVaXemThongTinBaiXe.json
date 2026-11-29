@@ -1,0 +1,729 @@
+[
+  {
+    "id": "TC_UC12_API_001_DanhSachCongKhai",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest xem các bãi ACTIVE",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_001_DanhSachCongKhai",
+    "guid": "c6ddf65f-13d7-5dfc-96dd-22328314675b",
+    "method": "GET",
+    "path": "/public/parking-lots",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "ACTIVE"
+      },
+      "everyAbsent": [
+        "organizationId",
+        "createdBy",
+        "updatedBy"
+      ],
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_002_DanhBaCongKhai",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest xem danh bạ và tình trạng bãi xe",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/directory.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_002_DanhBaCongKhai",
+    "guid": "2e75f74a-ede5-52e0-a7ab-d4c3c7f9b0a5",
+    "method": "GET",
+    "path": "/public/parking-lots/directory",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "ACTIVE"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_003_TimGanDay",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm bãi gần vị trí hợp lệ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_003_TimGanDay",
+    "guid": "4be2ffc6-9f4e-570a-bd56-4d8efe8c740a",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "maxItems": 20,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_004_ViDoVuotMax",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: ViDoVuotMax",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=91&longitude=106.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_004_ViDoVuotMax",
+    "guid": "9b5aba7b-0b5c-559a-a63a-3fa33b5eab42",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=91&longitude=106",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_005_ViDoDuoiMin",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: ViDoDuoiMin",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=-91&longitude=106.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_005_ViDoDuoiMin",
+    "guid": "64c55be4-f075-58a9-9c02-60ae472bc617",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=-91&longitude=106",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_006_KinhDoVuotMax",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: KinhDoVuotMax",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=181.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_006_KinhDoVuotMax",
+    "guid": "33022ba7-4b5b-5e34-9344-7230e53eae75",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=181",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_007_KinhDoDuoiMin",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: KinhDoDuoiMin",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=-181.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_007_KinhDoDuoiMin",
+    "guid": "460b2e58-e5a9-526d-b3c5-e57e37a880c9",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=-181",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_008_ThieuViDo",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: ThieuViDo",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?longitude=106.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_008_ThieuViDo",
+    "guid": "9a4bfe9a-4c83-5c73-a81e-22b4d4cc025f",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?longitude=106",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_009_BanKinhBang0",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: BanKinhBang0",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_009_BanKinhBang0",
+    "guid": "8f42d3bd-1929-54d4-a059-f7d6e29f0697",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_010_BanKinhQuaLon",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: BanKinhQuaLon",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_010_BanKinhQuaLon",
+    "guid": "0ff66fa7-da81-5f24-9a51-f3f9f5a58531",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_011_BanKinhLe",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: BanKinhLe",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_011_BanKinhLe",
+    "guid": "d0fcff20-df37-56a8-9e66-8492a814131c",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_012_LimitBang0",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: LimitBang0",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=0.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_012_LimitBang0",
+    "guid": "74c2aab2-4379-5248-bc64-d175b67754bf",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=106&limit=0",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_013_LimitQuaLon",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối tham số tìm kiếm: LimitQuaLon",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=51.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_013_LimitQuaLon",
+    "guid": "0fad1f3a-c68d-581e-b488-4be9f2df26de",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=10&longitude=106&limit=51",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC12_API_014_BienHopLe",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Chấp nhận biên latitude, longitude và radius",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "BOUNDARY",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_014_BienHopLe",
+    "guid": "742bcae5-8b53-5ee4-a929-79820e059dcf",
+    "method": "GET",
+    "path": "/public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "maxItems": 1,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_015_GiaCongKhaiTheoBai",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc mức giá công khai của bãi đã chọn",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/pricing/price-rules?parkingLotId=${publicLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_015_GiaCongKhaiTheoBai",
+    "guid": "c13fa83c-0c19-5e08-92c4-2a2f0ab9b5d4",
+    "method": "GET",
+    "path": "/public/pricing/price-rules?parkingLotId=${publicLot}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_016_LoaiXeCongKhai",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "api",
+    "title": "Xem loại xe được bãi công bố",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/pricing/vehicle-types?parkingLotId=${publicLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_016_LoaiXeCongKhai",
+    "guid": "f6eabbaa-7583-59ac-a2cf-46d6dab45f29",
+    "method": "GET",
+    "path": "/public/pricing/vehicle-types?parkingLotId=${publicLot}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC12_API_017_KiemTraDuLieuCongBo",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Danh bạ có tọa độ, trạng thái và không lộ actor nội bộ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đọc directory không đăng nhập.",
+      "Đối chiếu trạng thái, tọa độ và các trường bị ẩn."
+    ],
+    "expectedResults": [
+      "Chỉ có bãi ACTIVE; có tọa độ và ID; không có organizationId/createdBy/updatedBy."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_017_KiemTraDuLieuCongBo",
+    "guid": "9e7a1b3d-700d-56a7-ad71-498947510a39",
+    "workflow": "publicDirectory"
+  },
+  {
+    "id": "TC_UC12_UI_001_BanDoTimBai",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở tìm bãi xe khi chưa đăng nhập",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt chưa đăng nhập.",
+      "Truy cập /parking-lots/nearby.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Tìm bãi xe gần bạn trong vài giây"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/TC_UC12_UI_001_BanDoTimBai",
+    "guid": "3c5b8ef4-576d-589a-b5c6-44c245052034",
+    "route": "/parking-lots/nearby",
+    "texts": [
+      "Tìm bãi xe gần bạn trong vài giây"
+    ],
+    "selectors": [
+      "form[aria-label=\"Nhập bán kính tìm kiếm\"]"
+    ]
+  },
+  {
+    "id": "TC_UC12_UI_002_BanKinhKhongHopLe",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Bán kính sai được báo ngay trên UI",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt chưa đăng nhập.",
+      "Truy cập /parking-lots/nearby.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Tìm bãi xe gần bạn trong vài giây"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/TC_UC12_UI_002_BanKinhKhongHopLe",
+    "guid": "b183301f-9cd7-5046-bf4e-3c738766a7cb",
+    "route": "/parking-lots/nearby",
+    "texts": [
+      "Tìm bãi xe gần bạn trong vài giây"
+    ],
+    "actions": [
+      {
+        "op": "fill",
+        "selector": "form[aria-label=\"Nhập bán kính tìm kiếm\"] input",
+        "value": "0"
+      },
+      {
+        "op": "click",
+        "selector": "form[aria-label=\"Nhập bán kính tìm kiếm\"] button[type=submit]"
+      }
+    ],
+    "finalTexts": [
+      "Nhập bán kính là số nguyên từ 1 đến 50 km."
+    ]
+  },
+  {
+    "id": "TC_UC12_UI_003_BangGiaTheoBai",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở bảng giá bãi xe công khai",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 12, bảng XML 134; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicParkingLotController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/catalog/PublicPricingController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt chưa đăng nhập.",
+      "Truy cập /pricing/${publicLot}.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Bảng giá"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/TC_UC12_UI_003_BangGiaTheoBai",
+    "guid": "6fa25048-7fec-5f88-a53b-2f426cb71397",
+    "route": "/pricing/${publicLot}",
+    "texts": [
+      "Bảng giá"
+    ]
+  }
+]

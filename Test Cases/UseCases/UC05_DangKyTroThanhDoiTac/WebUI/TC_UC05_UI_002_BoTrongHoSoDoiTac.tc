@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC05 - DangKyTroThanhDoiTac
+Mục tiêu: Đánh dấu các trường bắt buộc của hồ sơ đối tác
+Tác nhân: anonymous
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC05_DangKyTroThanhDoiTac.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: Đánh dấu các trường bắt buộc của hồ sơ đối tác.</description>
+   <name>TC_UC05_UI_002_BoTrongHoSoDoiTac</name>
+   <tag>uc05,ui,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7be10c88-93e4-5236-bc40-5d11a7fa0a7e</testCaseGuid>
+</TestCaseEntity>

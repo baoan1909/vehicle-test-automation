@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC15 – Xét duyệt vé và cấp thẻ
+Mục tiêu: parking_manager xem danh sách vé được cấp quyền
+Phân loại: AUTHORIZATION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò parking_manager.
+2. Gửi GET /access-control/subscriptions.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC15_XetDuyetVeVaCapThe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC15_API_002_DanhSachDuyet_parking_manager</name>
+   <tag>uc15,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2e476097-c6f1-500c-9d0e-a82a5a3b30ae</testCaseGuid>
+</TestCaseEntity>

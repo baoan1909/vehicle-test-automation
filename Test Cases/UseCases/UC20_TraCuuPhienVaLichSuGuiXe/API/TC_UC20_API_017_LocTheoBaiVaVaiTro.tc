@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC20 – Tra cứu phiên và lịch sử gửi xe
+Mục tiêu: Bộ lọc phiên theo bãi không lẫn dữ liệu bãi khác
+Phân loại: STATE_TRANSITION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đọc phiên theo bãi bằng employee, manager và partner.
+2. Đối chiếu parkingLotId từng dòng.
+Kết quả mong đợi: Tất cả dòng trả về có parkingLotId đúng bộ lọc trong scope.
+Định nghĩa: Include/data/UC20_TraCuuPhienVaLichSuGuiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC20_API_017_LocTheoBaiVaVaiTro</name>
+   <tag>uc20,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b04c1db-db6e-5759-a552-a37eed748cdd</testCaseGuid>
+</TestCaseEntity>

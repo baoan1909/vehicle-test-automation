@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC11 – Quản lý khách hàng
+Mục tiêu: Đối chiếu khách hàng theo phạm vi các vai trò
+Phân loại: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đọc danh sách platform.
+2. Đọc theo partner, quản lý và nhân viên.
+3. Đối chiếu các tập ID.
+Kết quả mong đợi: Danh sách có phân quyền; ID khách hàng đều tồn tại trong danh sách nền tảng.
+Định nghĩa: Include/data/UC11_QuanLyKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC11_API_017_PhamViDanhSach</name>
+   <tag>uc11,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>40d5b46c-ce70-51c8-94ae-1ed2f68931f8</testCaseGuid>
+</TestCaseEntity>

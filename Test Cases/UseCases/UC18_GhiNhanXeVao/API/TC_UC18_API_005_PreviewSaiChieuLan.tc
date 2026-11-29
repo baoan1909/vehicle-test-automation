@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC18 – Ghi nhận xe vào
+Mục tiêu: Không dùng làn OUT để ghi nhận xe vào
+Phân loại: VALIDATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi POST /parking/parking-sessions/check-in/preview.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC18_GhiNhanXeVao.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC18_API_005_PreviewSaiChieuLan</name>
+   <tag>uc18,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>117807b1-309b-50c5-a5de-dd5dfc0947fb</testCaseGuid>
+</TestCaseEntity>

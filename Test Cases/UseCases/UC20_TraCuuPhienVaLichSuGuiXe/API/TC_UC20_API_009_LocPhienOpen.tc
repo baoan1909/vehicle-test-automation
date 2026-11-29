@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC20 – Tra cứu phiên và lịch sử gửi xe
+Mục tiêu: Lọc phiên OPEN đúng trạng thái
+Phân loại: VALIDATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi GET /parking/parking-sessions?status=OPEN.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC20_TraCuuPhienVaLichSuGuiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC20_API_009_LocPhienOpen</name>
+   <tag>uc20,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d992e4a6-1706-55bd-bf45-2a4d201010fe</testCaseGuid>
+</TestCaseEntity>

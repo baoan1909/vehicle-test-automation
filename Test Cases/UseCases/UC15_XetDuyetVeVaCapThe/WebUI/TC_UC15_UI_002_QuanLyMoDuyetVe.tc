@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC15 – Xét duyệt vé và cấp thẻ
+Mục tiêu: Quản lý bãi xem giao diện xét duyệt
+Phân loại: HAPPY_PATH
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/subscription-approvals.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Duyệt đăng ký vé tháng &amp; Gán thẻ
+Định nghĩa: Include/data/UC15_XetDuyetVeVaCapThe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC15_UI_002_QuanLyMoDuyetVe</name>
+   <tag>uc15,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>695d5bb7-e836-5cf8-bb4c-e4fd13fce6d0</testCaseGuid>
+</TestCaseEntity>

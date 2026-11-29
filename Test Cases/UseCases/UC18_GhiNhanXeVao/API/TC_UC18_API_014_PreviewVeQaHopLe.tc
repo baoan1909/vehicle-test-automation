@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC18 – Ghi nhận xe vào
+Mục tiêu: Preview QR vé QA hợp lệ trước xe vào
+Phân loại: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Lấy vé QA ACTIVE và QR.
+2. Gửi preview bằng employee được phân ca.
+3. Đối chiếu bãi và sơ đồ.
+Kết quả mong đợi: Đúng bãi, zone, trackingMode và điều kiện vị trí.
+Định nghĩa: Include/data/UC18_GhiNhanXeVao.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC18_API_014_PreviewVeQaHopLe</name>
+   <tag>uc18,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74849613-b44f-5940-b08c-9170f46ce72f</testCaseGuid>
+</TestCaseEntity>

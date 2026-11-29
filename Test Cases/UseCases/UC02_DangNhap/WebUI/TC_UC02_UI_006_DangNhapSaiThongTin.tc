@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC02 - DangNhap
+Mục tiêu: Thông tin sai phải hiển thị lỗi xác thực
+Tác nhân: anonymous
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC02_DangNhap.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: Thông tin sai phải hiển thị lỗi xác thực.</description>
+   <name>TC_UC02_UI_006_DangNhapSaiThongTin</name>
+   <tag>uc02,ui,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>717ea4b7-5898-5a7c-bfa0-172c037f4611</testCaseGuid>
+</TestCaseEntity>

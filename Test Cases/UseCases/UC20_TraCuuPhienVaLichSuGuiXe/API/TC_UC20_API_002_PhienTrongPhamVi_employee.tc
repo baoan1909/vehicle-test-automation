@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC20 – Tra cứu phiên và lịch sử gửi xe
+Mục tiêu: employee xem phiên được phân quyền
+Phân loại: AUTHORIZATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi GET /parking/parking-sessions.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Kết quả mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC20_TraCuuPhienVaLichSuGuiXe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC20_API_002_PhienTrongPhamVi_employee</name>
+   <tag>uc20,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c4111cc6-3c2e-5906-94b8-c50f06954635</testCaseGuid>
+</TestCaseEntity>

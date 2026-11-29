@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC14 – Đăng ký vé tháng hoặc vé dài hạn
+Mục tiêu: Mở vé tháng cá nhân và danh sách đăng ký
+Phân loại: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /customer/subscriptions.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Kết quả mong đợi: Hiển thị: Vé tháng của tôi; Hiển thị: Lịch sử đăng ký
+Định nghĩa: Include/data/UC14_DangKyVeThangHoacVeDaiHan.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC14_UI_001_MoVeThang</name>
+   <tag>uc14,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8e261d92-676f-51c0-81de-18ed1cf752b6</testCaseGuid>
+</TestCaseEntity>

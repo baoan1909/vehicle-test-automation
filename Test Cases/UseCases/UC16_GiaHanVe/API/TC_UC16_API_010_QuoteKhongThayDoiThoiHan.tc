@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC16 – Gia hạn vé
+Mục tiêu: Quote gia hạn không thay đổi thời hạn vé
+Phân loại: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Chuẩn bị hoặc tái sử dụng bộ vé QA ACTIVE riêng trên local.
+2. Gửi quote một kỳ.
+3. Đọc lại và so sánh effectiveTo.
+Kết quả mong đợi: Có chi phí và thời hạn dự kiến; effectiveTo hiện tại không thay đổi.
+Định nghĩa: Include/data/UC16_GiaHanVe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC16_API_010_QuoteKhongThayDoiThoiHan</name>
+   <tag>uc16,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>526febbe-8d0c-586b-9c28-f136e90d8990</testCaseGuid>
+</TestCaseEntity>

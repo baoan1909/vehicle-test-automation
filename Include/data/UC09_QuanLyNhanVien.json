@@ -1,0 +1,217 @@
+[
+  {
+    "id": "TC_UC09_API_001_DocNhanVien_partner_admin",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc nhân viên trong phạm vi partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_001_DocNhanVien_partner_admin",
+    "guid": "9184bfef-28e2-5d33-96a1-f9168b8b8d99"
+  },
+  {
+    "id": "TC_UC09_API_002_DocNhanVien_parking_manager",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc nhân viên trong phạm vi parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_002_DocNhanVien_parking_manager",
+    "guid": "e4b8c681-b234-5ab9-8913-21e7c9693d04"
+  },
+  {
+    "id": "TC_UC09_API_003_TuChoiQuanLyNhanVien_anonymous",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý nhân viên đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_003_TuChoiQuanLyNhanVien_anonymous",
+    "guid": "4f341058-6576-5d40-aaef-154386a2e9c6"
+  },
+  {
+    "id": "TC_UC09_API_004_TuChoiQuanLyNhanVien_customer",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý nhân viên đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_004_TuChoiQuanLyNhanVien_customer",
+    "guid": "b0632694-9f13-5b67-85ee-976fcc77f9ce"
+  },
+  {
+    "id": "TC_UC09_API_005_TuChoiQuanLyNhanVien_employee",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quản lý nhân viên đối với employee",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_005_TuChoiQuanLyNhanVien_employee",
+    "guid": "8fa0a292-7c78-53f4-b241-e14d57ae4b93"
+  },
+  {
+    "id": "TC_UC09_API_006_NhanVienKhongTonTai",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Không trả nhân viên không tồn tại",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_006_NhanVienKhongTonTai",
+    "guid": "15e00488-c621-523e-822d-2533d3f0163e"
+  },
+  {
+    "id": "TC_UC09_API_007_MaNhanVienSaiDinhDang",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "UUID nhân viên sai định dạng",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees/invalid-id",
+    "payload": null,
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_007_MaNhanVienSaiDinhDang",
+    "guid": "20bbcf48-0197-5734-8cfb-ad832e32ab8e"
+  },
+  {
+    "id": "TC_UC09_API_008_TimNhanVienKhongTonTai",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Bộ lọc không có nhân viên phù hợp",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees?keyword=${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list",
+      "empty": true
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_008_TimNhanVienKhongTonTai",
+    "guid": "82265902-176a-53a2-8b44-ee1959446eea"
+  },
+  {
+    "id": "TC_UC09_API_009_XemLichSuCaNhanVien",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc lịch sử ca trực của nhân viên được quản lý",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/people/employees/${employee}/recent-shifts?limit=5",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_009_XemLichSuCaNhanVien",
+    "guid": "01a2395c-7fce-5772-92e4-e80e9168f985"
+  },
+  {
+    "id": "TC_UC09_API_010_CapNhatHoSoNhanVienRieng",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Cập nhật nhân viên QA và giữ nguyên dữ liệu sau cập nhật không hợp lệ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "employeeLifecycle",
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_010_CapNhatHoSoNhanVienRieng",
+    "guid": "da7f4cb2-dcba-5183-9a92-ef3f06afcf36"
+  },
+  {
+    "id": "TC_UC09_API_011_ChanDocNhanVienNgoaiPhamVi",
+    "uc": "UC09",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Parking Manager không đọc được nhân viên ngoài phạm vi quản lý",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "employeeScope",
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/API/TC_UC09_API_011_ChanDocNhanVienNgoaiPhamVi",
+    "guid": "7ecd48a1-042d-5bdb-a274-cfc89ad2516e"
+  },
+  {
+    "id": "TC_UC09_UI_001_MoDanhSachNhanVien",
+    "uc": "UC09",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Partner Admin mở danh sách nhân viên",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/employee",
+    "texts": [
+      "Danh sách nhân viên"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/TC_UC09_UI_001_MoDanhSachNhanVien",
+    "guid": "e523de77-68d4-5864-9eb6-1769412b0f27"
+  }
+]

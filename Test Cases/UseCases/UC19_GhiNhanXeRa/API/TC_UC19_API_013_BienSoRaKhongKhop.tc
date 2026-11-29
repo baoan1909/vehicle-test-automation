@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC19 – Ghi nhận xe ra
+Mục tiêu: Không hoàn tất xe ra khi biển số không khớp
+Phân loại: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Ghi nhận xe QA vào.
+2. Gửi biển số khác khi xe ra.
+3. Đọc lại trạng thái và dọn phiên QA.
+Kết quả mong đợi: Sai biển số HTTP 409; phiên vẫn OPEN; teardown checkout bằng biển đúng.
+Định nghĩa: Include/data/UC19_GhiNhanXeRa.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC19_API_013_BienSoRaKhongKhop</name>
+   <tag>uc19,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>14dfa985-da4b-5ebe-98b3-04a2dd0d8eea</testCaseGuid>
+</TestCaseEntity>

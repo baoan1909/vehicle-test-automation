@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC02 - DangNhap
+Mục tiêu: Phiên xác thực đúng vai trò partner_admin
+Tác nhân: partner_admin
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC02_DangNhap.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 200, các điều kiện trong expected.</description>
+   <name>TC_UC02_API_004_PhienDangNhap_partner_admin</name>
+   <tag>uc02,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d5252825-f0c5-553b-8f01-ff0f40a3f1cf</testCaseGuid>
+</TestCaseEntity>

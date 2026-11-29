@@ -1,0 +1,503 @@
+[
+  {
+    "id": "TC_UC16_API_001_GuestKhongGiaHan",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không gia hạn vé",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_001_GuestKhongGiaHan",
+    "guid": "b2fa0f75-54f4-593a-ac38-77ec99c2502f",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal",
+    "payload": {},
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC16_API_002_VeKhongTonTai",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Gia hạn vé không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_002_VeKhongTonTai",
+    "guid": "d4deb34d-22f4-5655-93df-13b1fc1543cd",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC16_API_003_ThieuLoaiVe",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Quote gia hạn thiếu ticketTypeId",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_003_ThieuLoaiVe",
+    "guid": "d2693739-4e5e-56c4-a265-ac4efcbc2b4f",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal/quote",
+    "payload": {
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC16_API_004_ThieuSoKy",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Quote gia hạn thiếu số kỳ",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_004_ThieuSoKy",
+    "guid": "5ee8a9d3-fe72-52f1-a8e1-f80f22ca4573",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC16_API_005_SoKyBang0",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Số kỳ gia hạn ngoài khoảng 1–12",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_005_SoKyBang0",
+    "guid": "abb9314d-a429-56ee-8b32-890cec0a5162",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": 0
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC16_API_006_SoKyAm",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Số kỳ gia hạn ngoài khoảng 1–12",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_006_SoKyAm",
+    "guid": "6266814a-9f37-5382-a6c5-fa138f92cccf",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": -1
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC16_API_007_SoKyQua12",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Số kỳ gia hạn ngoài khoảng 1–12",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${uuid}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_007_SoKyQua12",
+    "guid": "c40a937f-a4fd-5d10-b656-d2aa1f1de5e8",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${uuid}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": 13
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC16_API_008_VeNguoiKhac",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Không quote gia hạn vé của người khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac",
+    "guid": "552598d1-4c3a-51ad-adfd-6b49adad3281",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${foreignSubscription}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC16_API_009_NhanVienKhongGiaHanOwn",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên không gia hạn vé cá nhân của customer",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_009_NhanVienKhongGiaHanOwn",
+    "guid": "36d2db14-8c54-51c6-9af3-9037ea6c1e7b",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me/${foreignSubscription}/renewal/quote",
+    "payload": {
+      "ticketTypeId": "${ticketType}",
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC16_API_010_QuoteKhongThayDoiThoiHan",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Quote gia hạn không thay đổi thời hạn vé",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Chuẩn bị hoặc tái sử dụng bộ vé QA ACTIVE riêng trên local.",
+      "Gửi quote một kỳ.",
+      "Đọc lại và so sánh effectiveTo."
+    ],
+    "expectedResults": [
+      "Có chi phí và thời hạn dự kiến; effectiveTo hiện tại không thay đổi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_010_QuoteKhongThayDoiThoiHan",
+    "guid": "526febbe-8d0c-586b-9c28-f136e90d8990",
+    "workflow": "renewalQuote"
+  },
+  {
+    "id": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Chặn gia hạn trùng và chỉ kéo dài khi đã thanh toán",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Lấy vé QA ACTIVE.",
+      "Gửi yêu cầu gia hạn và lưu invoice ID.",
+      "Thử gia hạn lần hai khi chưa trả.",
+      "Ghi nhận tiền mặt giả lập cho hóa đơn QA và đọc lại."
+    ],
+    "expectedResults": [
+      "Chưa thanh toán giữ nguyên effectiveTo; yêu cầu thứ hai 409; ghi nhận tiền mặt QA local làm thời hạn tăng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan",
+    "guid": "c748a6f1-f8e3-5e61-864d-bfae8f0b9fad",
+    "workflow": "renewalUnpaidGate"
+  },
+  {
+    "id": "TC_UC16_API_012_VePendingKhongGiaHan",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Vé đang chờ duyệt không được gia hạn",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo vé QA chờ duyệt.",
+      "Gửi quote gia hạn.",
+      "Kiểm tra 409 và hủy yêu cầu QA."
+    ],
+    "expectedResults": [
+      "HTTP 409; trạng thái PENDING và thời hạn không đổi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_012_VePendingKhongGiaHan",
+    "guid": "4dec5e55-fbd2-5e11-936e-b0d3ff6a3a71",
+    "workflow": "renewalPendingRejected"
+  },
+  {
+    "id": "TC_UC16_UI_001_ThongTinThoiHanVe",
+    "uc": "UC16",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Trang vé hiển thị thông tin và lịch sử cho gia hạn",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/subscriptions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vé tháng của tôi",
+      "Hiển thị: Lịch sử đăng ký"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/TC_UC16_UI_001_ThongTinThoiHanVe",
+    "guid": "42139c2b-c646-56d9-9848-9ea34075a26d",
+    "route": "/customer/subscriptions",
+    "texts": [
+      "Vé tháng của tôi",
+      "Lịch sử đăng ký"
+    ]
+  },
+  {
+    "id": "TC_UC16_UI_002_ControlGiaHanVe",
+    "uc": "UC16",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Vé QA ACTIVE mở được form gia hạn",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 16, bảng XML 142; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/subscriptions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vé tháng của tôi"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/TC_UC16_UI_002_ControlGiaHanVe",
+    "guid": "472bb2ff-cc81-563e-a34c-c63e43db7fe6",
+    "route": "/customer/subscriptions",
+    "texts": [
+      "Vé tháng của tôi"
+    ],
+    "requiresActiveFixture": true,
+    "actions": [
+      {
+        "op": "openQaSubscriptionActions"
+      },
+      {
+        "op": "clickText",
+        "value": "Gia hạn vé",
+        "css": "article[aria-label=\"Thông tin vé tháng\"] details[open] button"
+      }
+    ],
+    "finalTexts": [
+      "Gia hạn vé đăng ký"
+    ],
+    "finalSelectors": [
+      "button[aria-label=\"Loại vé gia hạn\"]"
+    ]
+  }
+]

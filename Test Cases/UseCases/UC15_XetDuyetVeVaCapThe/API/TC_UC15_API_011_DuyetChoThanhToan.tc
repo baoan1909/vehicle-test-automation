@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC15 – Xét duyệt vé và cấp thẻ
+Mục tiêu: Duyệt vé không cấp thẻ hoặc QR khi chưa trả phí
+Phân loại: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Tạo đăng ký QA yêu cầu thẻ vật lý.
+2. Duyệt bằng partner admin.
+3. Thử gán thẻ và phát QR trước thanh toán.
+4. Hủy yêu cầu và dọn xe.
+Kết quả mong đợi: Duyệt trả PENDING_PAYMENT; gán thẻ và QR chưa được phép; hủy giải phóng giữ chỗ.
+Định nghĩa: Include/data/UC15_XetDuyetVeVaCapThe.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC15_API_011_DuyetChoThanhToan</name>
+   <tag>uc15,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fe55b8c4-13a0-5f8d-98f9-96f10b2dbc2e</testCaseGuid>
+</TestCaseEntity>

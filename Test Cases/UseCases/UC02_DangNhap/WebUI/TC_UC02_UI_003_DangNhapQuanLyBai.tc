@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC02 - DangNhap
+Mục tiêu: Đăng nhập giao diện và xác nhận phiên parking_manager
+Tác nhân: parking_manager
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC02_DangNhap.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: Đăng nhập giao diện và xác nhận phiên parking_manager.</description>
+   <name>TC_UC02_UI_003_DangNhapQuanLyBai</name>
+   <tag>uc02,ui,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fa380d64-339e-5873-b75f-d72de875727b</testCaseGuid>
+</TestCaseEntity>

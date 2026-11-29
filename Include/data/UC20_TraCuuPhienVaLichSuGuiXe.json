@@ -1,0 +1,726 @@
+[
+  {
+    "id": "TC_UC20_API_001_LichSuCuaToi",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer đọc lịch sử của mình",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_001_LichSuCuaToi",
+    "guid": "ff922be2-227b-582d-b450-897b5269c88d",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "everyAbsent": [
+        "createdBy",
+        "updatedBy"
+      ],
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_002_PhienTrongPhamVi_employee",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "employee xem phiên được phân quyền",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_002_PhienTrongPhamVi_employee",
+    "guid": "c4111cc6-3c2e-5906-94b8-c50f06954635",
+    "method": "GET",
+    "path": "/parking/parking-sessions",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_003_PhienTrongPhamVi_parking_manager",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager xem phiên được phân quyền",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /parking/parking-sessions.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_003_PhienTrongPhamVi_parking_manager",
+    "guid": "f69cf3b1-b8c6-527d-94dd-aba36a2128b1",
+    "method": "GET",
+    "path": "/parking/parking-sessions",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_004_PhienTrongPhamVi_partner_admin",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin xem phiên được phân quyền",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /parking/parking-sessions.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_004_PhienTrongPhamVi_partner_admin",
+    "guid": "f052ebc3-b762-57e1-8269-09462b85a1e2",
+    "method": "GET",
+    "path": "/parking/parking-sessions",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_005_GuestKhongDocLichSu",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không xem lịch sử cá nhân",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /parking/parking-sessions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_005_GuestKhongDocLichSu",
+    "guid": "db285e49-173d-5fd3-b6d0-35a3c90e7779",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC20_API_006_CustomerKhongDocQuanTri",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc danh sách phiên quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_006_CustomerKhongDocQuanTri",
+    "guid": "b56b8c74-fcae-5ad8-bc4b-c94a046ad4d8",
+    "method": "GET",
+    "path": "/parking/parking-sessions",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC20_API_007_NhanVienKhongDungHistoryOwn",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên không đọc lịch sử own customer",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_007_NhanVienKhongDungHistoryOwn",
+    "guid": "ce8f96d3-bf68-5bde-9cb2-7f9e9e51122a",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC20_API_008_TimLichSuKhongCo",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc lịch sử theo biển số không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me?keyword=qa_unknown_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_008_TimLichSuKhongCo",
+    "guid": "9234ae53-8c60-5462-84da-780b009d3b9a",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me?keyword=qa_unknown_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_009_LocPhienOpen",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc phiên OPEN đúng trạng thái",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions?status=OPEN.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_009_LocPhienOpen",
+    "guid": "d992e4a6-1706-55bd-bf45-2a4d201010fe",
+    "method": "GET",
+    "path": "/parking/parking-sessions?status=OPEN",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "OPEN"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_010_LocPhienClosed",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc phiên CLOSED đúng trạng thái",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me?status=CLOSED.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_010_LocPhienClosed",
+    "guid": "86c7fa1c-d7c7-5042-91b3-32ba072933a2",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me?status=CLOSED",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "CLOSED"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_011_TrangThaiSai",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Không nhận trạng thái phiên không hợp lệ",
+    "role": "employee",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /parking/parking-sessions?status=UNKNOWN.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_011_TrangThaiSai",
+    "guid": "efacbe96-9afd-519b-800b-f0ff3a18eb31",
+    "method": "GET",
+    "path": "/parking/parking-sessions?status=UNKNOWN",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC20_API_012_NgaySaiDinhDang",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Không nhận ngày tra cứu sai định dạng",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me?fromDate=2026-99-99.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_012_NgaySaiDinhDang",
+    "guid": "bad9dee9-a6b0-5da0-82f4-4393ccc08bc2",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me?fromDate=2026-99-99",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC20_API_013_KhoangNgayNguoc",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Không nhận khoảng ngày bắt đầu sau ngày kết thúc",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_013_KhoangNgayNguoc",
+    "guid": "49fce86a-0489-57eb-991d-ccf3b31c1192",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC20_API_014_GioiHanBang0",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Limit 0 được chuẩn hóa thành 1 theo hợp đồng query",
+    "role": "customer",
+    "priority": "P2",
+    "category": "BOUNDARY",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /parking/parking-sessions/me?limit=0.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_014_GioiHanBang0",
+    "guid": "850f940f-d676-5033-9272-6da997957f60",
+    "method": "GET",
+    "path": "/parking/parking-sessions/me?limit=0",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "maxItems": 1,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC20_API_015_BaiNgoaiPhamVi",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "api",
+    "title": "Không tra cứu phiên thuộc bãi ngoài phân công",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /parking/parking-sessions?parkingLotId=${foreignLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_015_BaiNgoaiPhamVi",
+    "guid": "9162a83e-3d95-5df8-a57f-86cfb8e8a9bf",
+    "method": "GET",
+    "path": "/parking/parking-sessions?parkingLotId=${foreignLot}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC20_API_016_LichSuOpenSangClosed",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Lịch sử cá nhân phản ánh xe đang gửi và đã ra",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Ghi nhận xe QA vào.",
+      "Đọc lịch sử own.",
+      "Checkout và đọc lịch sử lại."
+    ],
+    "expectedResults": [
+      "Phiên QA xuất hiện OPEN rồi CLOSED trong lịch sử đúng chủ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_016_LichSuOpenSangClosed",
+    "guid": "5f377836-770f-55e1-a52a-66f1da586533",
+    "workflow": "historyOwnScenario"
+  },
+  {
+    "id": "TC_UC20_API_017_LocTheoBaiVaVaiTro",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Bộ lọc phiên theo bãi không lẫn dữ liệu bãi khác",
+    "role": "employee",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đọc phiên theo bãi bằng employee, manager và partner.",
+      "Đối chiếu parkingLotId từng dòng."
+    ],
+    "expectedResults": [
+      "Tất cả dòng trả về có parkingLotId đúng bộ lọc trong scope."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_017_LocTheoBaiVaVaiTro",
+    "guid": "8b04c1db-db6e-5759-a552-a37eed748cdd",
+    "workflow": "historyScope"
+  },
+  {
+    "id": "TC_UC20_UI_001_LichSuKhachHang",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở lịch sử cá nhân và bộ lọc",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/parking-history.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Lịch sử gửi xe"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/TC_UC20_UI_001_LichSuKhachHang",
+    "guid": "d15ee068-ec5e-5511-b182-b8f622d456bd",
+    "route": "/customer/parking-history",
+    "texts": [
+      "Lịch sử gửi xe"
+    ],
+    "selectors": [
+      "input[placeholder=\"Biển số, mã phiên, thẻ...\"]"
+    ]
+  },
+  {
+    "id": "TC_UC20_UI_002_TimLichSuKhongCo",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Tìm lịch sử không tồn tại trên giao diện",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/parking-history.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Lịch sử gửi xe"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/TC_UC20_UI_002_TimLichSuKhongCo",
+    "guid": "4ec70994-e262-5b9f-8d77-19d28ae0fa30",
+    "route": "/customer/parking-history",
+    "texts": [
+      "Lịch sử gửi xe"
+    ],
+    "searchSelector": "input[placeholder=\"Biển số, mã phiên, thẻ...\"]",
+    "emptyText": "Chưa có phiên gửi xe phù hợp với bộ lọc."
+  },
+  {
+    "id": "TC_UC20_UI_003_PhienGuiXeNhanVien",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Nhân viên mở danh sách phiên gửi xe",
+    "role": "employee",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/swipe/sessions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Phiên gửi xe"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/TC_UC20_UI_003_PhienGuiXeNhanVien",
+    "guid": "d2295468-3050-5fa2-a320-8e5c642b4448",
+    "route": "/admin/swipe/sessions",
+    "texts": [
+      "Phiên gửi xe"
+    ]
+  },
+  {
+    "id": "TC_UC20_UI_004_PhienGuiXeQuanLy",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Quản lý mở danh sách phiên gửi xe",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 20, bảng XML 150; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/swipe/sessions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Phiên gửi xe"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/TC_UC20_UI_004_PhienGuiXeQuanLy",
+    "guid": "edf364df-e0c7-53a3-be8d-1362de18711d",
+    "route": "/admin/swipe/sessions",
+    "texts": [
+      "Phiên gửi xe"
+    ]
+  }
+]

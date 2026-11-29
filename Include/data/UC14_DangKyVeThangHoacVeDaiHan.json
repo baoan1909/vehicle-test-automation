@@ -1,0 +1,601 @@
+[
+  {
+    "id": "TC_UC14_API_001_VeCuaToi",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Khách hàng đọc vé của mình",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_001_VeCuaToi",
+    "guid": "814191c5-cc29-5979-9424-dc07322866d3",
+    "method": "GET",
+    "path": "/access-control/subscriptions/me",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "everyAbsent": [
+        "approvedBy",
+        "rejectedBy",
+        "createdBy",
+        "updatedBy"
+      ],
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC14_API_002_GuestKhongDangKy",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đăng ký vé",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_002_GuestKhongDangKy",
+    "guid": "7aef1fbf-489f-5402-a2dc-9d7ce22716dd",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me",
+    "payload": {},
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC14_API_003_NhanVienKhongDangKyOwn",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên không tạo vé own",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi POST /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_003_NhanVienKhongDangKyOwn",
+    "guid": "24c673fa-b2b8-50ef-9ca5-1e609847f0c7",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me",
+    "payload": {},
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC14_API_004_ThieuDuLieu",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký vé thiếu trường bắt buộc",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_004_ThieuDuLieu",
+    "guid": "24ab4934-fcbd-5fd2-8ea0-73b8f013f118",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me",
+    "payload": {},
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC14_API_005_XeKhongTonTai",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký với xe không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_005_XeKhongTonTai",
+    "guid": "3e8769b0-0ba3-5437-8d61-7c01e24c5eca",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me",
+    "payload": {
+      "customerVehicleId": "${uuid}",
+      "parkingLotId": "${publicLot}",
+      "ticketTypeId": "${ticketType}",
+      "requestedEffectiveFrom": "${tomorrow}",
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC14_API_006_BaiKhongTonTai",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký bãi không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/subscriptions/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_006_BaiKhongTonTai",
+    "guid": "db4a5b47-ff5a-569e-97a4-8b9bb435322a",
+    "method": "POST",
+    "path": "/access-control/subscriptions/me",
+    "payload": {
+      "customerVehicleId": "${uuid}",
+      "parkingLotId": "${uuid}",
+      "ticketTypeId": "${ticketType}",
+      "requestedEffectiveFrom": "${tomorrow}",
+      "periodQuantity": 1
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC14_API_007_IDVechuaDangNhap",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không xem chi tiết vé",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /access-control/subscriptions/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_007_IDVechuaDangNhap",
+    "guid": "d5da9b4c-7adc-5639-bbcb-27de7fcec9dd",
+    "method": "GET",
+    "path": "/access-control/subscriptions/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC14_API_008_KhongDocVeNguoiKhac",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc vé của chủ khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions/${foreignSubscription}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac",
+    "guid": "7f0bde76-09b8-593e-964d-b8940a837c1b",
+    "method": "GET",
+    "path": "/access-control/subscriptions/${foreignSubscription}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC14_API_009_KhongLocKhachKhac",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không lấy danh sách vé theo customerId khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions?customerId=${scopedCustomer}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_009_KhongLocKhachKhac",
+    "guid": "e98e0dbf-4884-5b50-a9c3-b911aea4d6b1",
+    "method": "GET",
+    "path": "/access-control/subscriptions?customerId=${scopedCustomer}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC14_API_010_TrangThaiSai",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc vé bằng enum sai",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_010_TrangThaiSai",
+    "guid": "cda1d089-bf00-5a31-b116-e12ee43e1c28",
+    "method": "GET",
+    "path": "/access-control/subscriptions?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC14_API_011_MaVeSai",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối mã vé sai UUID",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions/not-a-uuid.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_011_MaVeSai",
+    "guid": "7b22f755-0676-59b3-a641-54772fc20e09",
+    "method": "GET",
+    "path": "/access-control/subscriptions/not-a-uuid",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC14_API_012_VeKhongTonTai",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "api",
+    "title": "Vé không tồn tại trả 404",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/subscriptions/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_012_VeKhongTonTai",
+    "guid": "3ad23e61-11c5-5627-baa4-bf2395ca1286",
+    "method": "GET",
+    "path": "/access-control/subscriptions/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC14_API_013_DangKyTheoDoiVaHuy",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Đăng ký vé chờ duyệt, đọc lại và hủy",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo xe QA riêng.",
+      "Gửi đăng ký với vé tháng và bãi hợp lệ.",
+      "Đọc lại và hủy yêu cầu chưa duyệt."
+    ],
+    "expectedResults": [
+      "POST 201 PENDING; đọc đúng xe; hủy chuyển CANCELLED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_013_DangKyTheoDoiVaHuy",
+    "guid": "781fca3b-7fba-5d89-8038-4471d3dbe6ea",
+    "workflow": "subscriptionCreateCancel"
+  },
+  {
+    "id": "TC_UC14_API_014_ChanVeTrungThoiGian",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "scenario",
+    "title": "Từ chối vé trùng thời gian cùng phương tiện",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Tạo đăng ký QA.",
+      "Đăng ký lại cùng kỳ thời gian.",
+      "Kiểm tra 409 và dọn yêu cầu."
+    ],
+    "expectedResults": [
+      "Vé đầu PENDING; yêu cầu trùng bị từ chối 409."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_014_ChanVeTrungThoiGian",
+    "guid": "d6ef4443-a772-5f7b-9044-a8b5bbca43a9",
+    "workflow": "subscriptionOverlap"
+  },
+  {
+    "id": "TC_UC14_UI_001_MoVeThang",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở vé tháng cá nhân và danh sách đăng ký",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/subscriptions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vé tháng của tôi",
+      "Hiển thị: Lịch sử đăng ký"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/TC_UC14_UI_001_MoVeThang",
+    "guid": "8e261d92-676f-51c0-81de-18ed1cf752b6",
+    "route": "/customer/subscriptions",
+    "texts": [
+      "Vé tháng của tôi",
+      "Lịch sử đăng ký"
+    ]
+  },
+  {
+    "id": "TC_UC14_UI_002_FormDangKyVe",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Hiển thị control đăng ký vé theo bãi, xe và loại vé",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/subscriptions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Vé tháng của tôi"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/TC_UC14_UI_002_FormDangKyVe",
+    "guid": "977caf90-d002-58e2-8d73-9dd95e712406",
+    "route": "/customer/subscriptions",
+    "texts": [
+      "Vé tháng của tôi"
+    ],
+    "actions": [
+      {
+        "op": "click",
+        "selector": "button[data-user-guide-anchor=\"CUSTOMER.SUBSCRIPTION.OPEN_REGISTER\"]"
+      }
+    ],
+    "finalSelectors": [
+      "button[aria-label=\"Chọn bãi xe\"]",
+      "button[aria-label=\"Chọn xe đăng ký vé\"]",
+      "button[aria-label=\"Chọn loại vé\"]"
+    ]
+  },
+  {
+    "id": "TC_UC14_UI_003_TimVeKhongCo",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Tìm vé không tồn tại trên UI",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word mục 14, bảng XML 138; đối chiếu controller, access guard và policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/SubscriptionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/subscriptions.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Lịch sử đăng ký"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/TC_UC14_UI_003_TimVeKhongCo",
+    "guid": "43734ad0-445f-5d95-a223-5a27249df5a6",
+    "route": "/customer/subscriptions",
+    "texts": [
+      "Lịch sử đăng ký"
+    ],
+    "searchSelector": "input[aria-label=\"Tìm biển số hoặc mã vé\"]",
+    "emptyText": "Chưa có vé phù hợp với bộ lọc."
+  }
+]

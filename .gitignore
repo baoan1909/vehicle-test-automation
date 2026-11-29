@@ -16,3 +16,6 @@ build
 .project
 
 .cache
+
+# Local credentials, browser drivers, private logs and QA verification artifacts
+.local/

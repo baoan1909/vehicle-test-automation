@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC11 – Quản lý khách hàng
+Mục tiêu: Admin sửa, ngưng và kích hoạt đúng tài khoản customer kiểm thử rồi khôi phục
+Phân loại: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.
+Các bước:
+1. Chọn đúng customer theo tài khoản kiểm thử người dùng cung cấp; lưu snapshot riêng.
+2. System admin sửa tên hiển thị và đọc lại.
+3. Ngưng rồi kích hoạt khách hàng đã được duyệt.
+4. Khôi phục snapshot trong finally, xác minh tên và trạng thái.
+Kết quả mong đợi: Đọc lại đúng thay đổi; INACTIVE rồi ACTIVE; khôi phục đầy đủ hồ sơ và trạng thái ban đầu trong finally.
+Định nghĩa: Include/data/UC11_QuanLyKhachHang.json
+Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
+   <name>TC_UC11_API_018_CapNhatVaKhoiPhucHoSo</name>
+   <tag>uc11,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4afe81b0-b72c-510d-855b-ca39c1b88045</testCaseGuid>
+</TestCaseEntity>

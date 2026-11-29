@@ -1,0 +1,305 @@
+[
+  {
+    "id": "TC_UC03_API_001_DocTaiKhoan_system_admin",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc danh sách tài khoản theo phạm vi system_admin",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_001_DocTaiKhoan_system_admin",
+    "guid": "c8e5c0de-f5e3-52a0-aa8b-4ca47754eb61"
+  },
+  {
+    "id": "TC_UC03_API_002_DocTaiKhoan_partner_admin",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc danh sách tài khoản theo phạm vi partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_002_DocTaiKhoan_partner_admin",
+    "guid": "65493cd4-d239-5c99-a540-764643a52c8b"
+  },
+  {
+    "id": "TC_UC03_API_003_DocTaiKhoan_parking_manager",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc danh sách tài khoản theo phạm vi parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_003_DocTaiKhoan_parking_manager",
+    "guid": "5214cb3c-27bc-5d4d-8b13-77e2f3320401"
+  },
+  {
+    "id": "TC_UC03_API_004_TuChoiDocTaiKhoan_anonymous",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối danh sách tài khoản đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_004_TuChoiDocTaiKhoan_anonymous",
+    "guid": "3400d8e7-46b8-5ac4-86e8-61e800b4f1bd"
+  },
+  {
+    "id": "TC_UC03_API_005_TuChoiDocTaiKhoan_customer",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối danh sách tài khoản đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_005_TuChoiDocTaiKhoan_customer",
+    "guid": "f915f2f2-4cf0-50d5-8c0f-b3c0d0d674a8"
+  },
+  {
+    "id": "TC_UC03_API_006_TuChoiDocTaiKhoan_employee",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối danh sách tài khoản đối với employee",
+    "role": "employee",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_006_TuChoiDocTaiKhoan_employee",
+    "guid": "0b87c139-4891-5df0-b734-61744b031851"
+  },
+  {
+    "id": "TC_UC03_API_007_TimTaiKhoanKhongTonTai",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm kiếm tài khoản không có kết quả",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned?keyword=${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list",
+      "empty": true
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_007_TimTaiKhoanKhongTonTai",
+    "guid": "a59145ed-4605-5094-bb7c-9ae7e8682f67"
+  },
+  {
+    "id": "TC_UC03_API_008_TaiKhoanKhongTonTai",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu UUID tài khoản không tồn tại",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_008_TaiKhoanKhongTonTai",
+    "guid": "3ad7e21e-7ce3-5d2a-8fdc-b7da52f264b0"
+  },
+  {
+    "id": "TC_UC03_API_009_MaTaiKhoanSaiDinhDang",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "UUID tài khoản sai định dạng",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/accounts/provisioned/invalid-id",
+    "payload": null,
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_009_MaTaiKhoanSaiDinhDang",
+    "guid": "639a5746-0bf7-5f4e-9287-d1a3931b7ff6"
+  },
+  {
+    "id": "TC_UC03_API_010_CapTaiKhoanThieuDuLieu",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Cấp tài khoản thiếu dữ liệu",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/accounts/provisioned",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_010_CapTaiKhoanThieuDuLieu",
+    "guid": "a5cdba9e-56e8-5f37-b6e0-8fff2fa22bff"
+  },
+  {
+    "id": "TC_UC03_API_011_CapTaiKhoanSaiVaiTro",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Không chấp nhận mã vai trò không có trong enum",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/accounts/provisioned",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "fullName": "Automation Employee",
+      "roleCode": "SUPER_ADMIN"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_011_CapTaiKhoanSaiVaiTro",
+    "guid": "ee40fcf1-b42a-5e9c-80e7-1dc78a8d2a49"
+  },
+  {
+    "id": "TC_UC03_API_012_DoiTacKhongDuocCapSystemAdmin",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner Admin không được cấp System Admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/accounts/provisioned",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "fullName": "Automation Employee",
+      "roleCode": "SYSTEM_ADMIN"
+    },
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_012_DoiTacKhongDuocCapSystemAdmin",
+    "guid": "25bf7b6f-86b3-5bd6-9ffb-f1b619595199"
+  },
+  {
+    "id": "TC_UC03_API_013_CapVaQuanLyTrangThaiTaiKhoan",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Cấp tài khoản riêng, kiểm tra trùng, đổi trạng thái và từ chối chuyển trạng thái không hợp lệ",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "provisionedAccountLifecycle",
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_013_CapVaQuanLyTrangThaiTaiKhoan",
+    "guid": "7d7d06fa-b20c-53d4-8e86-797af42cb89a"
+  },
+  {
+    "id": "TC_UC03_API_014_ChanTruyCapTaiKhoanNgoaiToChuc",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Chặn đọc tài khoản ngoài phạm vi tổ chức",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "accountScope",
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_014_ChanTruyCapTaiKhoanNgoaiToChuc",
+    "guid": "c6edb4a4-5f88-5a33-9766-4ec1aeb7cef5"
+  },
+  {
+    "id": "TC_UC03_UI_001_MoDanhSachTaiKhoan",
+    "uc": "UC03",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "System Admin xem khu vực quản lý tài khoản",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/account",
+    "texts": [
+      "Danh sách tài khoản"
+    ],
+    "selectors": [
+      "input[aria-label=\"Tìm tài khoản\"]"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/TC_UC03_UI_001_MoDanhSachTaiKhoan",
+    "guid": "73a25bb4-22ba-5df6-a512-7b933dd5be5d"
+  },
+  {
+    "id": "TC_UC03_UI_002_TimKiemTaiKhoanTrenGiaoDien",
+    "uc": "UC03",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Tìm kiếm không có tài khoản phù hợp",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/account",
+    "texts": [
+      "Danh sách tài khoản"
+    ],
+    "selectors": [],
+    "searchSelector": "input[aria-label=\"Tìm tài khoản\"]",
+    "emptyText": "Chưa có dữ liệu phù hợp",
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/TC_UC03_UI_002_TimKiemTaiKhoanTrenGiaoDien",
+    "guid": "dca746fb-b2f7-5b51-a7e5-72e724b6eb95"
+  }
+]

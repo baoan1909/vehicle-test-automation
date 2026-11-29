@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC10 - QuanLyCaTrucVaPhanCongNhanVien
+Mục tiêu: Ngày bắt đầu sau ngày kết thúc khi lọc ca trực
+Tác nhân: partner_admin
+Nguồn: Đặc tả use case và code ứng dụng, xem docs/UC01_UC10_TEST_PLAN.md.
+Tiền điều kiện: Dịch vụ local hoạt động; cấu hình .local/accounts.json cho ca cần xác thực.
+Dữ liệu: Tự sinh dữ liệu QA hoặc đọc dữ liệu được phép theo phạm vi tài khoản.
+Các bước và kiểm tra: Xem định nghĩa của mã TC trong Include/data/UC10_QuanLyCaTrucVaPhanCongNhanVien.json và keyword qa.Automation.
+Sau kiểm thử: Đóng trình duyệt; dọn dẹp tài nguyên QA khi có tạo dữ liệu.
+Kết quả mong đợi: HTTP 400, các điều kiện trong expected.</description>
+   <name>TC_UC10_API_011_KhoangNgayKhongHopLe</name>
+   <tag>uc10,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cd9fe72c-f8e2-5cc6-8d9b-f4e08e3e8754</testCaseGuid>
+</TestCaseEntity>

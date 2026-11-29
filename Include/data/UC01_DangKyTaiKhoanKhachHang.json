@@ -1,0 +1,472 @@
+[
+  {
+    "id": "TC_UC01_API_001_ThieuThongTinBatBuoc",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký thiếu thông tin bắt buộc",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_001_ThieuThongTinBatBuoc",
+    "guid": "71bfaf2c-ad13-5b52-8d96-f464638b62c7"
+  },
+  {
+    "id": "TC_UC01_API_002_TenDangNhapQuaNgan",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Tên đăng nhập ngắn hơn 4 ký tự",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "abc",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_002_TenDangNhapQuaNgan",
+    "guid": "2fc704e9-4297-50c6-bcd3-70e7e28056f8"
+  },
+  {
+    "id": "TC_UC01_API_003_TenDangNhapQuaDai",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Tên đăng nhập dài hơn 50 ký tự",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_003_TenDangNhapQuaDai",
+    "guid": "84052f67-bd8b-53f7-a227-595511f62458"
+  },
+  {
+    "id": "TC_UC01_API_004_TenDangNhapSaiDinhDang",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Tên đăng nhập bắt đầu bằng chữ số",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "1invalid",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_004_TenDangNhapSaiDinhDang",
+    "guid": "0883d9b0-7196-595f-b843-afa50b2b4070"
+  },
+  {
+    "id": "TC_UC01_API_005_EmailKhongHopLe",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Email không hợp lệ",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "not-an-email",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_005_EmailKhongHopLe",
+    "guid": "72166edb-ada3-5a81-a818-49b4d62bacc1"
+  },
+  {
+    "id": "TC_UC01_API_006_MatKhauQuaNgan",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Mật khẩu ngắn hơn 8 ký tự",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Ab!12",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_006_MatKhauQuaNgan",
+    "guid": "829a392b-80b9-5f3f-b330-2076f07b01ca"
+  },
+  {
+    "id": "TC_UC01_API_007_MatKhauThieuDoPhucTap",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Mật khẩu thiếu các nhóm ký tự bắt buộc",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "abcdefgh",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_007_MatKhauThieuDoPhucTap",
+    "guid": "8dfc1516-3705-5093-87f0-cdbaae135574"
+  },
+  {
+    "id": "TC_UC01_API_008_MatKhauQuaDai",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Mật khẩu dài hơn 64 ký tự",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Aa!1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_008_MatKhauQuaDai",
+    "guid": "80fcca30-0a0f-5530-9de9-f4a41edf27f1"
+  },
+  {
+    "id": "TC_UC01_API_009_MatKhauChuaKhoangTrang",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Mật khẩu chứa khoảng trắng",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7 invalid",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_009_MatKhauChuaKhoangTrang",
+    "guid": "766101b2-cb8b-5150-9e87-c7ff705cfa33"
+  },
+  {
+    "id": "TC_UC01_API_010_HoTenKhongHopLe",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Họ tên chứa chữ số không được hỗ trợ",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Tester 123"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_010_HoTenKhongHopLe",
+    "guid": "b810ce20-bf64-59bb-a7bd-1246e5d023cd"
+  },
+  {
+    "id": "TC_UC01_API_011_TuChoiKyTuDieuKhien",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Tên đăng nhập chứa ký tự điều khiển",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa\ninvalid",
+      "email": "qa${unique}@example.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_011_TuChoiKyTuDieuKhien",
+    "guid": "2ad10248-180c-5ff1-b05e-95e8b5e0babf"
+  },
+  {
+    "id": "TC_UC01_API_012_TuChoiTenMienDanhRieng",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Email dùng tên miền dành riêng cho tài khoản đã xóa",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "qa@deleted.invalid",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_012_TuChoiTenMienDanhRieng",
+    "guid": "b542aa8f-6356-5c94-b8e6-82e8d92c7c17"
+  },
+  {
+    "id": "TC_UC01_API_013_EmailDaTonTai",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Đăng ký với email đã tồn tại",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/register",
+    "payload": {
+      "username": "qa${unique}",
+      "email": "${customerEmail}",
+      "password": "Qa!7${uuid}",
+      "fullName": "Automation Tester"
+    },
+    "expected": {
+      "status": 409,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_013_EmailDaTonTai",
+    "guid": "e00f1adb-e6d8-5620-83c1-cad3cc1b56fc"
+  },
+  {
+    "id": "TC_UC01_API_014_DangKyVaBaoVeQuyenTaiKhoan",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Tạo khách hàng PENDING, yêu cầu xác thực, chống gán quyền và phát hiện username trùng",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "customerRegistration",
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_014_DangKyVaBaoVeQuyenTaiKhoan",
+    "guid": "a22011b8-09cb-5a82-8c76-57509aa023e6"
+  },
+  {
+    "id": "TC_UC01_API_015_GuiLaiXacThucEmailSai",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Gửi lại xác thực với email sai định dạng",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/resend-verification-email",
+    "payload": {
+      "email": "invalid"
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_015_GuiLaiXacThucEmailSai",
+    "guid": "9d6cb5b8-80e9-5d54-8868-d6c96d93410c"
+  },
+  {
+    "id": "TC_UC01_API_016_GuiLaiXacThucKhongTietLoTaiKhoan",
+    "uc": "UC01",
+    "type": "API",
+    "kind": "api",
+    "title": "Email chưa tồn tại vẫn trả thông báo chung khi gửi lại xác thực",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/public/auth/resend-verification-email",
+    "payload": {
+      "email": "qa${unique}@example.invalid"
+    },
+    "expected": {
+      "status": 200,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/API/TC_UC01_API_016_GuiLaiXacThucKhongTietLoTaiKhoan",
+    "guid": "a081b5c0-93db-55bb-b651-115e2bf8acaa"
+  },
+  {
+    "id": "TC_UC01_UI_001_HienThiFormDangKy",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Hiển thị đủ trường đăng ký khách hàng",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/register",
+    "texts": [
+      "Tạo tài khoản mới"
+    ],
+    "selectors": [
+      "#fullName",
+      "#registerUsername",
+      "#email",
+      "#registerPassword",
+      "#confirmPassword"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_001_HienThiFormDangKy",
+    "guid": "cda06f4c-db5d-56b2-a4a5-cbd71ac0969a"
+  },
+  {
+    "id": "TC_UC01_UI_002_BoTrongFormDangKy",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Hiển thị lỗi khi bỏ trống form đăng ký",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/register",
+    "texts": [
+      "Vui lòng kiểm tra lại các thông tin đăng ký."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_002_BoTrongFormDangKy",
+    "guid": "f5243c08-cccc-5b96-9a61-0b3bffdf7e7c"
+  },
+  {
+    "id": "TC_UC01_UI_003_EmailSaiDinhDang",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Kiểm tra email sai ngay trên giao diện",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/register",
+    "fill": {
+      "#fullName": "Automation Tester",
+      "#registerUsername": "qa${unique}",
+      "#email": "invalid",
+      "#registerPassword": "Qa!7${uuid}",
+      "#confirmPassword": "Qa!7${uuid}"
+    },
+    "texts": [
+      "Vui lòng kiểm tra lại các thông tin đăng ký."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_003_EmailSaiDinhDang",
+    "guid": "935dd64a-e20e-572e-9330-8ee0fec1c5a7"
+  },
+  {
+    "id": "TC_UC01_UI_004_MatKhauXacNhanKhongKhop",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Mật khẩu xác nhận không khớp",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/register",
+    "fill": {
+      "#fullName": "Automation Tester",
+      "#registerUsername": "qa${unique}",
+      "#email": "qa${unique}@example.invalid",
+      "#registerPassword": "Qa!7${uuid}",
+      "#confirmPassword": "Different!7Qa"
+    },
+    "texts": [
+      "Vui lòng kiểm tra lại các thông tin đăng ký."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_004_MatKhauXacNhanKhongKhop",
+    "guid": "1400221c-134a-58cd-b61f-abc20ea7b8eb"
+  },
+  {
+    "id": "TC_UC01_UI_005_ChuaDongYDieuKhoan",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiForm",
+    "title": "Chưa đồng ý điều khoản sử dụng",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/register",
+    "fill": {
+      "#fullName": "Automation Tester",
+      "#registerUsername": "qa${unique}",
+      "#email": "qa${unique}@example.invalid",
+      "#registerPassword": "Qa!7${uuid}",
+      "#confirmPassword": "Qa!7${uuid}"
+    },
+    "texts": [
+      "Vui lòng đồng ý điều khoản sử dụng và chính sách bảo mật."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_005_ChuaDongYDieuKhoan",
+    "guid": "9efec00e-d7ba-5141-bff1-1a1ba60f48ff"
+  }
+]

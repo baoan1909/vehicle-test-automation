@@ -1,0 +1,191 @@
+[
+  {
+    "id": "TC_UC06_API_001_DocHoSoChoDuyet",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "System Admin đọc hồ sơ chờ duyệt",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations?status=PENDING",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list",
+      "every": {
+        "status": "PENDING"
+      }
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_001_DocHoSoChoDuyet",
+    "guid": "13c33294-36ae-5d90-a75a-c5b93f56da5c"
+  },
+  {
+    "id": "TC_UC06_API_002_TuChoiXetDuyet_anonymous",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền xét duyệt đối với anonymous",
+    "role": "anonymous",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations",
+    "payload": null,
+    "expected": {
+      "status": 401,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_002_TuChoiXetDuyet_anonymous",
+    "guid": "734225b0-e075-5fa7-b307-40d785dc1c1d"
+  },
+  {
+    "id": "TC_UC06_API_003_TuChoiXetDuyet_customer",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền xét duyệt đối với customer",
+    "role": "customer",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_003_TuChoiXetDuyet_customer",
+    "guid": "a624904f-17c5-5024-868e-dc3f106fe96e"
+  },
+  {
+    "id": "TC_UC06_API_004_TuChoiXetDuyet_partner_admin",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền xét duyệt đối với partner_admin",
+    "role": "partner_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_004_TuChoiXetDuyet_partner_admin",
+    "guid": "2118d7a2-8c43-553d-b65d-af9c1d9d5496"
+  },
+  {
+    "id": "TC_UC06_API_005_TuChoiXetDuyet_parking_manager",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối quyền xét duyệt đối với parking_manager",
+    "role": "parking_manager",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations",
+    "payload": null,
+    "expected": {
+      "status": 403,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_005_TuChoiXetDuyet_parking_manager",
+    "guid": "d6ff69ab-622b-5344-8d01-babda25f8cfa"
+  },
+  {
+    "id": "TC_UC06_API_006_HoSoKhongTonTai",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Không đọc được hồ sơ đối tác không tồn tại",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "GET",
+    "path": "/iam/partner-registrations/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_006_HoSoKhongTonTai",
+    "guid": "c7fe47f0-fe19-5805-a747-5b52f9a925ee"
+  },
+  {
+    "id": "TC_UC06_API_007_TuChoiThieuLyDo",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Từ chối hồ sơ yêu cầu lý do",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/partner-registrations/${uuid}/reject",
+    "payload": {
+      "note": "   "
+    },
+    "expected": {
+      "status": 400,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_007_TuChoiThieuLyDo",
+    "guid": "a657f4e4-0108-5103-923d-bc21d16af719"
+  },
+  {
+    "id": "TC_UC06_API_008_KhongDuyetLaiHoSoDaXuLy",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "api",
+    "title": "Không chấp thuận lại hồ sơ đã xử lý",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "method": "POST",
+    "path": "/iam/partner-registrations/${existingPartnerRequest}/approve",
+    "payload": {
+      "note": "QA terminal-state check"
+    },
+    "expected": {
+      "status": 409,
+      "shape": null
+    },
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_008_KhongDuyetLaiHoSoDaXuLy",
+    "guid": "f461b897-dbf5-5ba7-a1a6-68eaa495c3ae"
+  },
+  {
+    "id": "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "workflow",
+    "title": "Chặn duyệt email chưa xác thực, từ chối đúng lý do và không xét duyệt lại",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P1",
+    "workflow": "partnerReview",
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo",
+    "guid": "cb9dc195-c0d5-5316-9ac4-17f22e4dc44a"
+  },
+  {
+    "id": "TC_UC06_UI_001_MoKhuVucDuyetOnboarding",
+    "uc": "UC06",
+    "type": "UI",
+    "kind": "uiPage",
+    "title": "Mở khu vực duyệt onboarding bằng tài khoản hệ thống",
+    "role": "system_admin",
+    "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
+    "priority": "P2",
+    "route": "/admin/account?tab=onboarding",
+    "texts": [
+      "Duyệt onboarding"
+    ],
+    "selectors": [],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/TC_UC06_UI_001_MoKhuVucDuyetOnboarding",
+    "guid": "e5c7c0a9-3b56-56cb-acbe-f93952bb9808"
+  }
+]
