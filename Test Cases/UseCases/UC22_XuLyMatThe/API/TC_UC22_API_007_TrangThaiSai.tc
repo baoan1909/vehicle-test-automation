@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC22 – Xử lý mất thẻ
+Mục tiêu: Trạng thái phiếu không hợp lệ
+Nhóm: VALIDATION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò parking_manager.
+2. Gửi GET /access-control/lost-card-reports?status=INVALID.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC22_XuLyMatThe.json
+Báo cáo: Reports/Latest_ByUseCase/UC22/TestCases.pdf</description>
+   <name>TC_UC22_API_007_TrangThaiSai</name>
+   <tag>uc22,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c56cc7bf-2323-553e-8be3-4efbe3295c1e</testCaseGuid>
+</TestCaseEntity>

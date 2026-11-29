@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: Phí có mã không hợp lệ
+Nhóm: VALIDATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi POST /billing/admin/platform-fees.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_016_MaPhiSai</name>
+   <tag>uc29,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de24b107-118d-559e-8d6a-8df94873532f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC25 – Xem báo cáo, thống kê
+Mục tiêu: Các chỉ số không âm và scope đúng bãi được chọn
+Nhóm: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Chọn bãi được quản lý.
+2. Đọc dashboard và đối chiếu metric/scope.
+Mong đợi: Đúng parkingLotId; doanh thu/lượt vào/lượt ra/đang gửi không âm.
+Định nghĩa: Include/data/UC25_XemBaoCaoThongKe.json
+Báo cáo: Reports/Latest_ByUseCase/UC25/TestCases.pdf</description>
+   <name>TC_UC25_API_013_ChiSoVaPhamVi</name>
+   <tag>uc25,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5f402352-9aa6-5934-a346-40fd53389f4b</testCaseGuid>
+</TestCaseEntity>

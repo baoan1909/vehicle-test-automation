@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC24 – Tra cứu hóa đơn và lịch sử thanh toán
+Mục tiêu: Hóa đơn management có phân trang
+Nhóm: VALIDATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi GET /billing/invoices/management?size=5&amp;page=0.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC24_TraCuuHoaDonVaLichSuThanhToan.json
+Báo cáo: Reports/Latest_ByUseCase/UC24/TestCases.pdf</description>
+   <name>TC_UC24_API_014_QuanTriPhanTrang</name>
+   <tag>uc24,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>36fa8905-1ed2-552b-b87c-565e91ce4489</testCaseGuid>
+</TestCaseEntity>

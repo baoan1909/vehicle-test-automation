@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC21 – Quản lý thẻ xe
+Mục tiêu: Enum trạng thái thẻ không hợp lệ
+Nhóm: VALIDATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi GET /access-control/cards?status=INVALID.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC21_QuanLyTheXe.json
+Báo cáo: Reports/Latest_ByUseCase/UC21/TestCases.pdf</description>
+   <name>TC_UC21_API_009_TrangThaiSai</name>
+   <tag>uc21,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>27bf4b32-a154-5d06-a7e7-5c82b584527d</testCaseGuid>
+</TestCaseEntity>

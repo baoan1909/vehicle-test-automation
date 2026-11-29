@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Requester không đọc yêu cầu QA của người khác
+Nhóm: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo ticket bằng tài khoản nhân viên kiểm thử.
+2. Dùng customer đọc mine/detail.
+3. Kiểm tra 403.
+Mong đợi: 403 với ticket khác chủ; dọn ticket QA về CLOSED.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_018_IDORRequester</name>
+   <tag>uc26,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>15c8a925-bfb1-5f17-8757-51988eebd941</testCaseGuid>
+</TestCaseEntity>

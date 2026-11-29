@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: Resolve ticket không tồn tại
+Nhóm: VALIDATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi PATCH /operations/support-tickets/${uuid}/resolve.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_API_011_GiaiQuyetKhongTonTai</name>
+   <tag>uc27,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>502848c9-60e5-5e26-807c-8644d8339b86</testCaseGuid>
+</TestCaseEntity>

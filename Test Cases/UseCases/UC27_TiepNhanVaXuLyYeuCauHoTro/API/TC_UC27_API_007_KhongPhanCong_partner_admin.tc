@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: partner_admin không phân công ngoài quyền
+Nhóm: AUTHORIZATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi PATCH /operations/support-tickets/${uuid}/assign.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_API_007_KhongPhanCong_partner_admin</name>
+   <tag>uc27,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f85b4bf7-c8b8-5fca-b4c3-3d0620ccfb6a</testCaseGuid>
+</TestCaseEntity>

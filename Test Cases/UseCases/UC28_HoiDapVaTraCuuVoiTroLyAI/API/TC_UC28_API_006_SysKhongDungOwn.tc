@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC28 – Hỏi đáp và tra cứu với trợ lý AI
+Mục tiêu: System admin không dùng trợ lý own khi không được cấp
+Nhóm: AUTHORIZATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi GET /ai/assistant/status.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC28_HoiDapVaTraCuuVoiTroLyAI.json
+Báo cáo: Reports/Latest_ByUseCase/UC28/TestCases.pdf</description>
+   <name>TC_UC28_API_006_SysKhongDungOwn</name>
+   <tag>uc28,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4d4ff0cb-67ea-5db0-aaab-3d0ea89d73b6</testCaseGuid>
+</TestCaseEntity>

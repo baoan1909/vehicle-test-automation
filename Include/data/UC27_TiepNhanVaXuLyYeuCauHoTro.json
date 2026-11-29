@@ -1,0 +1,599 @@
+[
+  {
+    "id": "TC_UC27_API_001_DanhSachQuanTri",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin tiếp nhận danh sách hỗ trợ",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_001_DanhSachQuanTri",
+    "guid": "58f529ad-c3da-5d6d-af39-5d8cb62772a3",
+    "method": "GET",
+    "path": "/operations/support-tickets",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC27_API_002_GuestKhongQuanTri",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không tiếp nhận hỗ trợ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_002_GuestKhongQuanTri",
+    "guid": "6207ea97-1689-5a2e-8166-a711a29ab500",
+    "method": "GET",
+    "path": "/operations/support-tickets",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC27_API_003_TicketKhongCo",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin đọc ticket không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /operations/support-tickets/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_003_TicketKhongCo",
+    "guid": "bf864a38-64ad-59a1-8399-a141e8ad26f4",
+    "method": "GET",
+    "path": "/operations/support-tickets/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC27_API_004_KhongPhanCong_customer",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "customer không phân công ngoài quyền",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_004_KhongPhanCong_customer",
+    "guid": "d9d615b1-30db-53bb-9c02-6dca17b64516",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/assign",
+    "payload": {
+      "assignedTo": "${uuid}"
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC27_API_005_KhongPhanCong_employee",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "employee không phân công ngoài quyền",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_005_KhongPhanCong_employee",
+    "guid": "6c489999-21f5-5980-8ee2-0efb7244a128",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/assign",
+    "payload": {
+      "assignedTo": "${uuid}"
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC27_API_006_KhongPhanCong_parking_manager",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager không phân công ngoài quyền",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_006_KhongPhanCong_parking_manager",
+    "guid": "134fdeac-5eb0-5836-88bc-2c3d04b6699e",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/assign",
+    "payload": {
+      "assignedTo": "${uuid}"
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC27_API_007_KhongPhanCong_partner_admin",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin không phân công ngoài quyền",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_007_KhongPhanCong_partner_admin",
+    "guid": "f85b4bf7-c8b8-5fca-b4c3-3d0620ccfb6a",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/assign",
+    "payload": {
+      "assignedTo": "${uuid}"
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC27_API_008_TrangThaiSai",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Quản trị từ chối enum sai",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /operations/support-tickets?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_008_TrangThaiSai",
+    "guid": "403f878e-b22e-598f-8c29-8b7641a295be",
+    "method": "GET",
+    "path": "/operations/support-tickets?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC27_API_009_TimKhongCo",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Quản trị tìm ticket không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /operations/support-tickets?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_009_TimKhongCo",
+    "guid": "f20c24be-c799-56ec-a36d-5483e4b028a9",
+    "method": "GET",
+    "path": "/operations/support-tickets?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC27_API_010_PhanCongKhongTonTai",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Phân công ticket không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_010_PhanCongKhongTonTai",
+    "guid": "9dd3467f-01a6-520a-b695-28cce804eda5",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/assign",
+    "payload": {
+      "assignedTo": "${uuid}"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC27_API_011_GiaiQuyetKhongTonTai",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Resolve ticket không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PATCH /operations/support-tickets/${uuid}/resolve.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_011_GiaiQuyetKhongTonTai",
+    "guid": "502848c9-60e5-5e26-807c-8644d8339b86",
+    "method": "PATCH",
+    "path": "/operations/support-tickets/${uuid}/resolve",
+    "payload": {
+      "resolutionNote": "QA"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC27_API_012_GuestKhongTraoDoi",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc hội thoại nhân sự",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /operations/chat/conversations/${uuid}/messages.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_012_GuestKhongTraoDoi",
+    "guid": "3f96992a-81e5-58e8-bd2d-8af9904b65e6",
+    "method": "GET",
+    "path": "/operations/chat/conversations/${uuid}/messages",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Admin nhận việc, trả lời, resolve và đóng ticket QA",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo ticket QA.",
+      "Claim bằng admin kiểm thử.",
+      "Gửi phản hồi trong hội thoại QA.",
+      "Resolve, đóng và thử reopen sai trạng thái."
+    ],
+    "expectedResults": [
+      "Assignee đúng; first reply chuyển IN_PROGRESS; note rỗng 400; CLOSED không reopen."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet",
+    "guid": "30881a09-bcff-598d-8953-d626b1e86d7d",
+    "workflow": "ticketHandlerLifecycle"
+  },
+  {
+    "id": "TC_UC27_API_014_ChanStartProgressThuCong",
+    "uc": "UC27",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Endpoint start-progress cũ không thay thế phản hồi đầu",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo ticket QA OPEN.",
+      "Gọi legacy endpoint.",
+      "Kiểm tra 409 và dọn ticket."
+    ],
+    "expectedResults": [
+      "HTTP 409; trạng thái được quản lý qua first reply."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_014_ChanStartProgressThuCong",
+    "guid": "bab360f4-82b0-5c04-a228-2c7ea9a47798",
+    "workflow": "ticketLegacyStart"
+  },
+  {
+    "id": "TC_UC27_UI_001_QuanTriHoTro",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Admin mở quản trị yêu cầu",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/support-tickets.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Yêu cầu hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/TC_UC27_UI_001_QuanTriHoTro",
+    "guid": "135ade23-4c88-5d28-b79c-86b4dcae46f6",
+    "route": "/admin/support-tickets",
+    "texts": [
+      "Yêu cầu hỗ trợ"
+    ]
+  },
+  {
+    "id": "TC_UC27_UI_002_TrungTamHoTro",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Admin mở trung tâm hội thoại",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/support-center.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Trung tâm hỗ trợ vận hành"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/TC_UC27_UI_002_TrungTamHoTro",
+    "guid": "7d58ca05-fbb6-532f-9cdd-6d72851b4c44",
+    "route": "/admin/support-center",
+    "texts": [
+      "Trung tâm hỗ trợ vận hành"
+    ]
+  },
+  {
+    "id": "TC_UC27_UI_003_ChanCustomer",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer không mở quản trị hỗ trợ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC27 (bảng 164) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketEscalationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/support-tickets.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/TC_UC27_UI_003_ChanCustomer",
+    "guid": "baece92d-6fc0-53e7-9dae-12016add9ee5",
+    "route": "/admin/support-tickets",
+    "texts": [],
+    "expectDenied": true
+  }
+]

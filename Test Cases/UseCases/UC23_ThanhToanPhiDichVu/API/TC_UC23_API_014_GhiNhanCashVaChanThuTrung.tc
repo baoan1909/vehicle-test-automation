@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC23 – Thanh toán phí dịch vụ
+Mục tiêu: Ghi CASH giả lập local và không thu trùng
+Nhóm: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Kiểm tra phí sàn có version hiệu lực.
+2. Tạo hóa đơn QA riêng.
+3. Ghi nhận CASH giả lập rồi gửi lại cùng giao dịch.
+Mong đợi: 201 PAID; lần thu trùng 409; không gọi ngân hàng.
+Định nghĩa: Include/data/UC23_ThanhToanPhiDichVu.json
+Báo cáo: Reports/Latest_ByUseCase/UC23/TestCases.pdf</description>
+   <name>TC_UC23_API_014_GhiNhanCashVaChanThuTrung</name>
+   <tag>uc23,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5f665d60-7cfb-57a1-820c-257998ffe913</testCaseGuid>
+</TestCaseEntity>

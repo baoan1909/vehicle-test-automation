@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Danh mục hỗ trợ không tồn tại
+Nhóm: VALIDATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi POST /operations/support-tickets.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_012_DanhMucKhongCo</name>
+   <tag>uc26,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fc7d7981-af83-5795-a1cd-06af4c62ac57</testCaseGuid>
+</TestCaseEntity>

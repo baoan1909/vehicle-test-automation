@@ -46,7 +46,7 @@ class Automation {
         Map spec = cases().find { it.id == caseId }
         Support.check(spec != null,'Test definition not found: '+caseId)
         long started = System.nanoTime()
-        Fixtures fixtures = new Fixtures()
+        Fixtures fixtures = spec.uc.toString().substring(2).toInteger()>=21 ? new LastFixtures() : new Fixtures()
         Browser browser = null
         Throwable problem = null
         List<Map> recoveries=[]
@@ -57,6 +57,7 @@ class Automation {
                 case 'api': apiCase(spec,fixtures); break
                 case 'workflow': Workflows.run(spec.workflow.toString(),fixtures); break
                 case 'scenario': UseCaseScenarios.run(spec,fixtures); break
+                case 'lastScenario': LastUseCaseScenarios.run(spec,fixtures); break
                 case 'uiPage':
                 case 'uiForm':
                 case 'uiLogin':
@@ -111,11 +112,12 @@ class Automation {
         }
     }
     static void apiCase(Map spec,Fixtures fixtures=null) {
+        if(spec.uc.toString().substring(2).toInteger()>=21) LastUseCaseScenarios.deletionGuard(spec)
         Map context=[unique:Support.unique(),uuid:Support.nonexistent()]
         String path=Support.expand(spec.path,context)
         Object payload=Support.expand(spec.payload,context)
         Map response=spec.transport=='multipart' ? MultipartApi.send(spec.role.toString(),path,payload,(Map)(spec.multipart ?: [:])) :
-            Support.api(spec.role.toString(),spec.method.toString(),path,payload,spec.bearerOverride?.toString())
+            Support.api(spec.role.toString(),spec.method.toString(),path,payload,spec.bearerOverride?.toString(),(Map)(Support.expand(spec.headers,context) ?: [:]))
         if(fixtures && response.status==201 && spec.expected.status!=201 && path=='/people/customer-vehicles/me' && response.body?.data?.customerVehicleId)
             fixtures.track('vehicle',response.body.data.customerVehicleId,spec.role.toString())
         Object data=Support.expect(response,(spec.expected.status as Number).intValue(),spec.id.toString())

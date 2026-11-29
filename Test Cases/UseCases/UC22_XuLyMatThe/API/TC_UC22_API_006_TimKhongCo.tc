@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC22 – Xử lý mất thẻ
+Mục tiêu: Tìm phiếu không tồn tại
+Nhóm: VALIDATION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò parking_manager.
+2. Gửi GET /access-control/lost-card-reports?keyword=QA_ABSENT_${unique}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC22_XuLyMatThe.json
+Báo cáo: Reports/Latest_ByUseCase/UC22/TestCases.pdf</description>
+   <name>TC_UC22_API_006_TimKhongCo</name>
+   <tag>uc22,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dd3b892d-4576-5118-91d0-18413f3658bb</testCaseGuid>
+</TestCaseEntity>

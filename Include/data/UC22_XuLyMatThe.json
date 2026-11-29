@@ -1,0 +1,628 @@
+[
+  {
+    "id": "TC_UC22_API_001_DanhSach_parking_manager",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc phiếu mất thẻ trong phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_001_DanhSach_parking_manager",
+    "guid": "039ccc1c-dc23-5dcd-8215-81df5a672ffd",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC22_API_002_DanhSach_employee",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "employee đọc phiếu mất thẻ trong phạm vi",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_002_DanhSach_employee",
+    "guid": "ccccec8c-fb07-5604-907b-808b7bf2c2e5",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC22_API_003_DanhSach_partner_admin",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc phiếu mất thẻ trong phạm vi",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_003_DanhSach_partner_admin",
+    "guid": "c9d1981c-0528-5331-a06a-5642056d087b",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC22_API_004_GuestKhongDoc",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc phiếu mất thẻ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_004_GuestKhongDoc",
+    "guid": "167ae47e-b2eb-552b-bfce-b822ecb2d119",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC22_API_005_CustomerKhongDoc",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc phiếu quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_005_CustomerKhongDoc",
+    "guid": "54368f10-e344-5a51-b39b-4cddb2b2a995",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC22_API_006_TimKhongCo",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm phiếu không tồn tại",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/lost-card-reports?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_006_TimKhongCo",
+    "guid": "dd3b892d-4576-5118-91d0-18413f3658bb",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC22_API_007_TrangThaiSai",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Trạng thái phiếu không hợp lệ",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/lost-card-reports?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_007_TrangThaiSai",
+    "guid": "c56cc7bf-2323-553e-8be3-4efbe3295c1e",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC22_API_008_PhieuKhongTonTai",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Đọc phiếu không tồn tại",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/lost-card-reports/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_008_PhieuKhongTonTai",
+    "guid": "4e6f4984-a808-540f-8454-53d14a004f2c",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC22_API_009_PreviewThieuBien",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Preview mất thẻ bắt buộc biển số",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/lost-card-reports/preview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_009_PreviewThieuBien",
+    "guid": "bfd2de04-bd26-50d1-b565-64057dd2f30c",
+    "method": "GET",
+    "path": "/access-control/lost-card-reports/preview",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC22_API_010_CustomerKhongTao",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không lập phiếu quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_010_CustomerKhongTao",
+    "guid": "0a2a6fd0-f890-50f5-b61b-9f376035c633",
+    "method": "POST",
+    "path": "/access-control/lost-card-reports",
+    "payload": {},
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC22_API_011_ThieuNguCanh",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiếu thiếu phiên hoặc vé hợp lệ",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi POST /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_011_ThieuNguCanh",
+    "guid": "39bacd18-0db0-59a5-a228-2041aead9295",
+    "method": "POST",
+    "path": "/access-control/lost-card-reports",
+    "payload": {},
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC22_API_012_NguCanhKhongCo",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Phiên báo mất không tồn tại",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi POST /access-control/lost-card-reports.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_012_NguCanhKhongCo",
+    "guid": "496c0476-8d3a-5623-9cd2-69221baba058",
+    "method": "POST",
+    "path": "/access-control/lost-card-reports",
+    "payload": {
+      "parkingSessionId": "${uuid}",
+      "timeOfLost": "2026-01-01T00:00:00Z",
+      "reporterName": "QA Automation",
+      "reporterPhone": "0900000001",
+      "identifyCard": "012345678901"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC22_API_013_HuyPhieuKhongCo",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Hủy phiếu không tồn tại",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi PATCH /access-control/lost-card-reports/${uuid}/cancel.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_013_HuyPhieuKhongCo",
+    "guid": "342067d5-c191-5d4b-a82e-f2b28ec95ac4",
+    "method": "PATCH",
+    "path": "/access-control/lost-card-reports/${uuid}/cancel",
+    "payload": {
+      "cancelReason": "QA"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC22_API_014_XuLyPhieuKhongCo",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "api",
+    "title": "Hoàn tất phiếu không tồn tại",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi PATCH /access-control/lost-card-reports/${uuid}/resolve.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_014_XuLyPhieuKhongCo",
+    "guid": "c074cacd-003a-515a-bd55-01795e07f90c",
+    "method": "PATCH",
+    "path": "/access-control/lost-card-reports/${uuid}/resolve",
+    "payload": {
+      "newCardId": "${uuid}"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC22_API_015_BaoMatVaHuyNham",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Báo mất nhầm rồi hủy trên thẻ vật lý QA riêng",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Kiểm tra fixture QA có thẻ vật lý đã trả phí.",
+      "Lập phiếu báo mất.",
+      "Hủy phiếu trong finally để tránh tác động dữ liệu thật."
+    ],
+    "expectedResults": [
+      "Lập phiếu OPEN; hủy có lý do và khôi phục quy trình sử dụng thẻ theo policy."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_015_BaoMatVaHuyNham",
+    "guid": "7049404e-aa53-583f-a73e-2c73c85b3c54",
+    "workflow": "lostReportLifecycle"
+  },
+  {
+    "id": "TC_UC22_UI_001_DanhSachMatThe",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở danh sách phiếu mất thẻ",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/lost.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý thẻ bị mất"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/TC_UC22_UI_001_DanhSachMatThe",
+    "guid": "423dd3ea-54b8-5700-bd7c-4a5ad96ed31a",
+    "route": "/admin/lost",
+    "texts": [
+      "Quản lý thẻ bị mất"
+    ],
+    "selectors": [
+      "input[placeholder=\"Tìm theo biển số, người báo, SĐT...\"]"
+    ]
+  },
+  {
+    "id": "TC_UC22_UI_002_FormMatThe",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở form báo mất và trường biển số",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/lost/form.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Tạo phiếu báo mất thẻ",
+      "Hiển thị: Thông tin báo mất"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/TC_UC22_UI_002_FormMatThe",
+    "guid": "700962eb-c9ee-5a21-b568-672208f53c6e",
+    "route": "/admin/lost/form",
+    "texts": [
+      "Tạo phiếu báo mất thẻ",
+      "Thông tin báo mất"
+    ],
+    "selectors": [
+      "input[placeholder=\"VD: 59A1-12345\"]"
+    ]
+  },
+  {
+    "id": "TC_UC22_UI_003_ChanCustomer",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer bị chặn giao diện mất thẻ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC22 (bảng 154) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/LostCardReportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/lost.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/TC_UC22_UI_003_ChanCustomer",
+    "guid": "6c2a04c8-d45a-52f1-b223-7725f45f52b4",
+    "route": "/admin/lost",
+    "texts": [],
+    "expectDenied": true
+  }
+]

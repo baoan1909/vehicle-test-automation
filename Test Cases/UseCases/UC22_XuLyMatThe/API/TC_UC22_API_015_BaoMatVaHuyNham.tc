@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC22 – Xử lý mất thẻ
+Mục tiêu: Báo mất nhầm rồi hủy trên thẻ vật lý QA riêng
+Nhóm: STATE_TRANSITION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Kiểm tra fixture QA có thẻ vật lý đã trả phí.
+2. Lập phiếu báo mất.
+3. Hủy phiếu trong finally để tránh tác động dữ liệu thật.
+Mong đợi: Lập phiếu OPEN; hủy có lý do và khôi phục quy trình sử dụng thẻ theo policy.
+Định nghĩa: Include/data/UC22_XuLyMatThe.json
+Báo cáo: Reports/Latest_ByUseCase/UC22/TestCases.pdf</description>
+   <name>TC_UC22_API_015_BaoMatVaHuyNham</name>
+   <tag>uc22,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7049404e-aa53-583f-a73e-2c73c85b3c54</testCaseGuid>
+</TestCaseEntity>

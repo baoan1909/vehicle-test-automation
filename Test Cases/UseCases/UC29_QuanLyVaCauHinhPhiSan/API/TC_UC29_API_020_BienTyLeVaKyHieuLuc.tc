@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: Version phí giới hạn tỷ lệ và khoảng thời gian
+Nhóm: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo fee QA.
+2. Gửi ba version không hợp lệ.
+3. Lưu trữ fee QA.
+Mong đợi: Tỷ lệ âm/&gt;1 và ngày đảo đều 400.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_020_BienTyLeVaKyHieuLuc</name>
+   <tag>uc29,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>81ae02c1-8d68-5a24-a095-a7045f7cabb6</testCaseGuid>
+</TestCaseEntity>

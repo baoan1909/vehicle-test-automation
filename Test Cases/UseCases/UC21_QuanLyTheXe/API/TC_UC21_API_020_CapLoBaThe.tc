@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC21 – Quản lý thẻ xe
+Mục tiêu: Cấp hàng loạt ba thẻ có mã và UID khác nhau
+Nhóm: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Cấp lô ba thẻ QA.
+2. Đếm và kiểm tra định danh duy nhất.
+3. Dọn lô QA.
+Mong đợi: 201; ba thẻ distinct UID/cardNumber; ngưng đủ ba thẻ.
+Định nghĩa: Include/data/UC21_QuanLyTheXe.json
+Báo cáo: Reports/Latest_ByUseCase/UC21/TestCases.pdf</description>
+   <name>TC_UC21_API_020_CapLoBaThe</name>
+   <tag>uc21,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>003ab987-b4a5-5468-915e-8413d0312312</testCaseGuid>
+</TestCaseEntity>

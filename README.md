@@ -327,3 +327,13 @@ CSV giữ dữ liệu và vị trí hàng/cột; PDF giữ bố cục và màu. 
 Đã bổ sung 182 TC (153 API/nghiệp vụ và 29 WebUI), phân loại riêng từng UC. Xem [kế hoạch và cách chạy](docs/UC11_UC20_TEST_PLAN.md), [danh mục TC](docs/UC11_UC20_TEST_CASE_CATALOG.md), [đối chiếu nguồn](docs/UC11_UC20_TRACEABILITY.md) và [kết quả kiểm chứng](docs/UC11_UC20_VERIFICATION.md). Mở `Test Suites/UC11_UC20` để chạy toàn bộ hoặc chọn từng UC.
 
 PDF/CSV theo mẫu được xuất tại `Reports/Latest_TemplateReport.*`; báo cáo từng UC ở `Reports/Latest_ByUseCase/UCxx/`. UI tự phục hồi FE local khi mất kết nối, giữ lỗi lần đầu và chỉ retry một lần.
+
+## Bộ automation UC21–UC30
+
+Đã bổ sung 195 TC (167 API/nghiệp vụ + 28 UI), mỗi UC một JSON và suite All/API/WebUI. Toàn dự án có 521 TC cho 30 UC.
+
+- Chạy `Test Suites/UC21_UC30/TS_UC21_UC30_All` hoặc suite riêng của UC.
+- [Kế hoạch và hướng dẫn chạy](docs/UC21_UC30_TEST_PLAN.md) · [Danh mục TC](docs/UC21_UC30_TEST_CASE_CATALOG.md) · [Truy vết](docs/UC21_UC30_TRACEABILITY.md).
+- [Kết quả kiểm chứng](docs/UC21_UC30_VERIFICATION.md) · [Phát hiện và giới hạn](docs/UC21_UC30_FINDINGS.md).
+- Báo cáo mẫu: `Reports/Latest_UC21_UC30.pdf`, `.csv` và `Reports/Latest_ByUseCase/UC21/…UC30/`.
+- Các ca thiếu phí sàn/thẻ vật lý/account QA disposable hoặc dịch vụ AI ghi BLOCKED, không biến thành Pass. Xóa account không tác động 5 tài khoản phân quyền đã cung cấp.

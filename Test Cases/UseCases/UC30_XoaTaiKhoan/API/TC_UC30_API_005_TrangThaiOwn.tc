@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC30 – Xóa tài khoản
+Mục tiêu: Customer đọc trạng thái yêu cầu own hiện tại
+Nhóm: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi GET /iam/account-deletion-requests/current.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC30_XoaTaiKhoan.json
+Báo cáo: Reports/Latest_ByUseCase/UC30/TestCases.pdf</description>
+   <name>TC_UC30_API_005_TrangThaiOwn</name>
+   <tag>uc30,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10d6d378-71da-5bd8-b265-4aabd311a00e</testCaseGuid>
+</TestCaseEntity>

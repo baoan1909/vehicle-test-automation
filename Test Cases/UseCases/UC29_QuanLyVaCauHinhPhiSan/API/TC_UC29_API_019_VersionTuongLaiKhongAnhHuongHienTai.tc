@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: Phí QA hiệu lực năm 2099 không tác động giao dịch hôm nay
+Nhóm: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo fee/version QA cho MANUAL, hiệu lực 2099.
+2. Activate version/type.
+3. Preview hôm nay và dọn cả version/type.
+Mong đợi: Version ACTIVE tương lai; preview hiện tại không áp dụng phí QA; deactivate/archive ở teardown.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_019_VersionTuongLaiKhongAnhHuongHienTai</name>
+   <tag>uc29,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8727672b-93b2-59b6-8ad3-8547433ec8d6</testCaseGuid>
+</TestCaseEntity>

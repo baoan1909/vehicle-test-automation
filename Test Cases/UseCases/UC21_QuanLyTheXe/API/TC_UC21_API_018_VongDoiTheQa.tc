@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC21 – Quản lý thẻ xe
+Mục tiêu: Cấp, khóa, mở khóa và ngưng thẻ QA
+Nhóm: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Cấp thẻ QA có UID tự sinh.
+2. Khóa bằng lý do QA rồi mở khóa.
+3. Ngưng thẻ và xác minh RETIRED.
+Mong đợi: Thẻ AVAILABLE → BLOCKED → AVAILABLE → RETIRED; lý do và đọc lại đúng.
+Định nghĩa: Include/data/UC21_QuanLyTheXe.json
+Báo cáo: Reports/Latest_ByUseCase/UC21/TestCases.pdf</description>
+   <name>TC_UC21_API_018_VongDoiTheQa</name>
+   <tag>uc21,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9f596e8c-fc62-5b0e-b75e-65d3d6b78e41</testCaseGuid>
+</TestCaseEntity>

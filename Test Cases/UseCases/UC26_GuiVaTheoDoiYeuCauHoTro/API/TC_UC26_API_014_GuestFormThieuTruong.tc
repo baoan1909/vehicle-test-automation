@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Guest intake thiếu trường bắt buộc
+Nhóm: VALIDATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi POST /public/support/requests.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_014_GuestFormThieuTruong</name>
+   <tag>uc26,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ecec100-a35c-5777-b950-10e45f151d08</testCaseGuid>
+</TestCaseEntity>

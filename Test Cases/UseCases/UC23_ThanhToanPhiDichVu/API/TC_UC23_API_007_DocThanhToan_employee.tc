@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC23 – Thanh toán phí dịch vụ
+Mục tiêu: employee đọc thanh toán theo phạm vi
+Nhóm: AUTHORIZATION
+Vai trò: employee
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò employee.
+2. Gửi GET /billing/payments.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC23_ThanhToanPhiDichVu.json
+Báo cáo: Reports/Latest_ByUseCase/UC23/TestCases.pdf</description>
+   <name>TC_UC23_API_007_DocThanhToan_employee</name>
+   <tag>uc23,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>444456fa-4ac2-5395-af32-bf64141e3734</testCaseGuid>
+</TestCaseEntity>

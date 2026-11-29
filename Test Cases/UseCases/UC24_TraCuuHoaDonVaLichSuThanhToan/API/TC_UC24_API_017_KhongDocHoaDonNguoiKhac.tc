@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC24 – Tra cứu hóa đơn và lịch sử thanh toán
+Mục tiêu: Owner không đọc hóa đơn QA thuộc khách khác
+Nhóm: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo hóa đơn QA cho khách khác trong cùng phạm vi quản lý.
+2. Đọc bằng tài khoản customer hiện tại.
+3. Hủy hóa đơn QA.
+Mong đợi: GET của customer khác trả 403.
+Định nghĩa: Include/data/UC24_TraCuuHoaDonVaLichSuThanhToan.json
+Báo cáo: Reports/Latest_ByUseCase/UC24/TestCases.pdf</description>
+   <name>TC_UC24_API_017_KhongDocHoaDonNguoiKhac</name>
+   <tag>uc24,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c8e49b8f-a5cb-5a8e-9a72-6492dd1711d0</testCaseGuid>
+</TestCaseEntity>

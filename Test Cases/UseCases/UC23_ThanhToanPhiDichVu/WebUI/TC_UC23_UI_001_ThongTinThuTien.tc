@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC23 – Thanh toán phí dịch vụ
+Mục tiêu: Quản lý mở hóa đơn để kiểm tra thông tin thanh toán
+Nhóm: HAPPY_PATH
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/invoices.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Quản lý hóa đơn
+Định nghĩa: Include/data/UC23_ThanhToanPhiDichVu.json
+Báo cáo: Reports/Latest_ByUseCase/UC23/TestCases.pdf</description>
+   <name>TC_UC23_UI_001_ThongTinThuTien</name>
+   <tag>uc23,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e13d4b99-068b-55f5-8aeb-9b828c70c47f</testCaseGuid>
+</TestCaseEntity>

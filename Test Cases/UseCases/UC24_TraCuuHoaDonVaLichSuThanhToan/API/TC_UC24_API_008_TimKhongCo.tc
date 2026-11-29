@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC24 – Tra cứu hóa đơn và lịch sử thanh toán
+Mục tiêu: Tìm hóa đơn không tồn tại
+Nhóm: VALIDATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi GET /billing/invoices/me?keyword=QA_ABSENT_${unique}.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC24_TraCuuHoaDonVaLichSuThanhToan.json
+Báo cáo: Reports/Latest_ByUseCase/UC24/TestCases.pdf</description>
+   <name>TC_UC24_API_008_TimKhongCo</name>
+   <tag>uc24,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea4b99c7-876f-510a-8698-36d469c5fb13</testCaseGuid>
+</TestCaseEntity>

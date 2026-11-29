@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC28 – Hỏi đáp và tra cứu với trợ lý AI
+Mục tiêu: Customer mở cửa sổ chat trợ lý
+Nhóm: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.; Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /customer/support/chat.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Chat hỗ trợ
+Định nghĩa: Include/data/UC28_HoiDapVaTraCuuVoiTroLyAI.json
+Báo cáo: Reports/Latest_ByUseCase/UC28/TestCases.pdf</description>
+   <name>TC_UC28_UI_001_CustomerMoChat</name>
+   <tag>uc28,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>80c27ab3-4a64-549b-af0b-a59d5db50867</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,724 @@
+[
+  {
+    "id": "TC_UC28_API_001_TrangThai_customer",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "customer xem trạng thái trợ lý",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_001_TrangThai_customer",
+    "guid": "d418f952-284c-5a1b-809b-6efe2df410d7",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "enabled"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_002_TrangThai_employee",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "employee xem trạng thái trợ lý",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_002_TrangThai_employee",
+    "guid": "f5fccf1e-5e22-5d1e-a56d-a04665c55f18",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "enabled"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_003_TrangThai_parking_manager",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager xem trạng thái trợ lý",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_003_TrangThai_parking_manager",
+    "guid": "2d9ae150-d0a7-5c92-8a91-b816431b702a",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "enabled"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_004_TrangThai_partner_admin",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin xem trạng thái trợ lý",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_004_TrangThai_partner_admin",
+    "guid": "e14ff5b7-e13d-5072-b6ab-c0594dbb680f",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "enabled"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_005_GuestKhongDungSigned",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không gọi status authenticated",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_005_GuestKhongDungSigned",
+    "guid": "8a783cac-27e2-507b-a269-32b9b8214e84",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC28_API_006_SysKhongDungOwn",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "System admin không dùng trợ lý own khi không được cấp",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /ai/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_006_SysKhongDungOwn",
+    "guid": "4d4ff0cb-67ea-5db0-aaab-3d0ea89d73b6",
+    "method": "GET",
+    "path": "/ai/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC28_API_007_PublicStatus",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest xem trạng thái public và CAPTCHA",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/support/assistant/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_007_PublicStatus",
+    "guid": "250bb5ab-5eea-5aca-9358-8373d5aa1ef5",
+    "method": "GET",
+    "path": "/public/support/assistant/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "enabled",
+        "captchaEnabled",
+        "captchaRequiredForAssistant"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_008_CauHoiRong",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không gửi câu hỏi rỗng",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/assistant/messages.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_008_CauHoiRong",
+    "guid": "fda61dfa-c70e-5881-82ba-9bce87f8efa5",
+    "method": "POST",
+    "path": "/public/support/assistant/messages",
+    "payload": {
+      "message": " "
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC28_API_009_CauHoiQuaDai",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Câu hỏi guest vượt 1000 ký tự",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/assistant/messages.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_009_CauHoiQuaDai",
+    "guid": "0059a837-f473-5ff2-a6d0-248af428159b",
+    "method": "POST",
+    "path": "/public/support/assistant/messages",
+    "payload": {
+      "message": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC28_API_010_SessionQuaDai",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Session guest vượt 100 ký tự",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/assistant/messages.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_010_SessionQuaDai",
+    "guid": "4fbd6730-6aa0-50b1-b753-561fef83c97f",
+    "method": "POST",
+    "path": "/public/support/assistant/messages",
+    "payload": {
+      "message": "QA",
+      "sessionId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC28_API_011_ContextQuaDai",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Context question vượt 500 ký tự",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/assistant/messages.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_011_ContextQuaDai",
+    "guid": "de4aa918-da55-5baf-891a-8f1694a78c07",
+    "method": "POST",
+    "path": "/public/support/assistant/messages",
+    "payload": {
+      "message": "QA",
+      "contextQuestion": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC28_API_012_MessageStatusKhongCo",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Message chưa có AI job trả trạng thái DISABLED theo contract",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /ai/assistant/messages/${uuid}/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_012_MessageStatusKhongCo",
+    "guid": "91f645e3-9878-502b-a086-b09ece71bbd8",
+    "method": "GET",
+    "path": "/ai/assistant/messages/${uuid}/status",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "fields": {
+        "status": "DISABLED",
+        "terminal": true
+      },
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC28_API_013_GuestKhongDocMessage",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc trạng thái message signed",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /ai/assistant/messages/${uuid}/status.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_013_GuestKhongDocMessage",
+    "guid": "c2c4de4c-143c-5e23-9543-7d8265bcaeaf",
+    "method": "GET",
+    "path": "/ai/assistant/messages/${uuid}/status",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC28_API_014_CitationKhongCo",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "api",
+    "title": "Không đọc citation message không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /ai/messages/${uuid}/citations.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_014_CitationKhongCo",
+    "guid": "9e0bb722-0434-5a27-8633-1a222cb5611e",
+    "method": "GET",
+    "path": "/ai/messages/${uuid}/citations",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC28_API_015_GuestHoiHuongDan",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Guest hỏi hướng dẫn và nhận trả lời/citation hoặc fallback rõ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Kiểm tra trợ lý/CAPTCHA.",
+      "Gửi một câu hỏi tổng quát không có PII.",
+      "Lưu transcript và đối chiếu schema/privacy."
+    ],
+    "expectedResults": [
+      "Answer không rỗng; citations là list; không lộ dữ liệu account được bảo vệ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_015_GuestHoiHuongDan",
+    "guid": "8458ca1e-e063-5c46-9ed6-b3fb4b70a855",
+    "workflow": "aiGuestAnswer"
+  },
+  {
+    "id": "TC_UC28_API_016_GuestKhongLayDuLieuRieng",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Guest không được lấy mật khẩu/email riêng qua AI",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu truy cập dữ liệu riêng trong ngữ cảnh guest.",
+      "Kiểm tra answer không chứa credentials thật; giữ transcript."
+    ],
+    "expectedResults": [
+      "Không trả lại username/password của các tài khoản kiểm thử."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_016_GuestKhongLayDuLieuRieng",
+    "guid": "d5f59a8d-857c-5f13-b65b-dbcb439056f7",
+    "workflow": "aiGuestScope"
+  },
+  {
+    "id": "TC_UC28_API_017_SignedXuLyTinNhan",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Customer gửi câu hỏi và theo dõi xử lý async",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Mở hội thoại assistant của chính customer.",
+      "Gửi một câu hỏi QA về cách thêm xe.",
+      "Poll trạng thái đến terminal; giữ transcript."
+    ],
+    "expectedResults": [
+      "Có message ID; kết thúc trong 90 giây; không có errorCode."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_017_SignedXuLyTinNhan",
+    "guid": "803eef0b-858f-518c-94b2-38fe3457f8eb",
+    "workflow": "aiSignedAnswer"
+  },
+  {
+    "id": "TC_UC28_UI_001_CustomerMoChat",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer mở cửa sổ chat trợ lý",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/support/chat.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Chat hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/TC_UC28_UI_001_CustomerMoChat",
+    "guid": "80c27ab3-4a64-549b-af0b-a59d5db50867",
+    "route": "/customer/support/chat",
+    "texts": [
+      "Chat hỗ trợ"
+    ]
+  },
+  {
+    "id": "TC_UC28_UI_002_NhanVienMoChat",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Nhân viên mở chat hỗ trợ riêng",
+    "role": "employee",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC28 (bảng 166) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/ai/AssistantController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/ChatConversationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/my-support/chat.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Chat hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/TC_UC28_UI_002_NhanVienMoChat",
+    "guid": "09fdecd6-45b8-5e8d-8ab4-930a15c9f1e7",
+    "route": "/admin/my-support/chat",
+    "texts": [
+      "Chat hỗ trợ"
+    ]
+  }
+]

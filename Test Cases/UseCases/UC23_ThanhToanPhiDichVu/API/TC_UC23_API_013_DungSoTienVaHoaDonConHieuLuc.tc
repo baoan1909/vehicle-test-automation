@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC23 – Thanh toán phí dịch vụ
+Mục tiêu: Tiền phải đúng và hóa đơn hủy không được thanh toán
+Nhóm: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo hóa đơn QA UNPAID.
+2. Gửi số tiền lệch.
+3. Hủy hóa đơn và thử trả lại.
+Mong đợi: Sai số tiền HTTP 400; hóa đơn hủy bị từ chối 409.
+Định nghĩa: Include/data/UC23_ThanhToanPhiDichVu.json
+Báo cáo: Reports/Latest_ByUseCase/UC23/TestCases.pdf</description>
+   <name>TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc</name>
+   <tag>uc23,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cad560fb-3020-5b8a-992b-d7402cf07726</testCaseGuid>
+</TestCaseEntity>

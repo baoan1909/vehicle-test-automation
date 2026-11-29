@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC25 – Xem báo cáo, thống kê
+Mục tiêu: customer không đọc báo cáo quản lý
+Nhóm: AUTHORIZATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò customer.
+2. Gửi GET /dashboard/overview.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC25_XemBaoCaoThongKe.json
+Báo cáo: Reports/Latest_ByUseCase/UC25/TestCases.pdf</description>
+   <name>TC_UC25_API_005_Chan_customer</name>
+   <tag>uc25,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0721e966-b8a9-541e-8508-3b001f096cad</testCaseGuid>
+</TestCaseEntity>

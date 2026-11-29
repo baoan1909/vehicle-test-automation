@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC25 – Xem báo cáo, thống kê
+Mục tiêu: Báo cáo từ chối ngày đảo
+Nhóm: VALIDATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi GET /dashboard/overview?fromDate=2026-12-31&amp;toDate=2026-01-01.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC25_XemBaoCaoThongKe.json
+Báo cáo: Reports/Latest_ByUseCase/UC25/TestCases.pdf</description>
+   <name>TC_UC25_API_007_KhoangNgayDao</name>
+   <tag>uc25,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>63105e6f-8cd5-5f2e-a961-92e2ac322dd6</testCaseGuid>
+</TestCaseEntity>

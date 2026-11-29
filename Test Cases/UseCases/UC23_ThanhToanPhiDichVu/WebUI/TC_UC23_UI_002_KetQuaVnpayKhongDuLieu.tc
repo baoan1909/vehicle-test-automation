@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC23 – Thanh toán phí dịch vụ
+Mục tiêu: VNPay thiếu tham số quay về trang vé, không tự ghi nhận thanh toán
+Nhóm: HAPPY_PATH
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /payment/vnpay-return.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Điều hướng về /customer/subscriptions và hiển thị bộ lọc vé; không xác nhận payment khi thiếu tham số callback.
+Định nghĩa: Include/data/UC23_ThanhToanPhiDichVu.json
+Báo cáo: Reports/Latest_ByUseCase/UC23/TestCases.pdf</description>
+   <name>TC_UC23_UI_002_KetQuaVnpayKhongDuLieu</name>
+   <tag>uc23,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56422014-e0fe-52de-8e12-8e59be98fa7d</testCaseGuid>
+</TestCaseEntity>

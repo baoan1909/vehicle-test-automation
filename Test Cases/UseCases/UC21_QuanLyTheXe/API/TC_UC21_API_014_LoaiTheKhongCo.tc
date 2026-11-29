@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC21 – Quản lý thẻ xe
+Mục tiêu: Loại thẻ không tồn tại bị policy từ chối
+Nhóm: VALIDATION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò partner_admin.
+2. Gửi POST /access-control/cards.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC21_QuanLyTheXe.json
+Báo cáo: Reports/Latest_ByUseCase/UC21/TestCases.pdf</description>
+   <name>TC_UC21_API_014_LoaiTheKhongCo</name>
+   <tag>uc21,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bb1e2d44-498d-5304-a3f4-d1ce04602d5c</testCaseGuid>
+</TestCaseEntity>

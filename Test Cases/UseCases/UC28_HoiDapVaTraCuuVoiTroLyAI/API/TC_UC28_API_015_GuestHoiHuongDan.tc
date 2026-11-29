@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC28 – Hỏi đáp và tra cứu với trợ lý AI
+Mục tiêu: Guest hỏi hướng dẫn và nhận trả lời/citation hoặc fallback rõ
+Nhóm: STATE_TRANSITION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota.
+Các bước:
+1. Kiểm tra trợ lý/CAPTCHA.
+2. Gửi một câu hỏi tổng quát không có PII.
+3. Lưu transcript và đối chiếu schema/privacy.
+Mong đợi: Answer không rỗng; citations là list; không lộ dữ liệu account được bảo vệ.
+Định nghĩa: Include/data/UC28_HoiDapVaTraCuuVoiTroLyAI.json
+Báo cáo: Reports/Latest_ByUseCase/UC28/TestCases.pdf</description>
+   <name>TC_UC28_API_015_GuestHoiHuongDan</name>
+   <tag>uc28,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8458ca1e-e063-5c46-9ed6-b3fb4b70a855</testCaseGuid>
+</TestCaseEntity>

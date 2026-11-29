@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC21 – Quản lý thẻ xe
+Mục tiêu: Mở quản lý thẻ
+Nhóm: HAPPY_PATH
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/card.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Thẻ
+Định nghĩa: Include/data/UC21_QuanLyTheXe.json
+Báo cáo: Reports/Latest_ByUseCase/UC21/TestCases.pdf</description>
+   <name>TC_UC21_UI_001_MoQuanLyThe</name>
+   <tag>uc21,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9ea1aa5-3809-5b79-b083-feb9cabee58a</testCaseGuid>
+</TestCaseEntity>

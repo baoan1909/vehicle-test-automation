@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Guest không đọc yêu cầu tài khoản
+Nhóm: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /operations/support-tickets/mine.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_006_GuestKhongDocOwn</name>
+   <tag>uc26,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e4f0837a-fe4c-5c9e-b5c8-e58f2899cd48</testCaseGuid>
+</TestCaseEntity>

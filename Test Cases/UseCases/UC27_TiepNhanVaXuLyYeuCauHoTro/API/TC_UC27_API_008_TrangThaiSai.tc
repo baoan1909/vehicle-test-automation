@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: Quản trị từ chối enum sai
+Nhóm: VALIDATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi GET /operations/support-tickets?status=INVALID.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_API_008_TrangThaiSai</name>
+   <tag>uc27,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>403f878e-b22e-598f-8c29-8b7641a295be</testCaseGuid>
+</TestCaseEntity>

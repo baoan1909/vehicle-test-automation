@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC24 – Tra cứu hóa đơn và lịch sử thanh toán
+Mục tiêu: Guest không đọc hóa đơn
+Nhóm: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /billing/invoices.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC24_TraCuuHoaDonVaLichSuThanhToan.json
+Báo cáo: Reports/Latest_ByUseCase/UC24/TestCases.pdf</description>
+   <name>TC_UC24_API_005_GuestKhongDoc</name>
+   <tag>uc24,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8205b0b4-675f-5e92-ba19-ba755a3f8fd0</testCaseGuid>
+</TestCaseEntity>

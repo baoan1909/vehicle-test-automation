@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: Admin nhận việc, trả lời, resolve và đóng ticket QA
+Nhóm: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo ticket QA.
+2. Claim bằng admin kiểm thử.
+3. Gửi phản hồi trong hội thoại QA.
+4. Resolve, đóng và thử reopen sai trạng thái.
+Mong đợi: Assignee đúng; first reply chuyển IN_PROGRESS; note rỗng 400; CLOSED không reopen.
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet</name>
+   <tag>uc27,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30881a09-bcff-598d-8953-d626b1e86d7d</testCaseGuid>
+</TestCaseEntity>

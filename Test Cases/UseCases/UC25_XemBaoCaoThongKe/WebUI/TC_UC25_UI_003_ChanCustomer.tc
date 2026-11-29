@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC25 – Xem báo cáo, thống kê
+Mục tiêu: Customer không xem dashboard quản trị
+Nhóm: AUTHORIZATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/dashboard.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị.
+Định nghĩa: Include/data/UC25_XemBaoCaoThongKe.json
+Báo cáo: Reports/Latest_ByUseCase/UC25/TestCases.pdf</description>
+   <name>TC_UC25_UI_003_ChanCustomer</name>
+   <tag>uc25,ui,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b2b3b36a-ed19-54ee-9fef-14e67509d611</testCaseGuid>
+</TestCaseEntity>

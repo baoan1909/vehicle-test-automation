@@ -1,0 +1,803 @@
+[
+  {
+    "id": "TC_UC30_API_001_PhanTichTacDong_customer",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "customer phân tích tác động xóa own account chỉ đọc",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_001_PhanTichTacDong_customer",
+    "guid": "740254d2-9a2c-5074-adb4-499535ebb9f2",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "accountBlockers",
+        "automaticActions",
+        "confirmationRequired"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC30_API_002_PhanTichTacDong_employee",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "employee phân tích tác động xóa own account chỉ đọc",
+    "role": "employee",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_002_PhanTichTacDong_employee",
+    "guid": "2329846a-89fd-594a-813a-1b9391e5cb7d",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "accountBlockers",
+        "automaticActions",
+        "confirmationRequired"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC30_API_003_PhanTichTacDong_parking_manager",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager phân tích tác động xóa own account chỉ đọc",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_003_PhanTichTacDong_parking_manager",
+    "guid": "f2ab6701-45c5-5a34-96c4-3fec495a776c",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "accountBlockers",
+        "automaticActions",
+        "confirmationRequired"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC30_API_004_PhanTichTacDong_partner_admin",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin phân tích tác động xóa own account chỉ đọc",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_004_PhanTichTacDong_partner_admin",
+    "guid": "9b69a03e-1f3c-5368-bc23-fe01c5520703",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "accountBlockers",
+        "automaticActions",
+        "confirmationRequired"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC30_API_005_TrangThaiOwn",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer đọc trạng thái yêu cầu own hiện tại",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /iam/account-deletion-requests/current.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_005_TrangThaiOwn",
+    "guid": "10d6d378-71da-5bd8-b265-4aabd311a00e",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/current",
+    "payload": null,
+    "expected": {
+      "status": 200
+    }
+  },
+  {
+    "id": "TC_UC30_API_006_GuestImpact",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không truy cập account-deletion cá nhân",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_006_GuestImpact",
+    "guid": "d869a13e-2b30-5e68-a682-f17a575d809e",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC30_API_007_GuestCurrent",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không truy cập account-deletion cá nhân",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /iam/account-deletion-requests/current.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_007_GuestCurrent",
+    "guid": "d9f6d996-878c-57f9-9827-8f41f89eb96c",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/current",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC30_API_008_GuestKhongXoa",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không tạo yêu cầu xóa",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /iam/account-deletion-requests.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_008_GuestKhongXoa",
+    "guid": "d2144774-f7ef-52b9-90b3-dcbcbb77bc87",
+    "method": "POST",
+    "path": "/iam/account-deletion-requests",
+    "payload": {},
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC30_API_009_GuestKhongHuy",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không hủy yêu cầu xóa",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi DELETE /iam/account-deletion-requests/current.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_009_GuestKhongHuy",
+    "guid": "a0db81bf-fd7b-51c4-956d-57e2512acad0",
+    "method": "DELETE",
+    "path": "/iam/account-deletion-requests/current",
+    "payload": {},
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC30_API_010_SysKhongSelfDelete",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "System admin không có authority self-delete",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /iam/account-deletion-requests.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_010_SysKhongSelfDelete",
+    "guid": "72f9a80f-53e3-563d-a491-2d34bf27aa05",
+    "method": "POST",
+    "path": "/iam/account-deletion-requests",
+    "payload": {
+      "confirmOrganizationClosure": false,
+      "confirmActiveSubscriptionTerminationWithoutRefund": false
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC30_API_011_SysKhongImpact",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "System admin không có authority impact-self",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /iam/account-deletion-requests/impact.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_011_SysKhongImpact",
+    "guid": "f6de9ca1-bb79-5de5-9647-62a226c029c1",
+    "method": "GET",
+    "path": "/iam/account-deletion-requests/impact",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC30_API_012_GuestKhongAudit",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc kho account đã xóa",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /internal/deletion-audit/accounts?reason=QA_AUDIT.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_012_GuestKhongAudit",
+    "guid": "b9796b12-7045-50da-bd0b-457a00f2477b",
+    "method": "GET",
+    "path": "/internal/deletion-audit/accounts?reason=QA_AUDIT",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC30_API_013_CustomerKhongAudit",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc dữ liệu lưu trữ account khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /internal/deletion-audit/accounts?reason=QA_AUDIT.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_013_CustomerKhongAudit",
+    "guid": "60273490-d975-5ec2-9d0a-8ae2f4e69c44",
+    "method": "GET",
+    "path": "/internal/deletion-audit/accounts?reason=QA_AUDIT",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC30_API_014_AuditCanLyDo",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Tra cứu archive yêu cầu lý do",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /internal/deletion-audit/accounts.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_014_AuditCanLyDo",
+    "guid": "685b834c-7059-5b21-90b3-eab6c36e7d4c",
+    "method": "GET",
+    "path": "/internal/deletion-audit/accounts",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC30_API_015_AuditDanhSach",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin tra cứu audit với lý do QA",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_015_AuditDanhSach",
+    "guid": "a09d1acf-6141-5a06-b67a-aad2c8f8233b",
+    "method": "GET",
+    "path": "/internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC30_API_016_LookupThieuTruong",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "HMAC lookup thiếu trường không được xử lý",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /internal/deletion-audit/identity-lookup.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_016_LookupThieuTruong",
+    "guid": "1aba20e1-c08d-50dd-9306-8bebe7f39d2d",
+    "method": "POST",
+    "path": "/internal/deletion-audit/identity-lookup",
+    "payload": {},
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC30_API_017_LookupSaiEnum",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "api",
+    "title": "HMAC lookup từ chối loại định danh sai",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /internal/deletion-audit/identity-lookup.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_017_LookupSaiEnum",
+    "guid": "d71091e9-a981-5fed-b2f6-e10d5408d67b",
+    "method": "POST",
+    "path": "/internal/deletion-audit/identity-lookup",
+    "payload": {
+      "identityType": "INVALID",
+      "value": "qa@example.invalid",
+      "reason": "QA"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC30_API_018_DisposableTaoTrungVaHuy",
+    "uc": "UC30",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Chỉ account QA disposable được tạo yêu cầu xóa rồi hủy trước purge",
+    "role": "qa_disposable",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Kiểm tra role QA disposable, domain .invalid và pinned account ID.",
+      "Xác nhận không có nghĩa vụ/tổ chức liên quan.",
+      "Tạo yêu cầu, kiểm tra trùng và hủy trong finally."
+    ],
+    "expectedResults": [
+      "GRACE_PERIOD cancellable; request trùng 409; finally CANCELLED; không purge account."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/API/TC_UC30_API_018_DisposableTaoTrungVaHuy",
+    "guid": "d152ea44-7345-5fcf-a694-e5db0c3d8881",
+    "workflow": "deletionCreateCancel"
+  },
+  {
+    "id": "TC_UC30_UI_001_HienThiXoaTaiKhoan",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer thấy chức năng xóa tài khoản",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/profile.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Xóa tài khoản"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/TC_UC30_UI_001_HienThiXoaTaiKhoan",
+    "guid": "25ea63fd-d36e-5711-b59d-779b100a5366",
+    "route": "/customer/profile",
+    "texts": [
+      "Xóa tài khoản"
+    ]
+  },
+  {
+    "id": "TC_UC30_UI_002_XemTacDongKhongGui",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer mở phân tích tác động rồi quay lại, không xác nhận xóa",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/profile.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Xóa tài khoản"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/TC_UC30_UI_002_XemTacDongKhongGui",
+    "guid": "b1ca2e27-98e0-54c9-a79a-0a257b89ec85",
+    "route": "/customer/profile",
+    "texts": [
+      "Xóa tài khoản"
+    ],
+    "actions": [
+      {
+        "op": "clickText",
+        "value": "Yêu cầu xóa tài khoản"
+      },
+      {
+        "op": "text",
+        "value": "Xác nhận xóa"
+      },
+      {
+        "op": "clickText",
+        "value": "Quay lại"
+      },
+      {
+        "op": "notPresent",
+        "selector": "[role=\"dialog\"]"
+      }
+    ]
+  },
+  {
+    "id": "TC_UC30_UI_003_AuditArchiveAdmin",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Admin mở dữ liệu lưu trữ xóa account",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/iam/AccountDeletionArchiveController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/deletion-audit.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Dữ liệu xóa account & đóng tổ chức"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/TC_UC30_UI_003_AuditArchiveAdmin",
+    "guid": "88449b92-d090-5d3b-a5a4-0e95163f4ffa",
+    "route": "/admin/deletion-audit",
+    "texts": [
+      "Dữ liệu xóa account & đóng tổ chức"
+    ],
+    "selectors": [
+      "textarea[placeholder=\"Ví dụ: Xử lý ticket hỗ trợ #...\"]"
+    ]
+  }
+]

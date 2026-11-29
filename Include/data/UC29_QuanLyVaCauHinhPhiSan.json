@@ -1,0 +1,864 @@
+[
+  {
+    "id": "TC_UC29_API_001_DocCauHinh",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin đọc giới hạn và version cấu hình",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /billing/admin/platform-fees/configuration.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_001_DocCauHinh",
+    "guid": "1027fdae-5832-5dd7-a4b6-a625adb4fff3",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees/configuration",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "maxPartnerTotalRate",
+        "version"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC29_API_002_DanhSachPhanTrang",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Admin đọc danh mục phí phân trang",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /billing/admin/platform-fees?size=5&page=0.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_002_DanhSachPhanTrang",
+    "guid": "804d4516-6fbd-578c-9eec-02680a2d46b0",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees?size=5&page=0",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "items",
+        "page",
+        "size",
+        "totalElements"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC29_API_003_ChanDoc_anonymous",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "anonymous không quản lý phí sàn",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_003_ChanDoc_anonymous",
+    "guid": "111891e2-6ce5-56b1-ae44-c5c44ddee004",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC29_API_004_ChanDoc_customer",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "customer không quản lý phí sàn",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_004_ChanDoc_customer",
+    "guid": "3781d59e-d9c0-5e00-a246-66a94997aa1f",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC29_API_005_ChanDoc_employee",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "employee không quản lý phí sàn",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_005_ChanDoc_employee",
+    "guid": "d821b5bd-407b-549e-a9b9-0ea2dd53fa86",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC29_API_006_ChanDoc_parking_manager",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager không quản lý phí sàn",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_006_ChanDoc_parking_manager",
+    "guid": "00cba0be-743d-5598-9a16-fde732b5940e",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC29_API_007_ChanDoc_partner_admin",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin không quản lý phí sàn",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_007_ChanDoc_partner_admin",
+    "guid": "9cfe75fa-fee6-5d98-a87b-9f3bca33cf71",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC29_API_008_ChanPartnerGhi",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Partner không đổi cap toàn hệ thống",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_008_ChanPartnerGhi",
+    "guid": "a9a2fb57-b181-54e6-ba60-bd33bebaf2e2",
+    "method": "PUT",
+    "path": "/billing/admin/platform-fees/configuration",
+    "payload": {
+      "maxPartnerTotalRate": 0.3,
+      "version": 0
+    },
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC29_API_009_ThieuVersion",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Cập nhật cap thiếu optimistic version",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_009_ThieuVersion",
+    "guid": "76062d9f-724f-50f9-96b7-73eddd8dba3a",
+    "method": "PUT",
+    "path": "/billing/admin/platform-fees/configuration",
+    "payload": {
+      "maxPartnerTotalRate": 0.3
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_010_CapAm",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Cap không được âm",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_010_CapAm",
+    "guid": "006c7971-5a62-52f1-a61a-a5289814b701",
+    "method": "PUT",
+    "path": "/billing/admin/platform-fees/configuration",
+    "payload": {
+      "maxPartnerTotalRate": -0.01,
+      "version": 0
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_011_CapQuaMot",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Cap không vượt 100 phần trăm",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_011_CapQuaMot",
+    "guid": "bcf264dd-aa5d-569e-a595-ec2228c480cc",
+    "method": "PUT",
+    "path": "/billing/admin/platform-fees/configuration",
+    "payload": {
+      "maxPartnerTotalRate": 1.01,
+      "version": 0
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_012_PreviewTienAm",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Preview từ chối tiền âm",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /billing/admin/platform-fees/preview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_012_PreviewTienAm",
+    "guid": "44d6d221-7ed3-5aa9-9f00-753f823447a5",
+    "method": "POST",
+    "path": "/billing/admin/platform-fees/preview",
+    "payload": {
+      "transactionType": "MANUAL",
+      "grossAmount": -1,
+      "customerPaidAmount": 10000
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_013_PreviewThieuLoaiGD",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Preview cần loại giao dịch",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /billing/admin/platform-fees/preview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_013_PreviewThieuLoaiGD",
+    "guid": "7f50a027-cee0-51e7-b54f-929a277cbc00",
+    "method": "POST",
+    "path": "/billing/admin/platform-fees/preview",
+    "payload": {
+      "grossAmount": 10000,
+      "customerPaidAmount": 10000
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_014_PreviewKhongGhiTien",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Preview không ghi nhận thanh toán",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /billing/admin/platform-fees/preview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_014_PreviewKhongGhiTien",
+    "guid": "5e33381f-3d25-5ea8-8250-309bd2b9cdd5",
+    "method": "POST",
+    "path": "/billing/admin/platform-fees/preview",
+    "payload": {
+      "transactionType": "MANUAL",
+      "grossAmount": 10000,
+      "customerPaidAmount": 10000
+    },
+    "expected": {
+      "status": 200,
+      "required": [
+        "configurationFound",
+        "totalFeeAmount"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC29_API_015_FeeKhongCo",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Chi tiết phí không tồn tại",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /billing/admin/platform-fees/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_015_FeeKhongCo",
+    "guid": "8910a933-c506-5adb-8c50-000112b2a31e",
+    "method": "GET",
+    "path": "/billing/admin/platform-fees/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC29_API_016_MaPhiSai",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Phí có mã không hợp lệ",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_016_MaPhiSai",
+    "guid": "de24b107-118d-559e-8d6a-8df94873532f",
+    "method": "POST",
+    "path": "/billing/admin/platform-fees",
+    "payload": {
+      "feeCode": "bad code!",
+      "name": "QA",
+      "scopeType": "TRANSACTION_TYPE",
+      "transactionType": "MANUAL",
+      "calculationType": "PERCENTAGE",
+      "feeBasis": "GROSS_AMOUNT",
+      "chargedTo": "PARTNER"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_017_ChargedToSai",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "api",
+    "title": "Giai đoạn hiện tại chỉ hỗ trợ PARTNER chargedTo",
+    "role": "system_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi POST /billing/admin/platform-fees.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_017_ChargedToSai",
+    "guid": "3a7a67fe-aa97-5e33-a76e-990a02990feb",
+    "method": "POST",
+    "path": "/billing/admin/platform-fees",
+    "payload": {
+      "feeCode": "QA_${unique}",
+      "name": "QA",
+      "scopeType": "TRANSACTION_TYPE",
+      "transactionType": "MANUAL",
+      "calculationType": "PERCENTAGE",
+      "feeBasis": "GROSS_AMOUNT",
+      "chargedTo": "CUSTOMER"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC29_API_018_DraftSuaVaLuuTru",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Tạo/sửa/lưu trữ loại phí QA DRAFT và chặn mã trùng",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo mã phí QA riêng.",
+      "Sửa mô tả/basis.",
+      "Thử tạo trùng và lưu trữ."
+    ],
+    "expectedResults": [
+      "DRAFT; cập nhật hợp lệ; duplicate 409; ARCHIVED không activate."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_018_DraftSuaVaLuuTru",
+    "guid": "6c8e0686-e051-533e-8e13-80598d1d944f",
+    "workflow": "feeDraftLifecycle"
+  },
+  {
+    "id": "TC_UC29_API_019_VersionTuongLaiKhongAnhHuongHienTai",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Phí QA hiệu lực năm 2099 không tác động giao dịch hôm nay",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo fee/version QA cho MANUAL, hiệu lực 2099.",
+      "Activate version/type.",
+      "Preview hôm nay và dọn cả version/type."
+    ],
+    "expectedResults": [
+      "Version ACTIVE tương lai; preview hiện tại không áp dụng phí QA; deactivate/archive ở teardown."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_019_VersionTuongLaiKhongAnhHuongHienTai",
+    "guid": "8727672b-93b2-59b6-8ad3-8547433ec8d6",
+    "workflow": "feeFutureVersion"
+  },
+  {
+    "id": "TC_UC29_API_020_BienTyLeVaKyHieuLuc",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Version phí giới hạn tỷ lệ và khoảng thời gian",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo fee QA.",
+      "Gửi ba version không hợp lệ.",
+      "Lưu trữ fee QA."
+    ],
+    "expectedResults": [
+      "Tỷ lệ âm/>1 và ngày đảo đều 400."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_020_BienTyLeVaKyHieuLuc",
+    "guid": "81ae02c1-8d68-5a24-a095-a7045f7cabb6",
+    "workflow": "feeVersionBounds"
+  },
+  {
+    "id": "TC_UC29_API_021_CauHinhVaVersionCanhTranh",
+    "uc": "UC29",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Lưu cùng giá trị cap và chặn optimistic version cũ",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đọc cap/version.",
+      "Lưu đúng giá trị cũ để không thay đổi mức phí.",
+      "Gửi lại version trước đó."
+    ],
+    "expectedResults": [
+      "Cap giữ nguyên; version tăng đúng 1; version cũ trả 409."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/API/TC_UC29_API_021_CauHinhVaVersionCanhTranh",
+    "guid": "3a879af9-baef-540f-9aa5-303895dd0eef",
+    "workflow": "feeConfigurationConcurrency"
+  },
+  {
+    "id": "TC_UC29_UI_001_QuanLyPhiSan",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Admin mở quản lý phí sàn",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/platform-fees.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý phí sàn"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/TC_UC29_UI_001_QuanLyPhiSan",
+    "guid": "443fe17f-b891-57cd-a95f-5a2f402bab10",
+    "route": "/admin/platform-fees",
+    "texts": [
+      "Quản lý phí sàn"
+    ],
+    "selectors": [
+      "input[aria-label=\"Tìm theo mã hoặc tên phí\"]"
+    ]
+  },
+  {
+    "id": "TC_UC29_UI_002_MoCauHinhPhi",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Admin mở dialog giới hạn phí rồi xem, không lưu",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/platform-fees.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý phí sàn"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/TC_UC29_UI_002_MoCauHinhPhi",
+    "guid": "2c9811cf-2353-5b8a-a7be-747e074014a4",
+    "route": "/admin/platform-fees",
+    "texts": [
+      "Quản lý phí sàn"
+    ],
+    "actions": [
+      {
+        "op": "click",
+        "selector": "button[aria-label=\"Chỉnh sửa giới hạn phí sàn\"]"
+      }
+    ],
+    "finalTexts": [
+      "Cấu hình giới hạn phí sàn"
+    ],
+    "finalSelectors": [
+      "input[placeholder=\"Ví dụ: 30\"]"
+    ]
+  },
+  {
+    "id": "TC_UC29_UI_003_ChanPartner",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Partner không mở cấu hình phí nền tảng",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "UC bổ sung theo yêu cầu người dùng; đối chiếu controller, domain policy, quyền hiệu lực và luồng UI hiện tại.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PlatformFeeAdminController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/platform-fees.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/TC_UC29_UI_003_ChanPartner",
+    "guid": "2030ee51-c593-5f76-bcf9-788c8f6a4168",
+    "route": "/admin/platform-fees",
+    "texts": [],
+    "expectDenied": true
+  }
+]

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC30 – Xóa tài khoản
+Mục tiêu: Admin mở dữ liệu lưu trữ xóa account
+Nhóm: HAPPY_PATH
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.; Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/deletion-audit.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Dữ liệu xóa account &amp; đóng tổ chức
+Định nghĩa: Include/data/UC30_XoaTaiKhoan.json
+Báo cáo: Reports/Latest_ByUseCase/UC30/TestCases.pdf</description>
+   <name>TC_UC30_UI_003_AuditArchiveAdmin</name>
+   <tag>uc30,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>88449b92-d090-5d3b-a5a4-0e95163f4ffa</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC30 – Xóa tài khoản
+Mục tiêu: Chỉ account QA disposable được tạo yêu cầu xóa rồi hủy trước purge
+Nhóm: STATE_TRANSITION
+Vai trò: qa_disposable
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID.
+Các bước:
+1. Kiểm tra role QA disposable, domain .invalid và pinned account ID.
+2. Xác nhận không có nghĩa vụ/tổ chức liên quan.
+3. Tạo yêu cầu, kiểm tra trùng và hủy trong finally.
+Mong đợi: GRACE_PERIOD cancellable; request trùng 409; finally CANCELLED; không purge account.
+Định nghĩa: Include/data/UC30_XoaTaiKhoan.json
+Báo cáo: Reports/Latest_ByUseCase/UC30/TestCases.pdf</description>
+   <name>TC_UC30_API_018_DisposableTaoTrungVaHuy</name>
+   <tag>uc30,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d152ea44-7345-5fcf-a694-e5db0c3d8881</testCaseGuid>
+</TestCaseEntity>

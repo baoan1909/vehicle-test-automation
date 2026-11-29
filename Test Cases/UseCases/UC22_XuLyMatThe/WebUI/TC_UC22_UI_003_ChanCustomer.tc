@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC22 – Xử lý mất thẻ
+Mục tiêu: Customer bị chặn giao diện mất thẻ
+Nhóm: AUTHORIZATION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/lost.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị.
+Định nghĩa: Include/data/UC22_XuLyMatThe.json
+Báo cáo: Reports/Latest_ByUseCase/UC22/TestCases.pdf</description>
+   <name>TC_UC22_UI_003_ChanCustomer</name>
+   <tag>uc22,ui,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c2a04c8-d45a-52f1-b223-7725f45f52b4</testCaseGuid>
+</TestCaseEntity>

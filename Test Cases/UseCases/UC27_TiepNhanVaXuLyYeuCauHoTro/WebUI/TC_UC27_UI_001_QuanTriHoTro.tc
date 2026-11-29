@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: Admin mở quản trị yêu cầu
+Nhóm: HAPPY_PATH
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/support-tickets.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Yêu cầu hỗ trợ
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_UI_001_QuanTriHoTro</name>
+   <tag>uc27,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>135ade23-4c88-5d28-b79c-86b4dcae46f6</testCaseGuid>
+</TestCaseEntity>

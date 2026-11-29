@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: anonymous không quản lý phí sàn
+Nhóm: AUTHORIZATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /billing/admin/platform-fees.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_003_ChanDoc_anonymous</name>
+   <tag>uc29,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>111891e2-6ce5-56b1-ae44-c5c44ddee004</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: Giai đoạn hiện tại chỉ hỗ trợ PARTNER chargedTo
+Nhóm: VALIDATION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đăng nhập bằng vai trò system_admin.
+2. Gửi POST /billing/admin/platform-fees.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_017_ChargedToSai</name>
+   <tag>uc29,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3a7a67fe-aa97-5e33-a76e-990a02990feb</testCaseGuid>
+</TestCaseEntity>

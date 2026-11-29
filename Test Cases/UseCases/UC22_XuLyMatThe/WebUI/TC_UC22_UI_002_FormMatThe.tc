@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC22 – Xử lý mất thẻ
+Mục tiêu: Mở form báo mất và trường biển số
+Nhóm: HAPPY_PATH
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.
+Các bước:
+1. Mở trình duyệt riêng; đăng nhập đúng vai trò.
+2. Truy cập /admin/lost/form.
+3. Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC.
+Mong đợi: Hiển thị: Tạo phiếu báo mất thẻ; Hiển thị: Thông tin báo mất
+Định nghĩa: Include/data/UC22_XuLyMatThe.json
+Báo cáo: Reports/Latest_ByUseCase/UC22/TestCases.pdf</description>
+   <name>TC_UC22_UI_002_FormMatThe</name>
+   <tag>uc22,ui,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>700962eb-c9ee-5a21-b568-672208f53c6e</testCaseGuid>
+</TestCaseEntity>

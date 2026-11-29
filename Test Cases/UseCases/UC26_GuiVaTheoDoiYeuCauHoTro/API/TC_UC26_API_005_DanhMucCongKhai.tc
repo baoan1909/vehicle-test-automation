@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Guest đọc danh mục được công bố
+Nhóm: HAPPY_PATH
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi GET /public/support/categories.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_005_DanhMucCongKhai</name>
+   <tag>uc26,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>995e7c47-d715-5eaa-bee8-b6941ffd330f</testCaseGuid>
+</TestCaseEntity>

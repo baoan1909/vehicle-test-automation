@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC27 – Tiếp nhận và xử lý yêu cầu hỗ trợ
+Mục tiêu: Endpoint start-progress cũ không thay thế phản hồi đầu
+Nhóm: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo ticket QA OPEN.
+2. Gọi legacy endpoint.
+3. Kiểm tra 409 và dọn ticket.
+Mong đợi: HTTP 409; trạng thái được quản lý qua first reply.
+Định nghĩa: Include/data/UC27_TiepNhanVaXuLyYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC27/TestCases.pdf</description>
+   <name>TC_UC27_API_014_ChanStartProgressThuCong</name>
+   <tag>uc27,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bab360f4-82b0-5c04-a228-2c7ea9a47798</testCaseGuid>
+</TestCaseEntity>

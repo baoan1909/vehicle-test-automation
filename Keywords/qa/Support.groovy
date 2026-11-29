@@ -86,9 +86,10 @@ class Support {
         safe.replaceAll('[A-Za-z0-9._%+\\-]+@[A-Za-z0-9.\\-]+\\.[A-Za-z]{2,}', '[EMAIL]')
             .replaceAll('eyJ[A-Za-z0-9_\\-]+\\.[A-Za-z0-9_\\-]+\\.[A-Za-z0-9_\\-]+', '[TOKEN]')
     }
-    static Map api(String role, String method, String path, Object body = null, String bearerOverride = null) {
+    static Map api(String role, String method, String path, Object body = null, String bearerOverride = null, Map extraHeaders = [:]) {
         String token = bearerOverride != null ? bearerOverride : (role && role != 'anonymous' ? Authentication.token(role) : '')
         Map headers = ['Accept':'application/json']
+        headers.putAll(extraHeaders)
         if (token) headers.Authorization = 'Bearer ' + token
         String serialized = body == null ? null : JSON.toJson(body)
         if (body != null) headers['Content-Type'] = 'application/json'
@@ -166,6 +167,7 @@ class Support {
             }
         ]
         suppliers.putAll(UseCaseData.suppliers(context))
+        suppliers.putAll(LastUseCaseData.suppliers(context))
         text.replaceAll(/\$\{([A-Za-z]+)\}/) { all,key ->
             check(suppliers.containsKey(key), 'Unknown data token '+key)
             suppliers[key]().toString()

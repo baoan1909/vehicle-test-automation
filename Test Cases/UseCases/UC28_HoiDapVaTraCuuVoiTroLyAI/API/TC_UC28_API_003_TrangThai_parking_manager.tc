@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC28 – Hỏi đáp và tra cứu với trợ lý AI
+Mục tiêu: parking_manager xem trạng thái trợ lý
+Nhóm: AUTHORIZATION
+Vai trò: parking_manager
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota.
+Các bước:
+1. Đăng nhập bằng vai trò parking_manager.
+2. Gửi GET /ai/assistant/status.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 200; đúng cấu trúc và phạm vi dữ liệu.
+Định nghĩa: Include/data/UC28_HoiDapVaTraCuuVoiTroLyAI.json
+Báo cáo: Reports/Latest_ByUseCase/UC28/TestCases.pdf</description>
+   <name>TC_UC28_API_003_TrangThai_parking_manager</name>
+   <tag>uc28,api,authorization,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2d9ae150-d0a7-5c92-8a91-b816431b702a</testCaseGuid>
+</TestCaseEntity>

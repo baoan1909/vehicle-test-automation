@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC28 – Hỏi đáp và tra cứu với trợ lý AI
+Mục tiêu: Context question vượt 500 ký tự
+Nhóm: VALIDATION
+Vai trò: anonymous
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.; Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota.
+Các bước:
+1. Gửi yêu cầu không kèm phiên đăng nhập.
+2. Gửi POST /public/support/assistant/messages.
+3. Đối chiếu HTTP status, response envelope và các điều kiện trong expected.
+Mong đợi: HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ.
+Định nghĩa: Include/data/UC28_HoiDapVaTraCuuVoiTroLyAI.json
+Báo cáo: Reports/Latest_ByUseCase/UC28/TestCases.pdf</description>
+   <name>TC_UC28_API_011_ContextQuaDai</name>
+   <tag>uc28,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de4aa918-da55-5baf-891a-8f1694a78c07</testCaseGuid>
+</TestCaseEntity>

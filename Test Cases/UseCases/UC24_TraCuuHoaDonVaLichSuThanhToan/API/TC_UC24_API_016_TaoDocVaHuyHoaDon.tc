@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC24 – Tra cứu hóa đơn và lịch sử thanh toán
+Mục tiêu: Hóa đơn QA được chủ đọc và chuyển CANCELLED khi hủy
+Nhóm: STATE_TRANSITION
+Vai trò: partner_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo hóa đơn gắn đúng customer QA.
+2. Đọc bằng owner.
+3. Hủy và đọc lại.
+Mong đợi: UNPAID, owner đọc đúng ID, CANCELLED sau hủy.
+Định nghĩa: Include/data/UC24_TraCuuHoaDonVaLichSuThanhToan.json
+Báo cáo: Reports/Latest_ByUseCase/UC24/TestCases.pdf</description>
+   <name>TC_UC24_API_016_TaoDocVaHuyHoaDon</name>
+   <tag>uc24,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>84256e3f-42d6-5e76-9e87-c2f93bc1207f</testCaseGuid>
+</TestCaseEntity>

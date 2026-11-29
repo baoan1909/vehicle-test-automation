@@ -1,0 +1,602 @@
+[
+  {
+    "id": "TC_UC23_API_001_GuestKhongGhiNhan",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không ghi nhận thanh toán",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /billing/invoices/${uuid}/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_001_GuestKhongGhiNhan",
+    "guid": "383bfb3f-2106-556d-97c4-eb475ea68e12",
+    "method": "POST",
+    "path": "/billing/invoices/${uuid}/payments",
+    "payload": {},
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC23_API_002_HoaDonKhongCo",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Không thanh toán hóa đơn không tồn tại",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /billing/invoices/${uuid}/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_002_HoaDonKhongCo",
+    "guid": "b33fd7fd-9beb-5310-914f-10ecee4295a1",
+    "method": "POST",
+    "path": "/billing/invoices/${uuid}/payments",
+    "payload": {
+      "paymentMethod": "CASH",
+      "amount": 10000,
+      "transactionRef": "QA_${unique}"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC23_API_003_UUIDSai",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "ID hóa đơn thanh toán sai UUID",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /billing/invoices/bad/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_003_UUIDSai",
+    "guid": "85988519-fc3e-5bc3-ad5f-2de23b47126e",
+    "method": "POST",
+    "path": "/billing/invoices/bad/payments",
+    "payload": {},
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC23_API_004_PhuongThucSai",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Không nhận enum phương thức sai",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /billing/invoices/${uuid}/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_004_PhuongThucSai",
+    "guid": "ea9bbc14-89bc-509e-9754-6c0b29cfb926",
+    "method": "POST",
+    "path": "/billing/invoices/${uuid}/payments",
+    "payload": {
+      "paymentMethod": "INVALID",
+      "amount": 10000
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC23_API_005_GuestWallet",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không thanh toán ví",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /billing/wallets/me/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_005_GuestWallet",
+    "guid": "4da5f81d-9adc-5c1f-94d4-abc0c4ddf6a4",
+    "method": "POST",
+    "path": "/billing/wallets/me/payments",
+    "payload": {
+      "invoiceId": "${uuid}",
+      "idempotencyKey": "QA_${unique}"
+    },
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC23_API_006_CustomerKhongDocTatCa",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không đọc toàn bộ payment quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_006_CustomerKhongDocTatCa",
+    "guid": "a24fbfce-9089-5060-a7f3-2c03d15526de",
+    "method": "GET",
+    "path": "/billing/payments",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC23_API_007_DocThanhToan_employee",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "employee đọc thanh toán theo phạm vi",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /billing/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_007_DocThanhToan_employee",
+    "guid": "444456fa-4ac2-5395-af32-bf64141e3734",
+    "method": "GET",
+    "path": "/billing/payments",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC23_API_008_DocThanhToan_parking_manager",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc thanh toán theo phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /billing/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_008_DocThanhToan_parking_manager",
+    "guid": "8712aafe-fc35-5bed-92a5-c75ef7e3b696",
+    "method": "GET",
+    "path": "/billing/payments",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC23_API_009_DocThanhToan_partner_admin",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc thanh toán theo phạm vi",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/payments.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_009_DocThanhToan_partner_admin",
+    "guid": "15c066a2-77e3-5996-a87e-80a1833b455d",
+    "method": "GET",
+    "path": "/billing/payments",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC23_API_010_LocPhuongThucSai",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc payment với enum sai",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/payments?paymentMethod=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_010_LocPhuongThucSai",
+    "guid": "27a42b5e-5b7f-5887-812f-a927d790e325",
+    "method": "GET",
+    "path": "/billing/payments?paymentMethod=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC23_API_011_LocTrangThaiSai",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc payment với status sai",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/payments?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_011_LocTrangThaiSai",
+    "guid": "61a80f8f-b996-54e4-910e-a6221377bfdc",
+    "method": "GET",
+    "path": "/billing/payments?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC23_API_012_TimKhongCo",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "api",
+    "title": "Không có payment khớp mã QA",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/payments?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_012_TimKhongCo",
+    "guid": "a24cab2c-0025-5687-ba86-7889739c726b",
+    "method": "GET",
+    "path": "/billing/payments?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Tiền phải đúng và hóa đơn hủy không được thanh toán",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo hóa đơn QA UNPAID.",
+      "Gửi số tiền lệch.",
+      "Hủy hóa đơn và thử trả lại."
+    ],
+    "expectedResults": [
+      "Sai số tiền HTTP 400; hóa đơn hủy bị từ chối 409."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+    "guid": "cad560fb-3020-5b8a-992b-d7402cf07726",
+    "workflow": "paymentAmountAndDuplicate"
+  },
+  {
+    "id": "TC_UC23_API_014_GhiNhanCashVaChanThuTrung",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Ghi CASH giả lập local và không thu trùng",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Kiểm tra phí sàn có version hiệu lực.",
+      "Tạo hóa đơn QA riêng.",
+      "Ghi nhận CASH giả lập rồi gửi lại cùng giao dịch."
+    ],
+    "expectedResults": [
+      "201 PAID; lần thu trùng 409; không gọi ngân hàng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_014_GhiNhanCashVaChanThuTrung",
+    "guid": "5f665d60-7cfb-57a1-820c-257998ffe913",
+    "workflow": "paymentCash"
+  },
+  {
+    "id": "TC_UC23_UI_001_ThongTinThuTien",
+    "uc": "UC23",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Quản lý mở hóa đơn để kiểm tra thông tin thanh toán",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/invoices.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý hóa đơn"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/TC_UC23_UI_001_ThongTinThuTien",
+    "guid": "e13d4b99-068b-55f5-8aeb-9b828c70c47f",
+    "route": "/admin/invoices",
+    "texts": [
+      "Quản lý hóa đơn"
+    ],
+    "selectors": [
+      "input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"]"
+    ]
+  },
+  {
+    "id": "TC_UC23_UI_002_KetQuaVnpayKhongDuLieu",
+    "uc": "UC23",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "VNPay thiếu tham số quay về trang vé, không tự ghi nhận thanh toán",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC23 (bảng 156) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/VnpayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/SepayPaymentController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/WalletPaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /payment/vnpay-return.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Điều hướng về /customer/subscriptions và hiển thị bộ lọc vé; không xác nhận payment khi thiếu tham số callback."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/TC_UC23_UI_002_KetQuaVnpayKhongDuLieu",
+    "guid": "56422014-e0fe-52de-8e12-8e59be98fa7d",
+    "route": "/payment/vnpay-return",
+    "texts": [],
+    "expectedPath": "/customer/subscriptions",
+    "finalSelectors": [
+      "input[aria-label=\"Tìm biển số hoặc mã vé\"]"
+    ]
+  }
+]

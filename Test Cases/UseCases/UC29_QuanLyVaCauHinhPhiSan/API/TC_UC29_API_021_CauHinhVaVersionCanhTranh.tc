@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC29 – Quản lý và cấu hình phí sàn
+Mục tiêu: Lưu cùng giá trị cap và chặn optimistic version cũ
+Nhóm: STATE_TRANSITION
+Vai trò: system_admin
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Đọc cap/version.
+2. Lưu đúng giá trị cũ để không thay đổi mức phí.
+3. Gửi lại version trước đó.
+Mong đợi: Cap giữ nguyên; version tăng đúng 1; version cũ trả 409.
+Định nghĩa: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
+Báo cáo: Reports/Latest_ByUseCase/UC29/TestCases.pdf</description>
+   <name>TC_UC29_API_021_CauHinhVaVersionCanhTranh</name>
+   <tag>uc29,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3a879af9-baef-540f-9aa5-303895dd0eef</testCaseGuid>
+</TestCaseEntity>

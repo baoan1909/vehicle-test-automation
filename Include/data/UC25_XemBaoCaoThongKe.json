@@ -1,0 +1,570 @@
+[
+  {
+    "id": "TC_UC25_API_001_TongQuan_system_admin",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "system_admin đọc tổng quan đúng quyền",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_001_TongQuan_system_admin",
+    "guid": "0d5e8c6d-d22d-59ea-ba9e-7e7c27232947",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "scope",
+        "totalRevenue",
+        "checkInCount",
+        "checkOutCount",
+        "parkingLots"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC25_API_002_TongQuan_partner_admin",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc tổng quan đúng quyền",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_002_TongQuan_partner_admin",
+    "guid": "6f7579a6-fadd-5f21-94c6-9d877370653d",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "scope",
+        "totalRevenue",
+        "checkInCount",
+        "checkOutCount",
+        "parkingLots"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC25_API_003_TongQuan_parking_manager",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc tổng quan đúng quyền",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_003_TongQuan_parking_manager",
+    "guid": "974dd951-011c-5bb4-98bb-9130dbb8a8f1",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "scope",
+        "totalRevenue",
+        "checkInCount",
+        "checkOutCount",
+        "parkingLots"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC25_API_004_Chan_anonymous",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "anonymous không đọc báo cáo quản lý",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_004_Chan_anonymous",
+    "guid": "9fc5bc1e-83ee-5608-848f-81f1d7045136",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC25_API_005_Chan_customer",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "customer không đọc báo cáo quản lý",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_005_Chan_customer",
+    "guid": "0721e966-b8a9-541e-8508-3b001f096cad",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC25_API_006_Chan_employee",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "employee không đọc báo cáo quản lý",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /dashboard/overview.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_006_Chan_employee",
+    "guid": "82a58751-b639-5039-8aa7-6df898b43dbd",
+    "method": "GET",
+    "path": "/dashboard/overview",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC25_API_007_KhoangNgayDao",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Báo cáo từ chối ngày đảo",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_007_KhoangNgayDao",
+    "guid": "63105e6f-8cd5-5f2e-a961-92e2ac322dd6",
+    "method": "GET",
+    "path": "/dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC25_API_008_KhoangQuaMotNam",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Báo cáo giới hạn 366 ngày",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_008_KhoangQuaMotNam",
+    "guid": "3490cd90-a7a0-5b4a-bd4a-768b9fe81c2e",
+    "method": "GET",
+    "path": "/dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC25_API_009_NgaySai",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Ngày thống kê sai định dạng",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview?fromDate=bad.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_009_NgaySai",
+    "guid": "4a3aee78-72e9-5e43-9451-16930cb8cd18",
+    "method": "GET",
+    "path": "/dashboard/overview?fromDate=bad",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC25_API_010_ScopeUUIDSai",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Mã bãi thống kê sai UUID",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview?parkingLotId=bad.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_010_ScopeUUIDSai",
+    "guid": "e8eb98f5-6593-5c1d-8821-1348416723e5",
+    "method": "GET",
+    "path": "/dashboard/overview?parkingLotId=bad",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC25_API_011_BaiNgoaiPhamVi",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Quản lý không xem thống kê bãi ngoài phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /dashboard/overview?parkingLotId=${foreignLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_011_BaiNgoaiPhamVi",
+    "guid": "854b21e4-6011-5be5-90c1-1f3d2b6d3299",
+    "method": "GET",
+    "path": "/dashboard/overview?parkingLotId=${foreignLot}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC25_API_012_KyKhongDuLieu",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "api",
+    "title": "Kỳ tương lai không có phát sinh trả số liệu 0",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_012_KyKhongDuLieu",
+    "guid": "f92afdb2-af1b-511f-ba23-1866f2cc0798",
+    "method": "GET",
+    "path": "/dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "fields": {
+        "totalRevenue.value": 0,
+        "checkInCount.value": 0,
+        "checkOutCount.value": 0
+      },
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC25_API_013_ChiSoVaPhamVi",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Các chỉ số không âm và scope đúng bãi được chọn",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Chọn bãi được quản lý.",
+      "Đọc dashboard và đối chiếu metric/scope."
+    ],
+    "expectedResults": [
+      "Đúng parkingLotId; doanh thu/lượt vào/lượt ra/đang gửi không âm."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_013_ChiSoVaPhamVi",
+    "guid": "5f402352-9aa6-5934-a346-40fd53389f4b",
+    "workflow": "dashboardScope"
+  },
+  {
+    "id": "TC_UC25_UI_001_TongQuanPartner",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Partner mở biểu đồ và tỷ lệ xe",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/dashboard.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Biểu đồ doanh thu",
+      "Hiển thị: Tỷ lệ xe theo loại"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/TC_UC25_UI_001_TongQuanPartner",
+    "guid": "e10ce8de-6e7c-55be-acd9-4114bbb38fe2",
+    "route": "/admin/dashboard",
+    "texts": [
+      "Biểu đồ doanh thu",
+      "Tỷ lệ xe theo loại"
+    ]
+  },
+  {
+    "id": "TC_UC25_UI_002_TongQuanQuanLy",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Quản lý xem thống kê bãi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/dashboard.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Biểu đồ doanh thu",
+      "Hiển thị: Tình trạng thẻ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/TC_UC25_UI_002_TongQuanQuanLy",
+    "guid": "abeee3ef-9330-5752-b4f5-339797046356",
+    "route": "/admin/dashboard",
+    "texts": [
+      "Biểu đồ doanh thu",
+      "Tình trạng thẻ"
+    ]
+  },
+  {
+    "id": "TC_UC25_UI_003_ChanCustomer",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer không xem dashboard quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC25 (bảng 160) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/dashboard/DashboardOverviewController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/dashboard.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/TC_UC25_UI_003_ChanCustomer",
+    "guid": "b2b3b36a-ed19-54ee-9fef-14e67509d611",
+    "route": "/admin/dashboard",
+    "texts": [],
+    "expectDenied": true
+  }
+]

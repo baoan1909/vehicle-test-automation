@@ -1,0 +1,776 @@
+[
+  {
+    "id": "TC_UC26_API_001_YeuCauOwn_customer",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "customer đọc yêu cầu của mình",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /operations/support-tickets/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_001_YeuCauOwn_customer",
+    "guid": "1cc8df3c-7a24-5ed5-b533-29c7fc9352ae",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_002_YeuCauOwn_employee",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "employee đọc yêu cầu của mình",
+    "role": "employee",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /operations/support-tickets/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_002_YeuCauOwn_employee",
+    "guid": "f77f79cb-54a6-5266-986d-67b2758fdd2c",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_003_YeuCauOwn_parking_manager",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc yêu cầu của mình",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /operations/support-tickets/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_003_YeuCauOwn_parking_manager",
+    "guid": "5cbe43d4-735f-5559-8fa6-d54d7b6a68ef",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_004_YeuCauOwn_partner_admin",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc yêu cầu của mình",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /operations/support-tickets/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_004_YeuCauOwn_partner_admin",
+    "guid": "14ec9f42-f252-5517-bf57-6cd6353bc23b",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_005_DanhMucCongKhai",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest đọc danh mục được công bố",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /public/support/categories.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_005_DanhMucCongKhai",
+    "guid": "995e7c47-d715-5eaa-bee8-b6941ffd330f",
+    "method": "GET",
+    "path": "/public/support/categories",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_006_GuestKhongDocOwn",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc yêu cầu tài khoản",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /operations/support-tickets/mine.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_006_GuestKhongDocOwn",
+    "guid": "e4f0837a-fe4c-5c9e-b5c8-e58f2899cd48",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC26_API_007_TimKhongCo",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm yêu cầu own không có",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /operations/support-tickets/mine?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_007_TimKhongCo",
+    "guid": "2d25179d-1e14-5972-9728-1fe93d1767ab",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC26_API_008_TrangThaiSai",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc yêu cầu bằng status sai",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /operations/support-tickets/mine?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_008_TrangThaiSai",
+    "guid": "e2be0f01-5611-5255-9fef-5a8f3a557266",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC26_API_009_ThieuTieuDe",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Tạo yêu cầu thiếu tiêu đề",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_009_ThieuTieuDe",
+    "guid": "705316df-272e-5f88-8c26-d225bf04db80",
+    "method": "POST",
+    "path": "/operations/support-tickets",
+    "payload": {
+      "categoryId": "${supportCategory}",
+      "title": " ",
+      "content": "QA content"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC26_API_010_ThieuNoiDung",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Tạo yêu cầu thiếu nội dung",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_010_ThieuNoiDung",
+    "guid": "40f65ec3-5189-5def-841e-f784279fe535",
+    "method": "POST",
+    "path": "/operations/support-tickets",
+    "payload": {
+      "categoryId": "${supportCategory}",
+      "title": "QA Automation",
+      "content": " "
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC26_API_011_TieuDeQuaDai",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Tiêu đề vượt 150 ký tự",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_011_TieuDeQuaDai",
+    "guid": "02df7b81-b503-5983-9284-319dfbe74329",
+    "method": "POST",
+    "path": "/operations/support-tickets",
+    "payload": {
+      "categoryId": "${supportCategory}",
+      "title": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "content": "QA"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC26_API_012_DanhMucKhongCo",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Danh mục hỗ trợ không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /operations/support-tickets.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_012_DanhMucKhongCo",
+    "guid": "fc7d7981-af83-5795-a1cd-06af4c62ac57",
+    "method": "POST",
+    "path": "/operations/support-tickets",
+    "payload": {
+      "categoryId": "${uuid}",
+      "title": "QA Automation",
+      "content": "QA synthetic request"
+    },
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC26_API_013_OwnKhongTonTai",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Yêu cầu own không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /operations/support-tickets/mine/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_013_OwnKhongTonTai",
+    "guid": "987133fe-ed86-5748-8335-91b051c6c868",
+    "method": "GET",
+    "path": "/operations/support-tickets/mine/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC26_API_014_GuestFormThieuTruong",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest intake thiếu trường bắt buộc",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/requests.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_014_GuestFormThieuTruong",
+    "guid": "4ecec100-a35c-5777-b950-10e45f151d08",
+    "method": "POST",
+    "path": "/public/support/requests",
+    "payload": {},
+    "expected": {
+      "status": 400,
+      "headers": {
+        "Idempotency-Key": "QA_${unique}"
+      }
+    }
+  },
+  {
+    "id": "TC_UC26_API_015_GuestEmailSai",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest intake từ chối email sai định dạng",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/requests.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_015_GuestEmailSai",
+    "guid": "70761005-884f-5d03-97ea-a47212c14284",
+    "method": "POST",
+    "path": "/public/support/requests",
+    "payload": {
+      "categoryId": "${supportCategory}",
+      "title": "QA",
+      "content": "QA",
+      "email": "invalid"
+    },
+    "expected": {
+      "status": 400,
+      "headers": {
+        "Idempotency-Key": "QA_${unique}"
+      }
+    }
+  },
+  {
+    "id": "TC_UC26_API_016_CapabilityThieu",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest tra cứu thiếu capability token",
+    "role": "anonymous",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi POST /public/support/requests/access.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_016_CapabilityThieu",
+    "guid": "ae97cd97-2362-5445-a391-07a5d726d00d",
+    "method": "POST",
+    "path": "/public/support/requests/access",
+    "payload": {},
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC26_API_017_NguoiGuiTheoDoiMoLaiVaDong",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Requester tạo, sửa, theo dõi, mở lại và đóng yêu cầu QA",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo ticket QA.",
+      "Requester sửa tiêu đề.",
+      "Handler QA phản hồi và resolve.",
+      "Requester reopen rồi đóng sau resolve lần hai."
+    ],
+    "expectedResults": [
+      "OPEN; sửa đúng; nhận trả lời → RESOLVED; mở lại tăng counter; đóng CLOSED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_017_NguoiGuiTheoDoiMoLaiVaDong",
+    "guid": "ea04558c-5758-527c-b076-3bff958fe0e5",
+    "workflow": "ticketOwnLifecycle"
+  },
+  {
+    "id": "TC_UC26_API_018_IDORRequester",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Requester không đọc yêu cầu QA của người khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo ticket bằng tài khoản nhân viên kiểm thử.",
+      "Dùng customer đọc mine/detail.",
+      "Kiểm tra 403."
+    ],
+    "expectedResults": [
+      "403 với ticket khác chủ; dọn ticket QA về CLOSED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_018_IDORRequester",
+    "guid": "15c8a925-bfb1-5f17-8757-51988eebd941",
+    "workflow": "ticketOwnership"
+  },
+  {
+    "id": "TC_UC26_UI_001_DanhSachHoTro",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer mở danh sách hỗ trợ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/support.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Hỗ trợ",
+      "Hiển thị: Danh sách yêu cầu hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/TC_UC26_UI_001_DanhSachHoTro",
+    "guid": "0f0ef289-d6e8-5620-ae55-65aa5a884916",
+    "route": "/customer/support",
+    "texts": [
+      "Hỗ trợ",
+      "Danh sách yêu cầu hỗ trợ"
+    ],
+    "selectors": [
+      "input[placeholder=\"Tìm theo tiêu đề, nội dung...\"]"
+    ]
+  },
+  {
+    "id": "TC_UC26_UI_002_MoFormHoTro",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở form gửi hỗ trợ mà chưa gửi dữ liệu",
+    "role": "customer",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /customer/support.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Danh sách yêu cầu hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/TC_UC26_UI_002_MoFormHoTro",
+    "guid": "67c70c9f-bc5c-5866-a3cc-6e34f04df81a",
+    "route": "/customer/support",
+    "texts": [
+      "Danh sách yêu cầu hỗ trợ"
+    ],
+    "actions": [
+      {
+        "op": "clickText",
+        "value": "Tạo yêu cầu mới"
+      }
+    ],
+    "finalTexts": [
+      "Tạo yêu cầu hỗ trợ"
+    ],
+    "finalSelectors": [
+      "input[placeholder=\"Nhập tiêu đề cần hỗ trợ\"]"
+    ]
+  },
+  {
+    "id": "TC_UC26_UI_003_HoTroNoiBo",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Nhân viên mở hỗ trợ của mình",
+    "role": "employee",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC26 (bảng 162) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/SupportTicketController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/operations/PublicSupportController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/my-support.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Hỗ trợ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/TC_UC26_UI_003_HoTroNoiBo",
+    "guid": "672070a9-e187-5f43-8f22-17d4dab0cb95",
+    "route": "/admin/my-support",
+    "texts": [
+      "Hỗ trợ"
+    ]
+  }
+]

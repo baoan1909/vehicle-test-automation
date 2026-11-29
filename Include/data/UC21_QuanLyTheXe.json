@@ -1,0 +1,792 @@
+[
+  {
+    "id": "TC_UC21_API_001_DanhSach_partner_admin",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc thẻ theo quyền được cấp",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_001_DanhSach_partner_admin",
+    "guid": "7444d729-d0dd-5f6e-abe8-64ddc21bd220",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_002_DanhSach_parking_manager",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc thẻ theo quyền được cấp",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_002_DanhSach_parking_manager",
+    "guid": "486c1490-15c6-52e0-8943-0878400ba0f4",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_003_DanhSach_employee",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "employee đọc thẻ theo quyền được cấp",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_003_DanhSach_employee",
+    "guid": "30d14d8d-f4a8-5276-84e4-abdb6e7503e3",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_004_DanhSach_system_admin",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "system_admin đọc thẻ theo quyền được cấp",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_004_DanhSach_system_admin",
+    "guid": "76941dff-6ff0-59b5-ad7c-ccaa195d9da4",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_005_GuestKhongDoc",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc danh sách thẻ",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_005_GuestKhongDoc",
+    "guid": "5cb00ce9-a202-5ab8-9428-c541bf603d03",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC21_API_006_CustomerKhongQuanTri",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không quản lý thẻ vận hành",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_006_CustomerKhongQuanTri",
+    "guid": "0d148393-6f01-596c-88be-1a4add99f591",
+    "method": "GET",
+    "path": "/access-control/cards",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC21_API_007_TimKhongCo",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm mã thẻ không tồn tại",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/cards?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_007_TimKhongCo",
+    "guid": "043f4332-edd5-5b8f-b77a-6754cc9ca4f0",
+    "method": "GET",
+    "path": "/access-control/cards?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_008_LocAvailable",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc thẻ AVAILABLE",
+    "role": "parking_manager",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /access-control/cards?status=AVAILABLE.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_008_LocAvailable",
+    "guid": "95386062-3dc1-5e75-bed2-babfd04a9846",
+    "method": "GET",
+    "path": "/access-control/cards?status=AVAILABLE",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "AVAILABLE"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC21_API_009_TrangThaiSai",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Enum trạng thái thẻ không hợp lệ",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/cards?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_009_TrangThaiSai",
+    "guid": "27bf4b32-a154-5d06-a7e7-5c82b584527d",
+    "method": "GET",
+    "path": "/access-control/cards?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_010_MaSai",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "ID thẻ sai định dạng",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/cards/invalid.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_010_MaSai",
+    "guid": "0018ad91-c58f-573c-9f2d-f4bd4b0686d1",
+    "method": "GET",
+    "path": "/access-control/cards/invalid",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_011_KhongTonTai",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Thẻ không tồn tại",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /access-control/cards/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_011_KhongTonTai",
+    "guid": "07c6bf18-accf-5691-b9a9-eae5e5a849dc",
+    "method": "GET",
+    "path": "/access-control/cards/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC21_API_012_CustomerKhongCap",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer không cấp thẻ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi POST /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_012_CustomerKhongCap",
+    "guid": "2eb7def6-1a4b-599a-805d-0e4b9126dbf8",
+    "method": "POST",
+    "path": "/access-control/cards",
+    "payload": {},
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC21_API_013_ThieuLoaiThe",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Cấp thẻ thiếu loại thẻ",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_013_ThieuLoaiThe",
+    "guid": "82c06f87-46b6-51f7-a6ba-9ee43344667b",
+    "method": "POST",
+    "path": "/access-control/cards",
+    "payload": {
+      "parkingLotId": "${publicLot}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_014_LoaiTheKhongCo",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Loại thẻ không tồn tại bị policy từ chối",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /access-control/cards.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_014_LoaiTheKhongCo",
+    "guid": "bb1e2d44-498d-5304-a3f4-d1ce04602d5c",
+    "method": "POST",
+    "path": "/access-control/cards",
+    "payload": {
+      "parkingLotId": "${publicLot}",
+      "cardTypeId": "${uuid}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_015_SoLuongBang0",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Batch thẻ chỉ nhận số lượng 1–100",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /access-control/cards/batch.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_015_SoLuongBang0",
+    "guid": "572947bb-1bca-59b3-b25e-9f0cb985e44a",
+    "method": "POST",
+    "path": "/access-control/cards/batch",
+    "payload": {
+      "quantity": 0,
+      "parkingLotId": "${publicLot}",
+      "cardTypeId": "${cardType}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_016_SoLuongAm",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Batch thẻ chỉ nhận số lượng 1–100",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /access-control/cards/batch.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_016_SoLuongAm",
+    "guid": "a2d0acbc-f84b-5dac-89dc-b470d6018ce1",
+    "method": "POST",
+    "path": "/access-control/cards/batch",
+    "payload": {
+      "quantity": -1,
+      "parkingLotId": "${publicLot}",
+      "cardTypeId": "${cardType}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_017_SoLuongVuot100",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "api",
+    "title": "Batch thẻ chỉ nhận số lượng 1–100",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi POST /access-control/cards/batch.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_017_SoLuongVuot100",
+    "guid": "04524e92-7c15-592e-9daa-ec4819507c0f",
+    "method": "POST",
+    "path": "/access-control/cards/batch",
+    "payload": {
+      "quantity": 101,
+      "parkingLotId": "${publicLot}",
+      "cardTypeId": "${cardType}"
+    },
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC21_API_018_VongDoiTheQa",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Cấp, khóa, mở khóa và ngưng thẻ QA",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Cấp thẻ QA có UID tự sinh.",
+      "Khóa bằng lý do QA rồi mở khóa.",
+      "Ngưng thẻ và xác minh RETIRED."
+    ],
+    "expectedResults": [
+      "Thẻ AVAILABLE → BLOCKED → AVAILABLE → RETIRED; lý do và đọc lại đúng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_018_VongDoiTheQa",
+    "guid": "9f596e8c-fc62-5b0e-b75e-65d3d6b78e41",
+    "workflow": "cardLifecycle"
+  },
+  {
+    "id": "TC_UC21_API_019_MaVaUIDDuyNhat",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Không sửa trực tiếp mã và UID của thẻ QA",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Cấp hai thẻ QA.",
+      "Thử cập nhật thẻ thứ hai trùng định danh của thẻ đầu.",
+      "Xác minh bị chặn và định danh gốc còn nguyên."
+    ],
+    "expectedResults": [
+      "HTTP 400 theo policy bất biến định danh; đọc lại thẻ thứ hai không đổi; ngưng cả hai thẻ QA."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_019_MaVaUIDDuyNhat",
+    "guid": "f4c02f22-845a-55a6-ad5d-ae5b010ed8f7",
+    "workflow": "cardDuplicate"
+  },
+  {
+    "id": "TC_UC21_API_020_CapLoBaThe",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Cấp hàng loạt ba thẻ có mã và UID khác nhau",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Cấp lô ba thẻ QA.",
+      "Đếm và kiểm tra định danh duy nhất.",
+      "Dọn lô QA."
+    ],
+    "expectedResults": [
+      "201; ba thẻ distinct UID/cardNumber; ngưng đủ ba thẻ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_020_CapLoBaThe",
+    "guid": "003ab987-b4a5-5468-915e-8413d0312312",
+    "workflow": "cardBatch"
+  },
+  {
+    "id": "TC_UC21_UI_001_MoQuanLyThe",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Mở quản lý thẻ",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/card.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Thẻ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/TC_UC21_UI_001_MoQuanLyThe",
+    "guid": "d9ea1aa5-3809-5b79-b083-feb9cabee58a",
+    "route": "/admin/card",
+    "texts": [
+      "Thẻ"
+    ]
+  },
+  {
+    "id": "TC_UC21_UI_002_PartnerMoQuanLyThe",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Partner đọc giao diện quản lý thẻ",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/card.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Thẻ"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/TC_UC21_UI_002_PartnerMoQuanLyThe",
+    "guid": "20577764-8fe2-5827-9b35-d937de265991",
+    "route": "/admin/card",
+    "texts": [
+      "Thẻ"
+    ]
+  },
+  {
+    "id": "TC_UC21_UI_003_ChanCustomer",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer không mở quản lý thẻ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC21 (bảng 152) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/accesscontrol/CardController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/card.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/TC_UC21_UI_003_ChanCustomer",
+    "guid": "ace3c608-d724-56e7-8285-b1668e799542",
+    "route": "/admin/card",
+    "texts": [],
+    "expectDenied": true
+  }
+]

@@ -1,0 +1,708 @@
+[
+  {
+    "id": "TC_UC24_API_001_HoaDon_customer",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "customer đọc hóa đơn theo phạm vi",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_001_HoaDon_customer",
+    "guid": "0e80c624-fe3f-55c1-ba73-74165f29c5be",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_002_HoaDon_partner_admin",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "partner_admin đọc hóa đơn theo phạm vi",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_002_HoaDon_partner_admin",
+    "guid": "2a5c53d0-54ab-58b0-a907-b44d59126d2b",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_003_HoaDon_parking_manager",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "parking_manager đọc hóa đơn theo phạm vi",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_003_HoaDon_parking_manager",
+    "guid": "8e9e41fc-70bf-5b94-8f96-9b5d5ee826ea",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_004_HoaDon_system_admin",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "system_admin đọc hóa đơn theo phạm vi",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò system_admin.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_004_HoaDon_system_admin",
+    "guid": "c601adec-4a52-59b8-8e4b-fd10b42adaf0",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_005_GuestKhongDoc",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Guest không đọc hóa đơn",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu không kèm phiên đăng nhập.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 401; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_005_GuestKhongDoc",
+    "guid": "8205b0b4-675f-5e92-ba19-ba755a3f8fd0",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 401
+    }
+  },
+  {
+    "id": "TC_UC24_API_006_NhanVienKhongDoc",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Nhân viên thiếu quyền không đọc hóa đơn quản trị",
+    "role": "employee",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò employee.",
+      "Gửi GET /billing/invoices.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_006_NhanVienKhongDoc",
+    "guid": "c0d0d1b6-151d-575f-b169-929b68e14b0e",
+    "method": "GET",
+    "path": "/billing/invoices",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC24_API_007_DanhSachOwn",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Customer đọc own invoices",
+    "role": "customer",
+    "priority": "P1",
+    "category": "OWNERSHIP",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/invoices/me.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_007_DanhSachOwn",
+    "guid": "a9aaee8e-e47e-5c30-bd61-152b9d3f6c39",
+    "method": "GET",
+    "path": "/billing/invoices/me",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_008_TimKhongCo",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Tìm hóa đơn không tồn tại",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/invoices/me?keyword=QA_ABSENT_${unique}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_008_TimKhongCo",
+    "guid": "ea4b99c7-876f-510a-8698-36d469c5fb13",
+    "method": "GET",
+    "path": "/billing/invoices/me?keyword=QA_ABSENT_${unique}",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "empty": true,
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_009_LocUnpaid",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Lọc hóa đơn UNPAID",
+    "role": "customer",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /billing/invoices/me?status=UNPAID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_009_LocUnpaid",
+    "guid": "7b2b3cb4-0351-58a9-a14f-d10b3f504e19",
+    "method": "GET",
+    "path": "/billing/invoices/me?status=UNPAID",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "every": {
+        "status": "UNPAID"
+      },
+      "shape": "list"
+    }
+  },
+  {
+    "id": "TC_UC24_API_010_TrangThaiSai",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Trạng thái hóa đơn sai",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices?status=INVALID.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_010_TrangThaiSai",
+    "guid": "2d9cd281-af3a-55c1-94d9-7f7f88429bb5",
+    "method": "GET",
+    "path": "/billing/invoices?status=INVALID",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC24_API_011_NgaySai",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Ngày hóa đơn sai định dạng Instant",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices?fromDate=not-a-date.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_011_NgaySai",
+    "guid": "403d8682-faa8-55e0-afef-9517f0ff644b",
+    "method": "GET",
+    "path": "/billing/invoices?fromDate=not-a-date",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC24_API_012_MaSai",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "ID hóa đơn sai UUID",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices/bad-id.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 400; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_012_MaSai",
+    "guid": "5d8ec4ac-9d99-580d-b037-65bed18e0c82",
+    "method": "GET",
+    "path": "/billing/invoices/bad-id",
+    "payload": null,
+    "expected": {
+      "status": 400
+    }
+  },
+  {
+    "id": "TC_UC24_API_013_KhongTonTai",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Hóa đơn không tồn tại",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices/${uuid}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 404; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_013_KhongTonTai",
+    "guid": "23de110c-5cad-52fd-b2ee-27125802c880",
+    "method": "GET",
+    "path": "/billing/invoices/${uuid}",
+    "payload": null,
+    "expected": {
+      "status": 404
+    }
+  },
+  {
+    "id": "TC_UC24_API_014_QuanTriPhanTrang",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Hóa đơn management có phân trang",
+    "role": "partner_admin",
+    "priority": "P2",
+    "category": "VALIDATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò partner_admin.",
+      "Gửi GET /billing/invoices/management?size=5&page=0.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 200; đúng cấu trúc và phạm vi dữ liệu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_014_QuanTriPhanTrang",
+    "guid": "36fa8905-1ed2-552b-b87c-565e91ce4489",
+    "method": "GET",
+    "path": "/billing/invoices/management?size=5&page=0",
+    "payload": null,
+    "expected": {
+      "status": 200,
+      "required": [
+        "items",
+        "page",
+        "size",
+        "totalElements"
+      ],
+      "shape": "map"
+    }
+  },
+  {
+    "id": "TC_UC24_API_015_BaiNgoaiScope",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "api",
+    "title": "Không lọc hóa đơn management bằng bãi ngoài scope",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò parking_manager.",
+      "Gửi GET /billing/invoices/management?parkingLotId=${foreignLot}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_015_BaiNgoaiScope",
+    "guid": "02ad23da-34d0-51f1-80c8-96f5c46f87f7",
+    "method": "GET",
+    "path": "/billing/invoices/management?parkingLotId=${foreignLot}",
+    "payload": null,
+    "expected": {
+      "status": 403
+    }
+  },
+  {
+    "id": "TC_UC24_API_016_TaoDocVaHuyHoaDon",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Hóa đơn QA được chủ đọc và chuyển CANCELLED khi hủy",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo hóa đơn gắn đúng customer QA.",
+      "Đọc bằng owner.",
+      "Hủy và đọc lại."
+    ],
+    "expectedResults": [
+      "UNPAID, owner đọc đúng ID, CANCELLED sau hủy."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_016_TaoDocVaHuyHoaDon",
+    "guid": "84256e3f-42d6-5e76-9e87-c2f93bc1207f",
+    "workflow": "invoiceLifecycle"
+  },
+  {
+    "id": "TC_UC24_API_017_KhongDocHoaDonNguoiKhac",
+    "uc": "UC24",
+    "type": "API",
+    "kind": "lastScenario",
+    "title": "Owner không đọc hóa đơn QA thuộc khách khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "STATE_TRANSITION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version."
+    ],
+    "testSteps": [
+      "Tạo hóa đơn QA cho khách khác trong cùng phạm vi quản lý.",
+      "Đọc bằng tài khoản customer hiện tại.",
+      "Hủy hóa đơn QA."
+    ],
+    "expectedResults": [
+      "GET của customer khác trả 403."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac",
+    "guid": "c8e49b8f-a5cb-5a8e-9a72-6492dd1711d0",
+    "workflow": "invoiceOwnership"
+  },
+  {
+    "id": "TC_UC24_UI_001_QuanLyHoaDon",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Partner xem quản lý hóa đơn",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/invoices.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý hóa đơn"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/TC_UC24_UI_001_QuanLyHoaDon",
+    "guid": "c7e1ba18-10eb-5be1-836d-f6ad930c1792",
+    "route": "/admin/invoices",
+    "texts": [
+      "Quản lý hóa đơn"
+    ]
+  },
+  {
+    "id": "TC_UC24_UI_002_TimHoaDonKhongCo",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Lọc hóa đơn không tồn tại trên UI",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "HAPPY_PATH",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/invoices.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Hiển thị: Quản lý hóa đơn"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/TC_UC24_UI_002_TimHoaDonKhongCo",
+    "guid": "8efbe9d5-43e9-5b12-a451-8738e542422a",
+    "route": "/admin/invoices",
+    "texts": [
+      "Quản lý hóa đơn"
+    ],
+    "searchSelector": "input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"]",
+    "emptyText": "Không có hóa đơn"
+  },
+  {
+    "id": "TC_UC24_UI_003_ChanCustomerQuanTri",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiScenario",
+    "title": "Customer không mở bảng hóa đơn quản trị",
+    "role": "customer",
+    "priority": "P1",
+    "category": "AUTHORIZATION",
+    "basis": "Đặc tả Word UC24 (bảng 158) và code controller/access guard/policy.",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/InvoiceController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/billing/PaymentController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
+      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+    ],
+    "testSteps": [
+      "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
+      "Truy cập /admin/invoices.",
+      "Thực hiện actions, kiểm tra nội dung và các control theo định nghĩa TC."
+    ],
+    "expectedResults": [
+      "Từ chối truy cập route không đủ quyền; không hiển thị nội dung quản trị."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/TC_UC24_UI_003_ChanCustomerQuanTri",
+    "guid": "9ebf350c-d387-5dc5-a29c-af08ce0f1e26",
+    "route": "/admin/invoices",
+    "texts": [],
+    "expectDenied": true
+  }
+]

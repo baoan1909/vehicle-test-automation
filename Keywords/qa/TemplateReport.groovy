@@ -327,6 +327,12 @@ class TemplateReport {
         Font highlighted=new Font(font);highlighted.setColor(colors[1])
         cell(verdict,highlighted,colors[0],span)
     }
+    static String pdfData(Object value) {
+        String text=value==null ? '' : value.toString()
+        // Keep boundary-test payloads from pushing the scenario onto another page.
+        // CSV cards and the per-UC JSON retain the complete test data.
+        text.size()>600 ? text.take(600)+'… [PDF rút gọn; đầy đủ '+text.size()+' ký tự trong Test Data CSV/JSON TC.]' : text
+    }
     static void writePdf(File file,String suiteId,List<Map> cards,Map config) {
         String regular=(config.fontPath ?: 'C:/Windows/Fonts/arial.ttf').toString()
         String bold=(config.boldFontPath ?: 'C:/Windows/Fonts/arialbd.ttf').toString()
@@ -365,7 +371,7 @@ class TemplateReport {
                     int count=Math.max(4,Math.max(item.prerequisites.size(),item.data.size()))
                     for(int i=0;i<count;i++) {
                         inputs.addCell(cell((i+1).toString(),normal));inputs.addCell(cell(i<item.prerequisites.size() ? item.prerequisites[i] : '',normal,null,5))
-                        inputs.addCell(cell((i+1).toString(),normal));inputs.addCell(cell(i<item.data.size() ? item.data[i] : '',normal,null,5))
+                        inputs.addCell(cell((i+1).toString(),normal));inputs.addCell(cell(i<item.data.size() ? pdfData(item.data[i]) : '',normal,null,5))
                     }
                     document.add(inputs)
                     section(document,'Test Scenario',strong)

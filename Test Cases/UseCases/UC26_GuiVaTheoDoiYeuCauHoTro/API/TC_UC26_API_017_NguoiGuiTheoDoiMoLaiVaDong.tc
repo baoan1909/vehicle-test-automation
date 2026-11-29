@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Use case: UC26 – Gửi và theo dõi yêu cầu hỗ trợ
+Mục tiêu: Requester tạo, sửa, theo dõi, mở lại và đóng yêu cầu QA
+Nhóm: STATE_TRANSITION
+Vai trò: customer
+Tiền điều kiện: API local và Keycloak hoạt động.; Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.
+Các bước:
+1. Tạo ticket QA.
+2. Requester sửa tiêu đề.
+3. Handler QA phản hồi và resolve.
+4. Requester reopen rồi đóng sau resolve lần hai.
+Mong đợi: OPEN; sửa đúng; nhận trả lời → RESOLVED; mở lại tăng counter; đóng CLOSED.
+Định nghĩa: Include/data/UC26_GuiVaTheoDoiYeuCauHoTro.json
+Báo cáo: Reports/Latest_ByUseCase/UC26/TestCases.pdf</description>
+   <name>TC_UC26_API_017_NguoiGuiTheoDoiMoLaiVaDong</name>
+   <tag>uc26,api,state_transition,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea04558c-5758-527c-b076-3bff958fe0e5</testCaseGuid>
+</TestCaseEntity>
