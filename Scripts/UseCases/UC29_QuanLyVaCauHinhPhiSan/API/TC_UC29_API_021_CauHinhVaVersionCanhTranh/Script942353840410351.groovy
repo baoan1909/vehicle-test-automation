@@ -1,3 +1,95 @@
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.model.FailureHandling
+import qa.NativeContext
+import qa.Support
+import qa.Automation
+import qa.LastUseCaseScenarios
+import qa.Workflows
+import qa.UseCaseScenarios
+import qa.UseCaseData
+import qa.LastUseCaseData
+import qa.Fixtures
+import qa.LastFixtures
+import qa.FrontendRecovery
+import qa.PreconditionMissing
+import org.openqa.selenium.Keys
+import java.time.Instant
+import java.time.LocalDate
+import java.util.concurrent.TimeUnit
 // Lưu cùng giá trị cap và chặn optimistic version cũ
-// Definition: Include/data/UC29_QuanLyVaCauHinhPhiSan.json
-CustomKeywords.'qa.Automation.runCase'('TC_UC29_API_021_CauHinhVaVersionCanhTranh')
+// Native Script/Manual: each business action/assertion is explicit.
+'Khởi tạo ngữ cảnh và dữ liệu kiểm thử'
+def nativeState = NativeContext.begin('TC_UC29_API_021_CauHinhVaVersionCanhTranh')
+def spec = nativeState.spec
+def fixtures = nativeState.fixtures
+def f = fixtures
+String method = spec.workflow.toString()
+Throwable nativeFailure = null
+try {
+    String path = '/billing/admin/platform-fees/configuration'
+    def _native1 = NativeContext.request(findTestObject('API/Shared/' + 'GET'), 'system_admin', 'GET', path, null, null, [:])
+    'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
+    def _native2 = WS.sendRequest(_native1)
+    def _native3 = NativeContext.wrap(_native2, path)
+    def _native5 = NativeContext.original(_native3)
+    WS.verifyResponseStatusCode(_native5, 200)
+    if (200 >= 200 && 200 < 300 && 200 != 204) {
+        WS.verifyElementPropertyValue(_native5, 'success', true)
+        assert _native3.body.timestamp : 'Successful response must have timestamp.'
+    }
+    if (200 == 401) {
+        assert NativeContext.header(_native5, 'WWW-Authenticate')?.toLowerCase(Locale.ROOT)?.contains('bearer') : '401 must include a Bearer challenge.'
+    } else if (200 >= 400) {
+        WS.verifyElementPropertyValue(_native5, 'success', false)
+        assert _native3.body.message : 'Error response must have message.'
+    }
+    def _native4 = _native3.body.data
+    Map before = _native4?.asType(Map)
+    def _native6 = NativeContext.request(findTestObject('API/Shared/' + 'PUT'), 'system_admin', 'PUT', path, ['maxPartnerTotalRate' : before.maxPartnerTotalRate, 'version' : before.version], null, [:])
+    'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
+    def _native7 = WS.sendRequest(_native6)
+    def _native8 = NativeContext.wrap(_native7, path)
+    def _native10 = NativeContext.original(_native8)
+    WS.verifyResponseStatusCode(_native10, 200)
+    if (200 >= 200 && 200 < 300 && 200 != 204) {
+        WS.verifyElementPropertyValue(_native10, 'success', true)
+        assert _native8.body.timestamp : 'Successful response must have timestamp.'
+    }
+    if (200 == 401) {
+        assert NativeContext.header(_native10, 'WWW-Authenticate')?.toLowerCase(Locale.ROOT)?.contains('bearer') : '401 must include a Bearer challenge.'
+    } else if (200 >= 400) {
+        WS.verifyElementPropertyValue(_native10, 'success', false)
+        assert _native8.body.message : 'Error response must have message.'
+    }
+    def _native9 = _native8.body.data
+    Map after = _native9?.asType(Map)
+    def _native11 = !(!(after.maxPartnerTotalRate == before.maxPartnerTotalRate))
+    if (_native11) {
+        _native11 = !(!(after.version == before.version + 1))
+    }
+    assert _native11 : 'Same-value update must preserve the cap and advance optimistic version.'
+    def _native12 = NativeContext.request(findTestObject('API/Shared/' + 'PUT'), 'system_admin', 'PUT', path, ['maxPartnerTotalRate' : before.maxPartnerTotalRate, 'version' : before.version], null, [:])
+    'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
+    def _native13 = WS.sendRequest(_native12)
+    def _native14 = NativeContext.wrap(_native13, path)
+    def _native15 = NativeContext.original(_native14)
+    WS.verifyResponseStatusCode(_native15, 409)
+    if (409 >= 200 && 409 < 300 && 409 != 204) {
+        WS.verifyElementPropertyValue(_native15, 'success', true)
+        assert _native14.body.timestamp : 'Successful response must have timestamp.'
+    }
+    if (409 == 401) {
+        assert NativeContext.header(_native15, 'WWW-Authenticate')?.toLowerCase(Locale.ROOT)?.contains('bearer') : '401 must include a Bearer challenge.'
+    } else if (409 >= 400) {
+        WS.verifyElementPropertyValue(_native15, 'success', false)
+        assert _native14.body.message : 'Error response must have message.'
+    }
+    _native14.body.data
+} catch (Throwable problem) {
+    nativeFailure = problem
+    throw NativeContext.failure(problem)
+} finally {
+    NativeContext.finish(nativeState, nativeFailure)
+}

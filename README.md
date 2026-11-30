@@ -1,5 +1,8 @@
 # VehicleManagement Automation
 
+> Bộ 521 TC của 30 UC đã dùng từng keyword chuẩn trong Script/Manual. Xem [cách xem, sửa và chạy](docs/NATIVE_KEYWORD_MIGRATION.md) và [chứng cứ kiểm tra](docs/NATIVE_KEYWORD_VERIFICATION.md). Sau khi nhận cập nhật, chọn **Project → Refresh (Ctrl+F5)**. Mở rộng Try/For/If/Finally trong Manual để xem các bước.
+
+
 Dự án automation test bằng Katalon Studio 11.7.0 cho hệ thống quản lý bãi xe, bao gồm kiểm thử giao diện web (Web UI) và API trên môi trường local.
 
 README này quy định cách tổ chức test, đặt tên, liên kết với use case và quản lý kết quả để dễ mở rộng, bảo trì và bàn giao.

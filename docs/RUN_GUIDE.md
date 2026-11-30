@@ -71,14 +71,17 @@ Chrome trên máy là bản 158, khác driver 156 đi kèm Katalon. Driver 158 �
 5. Nhấn Run, chọn Chrome và theo dõi Log Viewer.
 6. Chạy suite API, sau đó suite WebUI.
 
-Để chạy một TC, mở TC trong `Test Cases/UseCases/UCxx_.../API` hoặc `WebUI`, chuyển sang tab Script và nhấn Run. Mỗi script gọi keyword `qa.Automation.runCase` bằng đúng mã TC.
+Để chạy một TC, mở TC trong `Test Cases/UseCases/UCxx_.../API` hoặc `WebUI`, chuyển sang tab Script và nhấn Run. Script hiển thị từng thao tác bằng `WebUI`, `WS` và các assertion. Trong Manual, mở rộng các nhóm Try/For/If/Finally để xem bước tương ứng. Xem [hướng dẫn chuyển đổi](NATIVE_KEYWORD_MIGRATION.md).
 
 ## 5. Tìm và sửa logic kiểm thử
 
 | File/thư mục | Nội dung |
 | --- | --- |
-| `Include/data/UCxx_*.json` | Định nghĩa từng TC: mục tiêu, vai trò, endpoint/form, dữ liệu và điều kiện kiểm tra |
-| `Keywords/qa/Automation.groovy` | Điều phối TC, kiểm tra API/UI, ghi kết quả và xử lý lỗi |
+| `Scripts/UseCases/.../Script*.groovy` | Luồng thực thi chính: từng keyword, dữ liệu và assertion |
+| `Object Repository/WebUI` và `API` | Locator và request template chuẩn của Katalon |
+| `Include/data/UCxx_*.json` | Danh mục TC, dữ liệu và nội dung mô tả cho báo cáo; cập nhật đồng bộ khi đổi nghiệp vụ trong Script |
+| `Keywords/qa/NativeContext.groovy` | Ngữ cảnh, cấu hình, masking, chuẩn bị và cleanup; không điều phối toàn bộ luồng chính |
+| `Keywords/qa/Automation.groovy` | Đọc danh mục JSON và logic dispatcher lịch sử; TC native không gọi runCase |
 | `Keywords/qa/Authentication.groovy` | Xác thực API bằng Authorization Code + PKCE với Keycloak |
 | `Keywords/qa/Support.groovy` | Cấu hình, HTTP, biến dữ liệu động và các phép kiểm tra dùng chung |
 | `Keywords/qa/Fixtures.groovy` | Chuẩn bị và dọn dữ liệu QA |
@@ -143,4 +146,4 @@ Project có thêm `TemplateReportListener` để tạo báo cáo giữ bố cụ
 
 Xem [UC11_UC20_TEST_PLAN.md](UC11_UC20_TEST_PLAN.md) để chạy 182 TC mới và 34 suite (4 suite toàn nhóm, 3 suite cho từng UC). `qa.FrontendRecovery` áp dụng cho UI của cả UC01–UC10 và UC11–UC20: dò HTTP/1.1, phục hồi FE local bằng helper, giữ bằng chứng và chỉ retry khi xác nhận mất kết nối.
 
-Chạy lại cả UC01–UC10 ngoài Studio: `.\tools\Run-UseCaseTests.ps1 -FromUC 1 -ToUC 10`. Phương thức SDK được ghi rõ trong kết quả, không thay thế log native Studio.
+Sau chuyển đổi, chạy các suite trong Studio. Runner SDK metadata cũ `tools/Run-UseCaseTests.ps1` từ chối TC native để tránh báo kết quả từ dispatcher cũ thay cho Script mới.

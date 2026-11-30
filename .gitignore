@@ -19,3 +19,6 @@ build
 
 # Local credentials, browser drivers, private logs and QA verification artifacts
 .local/
+
+# Native Studio reuses the private, verified browser driver
+Include/drivers/

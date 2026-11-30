@@ -14,6 +14,13 @@ List<Map> selected=Automation.cases().findAll {
     number>=first && number<=last && (channel=='ALL' || it.type==channel) && (!selectedIds || selectedIds.contains(it.id))
 }
 Support.check(selected,'No cases match the requested UC range/channel/IDs.')
+List nativeOnly=selected.findAll { Map definition ->
+    File directory=new File(Support.projectDir(),'Scripts/'+definition.testCaseId.toString().substring('Test Cases/'.length()))
+    File script=directory.listFiles()?.find { it.name.endsWith('.groovy') }
+    script && script.getText('UTF-8').contains('NativeContext.begin(')
+}
+Support.check(nativeOnly.isEmpty(),'These cases now execute native Script steps. The legacy SDK dispatcher must not claim to verify them: '+nativeOnly.collect { it.id }.join(', ')+'. Run the native suite in Katalon Studio.')
+
 File output=new File(System.getProperty('qa.runFolder'))
 output.mkdirs()
 File checkpoint=new File(output,'execution.json')

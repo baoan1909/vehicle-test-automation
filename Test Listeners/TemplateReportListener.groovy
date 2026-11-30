@@ -9,6 +9,7 @@ import com.kms.katalon.core.util.KeywordUtil
 import qa.Support
 import qa.TemplateReport
 import qa.Automation
+import qa.NativeContext
 import java.time.Instant
 
 /** Creates a template report from this exact suite run, never mixing historical results. */
@@ -21,6 +22,7 @@ class TemplateReportListener {
         results=[]
         starts=[:]
         Automation.LAST_RESULTS.clear()
+        NativeContext.LAST_RESULTS.clear()
     }
     @BeforeTestCase
     def startCase(TestCaseContext context) {
@@ -30,7 +32,7 @@ class TemplateReportListener {
     def finishCase(TestCaseContext context) {
         String path=context.testCaseId
         long started=starts.remove(path) ?: System.nanoTime()
-        Map observed=Automation.LAST_RESULTS[path] ?: [:]
+        Map observed=NativeContext.LAST_RESULTS[path] ?: Automation.LAST_RESULTS[path] ?: [:]
         results.add([id:path.tokenize('/').last(),testCaseId:path,status:context.testCaseStatus,
             detail:Support.redact(context.message ?: ''),finishedAt:Instant.now().toString(),
             durationMs:Math.round((System.nanoTime()-started)/1_000_000d),source:'Katalon Studio',
