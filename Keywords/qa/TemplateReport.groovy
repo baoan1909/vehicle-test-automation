@@ -264,7 +264,7 @@ class TemplateReport {
         if(result.source) actual+='\nNguồn thực thi: '+clean(result.source)+'.'
         if(result.frontendRecoveries) actual+='\nSố lần phục hồi FE: '+result.frontendRecoveries.size()+'. Lỗi lần đầu được giữ trong log.'
         actual+='\nThời gian thực thi: '+new BigDecimal((result.durationMs ?: 0).toString()).divide(1000).stripTrailingZeros().toPlainString()+' giây.'
-        actual+='\nKết quả ở mức toàn TC; lượt chạy này không có kết quả riêng cho từng thao tác.'
+        actual+='\nBáo cáo tổng hợp kết quả ở mức TC; chi tiết từng keyword xem trong log của bộ chạy.'
         [id:id,title:clean(spec.title ?: result.title ?: id),createdBy:clean(config.createdBy) ?: 'Chưa khai báo',
             reviewedBy:clean(config.reviewedBy) ?: 'Chưa khai báo',version:clean(config.version ?: '1.0'),
             tester:clean(config.testerName ?: 'Katalon Studio'),date:testedDate(result.finishedAt),status:verdict,

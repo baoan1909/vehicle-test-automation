@@ -12,6 +12,10 @@ $OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 if ($FromUC -gt $ToUC) { throw 'FromUC must not exceed ToUC.' }
 $automationRoot = [System.IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot))
+# Native TC Scripts must run through Studio, not the historical JSON dispatcher.
+$nativeScripts = Get-ChildItem -LiteralPath (Join-Path $automationRoot 'Scripts') -Filter '*.groovy' -Recurse -File |
+    Select-String -SimpleMatch 'NativeContext.begin(' -List | Select-Object -First 1
+if ($nativeScripts) { throw 'This project uses native TC Scripts. Run the Test Suites in Katalon Studio; this legacy metadata dispatcher cannot verify native Scripts. See docs/NATIVE_KEYWORD_MIGRATION.md.' }
 $java = Join-Path $KatalonHome 'jre\bin\java.exe'
 if (-not (Test-Path -LiteralPath $java)) { throw 'Katalon Java not found; specify KatalonHome.' }
 $classes = Join-Path $automationRoot '.local\sdk-runner\classes'
