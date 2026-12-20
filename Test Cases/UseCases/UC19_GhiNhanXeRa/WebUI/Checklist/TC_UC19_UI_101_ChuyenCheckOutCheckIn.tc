@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ màn xe ra chuyển xe vào rồi quay về xe ra | Checklist Excel: GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC19_UI_101_ChuyenCheckOutCheckIn</name>
+   <tag>webui,checklist,uc19</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>48361c67-c6ea-5b6a-b912-d16910f643ad</testCaseGuid>
+</TestCaseEntity>

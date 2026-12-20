@@ -301,5 +301,103 @@
     "emptyText": "Chưa có dữ liệu phù hợp",
     "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/TC_UC03_UI_002_TimKiemTaiKhoanTrenGiaoDien",
     "guid": "dca746fb-b2f7-5b51-a7e5-72e724b6eb95"
+  },
+  {
+    "id": "TC_UC03_UI_101_BoLocKyTuDacBiet",
+    "uc": "UC03",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Nhập truy vấn có dấu nháy và xóa bộ lọc tài khoản",
+    "role": "system_admin",
+    "route": "/admin/account",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-01, SEC-03, FIL-01, FIL-04; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-01",
+      "SEC-03",
+      "FIL-01",
+      "FIL-04"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_101_BoLocKyTuDacBiet",
+    "guid": "f5766b2d-5bb4-5077-9fb3-bb5e15491eaa",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC03_UI_102_XoaBoLocBangNut",
+    "uc": "UC03",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Xóa điều kiện tìm tài khoản bằng nút Xóa bộ lọc",
+    "role": "system_admin",
+    "route": "/admin/account",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-11, FIL-04; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-11",
+      "FIL-04"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_102_XoaBoLocBangNut",
+    "guid": "e3c44c0f-b7d1-5bc0-98e3-39e79d46a246",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC03",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC03: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "system_admin",
+    "route": "/admin/account",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "55d40318-c6ca-580e-9e17-1af82712f0eb",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa",
+    "uc": "UC03",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Xác minh phiên hiện tại sau khi vô hiệu hóa tài khoản QA",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-25-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo hồ sơ đối tác QA, xác thực và giữ phiên đăng nhập để đối chiếu.",
+      "Quản trị khóa tài khoản QA bằng thao tác đổi trạng thái.",
+      "Gọi lại nghiệp vụ qua đúng phiên đã có trước khi tài khoản đổi trạng thái."
+    ],
+    "expectedResults": [
+      "Cùng phiên đọc được đúng hồ sơ trước khi đổi trạng thái.",
+      "Đọc lại hồ sơ quản trị trả DISABLED.",
+      "Ứng dụng từ chối truy cập và không trả hồ sơ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/API/TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa",
+    "guid": "cb31853a-6116-4419-8a49-e01213800f41"
   }
 ]

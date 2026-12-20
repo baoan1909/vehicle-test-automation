@@ -121,7 +121,7 @@ class Workflows {
         if (!vehicle) throw new PreconditionMissing('No active vehicle type.')
         Map zone = (Map)Support.expect(Support.api('partner_admin','POST','/parking/zones',[
             parkingLotId:lot.id,parkingLevelId:level.parkingLevelId,name:'QA Zone',vehicleTypeId:vehicle.vehicleTypeId,
-            vehicleTypeIds:[vehicle.vehicleTypeId],capacity:3,trackingMode:'SPACE']),201)
+            vehicleTypeIds:[vehicle.vehicleTypeId],capacity:0,trackingMode:'SPACE']),201)
         f.track('zone',zone.zoneId)
         Map result = [lot:lot,level:level,zone:zone,vehicle:vehicle]
         if (withGate) {
@@ -138,7 +138,7 @@ class Workflows {
         List levels = Support.list('partner_admin','/parking-lots/'+s.lot.id+'/levels')
         Support.check(levels.any { it.parkingLevelId == s.level.parkingLevelId },'New level must belong to the isolated lot.')
         Map zone = (Map)Support.expect(Support.api('partner_admin','GET','/parking/zones/'+s.zone.zoneId),200)
-        Support.check(zone.parkingLotId == s.lot.id && zone.parkingLevelId == s.level.parkingLevelId && zone.capacity == 3,'Zone structure and capacity must persist.')
+        Support.check(zone.parkingLotId == s.lot.id && zone.parkingLevelId == s.level.parkingLevelId && zone.capacity == 0,'Zone structure and capacity must persist.')
         Map lane = (Map)Support.expect(Support.api('partner_admin','GET','/parking/lanes/'+s.lane.laneId),200)
         Support.check(lane.gateId == s.gate.gateId && lane.direction == 'IN','Lane must retain its gate and direction.')
         Support.expect(Support.api('parking_manager','GET','/parking/parking-lots/'+s.lot.id),403,'Manager cannot access an unassigned QA lot')
@@ -154,7 +154,7 @@ class Workflows {
         Support.expect(Support.api('partner_admin','PUT',path,payload),409,'Stale draft revision must be rejected')
         Map current=(Map)Support.expect(Support.api('partner_admin','GET',path),200)
         Support.check(current.draftRevision == saved.draftRevision,'Rejected stale write must preserve the latest draft.')
-        Support.expect(Support.api('partner_admin','DELETE',path),200)
+        Support.expect(Support.api('partner_admin','DELETE',path+'?expectedDraftRevision='+current.draftRevision.longValue()),200)
         Support.expect(Support.api('partner_admin','GET',path),404,'Discarded draft must no longer be returned')
     }
     static void pricePlanLifecycle(Fixtures f) {
@@ -214,7 +214,7 @@ class Workflows {
         String id=Support.config().readyEmployeeId
         if (!id) throw new PreconditionMissing('Configure readyEmployeeId for a QA employee with completed onboarding; a newly provisioned account has no employee record yet.')
         Map employee=(Map)Support.expect(Support.api('partner_admin','GET','/people/employees/'+id),200)
-        Support.check(employee.employeeCode?.toString()?.toUpperCase(Locale.ROOT)?.startsWith('QA'),'readyEmployeeId must reference an isolated employee with a QA-prefixed code.')
+        QaPrerequisites.requireIsolatedEmployee(employee)
         String path='/people/employees/'+employee.employeeId
         Map original=[employeeCode:employee.employeeCode,jobTitle:employee.jobTitle,hiredAt:employee.hiredAt,status:employee.status]
         try {
@@ -246,7 +246,10 @@ class Workflows {
                 parkingLotId:lot.id,shiftType:values[0],name:'QA '+values[0],startLocalTime:values[1],endLocalTime:values[2]]),201)
             f.track('template',template.shiftTemplateId)
         }
-        List shifts=(List)Support.expect(Support.api('partner_admin','POST','/operations/work-schedules/generate-week',schedule),201)
+        Map generation=Support.api('partner_admin','POST','/operations/work-schedules/generate-week',schedule)
+        if(generation.status==409 && generation.body?.message?.toString()?.contains('exactly two fixed roster rules'))
+            throw new PreconditionMissing('ENV-UC10-ROSTER: dedicated QA lot has no complete fixed/flexible employee roster. Generation and later state checks were not executed.')
+        List shifts=(List)Support.expect(generation,201)
         shifts.each { f.track('shift',it.shiftId) }
         Support.check(shifts.size() == 21,'Generation must produce 21 shifts across seven days.')
         Support.check(shifts.every { it.status == 'DRAFT' && it.parkingLotId == lot.id },'Generated shifts must remain DRAFT in the selected lot.')

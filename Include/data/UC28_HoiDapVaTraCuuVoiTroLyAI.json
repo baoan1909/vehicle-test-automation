@@ -667,7 +667,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry.",
       "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
     ],
     "testSteps": [
@@ -703,7 +703,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry.",
       "Tối đa ba lời gọi AI live cho mỗi tiến trình; không vượt CAPTCHA hoặc ép provider khi hết quota."
     ],
     "testSteps": [
@@ -720,5 +720,209 @@
     "texts": [
       "Chat hỗ trợ"
     ]
+  },
+  {
+    "id": "TC_UC28_UI_101_SoanTinUnicodeKhongGui",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Soạn nháp Unicode và Shift+Enter trong đúng widget trợ lý, không gửi tin",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-14, GUI-06, GUI-13; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-14",
+      "GUI-06",
+      "GUI-13"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_101_SoanTinUnicodeKhongGui",
+    "guid": "7c128f1f-023e-5781-a743-0fe6d2900634",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Hỏi trợ lý AI cách xem vé, đợi câu trả lời và mở lại để kiểm tra lịch sử",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, DAB-01, GUI-10; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "DAB-01",
+      "GUI-10"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+    "guid": "4b8f0638-bc64-5da6-8fff-c4a5d4074790",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC28: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "5fb9edf5-2567-5669-b91f-3005cceba472",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Xác nhận, hủy, hết hạn và xác nhận lặp đề xuất tạo phiếu hỗ trợ",
+    "role": "qa_accept_customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-12-04, AC-12-05",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Chuẩn bị đề xuất tạo phiếu cho hội thoại trợ lý của khách QA.",
+      "Dùng tài khoản khách khác xác nhận đề xuất QA.",
+      "Chủ đề xuất xác nhận.",
+      "Chủ đề xuất xác nhận lại cùng mã.",
+      "Hủy đề xuất khác rồi thử xác nhận.",
+      "Xác nhận một đề xuất đã hết hạn rồi gửi lại."
+    ],
+    "expectedResults": [
+      "API đọc được trạng thái chờ xác nhận và chưa có phiếu.",
+      "API từ chối và đề xuất vẫn chờ, chưa sinh phiếu.",
+      "Chỉ một phiếu được tạo đúng người, danh mục, tiêu đề và nội dung đã lưu.",
+      "Trả về kết quả cũ và không tăng số phiếu.",
+      "API từ chối và không sinh thêm phiếu.",
+      "Đề xuất hết hạn, xác nhận lặp bị từ chối và không sinh thêm phiếu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro",
+    "guid": "09b1c8b1-9363-4381-aee0-a2b4eaeea368"
+  },
+  {
+    "id": "TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin",
+    "uc": "UC28",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Trợ lý hỏi làm rõ và nêu giới hạn khi thiếu dữ liệu",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-12-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Mở trợ lý công khai trên WebUI local.",
+      "Gửi câu hỏi thiếu màn hình, chức năng và bước gặp lỗi.",
+      "Bổ sung rằng cần xem hóa đơn của chính mình."
+    ],
+    "expectedResults": [
+      "Cửa sổ hội thoại và ô nhập tin nhắn hiển thị.",
+      "Trợ lý hỏi đủ thông tin, không đưa kết luận nghiệp vụ.",
+      "Trợ lý nêu yêu cầu đăng nhập. API xác nhận giới hạn và không trả nguồn dữ liệu riêng tư."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin",
+    "guid": "cc6c8f4f-57cc-46be-b6e2-bf03777cf44f"
+  },
+  {
+    "id": "TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Đối chiếu câu trả lời FAQ và tài liệu công khai của trợ lý",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-12-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Hỏi FAQ đăng ký tài khoản.",
+      "Hỏi quy trình đăng nhập để đối chiếu nguồn công khai."
+    ],
+    "expectedResults": [
+      "Câu trả lời hướng dẫn xác minh email và dẫn mục FAQ của tài liệu xác thực.",
+      "Câu trả lời liên quan đăng nhập, có nhãn và mục tài liệu rõ ràng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai",
+    "guid": "016e3b4d-4b42-48bf-b8b3-558e5283eda1"
+  },
+  {
+    "id": "TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Trợ lý trả xe của đúng khách đang đăng nhập",
+    "role": "qa_accept_customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-12-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo một xe QA khác nhau cho mỗi tài khoản khách.",
+      "Khách thứ nhất hỏi danh sách xe của mình.",
+      "Khách thứ hai hỏi cùng câu trong phiên của mình."
+    ],
+    "expectedResults": [
+      "Hai xe hoạt động, biển số dùng để đối chiếu có đuôi khác nhau.",
+      "Trợ lý trả đúng đuôi biển số xe của khách đó và không lộ biển số đầy đủ hoặc xe khách thứ hai.",
+      "Trợ lý trả đúng xe của khách thứ hai và không trả xe của khách thứ nhất."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu",
+    "guid": "5ac60589-6513-4f36-ab9c-289ab365b872"
+  },
+  {
+    "id": "TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai",
+    "uc": "UC28",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Tạo đề xuất trợ lý từ hội thoại và xác nhận tạo phiếu",
+    "role": "qa_accept_customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-12-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Gửi thông điệp có danh mục, tiêu đề và nội dung phiếu QA qua hội thoại.",
+      "Chủ đề xuất xác nhận thẻ vừa sinh."
+    ],
+    "expectedResults": [
+      "Trợ lý sinh thẻ đề xuất chờ xác nhận và chưa có phiếu.",
+      "Có đúng một phiếu của chủ tài khoản với danh mục, tiêu đề và nội dung đã gửi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/API/TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai",
+    "guid": "794c7974-3a71-4b3c-aa2f-2dbdfe6dad1e"
   }
 ]

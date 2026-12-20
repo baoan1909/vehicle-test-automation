@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm vé không khớp và phục hồi danh sách trước khi chọn gia hạn | Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC16_UI_101_LocVeTruocGiaHan</name>
+   <tag>webui,checklist,uc16</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>97f64a7a-205a-5e13-86ad-238e9a3a8d89</testCaseGuid>
+</TestCaseEntity>

@@ -28,26 +28,40 @@ def f = fixtures
 def context = nativeState.context
 Throwable nativeFailure = null
 try {
-    for (int nativeAttempt = 1; nativeAttempt <= 2; nativeAttempt++) {
+    for (int nativeAttempt = 1; nativeAttempt <= 1; nativeAttempt++) {
         boolean nativeBrowserOpened = false
         try {
+            CustomKeywords.'qa.StepTrace.start'(1)
             NativeContext.frontend(spec.id.toString())
+            CustomKeywords.'qa.StepTrace.passed'(1)
+            CustomKeywords.'qa.StepTrace.start'(2)
             NativeContext.configureDriver()
             WebUI.openBrowser('')
             nativeBrowserOpened = true
-            if (nativeAttempt > 1) { NativeContext.frontend(spec.id.toString()) }
+            CustomKeywords.'qa.StepTrace.passed'(2)
+            CustomKeywords.'qa.StepTrace.start'(3)
             def native_account37 = NativeContext.account('system_admin')
+            CustomKeywords.'qa.StepTrace.passed'(3)
+            CustomKeywords.'qa.StepTrace.start'(4)
             WebUI.navigateToUrl(Support.web() + '/login')
+            CustomKeywords.'qa.StepTrace.passed'(4)
+            CustomKeywords.'qa.StepTrace.start'(5)
             WebUI.waitForElementVisible(findTestObject('WebUI/UC03/admin_account/input_EmailDangNhap'), Support.timeout())
             'Chọn toàn bộ giá trị cũ và nhập dữ liệu, giữ sự kiện bàn phím của form React'
             WebUI.sendKeys(findTestObject('WebUI/UC03/admin_account/input_EmailDangNhap'), Keys.chord(Keys.CONTROL, 'a'))
             WebUI.sendKeys(findTestObject('WebUI/UC03/admin_account/input_EmailDangNhap'), native_account37.username.toString())
+            CustomKeywords.'qa.StepTrace.passed'(5)
+            CustomKeywords.'qa.StepTrace.start'(6)
             WebUI.waitForElementVisible(findTestObject('WebUI/UC03/admin_account/input_MatKhauDangNhap'), Support.timeout())
             'Chọn toàn bộ giá trị cũ và nhập dữ liệu, giữ sự kiện bàn phím của form React'
             WebUI.sendKeys(findTestObject('WebUI/UC03/admin_account/input_MatKhauDangNhap'), Keys.chord(Keys.CONTROL, 'a'))
             WebUI.sendKeys(findTestObject('WebUI/UC03/admin_account/input_MatKhauDangNhap'), native_account37.password.toString())
+            CustomKeywords.'qa.StepTrace.passed'(6)
+            CustomKeywords.'qa.StepTrace.start'(7)
             WebUI.waitForElementClickable(findTestObject('WebUI/UC03/admin_account/btn_DangNhap'), Support.timeout())
             WebUI.click(findTestObject('WebUI/UC03/admin_account/btn_DangNhap'))
+            CustomKeywords.'qa.StepTrace.passed'(7)
+            CustomKeywords.'qa.StepTrace.start'(8)
             boolean native_authenticated38 = false
             long native_loginDeadline39 = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(Support.timeout())
             while (System.nanoTime() < native_loginDeadline39) {
@@ -56,11 +70,17 @@ try {
                 WebUI.delay(0.5)
             }
             assert native_authenticated38 : 'Đăng nhập phải quay về phiên ứng dụng có OIDC user đúng hạn.'
+            CustomKeywords.'qa.StepTrace.passed'(8)
+            CustomKeywords.'qa.StepTrace.start'(9)
             String route = Support.expand('/admin/account', context).toString()
             WebUI.navigateToUrl(Support.web() + route)
+            CustomKeywords.'qa.StepTrace.passed'(9)
+            CustomKeywords.'qa.StepTrace.start'(10)
             long native_routeDeadline40 = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(Support.timeout())
             while (new URI(WebUI.getUrl()).path != new URI(Support.web() + route).path && System.nanoTime() < native_routeDeadline40) { WebUI.delay(0.25) }
             assert new URI(WebUI.getUrl()).path == new URI(Support.web() + route).path : 'Sai route ứng dụng mong đợi.'
+            CustomKeywords.'qa.StepTrace.passed'(10)
+            CustomKeywords.'qa.StepTrace.start'(11)
             long native_textDeadline42 = System.nanoTime() + java.util.concurrent.TimeUnit.SECONDS.toNanos(Support.timeout())
             String native_text41 = WebUI.getText(findTestObject('WebUI/Shared/body_NoiDungTrang'))
             while (!native_text41.contains('Danh sách tài khoản') && System.nanoTime() < native_textDeadline42) {
@@ -69,15 +89,15 @@ try {
             }
             WebUI.verifyTextPresent('Danh sách tài khoản', false)
             assert native_text41.contains('Danh sách tài khoản') : 'Nội dung phải thực sự hiển thị trên giao diện.'
+            CustomKeywords.'qa.StepTrace.passed'(11)
+            CustomKeywords.'qa.StepTrace.start'(12)
             WebUI.waitForElementVisible(findTestObject('WebUI/UC03/admin_account/input_Tim_tai_khoan_3b77f9'), Support.timeout())
             WebUI.verifyElementVisible(findTestObject('WebUI/UC03/admin_account/input_Tim_tai_khoan_3b77f9'))
+            CustomKeywords.'qa.StepTrace.passed'(12)
             break
         } catch (Throwable attemptFailure) {
+            qa.StepTrace.failed(nativeState, attemptFailure)
             NativeContext.attempt(nativeState, nativeAttempt, attemptFailure)
-            if (nativeAttempt == 1 && !FrontendRecovery.healthy()) {
-                NativeContext.frontend(spec.id.toString())
-                continue
-            }
             throw attemptFailure
         } finally {
             if (nativeBrowserOpened) { WebUI.closeBrowser() }

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối chiếu thẻ đã cấp và giao dịch tiền cọc</description>
+   <name>TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc</name>
+   <tag>uc15,api,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1fd4e05a-42ed-5052-b49f-460078c14a1d</testCaseGuid>
+</TestCaseEntity>

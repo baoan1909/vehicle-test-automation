@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Không cấp ô hoặc kích hoạt vé khi ô cuối đang được giữ</description>
+   <name>TC_UC15_API_016_ChanKichHoatKhiKhongConO</name>
+   <tag>uc15,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>daee3777-0058-40c2-8536-68fcc356f64c</testCaseGuid>
+</TestCaseEntity>

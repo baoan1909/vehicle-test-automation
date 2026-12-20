@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm xe bằng chuỗi markup, không thực thi HTML rồi xóa lọc | Checklist Excel: SEC-04, FIL-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC13_UI_102_TimXeXssLiteral</name>
+   <tag>webui,checklist,uc13</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b6020f7a-62e3-5a2f-8806-b34221e4cac0</testCaseGuid>
+</TestCaseEntity>

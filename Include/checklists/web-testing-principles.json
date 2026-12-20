@@ -1,0 +1,2228 @@
+[
+  {
+    "id": "MAI-01",
+    "sheet": "MAI(17)",
+    "cell": "A1",
+    "english": "1. The email template should use standard CSS for all emails.",
+    "vietnamese": "Mẫu email phải sử dụng CSS tiêu chuẩn cho tất cả email.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-02",
+    "sheet": "MAI(17)",
+    "cell": "A2",
+    "english": "2. Email addresses should be validated before sending emails.",
+    "vietnamese": "Địa chỉ email phải được kiểm tra hợp lệ trước khi gửi.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_101_SuaEmailGiuDuLieu"
+    ]
+  },
+  {
+    "id": "MAI-03",
+    "sheet": "MAI(17)",
+    "cell": "A3",
+    "english": "3. Special characters in the email body template should be handled properly.",
+    "vietnamese": "Các ký tự đặc biệt trong nội dung mẫu email phải được xử lý đúng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-04",
+    "sheet": "MAI(17)",
+    "cell": "A4",
+    "english": "4. Language-specific characters (For Example, Russian, Chinese or German language characters) should be handled properly in the email body template.",
+    "vietnamese": "Các ký tự thuộc ngôn ngữ cụ thể (ví dụ: ký tự tiếng Nga, tiếng Trung hoặc tiếng Đức) phải được xử lý đúng trong nội dung mẫu email.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-05",
+    "sheet": "MAI(17)",
+    "cell": "A5",
+    "english": "5. The email subject should not be blank.",
+    "vietnamese": "Tiêu đề email không được để trống.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-06",
+    "sheet": "MAI(17)",
+    "cell": "A6",
+    "english": "6. Placeholder fields used in the email template should be replaced with actual values e.g. {Firstname} {Lastname} should be replaced with an individual’s first and last name properly for all recipients.",
+    "vietnamese": "Các trường giữ chỗ (placeholder) trong mẫu email phải được thay bằng giá trị thực; ví dụ {Firstname} và {Lastname} phải được thay bằng tên và họ của từng người nhận một cách chính xác.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-07",
+    "sheet": "MAI(17)",
+    "cell": "A7",
+    "english": "7. If reports with dynamic values are included in the email body, report data should be calculated correctly.",
+    "vietnamese": "Nếu trong nội dung email có chèn báo cáo chứa các giá trị động, dữ liệu báo cáo phải được tính toán chính xác.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-08",
+    "sheet": "MAI(17)",
+    "cell": "A8",
+    "english": "8. The email sender’s name should not be blank.",
+    "vietnamese": "Tên người gửi email không được để trống.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-09",
+    "sheet": "MAI(17)",
+    "cell": "A9",
+    "english": "9. Emails should be checked by different email clients like Outlook, Gmail, Hotmail, Yahoo! mail, etc.",
+    "vietnamese": "Cần kiểm tra hiển thị và chức năng email trên nhiều trình duyệt/ứng dụng mail khác nhau như Outlook, Gmail, Hotmail, Yahoo! Mail, v.v.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-10",
+    "sheet": "MAI(17)",
+    "cell": "A10",
+    "english": "10. Check to send email functionality using TO, CC and BCC fields.",
+    "vietnamese": "Kiểm tra chức năng gửi email sử dụng các trường TO, CC và BCC.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-11",
+    "sheet": "MAI(17)",
+    "cell": "A11",
+    "english": "11. Check plain text emails.",
+    "vietnamese": "Kiểm tra email ở dạng văn bản thuần (plain text).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-12",
+    "sheet": "MAI(17)",
+    "cell": "A12",
+    "english": "12. Check HTML format emails.",
+    "vietnamese": "Kiểm tra email ở định dạng HTML.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-13",
+    "sheet": "MAI(17)",
+    "cell": "A13",
+    "english": "13. Check the email header and footer for the company logo, privacy policy, and other links.",
+    "vietnamese": "Kiểm tra phần header và footer của email — logo công ty, chính sách bảo mật và các liên kết khác hiển thị và dẫn đúng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-14",
+    "sheet": "MAI(17)",
+    "cell": "A14",
+    "english": "14. Check emails with attachments.",
+    "vietnamese": "Kiểm tra email có tệp đính kèm (attachments).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-15",
+    "sheet": "MAI(17)",
+    "cell": "A15",
+    "english": "15. Check to send email functionality to single, multiple or distribution list recipients.",
+    "vietnamese": "Kiểm tra chức năng gửi email tới người nhận đơn lẻ, nhiều người hoặc danh sách phân phối.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-16",
+    "sheet": "MAI(17)",
+    "cell": "A16",
+    "english": "16. Check if the reply to the email address is correct.",
+    "vietnamese": "Kiểm tra địa chỉ “Reply-To”/địa chỉ để trả lời có chính xác không.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "MAI-17",
+    "sheet": "MAI(17)",
+    "cell": "A17",
+    "english": "17. Check to send the high volume of emails.",
+    "vietnamese": "Kiểm tra gửi email với khối lượng lớn (gửi số lượng lớn email).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-01",
+    "sheet": "GRD(18)",
+    "cell": "A1",
+    "english": "1. The page loading symbol should be displayed when it’s taking longer than the default time to load the results page.",
+    "vietnamese": "Biểu tượng tải trang cần hiển thị nếu thời gian tải trang kết quả vượt mức mặc định.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-02",
+    "sheet": "GRD(18)",
+    "cell": "A2",
+    "english": "Check if all the search parameters are used to fetch data shown on the result grid.",
+    "vietnamese": "Kiểm tra xem tất cả tham số tìm kiếm có được dùng để lấy dữ liệu hiển thị trên lưới kết quả chưa.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-03",
+    "sheet": "GRD(18)",
+    "cell": "A3",
+    "english": "The total number of results should be displayed in the result grid.",
+    "vietnamese": "Tổng số lượng kết quả cần được hiển thị trên lưới kết quả.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-04",
+    "sheet": "GRD(18)",
+    "cell": "A4",
+    "english": "Search criteria used for searching should be displayed in the result grid.",
+    "vietnamese": "Các tiêu chí đã dùng để tìm kiếm cần được hiển thị trên lưới kết quả.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-05",
+    "sheet": "GRD(18)",
+    "cell": "A5",
+    "english": "Result grid values should be sorted by the default column.",
+    "vietnamese": "Giá trị trên lưới kết quả cần được sắp xếp theo cột mặc định.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-06",
+    "sheet": "GRD(18)",
+    "cell": "A6",
+    "english": "Sorted columns should be displayed with a sort icon.",
+    "vietnamese": "Các cột đang được sắp xếp cần hiển thị kèm biểu tượng sắp xếp.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-07",
+    "sheet": "GRD(18)",
+    "cell": "A7",
+    "english": "Result grids should include all the specified columns with the correct values.",
+    "vietnamese": "Lưới kết quả phải bao gồm tất cả các cột được chỉ định với giá trị chính xác.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC15_UI_101_ChuyenPipelineBang"
+    ]
+  },
+  {
+    "id": "GRD-08",
+    "sheet": "GRD(18)",
+    "cell": "A8",
+    "english": "Ascending and descending sorting functionality should work for columns supported by data sorting.",
+    "vietnamese": "Chức năng sắp xếp tăng dần và giảm dần phải hoạt động trên các cột có hỗ trợ sắp xếp.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-09",
+    "sheet": "GRD(18)",
+    "cell": "A9",
+    "english": "Result grids should be displayed with proper column and row spacing.",
+    "vietnamese": "Lưới kết quả cần hiển thị với khoảng cách hàng và cột hợp lý.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-10",
+    "sheet": "GRD(18)",
+    "cell": "A10",
+    "english": "Pagination should be enabled when there are more results than the default result count per page.",
+    "vietnamese": "Chức năng phân trang cần được bật nếu số kết quả vượt quá số lượng mặc định của mỗi trang.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-11",
+    "sheet": "GRD(18)",
+    "cell": "A11",
+    "english": "Check for Next, Previous, First and Last page pagination functionality.",
+    "vietnamese": "Kiểm tra chức năng các nút phân trang: Trang sau, Trang trước, Trang đầu và Trang cuối.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-12",
+    "sheet": "GRD(18)",
+    "cell": "A12",
+    "english": "Duplicate records should not be displayed in the results grid.",
+    "vietnamese": "Các bản ghi trùng lặp không được phép hiển thị trên lưới kết quả.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-13",
+    "sheet": "GRD(18)",
+    "cell": "A13",
+    "english": "Check if all the columns are visible and a horizontal scrollbar is enabled if necessary.",
+    "vietnamese": "Kiểm tra xem tất cả các cột đã hiển thị chưa và thanh cuộn ngang có tự động bật khi cần không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-14",
+    "sheet": "GRD(18)",
+    "cell": "A14",
+    "english": "Check the data for dynamic columns (columns whose values are calculated dynamically based on the other column values).",
+    "vietnamese": "Kiểm tra dữ liệu ở các cột động (các cột có giá trị được tính toán tự động dựa trên những cột khác).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi"
+    ]
+  },
+  {
+    "id": "GRD-15",
+    "sheet": "GRD(18)",
+    "cell": "A15",
+    "english": "For result grids showing reports, check the ‘Totals’ row and verify the total for every column.",
+    "vietnamese": "Với lưới kết quả dạng báo cáo, kiểm tra hàng ‘Tổng’ và xác minh tổng số của từng cột.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-16",
+    "sheet": "GRD(18)",
+    "cell": "A16",
+    "english": "For result grids showing reports, check the ‘Totals’ row data when pagination is enabled and the user gets navigated to the next page.",
+    "vietnamese": "Với lưới kết quả dạng báo cáo, kiểm tra dữ liệu hàng ‘Tổng’ khi bật phân trang và người dùng chuyển sang trang tiếp theo.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-17",
+    "sheet": "GRD(18)",
+    "cell": "A17",
+    "english": "Check if proper symbols are used for displaying column values e.g. % symbol should be displayed for percentage calculation.",
+    "vietnamese": "Kiểm tra xem có dùng đúng ký hiệu cho giá trị cột không, ví dụ: ký hiệu % cần hiển thị cho dữ liệu phần trăm.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GRD-18",
+    "sheet": "GRD(18)",
+    "cell": "A18",
+    "english": "Check result grid data to see if the date range is enabled.",
+    "vietnamese": "Kiểm tra dữ liệu trên lưới kết quả để xem bộ lọc khoảng thời gian (ngày tháng) có hoạt động không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-01",
+    "sheet": "WIN(9)",
+    "cell": "A1",
+    "english": "Check if the default window size is correct.",
+    "vietnamese": "Kiểm tra kích thước cửa sổ mặc định có chính xác không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-02",
+    "sheet": "WIN(9)",
+    "cell": "A2",
+    "english": "Check if the child window size is correct.",
+    "vietnamese": "Kiểm tra kích thước của cửa sổ con (child window) có chính xác không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-03",
+    "sheet": "WIN(9)",
+    "cell": "A3",
+    "english": "Check if there is any field on the page with default focus (in general, the focus should be set on the first input field of the screen).",
+    "vietnamese": "Kiểm tra xem có trường nào trên trang được đặt tiêu điểm (focus) mặc định không (thông thường, tiêu điểm nên nằm ở trường nhập liệu đầu tiên trên màn hình).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-04",
+    "sheet": "WIN(9)",
+    "cell": "A4",
+    "english": "Check if child windows are getting closed upon closing the parent/opener window.",
+    "vietnamese": "Kiểm tra xem các cửa sổ con có tự động đóng lại khi đóng cửa sổ cha/cửa sổ mở (parent/opener window) hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-05",
+    "sheet": "WIN(9)",
+    "cell": "A5",
+    "english": "If the child window is opened, the user should not be able to use or update any field in the background or parent window",
+    "vietnamese": "Khi cửa sổ con đang mở, người dùng không được phép sử dụng hoặc cập nhật bất kỳ trường nào ở cửa sổ nền hoặc cửa sổ cha.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC07_UI_101_MoWizardKhongTaoBai"
+    ]
+  },
+  {
+    "id": "WIN-06",
+    "sheet": "WIN(9)",
+    "cell": "A6",
+    "english": "Check the window to minimize, maximize, and close functionality.",
+    "vietnamese": "Kiểm tra chức năng thu nhỏ, phóng to và đóng cửa sổ.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-07",
+    "sheet": "WIN(9)",
+    "cell": "A7",
+    "english": "Check if the window is re-sizable.",
+    "vietnamese": "Kiểm tra xem cửa sổ có thể thay đổi kích thước được không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-08",
+    "sheet": "WIN(9)",
+    "cell": "A8",
+    "english": "Check the scroll bar functionality for parent and child windows.",
+    "vietnamese": "Kiểm tra chức năng thanh cuộn của cả cửa sổ cha và cửa sổ con.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "WIN-09",
+    "sheet": "WIN(9)",
+    "cell": "A9",
+    "english": "Check the cancel button functionality for the child window.",
+    "vietnamese": "Kiểm tra chức năng của nút hủy trên cửa sổ con.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC04_UI_101_HuyRoleUnicode",
+      "TC_UC07_UI_101_MoWizardKhongTaoBai",
+      "TC_UC08_UI_101_MoHuyTaoKeHoach",
+      "TC_UC09_UI_101_HuySuaNhanVienQa",
+      "TC_UC11_UI_102_HuyChinhSuaKhachHang",
+      "TC_UC14_UI_101_MoHuyDangKyVe",
+      "TC_UC21_UI_101_HuyCapTheMoi",
+      "TC_UC29_UI_101_MucTranAmVaVuot100",
+      "TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+      "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui"
+    ]
+  },
+  {
+    "id": "DAB-01",
+    "sheet": "DAB(23)",
+    "cell": "A1",
+    "english": "Check if the correct data is getting saved in the database upon a successful page submit.",
+    "vietnamese": "Kiểm tra dữ liệu có được lưu chính xác vào cơ sở dữ liệu sau khi gửi trang thành công không.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+      "TC_UC13_UI_103_TaoSuaNgungXeQa",
+      "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+    ]
+  },
+  {
+    "id": "DAB-02",
+    "sheet": "DAB(23)",
+    "cell": "A2",
+    "english": "Check values for columns that are not accepting null values.",
+    "vietnamese": "Kiểm tra giá trị cho các cột không chấp nhận giá trị null (không được để trống).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-03",
+    "sheet": "DAB(23)",
+    "cell": "A3",
+    "english": "Check for data integrity. Data should be stored in single or multiple tables based on the design.",
+    "vietnamese": "Kiểm tra tính toàn vẹn của dữ liệu. Dữ liệu phải được lưu trữ trong một hoặc nhiều bảng theo thiết kế.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-04",
+    "sheet": "DAB(23)",
+    "cell": "A4",
+    "english": "Index names should be given as per the standards e.g. IND_<Tablename>_<ColumnName>",
+    "vietnamese": "Tên chỉ mục (index) cần được đặt theo tiêu chuẩn, ví dụ: IND_<Tên_bảng>_<Tên_cột>.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-05",
+    "sheet": "DAB(23)",
+    "cell": "A5",
+    "english": "Tables should have a primary key column.",
+    "vietnamese": "Các bảng phải có cột khóa chính (primary key).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-06",
+    "sheet": "DAB(23)",
+    "cell": "A6",
+    "english": "Table columns should have description information available (except for audit columns like created date, created by, etc.)",
+    "vietnamese": "Các cột trong bảng phải có thông tin mô tả (ngoại trừ các cột kiểm toán như ngày tạo, người tạo, v.v.).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-07",
+    "sheet": "DAB(23)",
+    "cell": "A7",
+    "english": "For every database add/update operation logs should be added.",
+    "vietnamese": "Mọi thao tác thêm/cập nhật cơ sở dữ liệu cần có nhật ký (log) ghi lại.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-08",
+    "sheet": "DAB(23)",
+    "cell": "A8",
+    "english": "Required table indexes should be created.",
+    "vietnamese": "Các chỉ mục (index) cần thiết cho bảng phải được tạo.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-09",
+    "sheet": "DAB(23)",
+    "cell": "A9",
+    "english": "Check if data is committed to the database only when the operation is successfully completed.",
+    "vietnamese": "Kiểm tra dữ liệu chỉ được lưu (commit) vào cơ sở dữ liệu khi thao tác hoàn tất thành công.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC09_UI_101_HuySuaNhanVienQa",
+      "TC_UC11_UI_102_HuyChinhSuaKhachHang",
+      "TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+      "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+    ]
+  },
+  {
+    "id": "DAB-10",
+    "sheet": "DAB(23)",
+    "cell": "A10",
+    "english": "Data should be rolled back in case of failed transactions.",
+    "vietnamese": "Dữ liệu phải được hoàn tác (rollback) trong trường hợp giao dịch thất bại.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-11",
+    "sheet": "DAB(23)",
+    "cell": "A11",
+    "english": "Database name should be given as per the application type i.e., test, UAT, sandbox, live (though this is not a standard it is helpful for database maintenance)",
+    "vietnamese": "Tên cơ sở dữ liệu cần đặt theo loại ứng dụng (ví dụ: test, UAT, sandbox, live) để hỗ trợ bảo trì.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-12",
+    "sheet": "DAB(23)",
+    "cell": "A12",
+    "english": "Database logical names should be given according to the database name (again this is not standard but helpful for DB maintenance).",
+    "vietnamese": "Tên logic của cơ sở dữ liệu cần đặt theo tên cơ sở dữ liệu (để hỗ trợ bảo trì).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-13",
+    "sheet": "DAB(23)",
+    "cell": "A13",
+    "english": "Stored procedures should not be named with a prefix “sp_”",
+    "vietnamese": "Thủ tục lưu trữ (Stored procedure) không được đặt tên với tiền tố “sp_”.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-14",
+    "sheet": "DAB(23)",
+    "cell": "A14",
+    "english": "Check if values for table audit columns (like created date, created by, updated, updated by, is deleted, deleted data, deleted by, etc.) are populated properly.",
+    "vietnamese": "Kiểm tra giá trị các cột kiểm toán của bảng (như ngày tạo, người tạo, ngày cập nhật, người cập nhật, đã xóa, v.v.) được điền đúng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-15",
+    "sheet": "DAB(23)",
+    "cell": "A15",
+    "english": "Check if input data is not truncated while saving. The field length shown to the user on the page and in the database schema should be the same.",
+    "vietnamese": "Kiểm tra dữ liệu đầu vào không bị cắt bớt khi lưu. Độ dài trường trên trang và trong schema cơ sở dữ liệu phải khớp nhau.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC13_UI_103_TaoSuaNgungXeQa"
+    ]
+  },
+  {
+    "id": "DAB-16",
+    "sheet": "DAB(23)",
+    "cell": "A16",
+    "english": "Check numeric fields with minimum, maximum, and float values.",
+    "vietnamese": "Kiểm tra các trường số với giá trị tối thiểu, tối đa và số thực (float).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC21_UI_102_SoLuongTheVuotBien"
+    ]
+  },
+  {
+    "id": "DAB-17",
+    "sheet": "DAB(23)",
+    "cell": "A17",
+    "english": "Check numeric fields with negative values (for both acceptance and non-acceptance).",
+    "vietnamese": "Kiểm tra các trường số với giá trị âm (đối với cả trường hợp chấp nhận và không chấp nhận).",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-18",
+    "sheet": "DAB(23)",
+    "cell": "A18",
+    "english": "Check if the radio button and drop-down list options are saved correctly in the database.",
+    "vietnamese": "Kiểm tra xem các tùy chọn của nút radio và danh sách thả xuống có được lưu chính xác trong cơ sở dữ liệu không.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC13_UI_103_TaoSuaNgungXeQa"
+    ]
+  },
+  {
+    "id": "DAB-19",
+    "sheet": "DAB(23)",
+    "cell": "A19",
+    "english": "Check if the database fields are designed with the correct data type and data length.",
+    "vietnamese": "Kiểm tra các trường cơ sở dữ liệu được thiết kế với kiểu dữ liệu và độ dài dữ liệu phù hợp.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-20",
+    "sheet": "DAB(23)",
+    "cell": "A20",
+    "english": "Check if all table constraints like Primary key, Foreign key, etc. are implemented correctly.",
+    "vietnamese": "Kiểm tra tất cả các ràng buộc bảng như khóa chính, khóa ngoại, v.v. đã được triển khai chính xác chưa.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-21",
+    "sheet": "DAB(23)",
+    "cell": "A21",
+    "english": "Test stored procedures and triggers with sample input data.",
+    "vietnamese": "Kiểm thử thủ tục lưu trữ (stored procedure) và trigger với dữ liệu đầu vào mẫu.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-22",
+    "sheet": "DAB(23)",
+    "cell": "A22",
+    "english": "Input field leading and trailing spaces should be truncated before committing data to the database.",
+    "vietnamese": "Khoảng trắng thừa ở đầu và cuối trường nhập liệu phải được loại bỏ trước khi lưu dữ liệu vào cơ sở dữ liệu.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "DAB-23",
+    "sheet": "DAB(23)",
+    "cell": "A23",
+    "english": "Null values should not be allowed for the Primary key column.",
+    "vietnamese": "Giá trị null không được phép tồn tại đối với cột khóa chính.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-01",
+    "sheet": "IMG(14)",
+    "cell": "A1",
+    "english": "Check for the uploaded image path.",
+    "vietnamese": "Kiểm tra đường dẫn của ảnh đã tải lên.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-02",
+    "sheet": "IMG(14)",
+    "cell": "A2",
+    "english": "Check image upload and change functionality.",
+    "vietnamese": "Kiểm tra chức năng tải lên và thay đổi ảnh.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-03",
+    "sheet": "IMG(14)",
+    "cell": "A3",
+    "english": "Check image upload functionality with image files of different extensions (For Example, JPEG, PNG, BMP, etc.)",
+    "vietnamese": "Kiểm tra chức năng tải ảnh với các định dạng khác nhau (ví dụ: JPEG, PNG, BMP, v.v.).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-04",
+    "sheet": "IMG(14)",
+    "cell": "A4",
+    "english": "Check image upload functionality with images that have space or any other allowed special character in the file name.",
+    "vietnamese": "Kiểm tra chức năng tải ảnh với tên file chứa dấu cách hoặc các ký tự đặc biệt được phép.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-05",
+    "sheet": "IMG(14)",
+    "cell": "A5",
+    "english": "Check for duplicate name image upload.",
+    "vietnamese": "Kiểm tra việc tải lên ảnh trùng tên.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-06",
+    "sheet": "IMG(14)",
+    "cell": "A6",
+    "english": "Check the image upload with an image size greater than the max allowed size. Proper error messages should be displayed.",
+    "vietnamese": "Kiểm tra việc tải ảnh có dung lượng vượt quá giới hạn cho phép. Thông báo lỗi phù hợp phải được hiển thị.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-07",
+    "sheet": "IMG(14)",
+    "cell": "A7",
+    "english": "Check image upload functionality with file types other than images (For Example, txt, doc, pdf, exe, etc.). A proper error message should be displayed.",
+    "vietnamese": "Kiểm tra chức năng tải lên với các định dạng không phải ảnh (ví dụ: txt, doc, pdf, exe, v.v.). Thông báo lỗi phù hợp phải được hiển thị.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-08",
+    "sheet": "IMG(14)",
+    "cell": "A8",
+    "english": "Check if images of specified height and width (if defined) are accepted or otherwise rejected.",
+    "vietnamese": "Kiểm tra xem ảnh có chiều cao và chiều rộng quy định (nếu có) được chấp nhận hoặc bị từ chối đúng không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-09",
+    "sheet": "IMG(14)",
+    "cell": "A9",
+    "english": "The image upload progress bar should appear for large size images.",
+    "vietnamese": "Thanh tiến trình tải lên phải hiển thị đối với các ảnh có dung lượng lớn.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-10",
+    "sheet": "IMG(14)",
+    "cell": "A10",
+    "english": "Check if the cancel button functionality is working in between the upload process.",
+    "vietnamese": "Kiểm tra chức năng nút hủy có hoạt động trong quá trình tải lên không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-11",
+    "sheet": "IMG(14)",
+    "cell": "A11",
+    "english": "Check if the file selection dialog only shows the supported files listed.",
+    "vietnamese": "Kiểm tra xem hộp thoại chọn tệp có chỉ hiển thị các loại file được hỗ trợ hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-12",
+    "sheet": "IMG(14)",
+    "cell": "A12",
+    "english": "Check the multiple images upload functionality.",
+    "vietnamese": "Kiểm tra chức năng tải lên nhiều ảnh cùng lúc.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-13",
+    "sheet": "IMG(14)",
+    "cell": "A13",
+    "english": "Check image quality after upload. Image quality should not be changed after upload.",
+    "vietnamese": "Kiểm tra chất lượng ảnh sau khi tải lên. Chất lượng ảnh không được thay đổi sau khi tải lên.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "IMG-14",
+    "sheet": "IMG(14)",
+    "cell": "A14",
+    "english": "Check if the user is able to use/view the uploaded images.",
+    "vietnamese": "Kiểm tra xem người dùng có thể sử dụng/xem các ảnh đã tải lên không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-01",
+    "sheet": "EXP(12)",
+    "cell": "A1",
+    "english": "1. The file should get exported with the proper file extension.",
+    "vietnamese": "Tệp phải được xuất ra với phần mở rộng (file extension) chính xác.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-02",
+    "sheet": "EXP(12)",
+    "cell": "A2",
+    "english": "2. The file name for the exported Excel file should be as per the standards, For Example, if the file name is using the timestamp, it should get replaced properly with an actual timestamp at the time of exporting the file.",
+    "vietnamese": "Tên tệp của file Excel được xuất phải tuân theo tiêu chuẩn đặt tên. Ví dụ: nếu tên file sử dụng timestamp, thì timestamp phải được thay thế đúng bằng thời gian thực tại thời điểm xuất file.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-03",
+    "sheet": "EXP(12)",
+    "cell": "A3",
+    "english": "3. Check for date format if the exported Excel file contains the date columns.",
+    "vietnamese": "Kiểm tra định dạng ngày (date format) nếu file Excel được xuất có chứa các cột ngày tháng.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-04",
+    "sheet": "EXP(12)",
+    "cell": "A4",
+    "english": "4. Check the number formatting for numeric or currency values. Formatting should be the same as shown on the page.",
+    "vietnamese": "Kiểm tra định dạng số (number formatting) cho các giá trị số hoặc tiền tệ. Định dạng phải giống với định dạng hiển thị trên trang.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-05",
+    "sheet": "EXP(12)",
+    "cell": "A5",
+    "english": "5. The exported file should have columns with proper column names.",
+    "vietnamese": "File được xuất phải có các cột với tên cột (column name) chính xác và đầy đủ.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-06",
+    "sheet": "EXP(12)",
+    "cell": "A6",
+    "english": "6. Default page sorting should be carried out in the exported file as well.",
+    "vietnamese": "Thứ tự sắp xếp mặc định (default sorting) của dữ liệu trên trang cũng phải được áp dụng trong file được xuất.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-07",
+    "sheet": "EXP(12)",
+    "cell": "A7",
+    "english": "7. Excel file data should be formatted properly with header and footer text, date, page numbers, etc. values for all pages.",
+    "vietnamese": "Dữ liệu trong file Excel phải được định dạng đúng, bao gồm header, footer, ngày tháng, số trang, v.v. cho tất cả các trang.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-08",
+    "sheet": "EXP(12)",
+    "cell": "A8",
+    "english": "8. Check if the data displayed on the page and exported Excel file is the same.",
+    "vietnamese": "Kiểm tra xem dữ liệu hiển thị trên trang và dữ liệu trong file Excel được xuất có giống nhau hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-09",
+    "sheet": "EXP(12)",
+    "cell": "A9",
+    "english": "9. Check export functionality when pagination is enabled.",
+    "vietnamese": "Kiểm tra chức năng export khi trang có phân trang (pagination).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-10",
+    "sheet": "EXP(12)",
+    "cell": "A10",
+    "english": "10. Check if the export button is showing the proper icon according to the exported file type, For Example, Excel file icon for xls files",
+    "vietnamese": "Kiểm tra nút export hiển thị biểu tượng (icon) đúng với loại file được xuất. Ví dụ: biểu tượng Excel cho file .xls hoặc .xlsx.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-11",
+    "sheet": "EXP(12)",
+    "cell": "A11",
+    "english": "11. Check export functionality for files with very large size.",
+    "vietnamese": "Kiểm tra chức năng export đối với file có dung lượng rất lớn.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "EXP-12",
+    "sheet": "EXP(12)",
+    "cell": "A12",
+    "english": "12. Check export functionality for pages containing special characters. Check if these special characters are exported properly in the Excel file.",
+    "vietnamese": "Kiểm tra chức năng export đối với trang chứa các ký tự đặc biệt và xác nhận rằng các ký tự đặc biệt này được xuất đúng trong file Excel.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-01",
+    "sheet": "SEC(25)",
+    "cell": "A1",
+    "english": "1. Check for SQL injection attacks.",
+    "vietnamese": "Kiểm tra lỗ hổng SQL Injection.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "TC_UC07_UI_102_TimCauTrucVaXoa",
+      "TC_UC08_UI_102_TimQuyTacVaXoa",
+      "TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+      "TC_UC10_UI_102_TimCaKyTuDacBiet",
+      "TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+      "TC_UC14_UI_102_TimVeKyTuDacBiet",
+      "TC_UC16_UI_101_LocVeTruocGiaHan",
+      "TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+      "TC_UC22_UI_102_TimMatTheVaPhucHoi",
+      "TC_UC23_UI_101_HoaDonTimKhongThuTien",
+      "TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+      "TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+      "TC_UC27_UI_102_TimHoiThoaiKhongMoNham"
+    ]
+  },
+  {
+    "id": "SEC-02",
+    "sheet": "SEC(25)",
+    "cell": "A2",
+    "english": "2. Secure pages should use the HTTPS protocol.",
+    "vietnamese": "Các trang bảo mật phải sử dụng giao thức HTTPS.",
+    "coverage": "DEFERRED_DEPLOYED_TLS",
+    "reason": "Môi trường được yêu cầu là localhost HTTP; không kết luận đạt mã hóa đường truyền.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-03",
+    "sheet": "SEC(25)",
+    "cell": "A3",
+    "english": "3. Page crash should not reveal application or server info. The error page should be displayed for this.",
+    "vietnamese": "Khi trang bị crash, không được hiển thị thông tin ứng dụng hoặc máy chủ. Phải hiển thị trang lỗi.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+      "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC30_UI_103_HienThiTaiLaiVaResponsive"
+    ]
+  },
+  {
+    "id": "SEC-04",
+    "sheet": "SEC(25)",
+    "cell": "A4",
+    "english": "4. Escape special characters in the input.",
+    "vietnamese": "Các ký tự đặc biệt trong dữ liệu nhập vào phải được escape/xử lý đúng cách.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC13_UI_102_TimXeXssLiteral"
+    ]
+  },
+  {
+    "id": "SEC-05",
+    "sheet": "SEC(25)",
+    "cell": "A5",
+    "english": "5. Error messages should not reveal any sensitive information.",
+    "vietnamese": "Thông báo lỗi không được tiết lộ bất kỳ thông tin nhạy cảm nào.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC30_UI_102_AuditBatBuocLyDo"
+    ]
+  },
+  {
+    "id": "SEC-06",
+    "sheet": "SEC(25)",
+    "cell": "A6",
+    "english": "6. All credentials should be transferred over to an encrypted channel.",
+    "vietnamese": "Tất cả thông tin đăng nhập phải được truyền qua kênh mã hóa.",
+    "coverage": "DEFERRED_DEPLOYED_TLS",
+    "reason": "Môi trường được yêu cầu là localhost HTTP; không kết luận đạt mã hóa đường truyền.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-07",
+    "sheet": "SEC(25)",
+    "cell": "A7",
+    "english": "7. Test password security and password policy enforcement.",
+    "vietnamese": "Kiểm tra bảo mật mật khẩu và việc thực thi chính sách mật khẩu.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-08",
+    "sheet": "SEC(25)",
+    "cell": "A8",
+    "english": "8. Check the application logout functionality.",
+    "vietnamese": "Kiểm tra chức năng đăng xuất (logout) của ứng dụng.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-09",
+    "sheet": "SEC(25)",
+    "cell": "A9",
+    "english": "9. Check for Brute Force Attacks.",
+    "vietnamese": "Kiểm tra khả năng chống tấn công Brute Force.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-10",
+    "sheet": "SEC(25)",
+    "cell": "A10",
+    "english": "10. Cookie information should be stored in encrypted format only.",
+    "vietnamese": "Thông tin cookie phải được lưu trữ ở dạng mã hóa.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-11",
+    "sheet": "SEC(25)",
+    "cell": "A11",
+    "english": "11. Check session cookie duration and session termination after timeout or logout.",
+    "vietnamese": "Kiểm tra thời gian tồn tại của session cookie và việc kết thúc session sau khi timeout hoặc logout.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC02_UI_102_TruyCapSauLamMoi"
+    ]
+  },
+  {
+    "id": "SEC-12",
+    "sheet": "SEC(25)",
+    "cell": "A12",
+    "english": "11. Session tokens should be transmitted over a secured channel.",
+    "vietnamese": "Session token phải được truyền qua kênh bảo mật.",
+    "coverage": "DEFERRED_DEPLOYED_TLS",
+    "reason": "Môi trường được yêu cầu là localhost HTTP; không kết luận đạt mã hóa đường truyền.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-13",
+    "sheet": "SEC(25)",
+    "cell": "A13",
+    "english": "13. The password should not be stored in cookies.",
+    "vietnamese": "Mật khẩu không được lưu trữ trong cookie.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC02_UI_101_MatKhauKhongLuuCookie"
+    ]
+  },
+  {
+    "id": "SEC-14",
+    "sheet": "SEC(25)",
+    "cell": "A14",
+    "english": "14. Test for Denial of Service attacks.",
+    "vietnamese": "Kiểm tra tấn công từ chối dịch vụ (Denial of Service – DoS).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-15",
+    "sheet": "SEC(25)",
+    "cell": "A15",
+    "english": "15. Test for memory leakage.",
+    "vietnamese": "Kiểm tra rò rỉ bộ nhớ (memory leakage).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-16",
+    "sheet": "SEC(25)",
+    "cell": "A16",
+    "english": "16. Test unauthorized application access by manipulating variable values in the browser address bar.",
+    "vietnamese": "Kiểm tra truy cập trái phép vào ứng dụng bằng cách thay đổi giá trị biến trên thanh địa chỉ trình duyệt.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-17",
+    "sheet": "SEC(25)",
+    "cell": "A17",
+    "english": "17. Test file extension handling so that exe files are not uploaded or executed on the server.",
+    "vietnamese": "Kiểm tra xử lý phần mở rộng file để đảm bảo file .exe không được upload hoặc thực thi trên server.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-18",
+    "sheet": "SEC(25)",
+    "cell": "A18",
+    "english": "18. Sensitive fields like passwords and credit card information should not have to be autocomplete enabled.",
+    "vietnamese": "Các trường nhạy cảm như mật khẩu và thông tin thẻ tín dụng không được bật chức năng autocomplete.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-19",
+    "sheet": "SEC(25)",
+    "cell": "A19",
+    "english": "19. File upload functionality should use file type restrictions and also anti-virus for scanning uploaded files.",
+    "vietnamese": "Chức năng upload file phải có giới hạn loại file và sử dụng antivirus để quét file được upload.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-20",
+    "sheet": "SEC(25)",
+    "cell": "A20",
+    "english": "20. Check if directory listing is prohibited.",
+    "vietnamese": "Kiểm tra việc vô hiệu hóa directory listing.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-21",
+    "sheet": "SEC(25)",
+    "cell": "A21",
+    "english": "21. Passwords and other sensitive fields should be masked while typing.",
+    "vietnamese": "Mật khẩu và các trường nhạy cảm phải được che (mask) khi nhập.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_102_MatKhauVaBanPhim",
+      "TC_UC02_UI_101_MatKhauKhongLuuCookie",
+      "TC_UC05_UI_102_CheHaiOMatKhau"
+    ]
+  },
+  {
+    "id": "SEC-22",
+    "sheet": "SEC(25)",
+    "cell": "A22",
+    "english": "22. Check if forgot password functionality is secured with features like temporary password expiry after specified hours and security questions are asked before changing or requesting a new password.",
+    "vietnamese": "Kiểm tra chức năng quên mật khẩu đảm bảo mật khẩu tạm thời hết hạn sau thời gian quy định và có xác minh bảo mật trước khi thay đổi hoặc yêu cầu mật khẩu mới.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-23",
+    "sheet": "SEC(25)",
+    "cell": "A23",
+    "english": "23. Verify CAPTCHA functionality.",
+    "vietnamese": "Xác minh chức năng CAPTCHA.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-24",
+    "sheet": "SEC(25)",
+    "cell": "A24",
+    "english": "24. Check if important events are logged in log files.",
+    "vietnamese": "Kiểm tra các sự kiện quan trọng được ghi vào log file.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "SEC-25",
+    "sheet": "SEC(25)",
+    "cell": "A25",
+    "english": "25. Check if access privileges are implemented correctly.",
+    "vietnamese": "Kiểm tra việc phân quyền truy cập được triển khai đúng.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC02_UI_102_TruyCapSauLamMoi",
+      "TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+      "TC_UC06_UI_102_TaiLaiDungTabDuyet",
+      "TC_UC16_UI_102_TaiLaiVeGiuTrang",
+      "TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+      "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+      "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+    ]
+  },
+  {
+    "id": "PER-01",
+    "sheet": "PER(8)",
+    "cell": "A1",
+    "english": "1. Check if the page load time is within the acceptable range.",
+    "vietnamese": "Kiểm tra thời gian tải trang có nằm trong phạm vi chấp nhận được hay không.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC30_UI_103_HienThiTaiLaiVaResponsive"
+    ]
+  },
+  {
+    "id": "PER-02",
+    "sheet": "PER(8)",
+    "cell": "A2",
+    "english": "2. Check if the page loads on slow connections.",
+    "vietnamese": "Kiểm tra trang có tải được trên kết nối mạng chậm hay không.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-03",
+    "sheet": "PER(8)",
+    "cell": "A3",
+    "english": "3. Check the response time for any action under light, normal, moderate, and heavy load conditions.",
+    "vietnamese": "Kiểm tra thời gian phản hồi cho mọi hành động trong điều kiện tải nhẹ, bình thường, trung bình và tải nặng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-04",
+    "sheet": "PER(8)",
+    "cell": "A4",
+    "english": "4. Check the performance of database stored procedures and triggers.",
+    "vietnamese": "Kiểm tra hiệu năng của các stored procedure và trigger trong cơ sở dữ liệu.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-05",
+    "sheet": "PER(8)",
+    "cell": "A5",
+    "english": "5. Check the database query execution time.",
+    "vietnamese": "Kiểm tra thời gian thực thi các truy vấn cơ sở dữ liệu.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-06",
+    "sheet": "PER(8)",
+    "cell": "A6",
+    "english": "6. Check for load testing of the application.",
+    "vietnamese": "Kiểm tra kiểm thử tải (Load Testing) của ứng dụng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-07",
+    "sheet": "PER(8)",
+    "cell": "A7",
+    "english": "7. Check for Stress testing of the application.",
+    "vietnamese": "Kiểm tra kiểm thử chịu tải cao (Stress Testing) của ứng dụng.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "PER-08",
+    "sheet": "PER(8)",
+    "cell": "A8",
+    "english": "8. Check CPU and memory usage under peak load conditions.",
+    "vietnamese": "Kiểm tra mức sử dụng CPU và bộ nhớ khi hệ thống ở điều kiện tải cao nhất.",
+    "coverage": "OUTSIDE_WEBUI",
+    "reason": "Cần công cụ hoặc môi trường khác; không tạo test API trong đợt này.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-01",
+    "sheet": "GEN(31)",
+    "cell": "A1",
+    "english": "1. All mandatory fields should be validated and indicated by an asterisk (*) symbol.",
+    "vietnamese": "Tất cả các trường bắt buộc phải được kiểm tra tính hợp lệ (validate) và được đánh dấu bằng ký hiệu dấu sao (*).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC08_UI_101_MoHuyTaoKeHoach",
+      "TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+      "TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+      "TC_UC30_UI_102_AuditBatBuocLyDo"
+    ]
+  },
+  {
+    "id": "GEN-02",
+    "sheet": "GEN(31)",
+    "cell": "A2",
+    "english": "2. Validation error messages should be displayed properly and in the correct position.",
+    "vietnamese": "Các thông báo lỗi xác thực phải được hiển thị đúng cách và ở đúng vị trí.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_101_SuaEmailGiuDuLieu",
+      "TC_UC05_UI_101_GiuHoSoSauLoi",
+      "TC_UC08_UI_101_MoHuyTaoKeHoach",
+      "TC_UC22_UI_101_TraBienSoKhongTonTai",
+      "TC_UC30_UI_102_AuditBatBuocLyDo"
+    ]
+  },
+  {
+    "id": "GEN-03",
+    "sheet": "GEN(31)",
+    "cell": "A3",
+    "english": "3. All error messages should be displayed in the same CSS style (For Example, using red color)",
+    "vietnamese": "Tất cả các thông báo lỗi phải được hiển thị theo cùng một kiểu định dạng CSS (Ví dụ: sử dụng màu đỏ).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-04",
+    "sheet": "GEN(31)",
+    "cell": "A4",
+    "english": "4. General confirmation messages should be displayed using CSS style other than error message style (For Example, using green color)",
+    "vietnamese": "Các thông báo xác nhận chung phải được hiển thị bằng kiểu CSS khác với kiểu của thông báo lỗi (Ví dụ: sử dụng màu xanh lá cây).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-05",
+    "sheet": "GEN(31)",
+    "cell": "A5",
+    "english": "5. Tooltips text should be meaningful.",
+    "vietnamese": "Nội dung văn bản của các chú giải công cụ (tooltips) phải có ý nghĩa và rõ ràng.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-06",
+    "sheet": "GEN(31)",
+    "cell": "A6",
+    "english": "6. Drop-down fields should have the first entry as blank or text like “Select”.",
+    "vietnamese": "Các trường trình đơn thả xuống (drop-down) phải có mục nhập đầu tiên là khoảng trống hoặc văn bản như \"Chọn\" (Select).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-07",
+    "sheet": "GEN(31)",
+    "cell": "A7",
+    "english": "7. ‘Delete functionality’ for any record on the page should ask for a confirmation.",
+    "vietnamese": "Chức năng xóa (Delete) đối với bất kỳ bản ghi nào trên trang đều phải yêu cầu người dùng xác nhận lại trước khi thực hiện.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+      "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+    ]
+  },
+  {
+    "id": "GEN-08",
+    "sheet": "GEN(31)",
+    "cell": "A8",
+    "english": "8. Select/deselect all records option should be provided if page supports record add/delete/update functionality",
+    "vietnamese": "Tùy chọn chọn/bỏ chọn tất cả các bản ghi (select/deselect all) nên được cung cấp nếu trang hỗ trợ chức năng thêm/xóa/cập nhật bản ghi.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-09",
+    "sheet": "GEN(31)",
+    "cell": "A9",
+    "english": "9. Amount values should be displayed with the correct currency symbols.",
+    "vietnamese": "Các giá trị số tiền phải được hiển thị kèm theo đúng ký hiệu tiền tệ.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-10",
+    "sheet": "GEN(31)",
+    "cell": "A10",
+    "english": "10. Default page sorting should be provided.",
+    "vietnamese": "Trang phải có tính năng sắp xếp mặc định (default sorting).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-11",
+    "sheet": "GEN(31)",
+    "cell": "A11",
+    "english": "11. Reset button functionality should set default values for all fields.",
+    "vietnamese": "Chức năng của nút Làm mới (Reset) phải khôi phục tất cả các trường về lại giá trị mặc định.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC03_UI_102_XoaBoLocBangNut",
+      "TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+      "TC_UC20_UI_101_TimLichSuVaXoaLoc",
+      "TC_UC24_UI_101_XoaLocHoaDon",
+      "TC_UC27_UI_101_LamMoiTicketQuanTri"
+    ]
+  },
+  {
+    "id": "GEN-12",
+    "sheet": "GEN(31)",
+    "cell": "A12",
+    "english": "12. All numeric values should be formatted properly.",
+    "vietnamese": "Tất cả các giá trị số phải được định dạng chính xác (ví dụ: dấu phẩy ngăn cách hàng nghìn).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-13",
+    "sheet": "GEN(31)",
+    "cell": "A13",
+    "english": "13. Input fields should be checked for the max field value. Input values greater than the specified max limit should not be accepted or stored in the database.",
+    "vietnamese": "Các trường nhập liệu phải được kiểm tra giá trị tối đa (max length/value). Các giá trị nhập vào lớn hơn giới hạn tối đa được chỉ định sẽ không được chấp nhận hoặc không được lưu vào cơ sở dữ liệu.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC12_UI_101_BanKinhAmBiChan",
+      "TC_UC21_UI_102_SoLuongTheVuotBien",
+      "TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+      "TC_UC29_UI_101_MucTranAmVaVuot100",
+      "TC_UC29_UI_102_MucTranBien0Va100KhongLuu"
+    ]
+  },
+  {
+    "id": "GEN-14",
+    "sheet": "GEN(31)",
+    "cell": "A14",
+    "english": "14. Check all input fields for special characters.",
+    "vietnamese": "Kiểm tra tất cả các trường nhập liệu đối với các ký tự đặc biệt.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_101_SuaEmailGiuDuLieu",
+      "TC_UC04_UI_101_HuyRoleUnicode",
+      "TC_UC05_UI_101_GiuHoSoSauLoi",
+      "TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+      "TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+      "TC_UC19_UI_102_GhiChuCheckoutUnicode",
+      "TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+      "TC_UC28_UI_101_SoanTinUnicodeKhongGui",
+      "TC_UC13_UI_103_TaoSuaNgungXeQa"
+    ]
+  },
+  {
+    "id": "GEN-15",
+    "sheet": "GEN(31)",
+    "cell": "A15",
+    "english": "15. Field labels should be standard e.g., the field accepting the user’s first name should be labeled properly as ‘First Name’.",
+    "vietnamese": "Các nhãn trường (field labels) phải theo tiêu chuẩn chung, ví dụ: trường nhận tên của người dùng phải được gắn nhãn hợp lý là ‘Tên’ (First Name).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-16",
+    "sheet": "GEN(31)",
+    "cell": "A16",
+    "english": "16. Check page sorting functionality after add/edit/delete operations on any record.",
+    "vietnamese": "Kiểm tra chức năng sắp xếp trang sau khi thực hiện các thao tác thêm/sửa/xóa trên bất kỳ bản ghi nào.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-17",
+    "sheet": "GEN(31)",
+    "cell": "A17",
+    "english": "17. Check for timeout functionality. Timeout values should be configurable. Check application behavior after the operation timeout.",
+    "vietnamese": "Kiểm tra chức năng hết thời gian chờ (timeout). Các giá trị timeout phải cấu hình được. Kiểm tra hành vi của ứng dụng sau khi thao tác bị quá giờ.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-18",
+    "sheet": "GEN(31)",
+    "cell": "A18",
+    "english": "18. Check the cookies used in the application.",
+    "vietnamese": "Kiểm tra các cookie được sử dụng trong ứng dụng.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-19",
+    "sheet": "GEN(31)",
+    "cell": "A19",
+    "english": "19. Check if the downloadable files are pointing to the correct file path.",
+    "vietnamese": "Kiểm tra xem các tệp có thể tải xuống có trỏ đúng đến đường dẫn tệp hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-20",
+    "sheet": "GEN(31)",
+    "cell": "A20",
+    "english": "20. All resource keys should be configurable in config files or databases instead of hard coding.",
+    "vietnamese": "Tất cả các khóa tài nguyên (resource keys) phải cấu hình được trong tệp cấu hình (config) hoặc cơ sở dữ liệu thay vì bị gắn cứng (hard-coding) vào mã nguồn.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-21",
+    "sheet": "GEN(31)",
+    "cell": "A21",
+    "english": "21. Standard conventions should be followed throughout for naming resource keys.",
+    "vietnamese": "Các quy ước tiêu chuẩn phải được tuân thủ xuyên suốt khi đặt tên cho các khóa tài nguyên.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-22",
+    "sheet": "GEN(31)",
+    "cell": "A22",
+    "english": "22. Validate markups for all web pages (validate HTML and CSS for syntax errors) to make sure they are compliant with the standards.",
+    "vietnamese": "Xác thực mã đánh dấu (markup) cho tất cả các trang web (kiểm tra lỗi cú pháp HTML và CSS) để đảm bảo chúng tuân thủ các tiêu chuẩn web.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-23",
+    "sheet": "GEN(31)",
+    "cell": "A23",
+    "english": "23. Application crashes or unavailable pages should be redirected to the error page.",
+    "vietnamese": "Các trường hợp ứng dụng bị lỗi (crash) hoặc các trang không khả dụng (unavailable) phải được chuyển hướng đến trang thông báo lỗi.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-24",
+    "sheet": "GEN(31)",
+    "cell": "A24",
+    "english": "24. Check the text on all pages for spelling and grammatical errors.",
+    "vietnamese": "Kiểm tra văn bản trên tất cả các trang để tìm lỗi chính tả và ngữ pháp.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-25",
+    "sheet": "GEN(31)",
+    "cell": "A25",
+    "english": "25. Check numeric input fields with character input values. A proper validation message should appear.",
+    "vietnamese": "Kiểm tra các trường nhập số với dữ liệu đầu vào là ký tự chữ cái. Ứng dụng phải hiển thị một thông báo lỗi hợp lệ.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC12_UI_101_BanKinhAmBiChan",
+      "TC_UC12_UI_102_BanKinhKhongNhanChu"
+    ]
+  },
+  {
+    "id": "GEN-26",
+    "sheet": "GEN(31)",
+    "cell": "A26",
+    "english": "26. Check for negative numbers if allowed for numeric fields.",
+    "vietnamese": "Kiểm tra việc nhập số âm nếu trường dữ liệu số đó cho phép.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC12_UI_101_BanKinhAmBiChan",
+      "TC_UC21_UI_102_SoLuongTheVuotBien",
+      "TC_UC29_UI_101_MucTranAmVaVuot100"
+    ]
+  },
+  {
+    "id": "GEN-27",
+    "sheet": "GEN(31)",
+    "cell": "A27",
+    "english": "27. Check the number of fields with decimal number values.",
+    "vietnamese": "Kiểm tra các trường dữ liệu dạng số với các giá trị số thập phân.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC29_UI_101_MucTranAmVaVuot100",
+      "TC_UC29_UI_102_MucTranBien0Va100KhongLuu"
+    ]
+  },
+  {
+    "id": "GEN-28",
+    "sheet": "GEN(31)",
+    "cell": "A28",
+    "english": "28. Check the functionality of buttons available on all pages.",
+    "vietnamese": "Kiểm tra chức năng của tất cả các nút (buttons) hiện có trên mọi trang.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+      "TC_UC07_UI_101_MoWizardKhongTaoBai",
+      "TC_UC10_UI_101_DieuHuongTuan",
+      "TC_UC14_UI_101_MoHuyDangKyVe",
+      "TC_UC15_UI_101_ChuyenPipelineBang",
+      "TC_UC16_UI_102_TaiLaiVeGiuTrang",
+      "TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+      "TC_UC17_UI_102_DanhSachDatChoTaiLai",
+      "TC_UC18_UI_101_ChuyenCheckInCheckOut",
+      "TC_UC19_UI_101_ChuyenCheckOutCheckIn",
+      "TC_UC21_UI_101_HuyCapTheMoi",
+      "TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+      "TC_UC27_UI_101_LamMoiTicketQuanTri",
+      "TC_UC28_UI_102_TaiLaiHoiThoaiChat"
+    ]
+  },
+  {
+    "id": "GEN-29",
+    "sheet": "GEN(31)",
+    "cell": "A29",
+    "english": "29. The user should not be able to submit a page twice by pressing the submit button in quick succession.",
+    "vietnamese": "Người dùng không được phép gửi (submit) trang hai lần bằng cách nhấn nút gửi liên tục trong thời gian cực ngắn.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GEN-30",
+    "sheet": "GEN(31)",
+    "cell": "A30",
+    "english": "30. Divide by zero errors should be handled for any calculations.",
+    "vietnamese": "Các lỗi chia cho 0 (Divide by zero) phải được xử lý tốt cho mọi phép tính toán.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi"
+    ]
+  },
+  {
+    "id": "GEN-31",
+    "sheet": "GEN(31)",
+    "cell": "A31",
+    "english": "31. Input data with the first and last position blank should be handled correctly.",
+    "vietnamese": "Dữ liệu đầu vào có khoảng trắng ở vị trí đầu và cuối (leading/trailing spaces) phải được xử lý chính xác (thường là tự động cắt bỏ/trim).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+      "TC_UC23_UI_101_HoaDonTimKhongThuTien"
+    ]
+  },
+  {
+    "id": "GUI-01",
+    "sheet": "GUI(25)",
+    "cell": "A1",
+    "english": "1. All fields on the page (For Example, text box, radio options, drop-down lists) should be aligned properly.",
+    "vietnamese": "Tất cả các trường trên trang (Ví dụ: hộp văn bản/text box, nút radio, danh sách thả xuống/drop-down list) phải được căn chỉnh hợp lý (aligned properly).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-02",
+    "sheet": "GUI(25)",
+    "cell": "A2",
+    "english": "2. Numeric values should be justified correctly unless specified otherwise.",
+    "vietnamese": "Các giá trị số phải được căn lề chính xác (thường là căn phải đối với số liệu) trừ khi có quy định khác.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-03",
+    "sheet": "GUI(25)",
+    "cell": "A3",
+    "english": "3. Enough space should be provided between field labels, columns, rows, error messages, etc.",
+    "vietnamese": "Phải có đủ khoảng trắng (khoảng cách) giữa các nhãn trường (field labels), cột, hàng, thông báo lỗi, v.v. để đảm bảo tính thẩm mỹ và dễ nhìn.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-04",
+    "sheet": "GUI(25)",
+    "cell": "A4",
+    "english": "4. The scrollbar should be enabled only when necessary.",
+    "vietnamese": "Thanh cuộn (scrollbar) chỉ nên được kích hoạt xuất hiện khi thật sự cần thiết.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC30_UI_103_HienThiTaiLaiVaResponsive"
+    ]
+  },
+  {
+    "id": "GUI-05",
+    "sheet": "GUI(25)",
+    "cell": "A5",
+    "english": "5. Font size, style, and color for headline, description text, labels, infield data, and grid info should be standard as specified in SRS.",
+    "vietnamese": "Kích thước phông chữ, kiểu dáng và màu sắc cho tiêu đề, văn bản mô tả, nhãn, dữ liệu trong trường và thông tin dạng lưới (grid info) phải chuẩn hóa theo quy định trong SRS (Tài liệu Đặc tả Yêu cầu Phần mềm).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-06",
+    "sheet": "GUI(25)",
+    "cell": "A6",
+    "english": "6. The description text box should be multi-lined.",
+    "vietnamese": "Hộp văn bản mô tả (description text box) phải cho phép nhập nhiều dòng (multi-lined).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC04_UI_101_HuyRoleUnicode",
+      "TC_UC19_UI_102_GhiChuCheckoutUnicode",
+      "TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+      "TC_UC28_UI_101_SoanTinUnicodeKhongGui"
+    ]
+  },
+  {
+    "id": "GUI-07",
+    "sheet": "GUI(25)",
+    "cell": "A7",
+    "english": "7. Disabled fields should be greyed out and users should not be able to set focus on these fields.",
+    "vietnamese": "Các trường bị vô hiệu hóa (disabled fields) phải được làm mờ (chuyển sang màu xám) và người dùng không thể đặt tiêu điểm (set focus/click) vào các trường này.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-08",
+    "sheet": "GUI(25)",
+    "cell": "A8",
+    "english": "8. Upon clicking on the input text field, the mouse arrow pointer should get changed to the cursor.",
+    "vietnamese": "Khi nhấp vào trường nhập văn bản, con trỏ chuột dạng mũi tên phải chuyển thành con trỏ nhập liệu (cursor/I-beam).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-09",
+    "sheet": "GUI(25)",
+    "cell": "A9",
+    "english": "9. The user should not be able to type in the drop-down select list.",
+    "vietnamese": "Người dùng không được phép gõ/nhập chữ trực tiếp vào danh sách chọn thả xuống (drop-down select list), ngoại trừ các trường hợp thiết kế dạng combobox có hỗ trợ tìm kiếm.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-10",
+    "sheet": "GUI(25)",
+    "cell": "A10",
+    "english": "10. Information filled out by users should remain intact when there is an error message on the page submitted. The user should be able to submit the form again by correcting the errors.",
+    "vietnamese": "Thông tin do người dùng đã điền phải được giữ nguyên (không bị xóa mất) khi có thông báo lỗi trả về sau khi nhấn Gửi (Submit). Người dùng có thể gửi lại biểu mẫu (form) sau khi đã sửa các lỗi đó.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_101_SuaEmailGiuDuLieu",
+      "TC_UC05_UI_101_GiuHoSoSauLoi",
+      "TC_UC09_UI_101_HuySuaNhanVienQa",
+      "TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+      "TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+      "TC_UC13_UI_103_TaoSuaNgungXeQa"
+    ]
+  },
+  {
+    "id": "GUI-11",
+    "sheet": "GUI(25)",
+    "cell": "A11",
+    "english": "11. Check if proper field labels are being used in error messages.",
+    "vietnamese": "Kiểm tra xem các nhãn trường (field labels) có được sử dụng chính xác bên trong câu thông báo lỗi tương ứng hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-12",
+    "sheet": "GUI(25)",
+    "cell": "A12",
+    "english": "12. Drop-down field values should be displayed in defined sort order.",
+    "vietnamese": "Các giá trị trong trường thả xuống (drop-down list) phải được hiển thị theo đúng thứ tự sắp xếp đã được định nghĩa.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-13",
+    "sheet": "GUI(25)",
+    "cell": "A13",
+    "english": "13. Tab and Shift+Tab order should work properly.",
+    "vietnamese": "Thứ tự di chuyển bằng phím Tab và Shift+Tab phải hoạt động chính xác (chuyển qua lại giữa các thành phần trên trang theo đúng luồng mượt mà).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_102_MatKhauVaBanPhim",
+      "TC_UC05_UI_102_CheHaiOMatKhau",
+      "TC_UC12_UI_102_BanKinhKhongNhanChu",
+      "TC_UC25_UI_102_DieuHuongBanPhimBieuDo",
+      "TC_UC28_UI_101_SoanTinUnicodeKhongGui"
+    ]
+  },
+  {
+    "id": "GUI-14",
+    "sheet": "GUI(25)",
+    "cell": "A14",
+    "english": "14. Default radio options should be pre-selected on the page load.",
+    "vietnamese": "Các tùy chọn nút radio mặc định phải được chọn sẵn (pre-selected) ngay khi tải trang.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-15",
+    "sheet": "GUI(25)",
+    "cell": "A15",
+    "english": "15. Field-specific and page-level help messages should be available.",
+    "vietnamese": "Phải có sẵn các thông báo trợ giúp (help messages) dành riêng cho từng trường (field-specific) và cho toàn bộ trang (page-level).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-16",
+    "sheet": "GUI(25)",
+    "cell": "A16",
+    "english": "16. Check if the correct fields are highlighted in case of errors.",
+    "vietnamese": "Kiểm tra xem các trường bị sai có được làm nổi bật (highlight) chính xác trong trường hợp xảy ra lỗi hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-17",
+    "sheet": "GUI(25)",
+    "cell": "A17",
+    "english": "17. Check if the drop-down list options are readable and not truncated due to field size limits.",
+    "vietnamese": "Kiểm tra xem các tùy chọn trong danh sách thả xuống có đọc được rõ ràng và không bị cắt xén (truncated) do giới hạn về kích thước của trường hiển thị hay không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-18",
+    "sheet": "GUI(25)",
+    "cell": "A18",
+    "english": "18. All buttons on the page should be accessible with keyboard shortcuts and the user should be able to perform all operations using a keyboard.",
+    "vietnamese": "Tất cả các nút (buttons) trên trang phải có thể truy cập được bằng phím tắt và người dùng có thể thực hiện mọi thao tác chỉ bằng bàn phím.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC25_UI_102_DieuHuongBanPhimBieuDo"
+    ]
+  },
+  {
+    "id": "GUI-19",
+    "sheet": "GUI(25)",
+    "cell": "A19",
+    "english": "19. Check all pages for broken images.",
+    "vietnamese": "Kiểm tra tất cả các trang xem có hình ảnh bị lỗi/vỡ (broken images) không.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC30_UI_103_HienThiTaiLaiVaResponsive"
+    ]
+  },
+  {
+    "id": "GUI-20",
+    "sheet": "GUI(25)",
+    "cell": "A20",
+    "english": "20. Check all pages for broken links.",
+    "vietnamese": "Kiểm tra tất cả các trang xem có liên kết bị hỏng (broken links/dead links) không.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-21",
+    "sheet": "GUI(25)",
+    "cell": "A21",
+    "english": "21. All pages should have a title.",
+    "vietnamese": "Tất cả các trang đều phải có tiêu đề (title).",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC02_UI_102_TruyCapSauLamMoi",
+      "TC_UC16_UI_102_TaiLaiVeGiuTrang",
+      "TC_UC17_UI_102_DanhSachDatChoTaiLai",
+      "TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+      "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "TC_UC30_UI_103_HienThiTaiLaiVaResponsive"
+    ]
+  },
+  {
+    "id": "GUI-22",
+    "sheet": "GUI(25)",
+    "cell": "A22",
+    "english": "22. Confirmation messages should be displayed before performing any updates or deleting operations.",
+    "vietnamese": "Các thông báo xác nhận (Confirmation messages) phải được hiển thị trước khi thực hiện bất kỳ thao tác cập nhật (update) hoặc xóa (delete) nào.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+      "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+    ]
+  },
+  {
+    "id": "GUI-23",
+    "sheet": "GUI(25)",
+    "cell": "A23",
+    "english": "23. Hourglass should be displayed when the application is busy.",
+    "vietnamese": "Biểu tượng đồng hồ cát (hoặc con trỏ vòng xoay/loading spinner) phải được hiển thị báo hiệu khi ứng dụng đang xử lý (busy).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-24",
+    "sheet": "GUI(25)",
+    "cell": "A24",
+    "english": "24. Page text should be left-justified.",
+    "vietnamese": "Văn bản thông thường trên trang nên được căn trái (left-justified).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "GUI-25",
+    "sheet": "GUI(25)",
+    "cell": "A25",
+    "english": "25. The user should be able to select only one radio option and any combination for checkboxes.",
+    "vietnamese": "Người dùng chỉ được phép chọn duy nhất một tùy chọn đối với nút radio (radio option) và có thể chọn nhiều kết hợp bất kỳ đối với hộp kiểm (checkboxes).",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "FIL-01",
+    "sheet": "FIL(5)",
+    "cell": "A1",
+    "english": "1. The user should be able to filter results using all parameters on the page.",
+    "vietnamese": "Người dùng phải có khả năng lọc kết quả bằng cách sử dụng tất cả các tham số (parameters) hiện có trên trang.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+      "TC_UC07_UI_102_TimCauTrucVaXoa",
+      "TC_UC08_UI_102_TimQuyTacVaXoa",
+      "TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+      "TC_UC10_UI_102_TimCaKyTuDacBiet",
+      "TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+      "TC_UC13_UI_102_TimXeXssLiteral",
+      "TC_UC14_UI_102_TimVeKyTuDacBiet",
+      "TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+      "TC_UC16_UI_101_LocVeTruocGiaHan",
+      "TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+      "TC_UC20_UI_101_TimLichSuVaXoaLoc",
+      "TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+      "TC_UC22_UI_102_TimMatTheVaPhucHoi",
+      "TC_UC23_UI_101_HoaDonTimKhongThuTien",
+      "TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+      "TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+      "TC_UC27_UI_102_TimHoiThoaiKhongMoNham"
+    ]
+  },
+  {
+    "id": "FIL-02",
+    "sheet": "FIL(5)",
+    "cell": "A2",
+    "english": "2. Refine search functionality should load the search page with all user-selected search parameters.",
+    "vietnamese": "Chức năng tinh chỉnh tìm kiếm (Refine search) phải tải lại trang tìm kiếm, đồng thời giữ nguyên tất cả các tham số tìm kiếm mà người dùng đã chọn trước đó.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+      "TC_UC06_UI_102_TaiLaiDungTabDuyet",
+      "TC_UC10_UI_101_DieuHuongTuan"
+    ]
+  },
+  {
+    "id": "FIL-03",
+    "sheet": "FIL(5)",
+    "cell": "A3",
+    "english": "3. When there are at least one filter criteria required to perform the search operation, then make sure that the proper error message is displayed when the user submits the page without selecting any filter criteria.",
+    "vietnamese": "Trong trường hợp yêu cầu bắt buộc phải có ít nhất một tiêu chí lọc để thực hiện thao tác tìm kiếm, hãy đảm bảo rằng thông báo lỗi phù hợp sẽ được hiển thị nếu người dùng nhấn gửi (submit) mà không chọn bất kỳ tiêu chí lọc nào.",
+    "coverage": "MANUAL_OR_FUTURE_UI",
+    "reason": "Chưa tự động hóa nguyên tắc này; cần thiết kế tiếp/đánh giá visual hoặc tính áp dụng theo màn hình.",
+    "testCases": []
+  },
+  {
+    "id": "FIL-04",
+    "sheet": "FIL(5)",
+    "cell": "A4",
+    "english": "4. When at least one filter criteria selection is not compulsory, the user should be able to submit the page and the default search criteria should be used to query results.",
+    "vietnamese": "Trong trường hợp việc chọn tiêu chí lọc là không bắt buộc, người dùng vẫn có thể thực hiện tìm kiếm thành công và các tiêu chí tìm kiếm mặc định (default search criteria) sẽ được hệ thống sử dụng để truy vấn kết quả.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "TC_UC03_UI_102_XoaBoLocBangNut",
+      "TC_UC07_UI_102_TimCauTrucVaXoa",
+      "TC_UC08_UI_102_TimQuyTacVaXoa",
+      "TC_UC10_UI_102_TimCaKyTuDacBiet",
+      "TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+      "TC_UC16_UI_101_LocVeTruocGiaHan",
+      "TC_UC24_UI_101_XoaLocHoaDon",
+      "TC_UC27_UI_101_LamMoiTicketQuanTri"
+    ]
+  },
+  {
+    "id": "FIL-05",
+    "sheet": "FIL(5)",
+    "cell": "A5",
+    "english": "5. Proper validation messages should be displayed for all invalid values for filter criteria.",
+    "vietnamese": "Các thông báo lỗi xác thực (validation messages) phù hợp phải được hiển thị đối với tất cả các giá trị nhập vào không hợp lệ (invalid values) của các tiêu chí lọc.",
+    "coverage": "AUTOMATED_UI_PARTIAL",
+    "reason": "Kiểm tra qua hành vi UI; không suy ra đã kiểm tra toàn bộ database, security hoặc performance.",
+    "testCases": [
+      "TC_UC12_UI_101_BanKinhAmBiChan",
+      "TC_UC22_UI_101_TraBienSoKhongTonTai"
+    ]
+  }
+]

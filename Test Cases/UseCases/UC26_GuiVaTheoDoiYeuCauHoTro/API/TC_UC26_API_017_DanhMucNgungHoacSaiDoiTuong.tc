@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối danh mục hỗ trợ đã ngưng hoặc sai đối tượng</description>
+   <name>TC_UC26_API_017_DanhMucNgungHoacSaiDoiTuong</name>
+   <tag>uc26,api,validation,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a4812759-7e0a-5853-8f3b-a545991fdb13</testCaseGuid>
+</TestCaseEntity>

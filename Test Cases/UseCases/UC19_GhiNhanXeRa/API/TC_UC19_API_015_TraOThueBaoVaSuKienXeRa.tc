@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Hoàn tất xe ra của thuê bao và đối chiếu tài nguyên giữ chỗ</description>
+   <name>TC_UC19_API_015_TraOThueBaoVaSuKienXeRa</name>
+   <tag>uc19,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a6f32668-5fcd-43ea-96c3-7e62cfedf396</testCaseGuid>
+</TestCaseEntity>

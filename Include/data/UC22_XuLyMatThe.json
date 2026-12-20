@@ -535,7 +535,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -571,7 +571,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -609,7 +609,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -624,5 +624,179 @@
     "route": "/admin/lost",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC22_UI_101_TraBienSoKhongTonTai",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Nhập biển số QA không tồn tại vào form báo mất, không tạo phiếu",
+    "role": "parking_manager",
+    "route": "/admin/lost/form",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-02, FIL-05; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-02",
+      "FIL-05"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_101_TraBienSoKhongTonTai",
+    "guid": "272c4c8e-6c27-5e5f-8ca0-9d9eead930a2",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC22_UI_102_TimMatTheVaPhucHoi",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm phiếu mất thẻ bằng dấu nháy rồi khôi phục",
+    "role": "parking_manager",
+    "route": "/admin/lost",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_102_TimMatTheVaPhucHoi",
+    "guid": "b46a5858-b248-54ac-ae68-b21b2ae846fb",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC22: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "parking_manager",
+    "route": "/admin/lost",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "baf76f6e-fc0e-513f-a48d-5e426a00e27c",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Chặn giải quyết và hủy lặp phiếu mất thẻ đã hủy",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-23-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Chuẩn bị thuê bao QA đã cấp thẻ và lập phiếu mất thẻ.",
+      "Hủy phiếu lần đầu với lý do kiểm thử.",
+      "Gửi lại thao tác hủy và thử giải quyết phiếu đã hủy."
+    ],
+    "expectedResults": [
+      "Phiếu mới có trạng thái OPEN.",
+      "Phiếu chuyển CANCELLED và lưu lý do.",
+      "HTTP 409 cho cả hai và đọc lại phiếu không đổi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy",
+    "guid": "30985b21-8c6d-4f9a-beec-0d820c698051"
+  },
+  {
+    "id": "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Giải quyết phiếu mất thẻ vãng lai và xác minh không xử lý lần hai",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-23-03, AC-23-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Ghi nhận khách vãng lai vào, lập phiếu mất thẻ theo phiên.",
+      "Thanh toán thử hóa đơn QA và xử lý phiếu.",
+      "Thử lại xử lý và hủy phiếu đã giải quyết."
+    ],
+    "expectedResults": [
+      "Phiếu OPEN và hóa đơn/lượt gửi gắn đúng phiên QA.",
+      "Phiếu RESOLVED có người xử lý và thời điểm. Phiên đóng.",
+      "Hai yêu cầu trả 409; đọc lại kết quả vẫn giữ RESOLVED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap",
+    "guid": "3f755397-e047-4900-94f6-90912a97c18c"
+  },
+  {
+    "id": "TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo",
+    "uc": "UC22",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Giao diện báo mất chặn tạo phiếu thiếu cả hai giấy tờ",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-23-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo phiên gửi vãng lai QA rồi mở màn hình báo mất trên desktop.",
+      "Tra cứu đúng biển số QA và điền thông tin người báo.",
+      "Bỏ trống cả căn cước và giấy đăng ký xe, bấm tạo phiếu."
+    ],
+    "expectedResults": [
+      "Phiên mới OPEN, màn hình tra cứu sẵn sàng.",
+      "Form hiển thị ngữ cảnh phiên gửi và nhận thông tin liên hệ.",
+      "Màn hình yêu cầu ít nhất một giấy tờ; API không có phiếu mới cho phiên QA."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo",
+    "guid": "6a6838d0-5d73-4a57-9ed3-534fcc4e2112"
+  },
+  {
+    "id": "TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh",
+    "uc": "UC22",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Xử lý mất thẻ thuê bao trong bãi và ngoài bãi",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-23-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi, vé tháng, xe và thẻ vật lý riêng cho QA rồi ghi nhận xe vào.",
+      "Báo mất thẻ khi xe đang gửi, thu phí thử và thay thẻ.",
+      "Báo mất lần nữa khi xe đã ở bên ngoài rồi xử lý."
+    ],
+    "expectedResults": [
+      "Vé hoạt động, liên kết với thẻ QA và có phiên đang mở.",
+      "Lưu người và thời điểm xử lý. Phiên đóng, thẻ cũ mất, vé nhận thẻ mới.",
+      "Phiếu đúng ngữ cảnh ngoài bãi, vé vẫn hoạt động với thẻ mới, không tạo phiên gửi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh",
+    "guid": "e200b510-84d5-4971-86d7-78d15f325172"
   }
 ]

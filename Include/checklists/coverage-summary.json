@@ -1,0 +1,42 @@
+{
+  "principleCount": 187,
+  "coverage": {
+    "OUTSIDE_WEBUI": 41,
+    "AUTOMATED_UI_PARTIAL": 43,
+    "MANUAL_OR_FUTURE_UI": 100,
+    "DEFERRED_DEPLOYED_TLS": 3
+  },
+  "newWebUICases": 92,
+  "byUseCase": {
+    "UC01": 3,
+    "UC02": 3,
+    "UC03": 3,
+    "UC04": 4,
+    "UC05": 3,
+    "UC06": 3,
+    "UC07": 3,
+    "UC08": 3,
+    "UC09": 3,
+    "UC10": 3,
+    "UC11": 3,
+    "UC12": 3,
+    "UC13": 4,
+    "UC14": 3,
+    "UC15": 3,
+    "UC16": 3,
+    "UC17": 3,
+    "UC18": 3,
+    "UC19": 3,
+    "UC20": 3,
+    "UC21": 3,
+    "UC22": 3,
+    "UC23": 3,
+    "UC24": 3,
+    "UC25": 3,
+    "UC26": 3,
+    "UC27": 3,
+    "UC28": 3,
+    "UC29": 3,
+    "UC30": 3
+  }
+}

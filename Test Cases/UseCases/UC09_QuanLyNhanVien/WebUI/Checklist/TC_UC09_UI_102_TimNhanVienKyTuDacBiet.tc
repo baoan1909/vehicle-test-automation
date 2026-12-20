@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhập dấu nháy vào tìm nhân viên rồi khôi phục danh sách | Checklist Excel: FIL-01, SEC-01, GEN-31, GEN-31; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC09_UI_102_TimNhanVienKyTuDacBiet</name>
+   <tag>webui,checklist,uc09</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cebd726e-3435-5afc-a60e-0bc0c806f0de</testCaseGuid>
+</TestCaseEntity>

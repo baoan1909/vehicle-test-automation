@@ -1,0 +1,1215 @@
+{
+  "TC_UC30_API_001_PhanTichTacDong_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.accountBlockers.",
+      "expected": "Có trường data.accountBlockers."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.automaticActions.",
+      "expected": "Có trường data.automaticActions."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.confirmationRequired.",
+      "expected": "Có trường data.confirmationRequired."
+    }
+  ],
+  "TC_UC30_API_002_PhanTichTacDong_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.accountBlockers.",
+      "expected": "Có trường data.accountBlockers."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.automaticActions.",
+      "expected": "Có trường data.automaticActions."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.confirmationRequired.",
+      "expected": "Có trường data.confirmationRequired."
+    }
+  ],
+  "TC_UC30_API_003_PhanTichTacDong_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.accountBlockers.",
+      "expected": "Có trường data.accountBlockers."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.automaticActions.",
+      "expected": "Có trường data.automaticActions."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.confirmationRequired.",
+      "expected": "Có trường data.confirmationRequired."
+    }
+  ],
+  "TC_UC30_API_004_PhanTichTacDong_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.accountBlockers.",
+      "expected": "Có trường data.accountBlockers."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.automaticActions.",
+      "expected": "Có trường data.automaticActions."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.confirmationRequired.",
+      "expected": "Có trường data.confirmationRequired."
+    }
+  ],
+  "TC_UC30_API_005_TrangThaiOwn": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/current cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/current và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/current.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/current."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_006_GuestImpact": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_007_GuestCurrent": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/current cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/current và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/current.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/current."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_008_GuestKhongXoa": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/account-deletion-requests cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /iam/account-deletion-requests và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/account-deletion-requests.",
+      "expected": "Nhận được response từ POST /iam/account-deletion-requests."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_009_GuestKhongHuy": [
+    {
+      "number": 1,
+      "details": "Tạo request DELETE /iam/account-deletion-requests/current cho vai trò anonymous.",
+      "expected": "Request dùng DELETE, endpoint /iam/account-deletion-requests/current và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi DELETE /iam/account-deletion-requests/current.",
+      "expected": "Nhận được response từ DELETE /iam/account-deletion-requests/current."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_010_SysKhongSelfDelete": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/account-deletion-requests cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/account-deletion-requests và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/account-deletion-requests.",
+      "expected": "Nhận được response từ POST /iam/account-deletion-requests."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_011_SysKhongImpact": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_012_GuestKhongAudit": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /internal/deletion-audit/accounts?reason=QA_AUDIT cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /internal/deletion-audit/accounts?reason=QA_AUDIT và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /internal/deletion-audit/accounts?reason=QA_AUDIT.",
+      "expected": "Nhận được response từ GET /internal/deletion-audit/accounts?reason=QA_AUDIT."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_013_CustomerKhongAudit": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /internal/deletion-audit/accounts?reason=QA_AUDIT cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /internal/deletion-audit/accounts?reason=QA_AUDIT và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /internal/deletion-audit/accounts?reason=QA_AUDIT.",
+      "expected": "Nhận được response từ GET /internal/deletion-audit/accounts?reason=QA_AUDIT."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_014_AuditCanLyDo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /internal/deletion-audit/accounts cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /internal/deletion-audit/accounts và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /internal/deletion-audit/accounts.",
+      "expected": "Nhận được response từ GET /internal/deletion-audit/accounts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_015_AuditDanhSach": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT.",
+      "expected": "Nhận được response từ GET /internal/deletion-audit/accounts?limit=5&reason=QA_AUTOMATION_AUDIT."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC30_API_016_LookupThieuTruong": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /internal/deletion-audit/identity-lookup cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /internal/deletion-audit/identity-lookup và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /internal/deletion-audit/identity-lookup.",
+      "expected": "Nhận được response từ POST /internal/deletion-audit/identity-lookup."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_017_LookupSaiEnum": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /internal/deletion-audit/identity-lookup cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /internal/deletion-audit/identity-lookup và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /internal/deletion-audit/identity-lookup.",
+      "expected": "Nhận được response từ POST /internal/deletion-audit/identity-lookup."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC30_API_018_DisposableTaoTrungVaHuy": [
+    {
+      "number": 1,
+      "details": "Kiểm tra tài khoản QA được phép thử yêu cầu xóa.",
+      "expected": "Kiểm tra tài khoản QA được phép thử yêu cầu xóa thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /iam/account-deletion-requests/impact cho vai trò role.",
+      "expected": "Request dùng GET, endpoint /iam/account-deletion-requests/impact và thông tin xác thực của vai trò role."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /iam/account-deletion-requests/impact.",
+      "expected": "Nhận được response từ GET /iam/account-deletion-requests/impact."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiền điều kiện: Disposable account has linked obligations; this test only accepts an empty isolated account.",
+      "expected": "Không kích hoạt điều kiện chặn _native11; Disposable account has linked obligations; this test only accepts an empty isolated account."
+    },
+    {
+      "number": 8,
+      "details": "Xác định ID tài khoản QA trong phiên kiểm thử.",
+      "expected": "Xác định ID tài khoản QA trong phiên kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request POST /iam/account-deletion-requests cho vai trò role.",
+      "expected": "Request dùng POST, endpoint /iam/account-deletion-requests và thông tin xác thực của vai trò role."
+    },
+    {
+      "number": 10,
+      "details": "Gửi POST /iam/account-deletion-requests.",
+      "expected": "Nhận được response từ POST /iam/account-deletion-requests."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 14,
+      "details": "Lưu dữ liệu checkpoint trước khi cập nhật.",
+      "expected": "Dữ liệu checkpoint được lưu để đối chiếu hoặc khôi phục sau thao tác."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận disposable deletion must be cancellable during grace period.",
+      "expected": "Disposable deletion must be cancellable during grace period."
+    },
+    {
+      "number": 16,
+      "details": "Tạo request POST /iam/account-deletion-requests cho vai trò role.",
+      "expected": "Request dùng POST, endpoint /iam/account-deletion-requests và thông tin xác thực của vai trò role."
+    },
+    {
+      "number": 17,
+      "details": "Gửi POST /iam/account-deletion-requests.",
+      "expected": "Nhận được response từ POST /iam/account-deletion-requests."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra yêu cầu tạo trùng bị chặn vì account đang chờ xóa.",
+      "expected": "HTTP status = 403: account chỉ còn quyền đọc/hủy yêu cầu xóa theo EffectiveAccountAccessPolicy."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 20,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 21,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC30_UI_001_HienThiXoaTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/profile.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/profile."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/profile.",
+      "expected": "URL hiện tại có path /customer/profile."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Xóa tài khoản”.",
+      "expected": "Hiển thị “Xóa tài khoản”."
+    }
+  ],
+  "TC_UC30_UI_002_XemTacDongKhongGui": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/profile.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/profile."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/profile.",
+      "expected": "URL hiện tại có path /customer/profile."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Xóa tài khoản”.",
+      "expected": "Hiển thị “Xóa tài khoản”."
+    },
+    {
+      "number": 13,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 14,
+      "details": "Nhấn nút Yêu cầu xóa tài khoản.",
+      "expected": "Thao tác nhấn nút Yêu cầu xóa tài khoản được thực hiện thành công."
+    },
+    {
+      "number": 15,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra trang hiển thị “Support.expand(Xác nhận xóa, context).toString()”.",
+      "expected": "Hiển thị “Support.expand(Xác nhận xóa, context).toString()”."
+    },
+    {
+      "number": 17,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 18,
+      "details": "Nhấn nút Quay lại.",
+      "expected": "Thao tác nhấn nút Quay lại được thực hiện thành công."
+    },
+    {
+      "number": 19,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 20,
+      "details": "Xác nhận control không được hiển thị.",
+      "expected": "Control không được hiển thị."
+    }
+  ],
+  "TC_UC30_UI_003_AuditArchiveAdmin": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/deletion-audit.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/deletion-audit."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/deletion-audit.",
+      "expected": "URL hiện tại có path /admin/deletion-audit."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Dữ liệu xóa account & đóng tổ chức”.",
+      "expected": "Hiển thị “Dữ liệu xóa account & đóng tổ chức”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Ví dụ: Xử lý ticket hỗ trợ #... hiển thị trên trang.",
+      "expected": "Phần tử Ví dụ: Xử lý ticket hỗ trợ #... hiển thị."
+    }
+  ],
+  "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Yêu cầu xóa tài khoản”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Xác nhận yêu cầu xóa tài khoản”.",
+      "expected": "Hiển thị “Xác nhận yêu cầu xóa tài khoản”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra hiển thị .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn “Quay lại”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra nội dung “Xóa tài khoản”.",
+      "expected": "Hiển thị “Xóa tài khoản”."
+    },
+    {
+      "number": 16,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra nội dung “Xóa tài khoản”.",
+      "expected": "Hiển thị “Xóa tài khoản”."
+    }
+  ],
+  "TC_UC30_UI_102_AuditBatBuocLyDo": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/deletion-audit.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Dữ liệu xóa account & đóng tổ chức” trên trang.",
+      "expected": "Nội dung “Dữ liệu xóa account & đóng tổ chức” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập '' vào textarea[placeholder=\"Ví dụ: Xử lý ticket hỗ trợ #...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Nhấn Tra cứu archive account khi lý do để trống.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Vui lòng nhập lý do nghiệp vụ trước khi tra cứu.”.",
+      "expected": "Hiển thị “Vui lòng nhập lý do nghiệp vụ trước khi tra cứu.”."
+    }
+  ],
+  "TC_UC30_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Xóa tài khoản”, không lộ stack trace."
+    }
+  ]
+}

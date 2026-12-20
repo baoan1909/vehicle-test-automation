@@ -1,0 +1,1686 @@
+{
+  "TC_UC13_API_001_XeCuaToi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách không được lộ createdBy",
+      "expected": "Danh sách không được lộ createdBy"
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận danh sách không được lộ updatedBy",
+      "expected": "Danh sách không được lộ updatedBy"
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận danh sách không được lộ customerId",
+      "expected": "Danh sách không được lộ customerId"
+    }
+  ],
+  "TC_UC13_API_002_ChuaDangNhap": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/me cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_003_NhanVienKhongCoOwn": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/me cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_004_TimXeKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles?keyword=qa_absent_${unique} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles?keyword=qa_absent_${unique} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles?keyword=qa_absent_${unique}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles?keyword=qa_absent_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC13_API_005_LocXeActive": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles?status=ACTIVE cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles?status=ACTIVE và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles?status=ACTIVE.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles?status=ACTIVE."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC13_API_006_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles?status=INVALID cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles?status=INVALID và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles?status=INVALID.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_007_UUIDSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/bad-id cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/bad-id và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/bad-id.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/bad-id."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_008_XeKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/${uuid} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/${uuid} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/${uuid}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_009_KhongDocXeNguoiKhac": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/${foreignVehicle} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/${foreignVehicle}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/${foreignVehicle}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_010_ThieuLoaiXe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_011_ThieuBienSo": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_012_BienSoKyTuDieuKhien": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_013_HangXeQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_014_MauXeQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_015_LoaiXeKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC13_API_016_VongDoiPhuongTien": [
+    {
+      "number": 1,
+      "details": "Tạo phương tiện QA.",
+      "expected": "Tạo phương tiện QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request PUT /people/customer-vehicles/{v.id} cho vai trò customer.",
+      "expected": "Request dùng PUT, endpoint /people/customer-vehicles/{v.id} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi PUT /people/customer-vehicles/{v.id}.",
+      "expected": "Nhận được response từ PUT /people/customer-vehicles/{v.id}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận vehicle update must persist the requested color.",
+      "expected": "Vehicle update must persist the requested color."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request GET /people/customer-vehicles/{v.id} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/{v.id} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 9,
+      "details": "Gửi GET /people/customer-vehicles/{v.id}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/{v.id}."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận read after update must match.",
+      "expected": "Read after update must match."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request PATCH /people/customer-vehicles/{v.id}/inactivate cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{v.id}/inactivate và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 15,
+      "details": "Gửi PATCH /people/customer-vehicles/{v.id}/inactivate.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{v.id}/inactivate."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Xác nhận inactivate must persist.",
+      "expected": "Inactivate must persist."
+    },
+    {
+      "number": 20,
+      "details": "Tạo request PATCH /people/customer-vehicles/{v.id}/mark-default cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{v.id}/mark-default và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 21,
+      "details": "Gửi PATCH /people/customer-vehicles/{v.id}/mark-default.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{v.id}/mark-default."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 24,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 25,
+      "details": "Tạo request PATCH /people/customer-vehicles/{v.id}/activate cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{v.id}/activate và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 26,
+      "details": "Gửi PATCH /people/customer-vehicles/{v.id}/activate.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{v.id}/activate."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 28,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 29,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 30,
+      "details": "Tạo request PATCH /people/customer-vehicles/{v.id}/mark-default cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{v.id}/mark-default và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 31,
+      "details": "Gửi PATCH /people/customer-vehicles/{v.id}/mark-default.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{v.id}/mark-default."
+    },
+    {
+      "number": 32,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 33,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 34,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 35,
+      "details": "Xác nhận mark default must persist.",
+      "expected": "Mark default must persist."
+    },
+    {
+      "number": 36,
+      "details": "Tạo request PATCH /people/customer-vehicles/{v.id}/unmark-default cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{v.id}/unmark-default và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 37,
+      "details": "Gửi PATCH /people/customer-vehicles/{v.id}/unmark-default.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{v.id}/unmark-default."
+    },
+    {
+      "number": 38,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 39,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 40,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 41,
+      "details": "Xác nhận unmark default must persist.",
+      "expected": "Unmark default must persist."
+    },
+    {
+      "number": 42,
+      "details": "Tạo request DELETE /people/customer-vehicles/{v.id} cho vai trò customer.",
+      "expected": "Request dùng DELETE, endpoint /people/customer-vehicles/{v.id} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 43,
+      "details": "Gửi DELETE /people/customer-vehicles/{v.id}.",
+      "expected": "Nhận được response từ DELETE /people/customer-vehicles/{v.id}."
+    },
+    {
+      "number": 44,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 45,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 46,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 47,
+      "details": "Tạo request GET /people/customer-vehicles/{v.id} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/{v.id} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 48,
+      "details": "Gửi GET /people/customer-vehicles/{v.id}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/{v.id}."
+    },
+    {
+      "number": 49,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 50,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 51,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 52,
+      "details": "Xác nhận delete is a soft inactivation.",
+      "expected": "Delete is a soft inactivation."
+    }
+  ],
+  "TC_UC13_API_017_TrungBienSo": [
+    {
+      "number": 1,
+      "details": "Tạo phương tiện QA.",
+      "expected": "Tạo phương tiện QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ POST /people/customer-vehicles/me."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC13_API_018_MotXeMacDinh": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Lưu dữ liệu originalDefault trước khi cập nhật.",
+      "expected": "Dữ liệu originalDefault được lưu để đối chiếu hoặc khôi phục sau thao tác."
+    },
+    {
+      "number": 8,
+      "details": "Tạo phương tiện QA.",
+      "expected": "Tạo phương tiện QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 9,
+      "details": "Tạo phương tiện QA.",
+      "expected": "Tạo phương tiện QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 10,
+      "details": "Tạo request PATCH /people/customer-vehicles/{first.id}/mark-default cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{first.id}/mark-default và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 11,
+      "details": "Gửi PATCH /people/customer-vehicles/{first.id}/mark-default.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{first.id}/mark-default."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 14,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 15,
+      "details": "Tạo request PATCH /people/customer-vehicles/{second.id}/mark-default cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /people/customer-vehicles/{second.id}/mark-default và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 16,
+      "details": "Gửi PATCH /people/customer-vehicles/{second.id}/mark-default.",
+      "expected": "Nhận được response từ PATCH /people/customer-vehicles/{second.id}/mark-default."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 19,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 20,
+      "details": "Tạo request GET /people/customer-vehicles/me cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 21,
+      "details": "Gửi GET /people/customer-vehicles/me.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/me."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 24,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 25,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 26,
+      "details": "Xác nhận only the selected vehicle may remain default.",
+      "expected": "Only the selected vehicle may remain default."
+    }
+  ],
+  "TC_UC13_UI_001_MoXeCuaToi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/vehicles.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/vehicles."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/vehicles.",
+      "expected": "URL hiện tại có path /customer/vehicles."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Xe của tôi”.",
+      "expected": "Hiển thị “Xe của tôi”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Tìm biển số, hãng xe, màu xe... hiển thị trên trang.",
+      "expected": "Phần tử Tìm biển số, hãng xe, màu xe... hiển thị."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra Chọn loại xe hiển thị trên trang.",
+      "expected": "Phần tử Chọn loại xe hiển thị."
+    }
+  ],
+  "TC_UC13_UI_002_TimXeKhongCo": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/vehicles.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/vehicles."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/vehicles.",
+      "expected": "URL hiện tại có path /customer/vehicles."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Xe của tôi”.",
+      "expected": "Hiển thị “Xe của tôi”."
+    },
+    {
+      "number": 13,
+      "details": "Nhập qa_no_results_' + context.unique.toString() vào ô Tìm biển số, hãng xe, màu xe....",
+      "expected": "Ô Tìm biển số, hãng xe, màu xe... nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang hiển thị “Chưa có xe phù hợp với bộ lọc.”.",
+      "expected": "Hiển thị “Chưa có xe phù hợp với bộ lọc.”."
+    }
+  ],
+  "TC_UC13_UI_003_FormBienSoBatBuoc": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/vehicles.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/vehicles."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/vehicles.",
+      "expected": "URL hiện tại có path /customer/vehicles."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Xe của tôi”.",
+      "expected": "Hiển thị “Xe của tôi”."
+    },
+    {
+      "number": 13,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 14,
+      "details": "Nhấn nút Chọn loại xe.",
+      "expected": "Thao tác nhấn nút Chọn loại xe được thực hiện thành công."
+    },
+    {
+      "number": 15,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn nút Xe máy.",
+      "expected": "Thao tác nhấn nút Xe máy được thực hiện thành công."
+    },
+    {
+      "number": 17,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 18,
+      "details": "Nhấn nút Lưu xe.",
+      "expected": "Thao tác nhấn nút Lưu xe được thực hiện thành công."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra trang hiển thị “Vui lòng nhập biển số xe.”.",
+      "expected": "Hiển thị “Vui lòng nhập biển số xe.”."
+    }
+  ],
+  "TC_UC13_UI_101_FormXeKhongNhanBienSoRong": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/vehicles.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xe của tôi” trên trang.",
+      "expected": "Nội dung “Xe của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Thêm xe mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Nhập 'QA Xe Đặng Ánh' vào input[placeholder=\"Ví dụ: Toyota Camry\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 12,
+      "details": "Nhập '' vào //label[contains(normalize-space(.),'Biển số')]//input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn “Lưu xe”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra nội dung “Vui lòng nhập biển số xe.”.",
+      "expected": "Hiển thị “Vui lòng nhập biển số xe.”."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra value của input[placeholder=\"Ví dụ: Toyota Camry\"].",
+      "expected": "value = 'QA Xe Đặng Ánh'."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    }
+  ],
+  "TC_UC13_UI_102_TimXeXssLiteral": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/vehicles.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xe của tôi” trên trang.",
+      "expected": "Nội dung “Xe của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập '<svg onload=\"window.__qaChecklistXss=1\">' vào input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Chưa có xe phù hợp với bộ lọc.”.",
+      "expected": "Hiển thị “Chưa có xe phù hợp với bộ lọc.”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra chuỗi tìm kiếm không thực thi event handler SVG.",
+      "expected": "Đạt điều kiện: Kiểm tra chuỗi tìm kiếm không thực thi event handler SVG."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    }
+  ],
+  "TC_UC13_UI_103_TaoSuaNgungXeQa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/vehicles.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xe của tôi” trên trang.",
+      "expected": "Nội dung “Xe của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Thêm xe mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Nhấn button[aria-label=\"Chọn loại xe\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn “Xe máy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '${plate}' vào //label[contains(normalize-space(.),'Biển số xe')]//input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Nhập 'QA Checklist ${unique}' vào input[placeholder=\"Ví dụ: Toyota Camry\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Nhập 'Trắng Ngọc' vào input[placeholder=\"Ví dụ: Trắng\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 16,
+      "details": "Ghi nhận chuẩn bị gửi dữ liệu QA riêng để bảo đảm cleanup.",
+      "expected": "Cleanup chỉ áp dụng dữ liệu có marker QA và mã riêng."
+    },
+    {
+      "number": 17,
+      "details": "Nhấn “Lưu xe”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra nội dung “Đã thêm phương tiện mới.”.",
+      "expected": "Hiển thị “Đã thêm phương tiện mới.”."
+    },
+    {
+      "number": 19,
+      "details": "Nhập '${plate}' vào input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra nội dung “${plate}”.",
+      "expected": "Hiển thị “${plate}”."
+    },
+    {
+      "number": 21,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 22,
+      "details": "Nhập '${plate}' vào input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra nội dung “QA Checklist ${unique}”.",
+      "expected": "Hiển thị “QA Checklist ${unique}”."
+    },
+    {
+      "number": 24,
+      "details": "Mở chỉnh sửa đúng xe QA vừa tạo.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 25,
+      "details": "Nhập 'Xanh Đặng Ánh' vào input[placeholder=\"Ví dụ: Trắng\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 26,
+      "details": "Nhấn “Lưu xe”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra nội dung “Đã cập nhật phương tiện.”.",
+      "expected": "Hiển thị “Đã cập nhật phương tiện.”."
+    },
+    {
+      "number": 28,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 29,
+      "details": "Nhập '${plate}' vào input[placeholder=\"Tìm biển số, hãng xe, màu xe...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 30,
+      "details": "Kiểm tra nội dung “Xanh Đặng Ánh”.",
+      "expected": "Hiển thị “Xanh Đặng Ánh”."
+    },
+    {
+      "number": 31,
+      "details": "Ngưng dùng đúng xe QA vừa tạo để hoàn tất cleanup.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 32,
+      "details": "Kiểm tra hiển thị //article[contains(.,'${plate}') and contains(.,'QA Checklist ${unique}')]//button[@role='switch' and @aria-checked='false'].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 33,
+      "details": "Kiểm tra aria-checked của //article[contains(.,'${plate}')]//button[@role='switch'].",
+      "expected": "aria-checked = 'false'."
+    }
+  ],
+  "TC_UC13_UI_104_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/vehicles.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xe của tôi” trên trang.",
+      "expected": "Nội dung “Xe của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Xe của tôi”, không lộ stack trace."
+    }
+  ],
+  "TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc": [
+    {
+      "number": 1,
+      "details": "Mở lại vé FREE của xe QA hoặc tự đăng ký và kích hoạt nếu chưa có.",
+      "expected": "Vé ACTIVE thuộc xe QA vừa tạo."
+    },
+    {
+      "number": 2,
+      "details": "Đọc lại xe QA theo tài khoản sở hữu.",
+      "expected": "API trả biển số hiện tại của xe thuộc khách QA."
+    },
+    {
+      "number": 3,
+      "details": "Gửi yêu cầu đổi biển số của xe đang có vé hoạt động.",
+      "expected": "HTTP 409 với lý do xe có vé đang hoạt động."
+    },
+    {
+      "number": 4,
+      "details": "Đọc lại biển số và liên kết vé của xe QA.",
+      "expected": "Biển số và liên kết xe giữ nguyên. Vé vẫn ACTIVE."
+    }
+  ],
+  "TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo": [
+    {
+      "number": 1,
+      "details": "Tạo xe QA mới và phiên OPEN gắn với xe.",
+      "expected": "Xe có phiên đang mở và chưa phát sinh vé thuê bao."
+    },
+    {
+      "number": 2,
+      "details": "Gửi yêu cầu thay biển số trên xe đang gửi.",
+      "expected": "HTTP 409 với nguyên nhân chính xác là phiên đang mở."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại xe trước khi dọn fixture.",
+      "expected": "Biển số ban đầu vẫn được lưu."
+    }
+  ]
+}

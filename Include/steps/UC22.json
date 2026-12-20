@@ -1,0 +1,1147 @@
+{
+  "TC_UC22_API_001_DanhSach_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC22_API_002_DanhSach_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC22_API_003_DanhSach_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC22_API_004_GuestKhongDoc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_005_CustomerKhongDoc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_006_TimKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports?keyword=QA_ABSENT_${unique} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports?keyword=QA_ABSENT_${unique} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports?keyword=QA_ABSENT_${unique}.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports?keyword=QA_ABSENT_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC22_API_007_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports?status=INVALID cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports?status=INVALID và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports?status=INVALID.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_008_PhieuKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports/${uuid} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports/${uuid} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports/${uuid}.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_009_PreviewThieuBien": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/lost-card-reports/preview cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/lost-card-reports/preview và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/lost-card-reports/preview.",
+      "expected": "Nhận được response từ GET /access-control/lost-card-reports/preview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_010_CustomerKhongTao": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/lost-card-reports cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ POST /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_011_ThieuNguCanh": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/lost-card-reports cho vai trò parking_manager.",
+      "expected": "Request dùng POST, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ POST /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_012_NguCanhKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/lost-card-reports cho vai trò parking_manager.",
+      "expected": "Request dùng POST, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ POST /access-control/lost-card-reports."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_013_HuyPhieuKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /access-control/lost-card-reports/${uuid}/cancel cho vai trò parking_manager.",
+      "expected": "Request dùng PATCH, endpoint /access-control/lost-card-reports/${uuid}/cancel và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /access-control/lost-card-reports/${uuid}/cancel.",
+      "expected": "Nhận được response từ PATCH /access-control/lost-card-reports/${uuid}/cancel."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_014_XuLyPhieuKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /access-control/lost-card-reports/${uuid}/resolve cho vai trò parking_manager.",
+      "expected": "Request dùng PATCH, endpoint /access-control/lost-card-reports/${uuid}/resolve và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /access-control/lost-card-reports/${uuid}/resolve.",
+      "expected": "Nhận được response từ PATCH /access-control/lost-card-reports/${uuid}/resolve."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC22_API_015_BaoMatVaHuyNham": [
+    {
+      "number": 1,
+      "details": "Kiểm tra tiền điều kiện: A dedicated QA subscription with a paid physical card is required; local fee/hold prerequisites are not ready. Set qaLostCardSubscriptionId after preparing it.",
+      "expected": "Không kích hoạt điều kiện chặn subId; A dedicated QA subscription with a paid physical card is required; local fee/hold prerequisites are not ready. Set qaLostCardSubscriptionId after preparing it."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?}.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request GET /people/customer-vehicles/{sub.customerVehicleId} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/{sub.customerVehicleId} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 8,
+      "details": "Gửi GET /people/customer-vehicles/{sub.customerVehicleId}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/{sub.customerVehicleId}."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận lost-card test accepts a QA-owned fixture only.",
+      "expected": "Lost-card test accepts a QA-owned fixture only."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra tiền điều kiện: QA subscription does not have an issued physical card.",
+      "expected": "Không kích hoạt điều kiện chặn sub.cardId; QA subscription does not have an issued physical card."
+    },
+    {
+      "number": 14,
+      "details": "Gửi báo mất cho thẻ thuộc fixture QA với đủ tên, số điện thoại, thời điểm; bỏ cả hai loại giấy tờ.",
+      "expected": "Hệ thống xử lý yêu cầu kiểm tra dữ liệu báo mất."
+    },
+    {
+      "number": 15,
+      "details": "Đối chiếu lỗi khi thiếu cả CCCD/CMND và giấy đăng ký xe.",
+      "expected": "HTTP 400, success=false và thông báo yêu cầu giấy tờ. Yêu cầu kế tiếp đủ giấy tờ tạo được một phiếu mới."
+    },
+    {
+      "number": 16,
+      "details": "Tạo request POST /access-control/lost-card-reports cho vai trò parking_manager.",
+      "expected": "Request dùng POST, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 17,
+      "details": "Gửi POST /access-control/lost-card-reports.",
+      "expected": "Nhận được response từ POST /access-control/lost-card-reports."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 20,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 21,
+      "details": "Lưu dữ liệu id trước khi cập nhật.",
+      "expected": "Dữ liệu id được lưu để đối chiếu hoặc khôi phục sau thao tác."
+    },
+    {
+      "number": 22,
+      "details": "Xác nhận lost report must be recorded for the QA card.",
+      "expected": "Lost report must be recorded for the QA card."
+    },
+    {
+      "number": 23,
+      "details": "Tạo request hủy báo mất thẻ QA vừa tạo, với lý do tìm lại thẻ.",
+      "expected": "Request PATCH dùng đúng ID báo mất thẻ QA."
+    },
+    {
+      "number": 24,
+      "details": "Gửi request hủy báo mất thẻ.",
+      "expected": "Nhận được response hủy báo mất thẻ."
+    },
+    {
+      "number": 25,
+      "details": "Kiểm tra HTTP status của thao tác hủy bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra response hủy thành công có success và timestamp.",
+      "expected": "success = true và timestamp không rỗng."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra trạng thái báo mất thẻ sau hủy.",
+      "expected": "data.lostCardReport.status = CANCELLED."
+    }
+  ],
+  "TC_UC22_UI_001_DanhSachMatThe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/lost.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/lost."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/lost.",
+      "expected": "URL hiện tại có path /admin/lost."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Quản lý thẻ bị mất”.",
+      "expected": "Hiển thị “Quản lý thẻ bị mất”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Tìm theo biển số, người báo, SĐT... hiển thị trên trang.",
+      "expected": "Phần tử Tìm theo biển số, người báo, SĐT... hiển thị."
+    }
+  ],
+  "TC_UC22_UI_002_FormMatThe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/lost/form.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/lost/form."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/lost/form.",
+      "expected": "URL hiện tại có path /admin/lost/form."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Tạo phiếu báo mất thẻ”.",
+      "expected": "Hiển thị “Tạo phiếu báo mất thẻ”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Thông tin báo mất”.",
+      "expected": "Hiển thị “Thông tin báo mất”."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra VD: 59A1-12345 hiển thị trên trang.",
+      "expected": "Phần tử VD: 59A1-12345 hiển thị."
+    }
+  ],
+  "TC_UC22_UI_003_ChanCustomer": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/lost.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/lost."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC22_UI_101_TraBienSoKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/lost/form.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Tạo phiếu báo mất thẻ” trên trang.",
+      "expected": "Nội dung “Tạo phiếu báo mất thẻ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập '88A00000' vào input[placeholder=\"VD: 59A1-12345\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Tra cứu biển số QA không có phiên hoặc thẻ.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Đưa focus vào ô nhập và nhấn TAB.",
+      "expected": "Bàn phím thực hiện đúng thao tác TAB."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"VD: 59A1-12345\"].",
+      "expected": "value = '88A00000'."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra nội dung “Không tìm thấy dữ liệu được yêu cầu.”.",
+      "expected": "Hiển thị “Không tìm thấy dữ liệu được yêu cầu.”."
+    }
+  ],
+  "TC_UC22_UI_102_TimMatTheVaPhucHoi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/lost.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý thẻ bị mất” trên trang.",
+      "expected": "Nội dung “Quản lý thẻ bị mất” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm theo biển số, người báo, SĐT...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm theo biển số, người báo, SĐT...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm theo biển số, người báo, SĐT...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm theo biển số, người báo, SĐT...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC22_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/lost.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý thẻ bị mất” trên trang.",
+      "expected": "Nội dung “Quản lý thẻ bị mất” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Quản lý thẻ bị mất”, không lộ stack trace."
+    }
+  ],
+  "TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy": [
+    {
+      "number": 1,
+      "details": "Chuẩn bị thuê bao QA đã cấp thẻ và lập phiếu mất thẻ.",
+      "expected": "Phiếu mới có trạng thái OPEN."
+    },
+    {
+      "number": 2,
+      "details": "Hủy phiếu lần đầu với lý do kiểm thử.",
+      "expected": "Phiếu chuyển CANCELLED và lưu lý do."
+    },
+    {
+      "number": 3,
+      "details": "Gửi lại thao tác hủy và thử giải quyết phiếu đã hủy.",
+      "expected": "HTTP 409 cho cả hai và đọc lại phiếu không đổi."
+    }
+  ],
+  "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap": [
+    {
+      "number": 1,
+      "details": "Ghi nhận khách vãng lai vào, lập phiếu mất thẻ theo phiên.",
+      "expected": "Phiếu OPEN và hóa đơn/lượt gửi gắn đúng phiên QA."
+    },
+    {
+      "number": 2,
+      "details": "Thanh toán thử hóa đơn QA và xử lý phiếu.",
+      "expected": "Phiếu RESOLVED có người xử lý và thời điểm. Phiên đóng."
+    },
+    {
+      "number": 3,
+      "details": "Thử lại xử lý và hủy phiếu đã giải quyết.",
+      "expected": "Hai yêu cầu trả 409; đọc lại kết quả vẫn giữ RESOLVED."
+    }
+  ],
+  "TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo": [
+    {
+      "number": 1,
+      "details": "Tạo phiên gửi vãng lai QA rồi mở màn hình báo mất trên desktop.",
+      "expected": "Phiên mới OPEN, màn hình tra cứu sẵn sàng."
+    },
+    {
+      "number": 2,
+      "details": "Tra cứu đúng biển số QA và điền thông tin người báo.",
+      "expected": "Form hiển thị ngữ cảnh phiên gửi và nhận thông tin liên hệ."
+    },
+    {
+      "number": 3,
+      "details": "Bỏ trống cả căn cước và giấy đăng ký xe, bấm tạo phiếu.",
+      "expected": "Màn hình yêu cầu ít nhất một giấy tờ; API không có phiếu mới cho phiên QA."
+    }
+  ],
+  "TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh": [
+    {
+      "number": 1,
+      "details": "Tạo bãi, vé tháng, xe và thẻ vật lý riêng cho QA rồi ghi nhận xe vào.",
+      "expected": "Vé hoạt động, liên kết với thẻ QA và có phiên đang mở."
+    },
+    {
+      "number": 2,
+      "details": "Báo mất thẻ khi xe đang gửi, thu phí thử và thay thẻ.",
+      "expected": "Lưu người và thời điểm xử lý. Phiên đóng, thẻ cũ mất, vé nhận thẻ mới."
+    },
+    {
+      "number": 3,
+      "details": "Báo mất lần nữa khi xe đã ở bên ngoài rồi xử lý.",
+      "expected": "Phiếu đúng ngữ cảnh ngoài bãi, vé vẫn hoạt động với thẻ mới, không tạo phiên gửi."
+    }
+  ]
+}

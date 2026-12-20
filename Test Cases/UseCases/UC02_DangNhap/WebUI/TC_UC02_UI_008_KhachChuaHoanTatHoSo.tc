@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Điều hướng khách QA chưa hoàn tất hồ sơ</description>
+   <name>TC_UC02_UI_008_KhachChuaHoanTatHoSo</name>
+   <tag>uc02,ui,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4eede4ae-e7f8-563d-998b-95b834e09799</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm ca trực bằng chuỗi không khớp và xóa tìm kiếm | Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC10_UI_102_TimCaKyTuDacBiet</name>
+   <tag>webui,checklist,uc10</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>435fe9f6-c90d-5dd9-8661-c2e6a9ef0ac1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tạo xe QA qua UI, tải lại xác nhận lưu, sửa màu rồi ngưng dùng | Checklist Excel: DAB-01, DAB-15, DAB-18, GEN-14, GUI-10; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC13_UI_103_TaoSuaNgungXeQa</name>
+   <tag>webui,checklist,uc13</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f9def18-ea76-5ca8-ac67-85b600e7eee1</testCaseGuid>
+</TestCaseEntity>

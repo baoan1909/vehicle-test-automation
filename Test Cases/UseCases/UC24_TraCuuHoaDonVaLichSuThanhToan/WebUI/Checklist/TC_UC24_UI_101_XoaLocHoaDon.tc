@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm hóa đơn rồi Xóa lọc xóa đúng điều kiện tìm kiếm | Checklist Excel: GEN-11, FIL-04; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC24_UI_101_XoaLocHoaDon</name>
+   <tag>webui,checklist,uc24</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51f3015c-60fc-5fda-aae2-6c4110193a19</testCaseGuid>
+</TestCaseEntity>

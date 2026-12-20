@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xử lý mất thẻ thuê bao trong bãi và ngoài bãi</description>
+   <name>TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh</name>
+   <tag>uc22,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e200b510-84d5-4971-86d7-78d15f325172</testCaseGuid>
+</TestCaseEntity>

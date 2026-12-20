@@ -90,6 +90,12 @@ class Fixtures implements Closeable {
                             response=Support.api('partner_admin','PATCH','/access-control/subscriptions/'+resource.id+'/expire')
                         else { cleanupFailures << 'subscription: unexpected cleanup state '+state;return }
                         break
+                    case 'renewalInvoice':
+                        response=Support.api(resource.role,'PATCH','/billing/invoices/'+resource.id+'/cancel')
+                        if(response.status!=200) {
+                            cleanupFailures << 'renewalInvoice: expected cancellation of the QA invoice, HTTP '+response.status
+                        }
+                        break
                     case 'spaceHold':
                         response=Support.api(resource.role,'DELETE','/parking/parking-sessions/check-in/space-holds/'+resource.id)
                         break
@@ -100,11 +106,33 @@ class Fixtures implements Closeable {
                         response = Support.api(resource.role,'PATCH','/iam/accounts/provisioned/'+resource.id+'/status',
                             [status:'DISABLED',reason:'QA automation cleanup'])
                         break
+                    case 'qaVisitorCard':
+                        response = Support.api(resource.role,'DELETE','/access-control/cards/'+resource.id)
+                        break
+                    case 'restoreTicketAvailability':
+                        String availability = '/catalog/parking-lots/'+resource.lotId+'/availability'
+                        response = Support.api(resource.role,'PUT',availability+'/ticket-types/'+resource.id,[enabled:true])
+                        Map restored = (Map)Support.expect(response,200,'Restore original QA ticket availability')
+                        Support.check(!restored.excludedTicketTypeIds.contains(resource.id),'QA ticket availability was not restored.')
+                        break
                     case 'partner':
                         Map read = Support.api(resource.role,'GET','/iam/partner-registrations/'+resource.id)
                         if (read.status == 200 && read.body?.data?.status == 'PENDING')
-                            response = Support.api(resource.role,'POST','/iam/partner-registrations/'+resource.id+'/reject',[note:'QA automation fixture cleanup'])
+                            response = Support.api(resource.role,'POST','/iam/partner-registrations/'+resource.id+'/reject',[note:'QA automation fixture cleanup', expectedReviewRevision:read.body.data.reviewRevision])
                         else return
+                        break
+                    case 'level':
+                        response=Support.api(resource.role,'DELETE','/parking-levels/'+resource.id)
+                        if(response.status==409 && response.body?.message=='Parking level still has zones') {
+                            List children=resources.findAll { it.type=='zone' }.collect {
+                                (Map)Support.expect(Support.api(resource.role,'GET','/parking/zones/'+it.id),200,'Verify retired QA zone')
+                            }.findAll { it.parkingLevelId==resource.id }
+                            Support.check(children && children.every { it.status=='CLOSED' },'QA level may be closed only after all its tracked zones are CLOSED.')
+                            response=Support.api(resource.role,'PATCH','/parking-levels/'+resource.id+'/close')
+                            Support.expect(response,200,'Close QA level retained for archived zones')
+                            Map level=(Map)Support.expect(Support.api(resource.role,'GET','/parking-levels/'+resource.id),200,'Verify QA level cleanup')
+                            Support.check(level.status=='CLOSED','QA level cleanup must persist CLOSED.')
+                        }
                         break
                     case 'shift':
                         response = Support.api(resource.role,'PATCH','/operations/shifts/'+resource.id+'/cancel',[reason:'QA automation cleanup'])
@@ -112,7 +140,9 @@ class Fixtures implements Closeable {
                     default:
                         Map routes = [role:'/iam/roles/',lot:'/parking/parking-lots/',level:'/parking-levels/',zone:'/parking/zones/',
                             gate:'/parking/gates/',lane:'/parking/lanes/',plan:'/catalog/price-plans/',rule:'/catalog/price-rules/',
-                            template:'/operations/shift-templates/']
+                            template:'/operations/shift-templates/',roster:'/operations/employee-roster-rules/',
+                            supportCategory:'/operations/support-ticket-categories/',
+                            registrationSpaceHold:'/access-control/subscriptions/me/space-selection/holds/']
                         path = routes[resource.type]+resource.id
                         response = Support.api(resource.role,'DELETE',path)
                 }

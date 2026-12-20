@@ -1,0 +1,1105 @@
+{
+  "TC_UC01_API_001_ThieuThongTinBatBuoc": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_002_TenDangNhapQuaNgan": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_003_TenDangNhapQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_004_TenDangNhapSaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_005_EmailKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_006_MatKhauQuaNgan": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_007_MatKhauThieuDoPhucTap": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_008_MatKhauQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_009_MatKhauChuaKhoangTrang": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_010_HoTenKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_011_TuChoiKyTuDieuKhien": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_012_TuChoiTenMienDanhRieng": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_013_EmailDaTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_014_DangKyVaBaoVeQuyenTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Tạo tài khoản khách hàng QA độc lập.",
+      "expected": "Tạo tài khoản khách hàng QA độc lập thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Xác nhận new customer must require email verification.",
+      "expected": "New customer must require email verification."
+    },
+    {
+      "number": 3,
+      "details": "Xác nhận new customer must remain PENDING.",
+      "expected": "New customer must remain PENDING."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận new customer must require onboarding.",
+      "expected": "New customer must require onboarding."
+    },
+    {
+      "number": 5,
+      "details": "Tạo request GET /iam/accounts/provisioned/{created.data.accountId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/{created.data.accountId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 6,
+      "details": "Gửi GET /iam/accounts/provisioned/{created.data.accountId}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/{created.data.accountId}."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận registration must ignore role mass assignment.",
+      "expected": "Registration must ignore role mass assignment."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận registration must ignore status mass assignment.",
+      "expected": "Registration must ignore status mass assignment."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request POST /public/auth/register cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/register và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi POST /public/auth/register.",
+      "expected": "Nhận được response từ POST /public/auth/register."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC01_API_015_GuiLaiXacThucEmailSai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/resend-verification-email cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/resend-verification-email và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/resend-verification-email.",
+      "expected": "Nhận được response từ POST /public/auth/resend-verification-email."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_API_016_GuiLaiXacThucKhongTietLoTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/auth/resend-verification-email cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/auth/resend-verification-email và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/auth/resend-verification-email.",
+      "expected": "Nhận được response từ POST /public/auth/resend-verification-email."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC01_UI_001_HienThiFormDangKy": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /register.",
+      "expected": "Trình duyệt nhận điều hướng đến /register."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trang hiển thị “Tạo tài khoản mới”.",
+      "expected": "Hiển thị “Tạo tài khoản mới”."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra Họ tên hiển thị trên trang.",
+      "expected": "Phần tử Họ tên hiển thị."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra Tên đăng nhập hiển thị trên trang.",
+      "expected": "Phần tử Tên đăng nhập hiển thị."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra Email hiển thị trên trang.",
+      "expected": "Phần tử Email hiển thị."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra Mật khẩu hiển thị trên trang.",
+      "expected": "Phần tử Mật khẩu hiển thị."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra Xác nhận mật khẩu hiển thị trên trang.",
+      "expected": "Phần tử Xác nhận mật khẩu hiển thị."
+    }
+  ],
+  "TC_UC01_UI_002_BoTrongFormDangKy": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /register.",
+      "expected": "Trình duyệt nhận điều hướng đến /register."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    },
+    {
+      "number": 5,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    }
+  ],
+  "TC_UC01_UI_003_EmailSaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /register.",
+      "expected": "Trình duyệt nhận điều hướng đến /register."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    },
+    {
+      "number": 5,
+      "details": "Nhập Automation Tester vào ô Họ tên.",
+      "expected": "Ô Họ tên nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập qa${unique} vào ô Tên đăng nhập.",
+      "expected": "Ô Tên đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhập invalid vào ô Email.",
+      "expected": "Ô Email nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 8,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu.",
+      "expected": "Ô Mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Xác nhận mật khẩu.",
+      "expected": "Ô Xác nhận mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    }
+  ],
+  "TC_UC01_UI_004_MatKhauXacNhanKhongKhop": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /register.",
+      "expected": "Trình duyệt nhận điều hướng đến /register."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    },
+    {
+      "number": 5,
+      "details": "Nhập Automation Tester vào ô Họ tên.",
+      "expected": "Ô Họ tên nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập qa${unique} vào ô Tên đăng nhập.",
+      "expected": "Ô Tên đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhập qa${unique}@example.invalid vào ô Email.",
+      "expected": "Ô Email nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 8,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu.",
+      "expected": "Ô Mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Xác nhận mật khẩu.",
+      "expected": "Ô Xác nhận mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    }
+  ],
+  "TC_UC01_UI_005_ChuaDongYDieuKhoan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /register.",
+      "expected": "Trình duyệt nhận điều hướng đến /register."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    },
+    {
+      "number": 5,
+      "details": "Nhập Automation Tester vào ô Họ tên.",
+      "expected": "Ô Họ tên nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập qa${unique} vào ô Tên đăng nhập.",
+      "expected": "Ô Tên đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhập qa${unique}@example.invalid vào ô Email.",
+      "expected": "Ô Email nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 8,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu.",
+      "expected": "Ô Mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Xác nhận mật khẩu.",
+      "expected": "Ô Xác nhận mật khẩu nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Vui lòng đồng ý điều khoản sử dụng và chính sách bảo mật.”.",
+      "expected": "Hiển thị “Vui lòng đồng ý điều khoản sử dụng và chính sách bảo mật.”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra URL hiện tại đúng trang /register.",
+      "expected": "URL hiện tại có path /register."
+    }
+  ],
+  "TC_UC01_UI_101_SuaEmailGiuDuLieu": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /register.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tạo tài khoản mới” trên trang.",
+      "expected": "Nội dung “Tạo tài khoản mới” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Nhập 'QA Kiểm thử Đặng Ánh' vào #fullName.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 7,
+      "details": "Nhập 'qa_${unique}' vào #registerUsername.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 8,
+      "details": "Nhập 'sai-email' vào #email.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 9,
+      "details": "Nhập 'Qa!123456789' vào #registerPassword.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'Qa!123456789' vào #confirmPassword.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Nhấn form button[type=\"submit\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung “Vui lòng kiểm tra lại các thông tin đăng ký.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra lại các thông tin đăng ký.”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra value của #fullName.",
+      "expected": "value = 'QA Kiểm thử Đặng Ánh'."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của #registerUsername.",
+      "expected": "value = 'qa_${unique}'."
+    },
+    {
+      "number": 15,
+      "details": "Nhập 'qa_${unique}@example.invalid' vào #email.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra value của #email.",
+      "expected": "value = 'qa_${unique}@example.invalid'."
+    }
+  ],
+  "TC_UC01_UI_102_MatKhauVaBanPhim": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /register.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tạo tài khoản mới” trên trang.",
+      "expected": "Nội dung “Tạo tài khoản mới” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra type của #registerPassword.",
+      "expected": "type = 'password'."
+    },
+    {
+      "number": 7,
+      "details": "Đưa focus vào ô nhập và nhấn TAB.",
+      "expected": "Bàn phím thực hiện đúng thao tác TAB."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra ô nhận focus sau Tab.",
+      "expected": "Focus nằm ở #registerUsername."
+    }
+  ],
+  "TC_UC01_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /register.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tạo tài khoản mới” trên trang.",
+      "expected": "Nội dung “Tạo tài khoản mới” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 8,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 9,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 11,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Tạo tài khoản mới”, không lộ stack trace."
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "TC_UC10_API_001_DocCaTruc_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /operations/shifts và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts.",
+      "expected": "Nhận được response từ GET /operations/shifts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC10_API_002_DocCaTruc_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /operations/shifts và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts.",
+      "expected": "Nhận được response từ GET /operations/shifts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC10_API_003_NhanVienDocLichCuaMinh": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shift-assignments/me cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /operations/shift-assignments/me và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shift-assignments/me.",
+      "expected": "Nhận được response từ GET /operations/shift-assignments/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC10_API_004_TuChoiDocToanBoCa_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /operations/shifts và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts.",
+      "expected": "Nhận được response từ GET /operations/shifts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_005_TuChoiDocToanBoCa_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /operations/shifts và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts.",
+      "expected": "Nhận được response từ GET /operations/shifts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_006_TuChoiDocToanBoCa_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /operations/shifts và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts.",
+      "expected": "Nhận được response từ GET /operations/shifts."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_007_CaTrucKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts/${uuid} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /operations/shifts/${uuid} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts/${uuid}.",
+      "expected": "Nhận được response từ GET /operations/shifts/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_008_TaoLichThieuThongTin": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_009_TuanKhongBatDauThuHai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_010_KhongSinhLichTrongQuaKhu": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_011_KhoangNgayKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/shifts?fromDate=2030-01-10&toDate=2030-01-01 cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /operations/shifts?fromDate=2030-01-10&toDate=2030-01-01 và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/shifts?fromDate=2030-01-10&toDate=2030-01-01.",
+      "expected": "Nhận được response từ GET /operations/shifts?fromDate=2030-01-10&toDate=2030-01-01."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_012_KhachHangKhongDuocSinhLich": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC10_API_013_Sinh21CaVaBaoVeTrangThaiLich": [
+    {
+      "number": 1,
+      "details": "Tạo bãi xe QA.",
+      "expected": "Tạo bãi xe QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /operations/shift-templates.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Tạo 6 luật phân ca cố định và 1 luật thay ca cho bãi QA.",
+      "expected": "Mỗi MORNING/AFTERNOON/NIGHT có 2 nhân viên cố định ở hai cổng; nhân viên thay ca đáp ứng ngày nghỉ; chỉ dùng hồ sơ QA đã pin."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 10,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 14,
+      "details": "Xác nhận generation must produce 21 shifts across seven days.",
+      "expected": "Generation must produce 21 shifts across seven days."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận generated shifts must remain DRAFT in the selected lot.",
+      "expected": "Generated shifts must remain DRAFT in the selected lot."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận generated shifts must cover exactly seven days.",
+      "expected": "Generated shifts must cover exactly seven days."
+    },
+    {
+      "number": 17,
+      "details": "Tạo request POST /operations/work-schedules/generate-week cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /operations/work-schedules/generate-week và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 18,
+      "details": "Gửi POST /operations/work-schedules/generate-week.",
+      "expected": "Nhận được response từ POST /operations/work-schedules/generate-week."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra phản hồi khi tạo lại lịch tuần không đổi.",
+      "expected": "HTTP 201 theo hợp đồng generate-week."
+    },
+    {
+      "number": 20,
+      "details": "Đọc trạng thái xử lý của lần gọi lại.",
+      "expected": "success=true."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra ca nháp phát sinh sau lần gọi lặp.",
+      "expected": "data rỗng vì 21 ca nháp của tuần đã tồn tại và mẫu ca giữ nguyên."
+    },
+    {
+      "number": 22,
+      "details": "Tạo request PATCH /operations/work-schedules/approve-week (tuần kế tiếp chưa có lịch đủ 21 ca) cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/work-schedules/approve-week (tuần kế tiếp chưa có lịch đủ 21 ca) và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 23,
+      "details": "Gửi PATCH /operations/work-schedules/approve-week (tuần kế tiếp chưa có lịch đủ 21 ca).",
+      "expected": "Nhận được response từ PATCH /operations/work-schedules/approve-week (tuần kế tiếp chưa có lịch đủ 21 ca)."
+    },
+    {
+      "number": 24,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 25,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 26,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 27,
+      "details": "Tạo request PATCH /operations/shifts/{shifts [ 0].shiftId}/open cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/shifts/{shifts [ 0].shiftId}/open và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 28,
+      "details": "Gửi PATCH /operations/shifts/{shifts [ 0].shiftId}/open.",
+      "expected": "Nhận được response từ PATCH /operations/shifts/{shifts [ 0].shiftId}/open."
+    },
+    {
+      "number": 29,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 30,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 31,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 32,
+      "details": "Tạo request GET /operations/shifts/{shifts [ 0].shiftId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /operations/shifts/{shifts [ 0].shiftId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 33,
+      "details": "Gửi GET /operations/shifts/{shifts [ 0].shiftId}.",
+      "expected": "Nhận được response từ GET /operations/shifts/{shifts [ 0].shiftId}."
+    },
+    {
+      "number": 34,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 35,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 36,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 37,
+      "details": "Xác nhận rejected operation must preserve shift state.",
+      "expected": "Rejected operation must preserve shift state."
+    }
+  ],
+  "TC_UC10_UI_001_MoLichCaTruc": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/shifts.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/shifts."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/shifts.",
+      "expected": "URL hiện tại có path /admin/shifts."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Tổng quan tuần”.",
+      "expected": "Hiển thị “Tổng quan tuần”."
+    }
+  ],
+  "TC_UC10_UI_101_DieuHuongTuan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/shifts.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Tổng quan tuần” trên trang.",
+      "expected": "Nội dung “Tổng quan tuần” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Ghi nhận nội dung trước thay đổi.",
+      "expected": "Lưu giá trị để đối chiếu việc hoàn tác."
+    },
+    {
+      "number": 11,
+      "details": "Nhấn button[aria-label=\"Tuần sau\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung “Tổng quan tuần”.",
+      "expected": "Hiển thị “Tổng quan tuần”."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn button[aria-label=\"Tuần trước\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 14,
+      "details": "Đối chiếu dữ liệu sau quay lại với trước thay đổi.",
+      "expected": "Dữ liệu bằng giá trị đã ghi nhận, không lưu bản nháp."
+    }
+  ],
+  "TC_UC10_UI_102_TimCaKyTuDacBiet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/shifts.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Tổng quan tuần” trên trang.",
+      "expected": "Nội dung “Tổng quan tuần” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm nhân viên, cổng, ca...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm nhân viên, cổng, ca...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm nhân viên, cổng, ca...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm nhân viên, cổng, ca...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC10_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/shifts.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Tổng quan tuần” trên trang.",
+      "expected": "Nội dung “Tổng quan tuần” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Tổng quan tuần”, không lộ stack trace."
+    }
+  ],
+  "TC_UC10_API_014_PhanCaTrungGioVaMoSom": [
+    {
+      "number": 1,
+      "details": "Đọc danh sách bãi được phân công của nhân viên QA, tìm cổng vào.",
+      "expected": "Có một bãi đang hoạt động với cổng vào và nhân viên QA được phép trực."
+    },
+    {
+      "number": 2,
+      "details": "Gắn nhân viên QA vào ca thứ nhất và đọc lại bản ghi.",
+      "expected": "Bản ghi khớp ID nhân viên, ca và cổng của bãi đang chọn."
+    },
+    {
+      "number": 3,
+      "details": "Thử phân cùng người vào ca trùng giờ rồi đọc lại.",
+      "expected": "API từ chối và ca thứ hai không có bản phân công cho nhân viên QA."
+    },
+    {
+      "number": 4,
+      "details": "Duyệt ca thứ nhất rồi thử mở trước giờ đã lập.",
+      "expected": "Trả 409, ca giữ SCHEDULED."
+    }
+  ],
+  "TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien": [
+    {
+      "number": 1,
+      "details": "Tạo ca tương lai cho bãi có cổng và nhân viên QA được phân công.",
+      "expected": "Ca nháp thuộc đúng bãi."
+    },
+    {
+      "number": 2,
+      "details": "Chọn ca trên lịch desktop, chọn nhân viên và cổng rồi thêm phân công.",
+      "expected": "Màn hình hiển thị nhân viên QA vừa được phân công."
+    },
+    {
+      "number": 3,
+      "details": "Đọc phân công qua API, duyệt ca và đọc lịch của nhân viên QA.",
+      "expected": "Đúng nhân viên, ca, cổng và bãi. Lịch của nhân viên hiện ca đã duyệt."
+    }
+  ],
+  "TC_UC10_API_015_MoCaDungGioVaChanCaMoTrung": [
+    {
+      "number": 1,
+      "details": "Lập hai ca đã duyệt tại bãi QA, mỗi ca có một nhân viên phụ trách.",
+      "expected": "Hai ca cùng bãi ở SCHEDULED, nhân viên thuộc phạm vi đã phân công."
+    },
+    {
+      "number": 2,
+      "details": "Dùng nhân viên QA của bãi khác thử mở ca.",
+      "expected": "API trả HTTP 403 và ca vẫn SCHEDULED."
+    },
+    {
+      "number": 3,
+      "details": "Nhân viên đúng phân công mở ca trong khung giờ đã lập.",
+      "expected": "API lưu OPEN, đúng người, bãi và thời điểm mở."
+    },
+    {
+      "number": 4,
+      "details": "Nhân viên thứ hai yêu cầu mở ca khác khi bãi đang có ca mở.",
+      "expected": "API trả HTTP 409 do bãi đã có ca mở. Ca thứ hai vẫn SCHEDULED."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhập ghi chú Unicode chưa có phiên checkout và không phát sinh thanh toán | Checklist Excel: GEN-14, GUI-06; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC19_UI_102_GhiChuCheckoutUnicode</name>
+   <tag>webui,checklist,uc19</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0da7be0f-711c-5a3e-adb8-e2fb8edbda46</testCaseGuid>
+</TestCaseEntity>

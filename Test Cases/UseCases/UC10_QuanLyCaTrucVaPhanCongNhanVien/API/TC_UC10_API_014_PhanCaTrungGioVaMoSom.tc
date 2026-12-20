@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Phân ca đúng bãi, chặn ca trùng giờ và mở sớm</description>
+   <name>TC_UC10_API_014_PhanCaTrungGioVaMoSom</name>
+   <tag>uc10,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2769719e-a76f-49a1-95f3-dc3447c37cf4</testCaseGuid>
+</TestCaseEntity>

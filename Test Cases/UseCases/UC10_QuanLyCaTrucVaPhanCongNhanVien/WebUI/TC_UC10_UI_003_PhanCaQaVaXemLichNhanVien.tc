@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Phân ca trên WebUI desktop và đối chiếu lịch của đúng nhân viên</description>
+   <name>TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien</name>
+   <tag>uc10,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fbe27a6-3c22-43d1-a581-0ff9c7e36b32</testCaseGuid>
+</TestCaseEntity>

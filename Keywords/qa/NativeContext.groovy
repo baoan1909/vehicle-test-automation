@@ -43,6 +43,8 @@ class NativeContext {
             fixtures:spec.uc.substring(2).toInteger()>=21 ? new LastFixtures():new Fixtures(),
             started:System.nanoTime(),recoveries:[],attempts:[]]
         ACTIVE.set(state)
+        StepTrace.initialize(state)
+        StepTrace.forceStop(state)
         return state
     }
     static Map account(String role) { Map value=Support.account(role);protect(value.username);protect(value.password);value }
@@ -71,8 +73,23 @@ class NativeContext {
         if(Support.config().headless!=false)
             RunConfiguration.setWebDriverPreferencesProperty('args',['--headless=new','--window-size=1440,1000','--disable-notifications'])
     }
+    /** Set the actual CSS viewport, including Chrome windows with a minimum outer width. */
+    static void setViewport(int width,int height) {
+        def driver=DriverFactory.getWebDriver()
+        if(driver instanceof org.openqa.selenium.chromium.HasCdp)
+            driver.executeCdpCommand('Emulation.clearDeviceMetricsOverride',[:])
+        com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.setViewPortSize(width,height)
+        if(driver instanceof org.openqa.selenium.chromium.HasCdp) {
+            driver.executeCdpCommand('Emulation.setDeviceMetricsOverride',
+                [width:width,height:height,deviceScaleFactor:1,mobile:false])
+        }
+        Map actual=(Map)((JavascriptExecutor)driver).executeScript('return {width:window.innerWidth,height:window.innerHeight}')
+        Support.check(((Number)actual.width).intValue()==width && ((Number)actual.height).intValue()==height,
+            "Requested viewport ${width}x${height}; actual viewport ${actual.width}x${actual.height}")
+    }
     static RequestObject request(RequestObject object,String role,String method,String path,Object body=null,String bearerOverride=null,Map extraHeaders=[:]) {
         Support.check(object!=null,'Native request must reference an Object Repository object.')
+        QaPrerequisites.protectRootPermissions(method,path)
         String bearer=bearerOverride!=null ? bearerOverride : (role && role!='anonymous' ? token(role):'')
         protect(bearer);protectPayload(body)
         Map headers=['Accept':'application/json']+extraHeaders
@@ -125,7 +142,9 @@ class NativeContext {
         try {
             File folder=new File(Support.projectDir(),'.local/screenshots');folder.mkdirs()
             byte[] bytes=((TakesScreenshot)DriverFactory.getWebDriver()).getScreenshotAs(OutputType.BYTES)
-            new File(folder,state.id+'-native-attempt-'+number+'.png').bytes=bytes
+            File screenshot=new File(folder,state.id+'-'+state.fixtures.runId+'-native-attempt-'+number+'.png')
+            screenshot.bytes=bytes
+            state.attempts.last().screenshot=Support.projectDir().toPath().relativize(screenshot.toPath()).toString().replace('\\','/')
         } catch(Throwable ignored) { }
     }
     static Map wrap(ResponseObject response,String path='') {
@@ -150,6 +169,7 @@ class NativeContext {
             fixtures.track('vehicle',value.data.customerVehicleId,'customer')
     }
     static Throwable failure(Throwable value) {
+        StepTrace.failed(ACTIVE.get(),value)
         if(value instanceof PreconditionMissing) return new AssertionError((Object)('BLOCKED: '+Support.redact(value.message)))
         value
     }
@@ -158,18 +178,24 @@ class NativeContext {
         Throwable cleanupFailure=null
         try { fixtures.close() } catch(Throwable problem) { cleanupFailure=problem }
         if(!fixtures.cleanupFailures.isEmpty() && cleanupFailure==null) cleanupFailure=new AssertionError((Object)fixtures.cleanupFailures.join('; '))
-        Throwable problem=failure ?: cleanupFailure
+        Throwable problem=StepTrace.complete(state,failure ?: cleanupFailure)
         String status=problem==null ? 'PASSED' : problem instanceof PreconditionMissing ? 'BLOCKED' :
             problem instanceof AssertionError || problem.class.simpleName.contains('StepFailed') ? 'FAILED':'ERROR'
         Map result=[id:state.id,testCaseId:state.spec.testCaseId,uc:state.spec.uc,type:state.spec.type,title:state.spec.title,role:state.spec.role,
             status:status,durationMs:Math.round((System.nanoTime()-(state.started as long))/1_000_000d),finishedAt:Instant.now().toString(),
             detail:problem==null ? '' : Support.redact(problem.message ?: problem.class.simpleName),
             fixtures:fixtures.resources,fixtureCount:fixtures.resources.size(),cleanupFailures:fixtures.cleanupFailures,
-            frontendRecoveries:state.recoveries,uiAttempts:state.attempts,source:'Katalon native Script keywords']
-        LAST_RESULTS[state.spec.testCaseId.toString()]=result
-        File folder=new File(Support.projectDir(),'.local/native-results');folder.mkdirs()
-        new File(folder,'results-'+fixtures.runId+'.json').setText(Support.JSON.toJson(result),'UTF-8')
-        ACTIVE.remove();ORIGINAL.clear()
-        if(failure==null && cleanupFailure!=null) throw cleanupFailure
+            frontendRecoveries:state.recoveries,uiAttempts:state.attempts,screenshots:state.attempts.findAll { it.screenshot }.collect { it.screenshot },
+            steps:state.steps,stepGranularity:'Observed logical steps; stop this TC on first non-Pass.',
+            source:'Katalon native Script keywords']
+        try {
+            LAST_RESULTS[state.spec.testCaseId.toString()]=result
+            File folder=new File(Support.projectDir(),'.local/native-results');folder.mkdirs()
+            new File(folder,'results-'+fixtures.runId+'.json').setText(Support.JSON.toJson(result),'UTF-8')
+        } finally {
+            StepTrace.restoreDefault(state)
+            ACTIVE.remove();ORIGINAL.clear()
+        }
+        if(failure==null && problem!=null) throw NativeContext.failure(problem)
     }
 }

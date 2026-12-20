@@ -1,0 +1,817 @@
+{
+  "TC_UC05_API_001_ThieuThongTinDangKy": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_002_EmailKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_003_SoDienThoaiKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_004_MaDonViKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_005_ThieuTenDonVi": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_006_MatKhauYeu": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_007_TrungEmailTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC05_API_008_DangKyDoiTacChoXacThucVaXetDuyet": [
+    {
+      "number": 1,
+      "details": "Tạo hồ sơ đối tác QA độc lập.",
+      "expected": "Tạo hồ sơ đối tác QA độc lập thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Xác nhận partner account must remain PENDING.",
+      "expected": "Partner account must remain PENDING."
+    },
+    {
+      "number": 3,
+      "details": "Xác nhận partner registration must await review.",
+      "expected": "Partner registration must await review."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận partner registration must require verification.",
+      "expected": "Partner registration must require verification."
+    },
+    {
+      "number": 5,
+      "details": "Tạo request GET /iam/partner-registrations/{created.data.approvalRequestId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations/{created.data.approvalRequestId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 6,
+      "details": "Gửi GET /iam/partner-registrations/{created.data.approvalRequestId}.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations/{created.data.approvalRequestId}."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận partner request must be persisted with the submitted organization.",
+      "expected": "Partner request must be persisted with the submitted organization."
+    },
+    {
+      "number": 11,
+      "details": "Tạo request POST /public/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 12,
+      "details": "Gửi POST /public/partner-registrations.",
+      "expected": "Nhận được response từ POST /public/partner-registrations."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 16,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    },
+    {
+      "number": 17,
+      "details": "Gửi hồ sơ QA có email, mã tổ chức và số điện thoại mới, giữ tên đăng nhập của hồ sơ vừa tạo.",
+      "expected": "API nhận yêu cầu nhánh trùng tên đăng nhập."
+    },
+    {
+      "number": 18,
+      "details": "Đọc lỗi của nhánh trùng tên đăng nhập.",
+      "expected": "HTTP 409 và thông báo tên đăng nhập đã tồn tại."
+    },
+    {
+      "number": 19,
+      "details": "Gửi hồ sơ QA có tên đăng nhập, email và số điện thoại mới, giữ mã tổ chức của hồ sơ đang chờ.",
+      "expected": "API nhận yêu cầu nhánh trùng mã tổ chức."
+    },
+    {
+      "number": 20,
+      "details": "Đọc lỗi của nhánh trùng mã tổ chức.",
+      "expected": "HTTP 409 và thông báo mã tổ chức đã có hồ sơ đang chờ."
+    }
+  ],
+  "TC_UC05_UI_001_HienThiFormDangKyDoiTac": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /become-a-partner.",
+      "expected": "Trình duyệt nhận điều hướng đến /become-a-partner."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trang hiển thị “Đăng ký tài khoản đối tác”.",
+      "expected": "Hiển thị “Đăng ký tài khoản đối tác”."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra Họ tên đối tác hiển thị trên trang.",
+      "expected": "Phần tử Họ tên đối tác hiển thị."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra Tên đăng nhập đối tác hiển thị trên trang.",
+      "expected": "Phần tử Tên đăng nhập đối tác hiển thị."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra Email đối tác hiển thị trên trang.",
+      "expected": "Phần tử Email đối tác hiển thị."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra Mật khẩu đối tác hiển thị trên trang.",
+      "expected": "Phần tử Mật khẩu đối tác hiển thị."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra Xác nhận mật khẩu đối tác hiển thị trên trang.",
+      "expected": "Phần tử Xác nhận mật khẩu đối tác hiển thị."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra Số điện thoại hiển thị trên trang.",
+      "expected": "Phần tử Số điện thoại hiển thị."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra Mã tổ chức hiển thị trên trang.",
+      "expected": "Phần tử Mã tổ chức hiển thị."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Tên tổ chức hiển thị trên trang.",
+      "expected": "Phần tử Tên tổ chức hiển thị."
+    }
+  ],
+  "TC_UC05_UI_002_BoTrongHoSoDoiTac": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /become-a-partner.",
+      "expected": "Trình duyệt nhận điều hướng đến /become-a-partner."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    },
+    {
+      "number": 5,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    }
+  ],
+  "TC_UC05_UI_003_ChuaDongYDieuKhoanDoiTac": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /become-a-partner.",
+      "expected": "Trình duyệt nhận điều hướng đến /become-a-partner."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    },
+    {
+      "number": 5,
+      "details": "Nhập Automation Tester vào ô Họ tên đối tác.",
+      "expected": "Ô Họ tên đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập qa${unique} vào ô Tên đăng nhập đối tác.",
+      "expected": "Ô Tên đăng nhập đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhập qa${unique}@example.invalid vào ô Email đối tác.",
+      "expected": "Ô Email đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 8,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đối tác.",
+      "expected": "Ô Mật khẩu đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Xác nhận mật khẩu đối tác.",
+      "expected": "Ô Xác nhận mật khẩu đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 0912345678 vào ô Số điện thoại.",
+      "expected": "Ô Số điện thoại nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 11,
+      "details": "Nhập ${unique} vào ô Mã tổ chức.",
+      "expected": "Ô Mã tổ chức nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 12,
+      "details": "Nhập QA Organization vào ô Tên tổ chức.",
+      "expected": "Ô Tên tổ chức nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang hiển thị “Vui lòng đồng ý Điều khoản sử dụng và Chính sách bảo mật.”.",
+      "expected": "Hiển thị “Vui lòng đồng ý Điều khoản sử dụng và Chính sách bảo mật.”."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    }
+  ],
+  "TC_UC05_UI_004_MatKhauDoiTacKhongKhop": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /become-a-partner.",
+      "expected": "Trình duyệt nhận điều hướng đến /become-a-partner."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    },
+    {
+      "number": 5,
+      "details": "Nhập Automation Tester vào ô Họ tên đối tác.",
+      "expected": "Ô Họ tên đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập qa${unique} vào ô Tên đăng nhập đối tác.",
+      "expected": "Ô Tên đăng nhập đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhập qa${unique}@example.invalid vào ô Email đối tác.",
+      "expected": "Ô Email đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 8,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đối tác.",
+      "expected": "Ô Mật khẩu đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Xác nhận mật khẩu đối tác.",
+      "expected": "Ô Xác nhận mật khẩu đối tác nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 0912345678 vào ô Số điện thoại.",
+      "expected": "Ô Số điện thoại nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 11,
+      "details": "Nhập ${unique} vào ô Mã tổ chức.",
+      "expected": "Ô Mã tổ chức nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 12,
+      "details": "Nhập QA Organization vào ô Tên tổ chức.",
+      "expected": "Ô Tên tổ chức nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn nút Đăng ký.",
+      "expected": "Thao tác nhấn nút Đăng ký được thực hiện thành công."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang hiển thị “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra URL hiện tại đúng trang /become-a-partner.",
+      "expected": "URL hiện tại có path /become-a-partner."
+    }
+  ],
+  "TC_UC05_UI_101_GiuHoSoSauLoi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /become-a-partner.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đăng ký tài khoản đối tác” trên trang.",
+      "expected": "Nội dung “Đăng ký tài khoản đối tác” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Nhập 'QA Đối tác Đặng Ánh' vào #partnerFullName.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 7,
+      "details": "Nhập 'qa_${unique}' vào #partnerUsername.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 8,
+      "details": "Nhập 'qa_${unique}@example.invalid' vào #partnerEmail.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 9,
+      "details": "Nhập 'Qa!123456789' vào #partnerPassword.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'Different!123' vào #partnerConfirmPassword.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Nhập '0900000011' vào #phoneNumber.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 12,
+      "details": "Nhập 'QA_${unique}' vào #organizationCode.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Nhập 'QA Bãi xe Nguyễn Huệ' vào #organizationName.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Nhấn form button[type=\"submit\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra nội dung “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”.",
+      "expected": "Hiển thị “Vui lòng kiểm tra các thông tin được đánh dấu bên dưới.”."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra value của #organizationName.",
+      "expected": "value = 'QA Bãi xe Nguyễn Huệ'."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra value của #partnerFullName.",
+      "expected": "value = 'QA Đối tác Đặng Ánh'."
+    }
+  ],
+  "TC_UC05_UI_102_CheHaiOMatKhau": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /become-a-partner.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đăng ký tài khoản đối tác” trên trang.",
+      "expected": "Nội dung “Đăng ký tài khoản đối tác” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra type của #partnerPassword.",
+      "expected": "type = 'password'."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra type của #partnerConfirmPassword.",
+      "expected": "type = 'password'."
+    },
+    {
+      "number": 8,
+      "details": "Đưa focus vào ô nhập và nhấn TAB.",
+      "expected": "Bàn phím thực hiện đúng thao tác TAB."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra ô nhận focus sau Tab.",
+      "expected": "Focus nằm ở #partnerUsername."
+    }
+  ],
+  "TC_UC05_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /become-a-partner.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đăng ký tài khoản đối tác” trên trang.",
+      "expected": "Nội dung “Đăng ký tài khoản đối tác” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 8,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 9,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 11,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Đăng ký tài khoản đối tác”, không lộ stack trace."
+    }
+  ]
+}

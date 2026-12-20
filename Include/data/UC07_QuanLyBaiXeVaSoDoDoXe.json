@@ -309,5 +309,157 @@
     "selectors": [],
     "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_002_MoCauTrucBaiXe",
     "guid": "9f877aa5-6a01-5714-b256-d0fec27613ad"
+  },
+  {
+    "id": "TC_UC07_UI_101_MoWizardKhongTaoBai",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở wizard thêm bãi và đóng trước khi tạo dữ liệu",
+    "role": "partner_admin",
+    "route": "/admin/parking-lots",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-05, WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-05",
+      "WIN-09",
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_101_MoWizardKhongTaoBai",
+    "guid": "9d024ffe-1927-5787-a070-a6c34cac04e8",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC07_UI_102_TimCauTrucVaXoa",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm mã cấu trúc bằng ký tự đặc biệt rồi xóa tìm kiếm",
+    "role": "partner_admin",
+    "route": "/admin/parking-structure",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "FIL-04",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_102_TimCauTrucVaXoa",
+    "guid": "4fa147eb-59eb-53de-95f2-9689f99b80f2",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC07: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/parking-lots",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "a0f3d512-474b-5599-900b-237a5e3c16b0",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien",
+    "uc": "UC07",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Bãi mới thiếu cấu hình và giá phải giữ trạng thái SETUP",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-14-04 và hợp đồng API hiện hành của CoParking.",
+    "preconditions": [
+      "Môi trường local, các tài khoản QA đã đăng nhập và tổ chức dùng cho kiểm thử."
+    ],
+    "testSteps": [
+      "Tạo bãi QA mới trong tổ chức của đối tác.",
+      "Đọc điều kiện kích hoạt của bãi mới.",
+      "Gửi yêu cầu kích hoạt chính bãi QA vừa tạo.",
+      "Đọc lại bãi QA sau yêu cầu bị từ chối."
+    ],
+    "expectedResults": [
+      "Bãi được tạo ở trạng thái SETUP.",
+      "API trả danh sách còn thiếu, gồm khu hoạt động và giá.",
+      "HTTP 409 và thông báo điều kiện còn thiếu.",
+      "Bãi vẫn ở trạng thái SETUP."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien",
+    "guid": "0c4e0cef-8bf6-53cd-a159-6442988ce8fb"
+  },
+  {
+    "id": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Thêm và chỉnh tọa độ ô đỗ rồi công bố sơ đồ từ desktop",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-14-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi, tầng, khu và bản nháp sơ đồ QA.",
+      "Thêm ô, đổi tọa độ X rồi lưu bản nháp.",
+      "Xác nhận xuất bản rồi tải lại màn hình."
+    ],
+    "expectedResults": [
+      "Bản nháp của khu riêng chưa có ô.",
+      "Mã ô A-01 và X = 180 xuất hiện trong bản nháp mới.",
+      "Bản đã công bố chứa đúng mã ô và tọa độ đã lưu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+    "guid": "e21bf32b-6183-41ca-b4fc-68c4e7c27827"
+  },
+  {
+    "id": "TC_UC07_UI_005_ChanKichHoatKhiThieuGia",
+    "uc": "UC07",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Bãi QA thiếu bảng giá bị chặn kích hoạt cho đến khi có giá",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-14-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi, khu sức chứa, cổng, làn và danh mục dịch vụ QA.",
+      "Yêu cầu kích hoạt qua API và xem trang tổng quan trên desktop.",
+      "Công bố giá cho cặp loại xe và vé đã bật, rồi kích hoạt trên desktop."
+    ],
+    "expectedResults": [
+      "Danh sách điều kiện chỉ còn thiếu bảng giá đang áp dụng.",
+      "API trả HTTP 409 cùng lý do thiếu giá. Trang báo chưa thể kích hoạt.",
+      "Bãi đủ điều kiện. Sau xác nhận, API đọc lại trạng thái ACTIVE."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_005_ChanKichHoatKhiThieuGia",
+    "guid": "a31e52ea-aabf-49c4-a067-6c4fa8bbada9"
   }
 ]

@@ -1,0 +1,1318 @@
+{
+  "TC_UC21_API_001_DanhSach_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC21_API_002_DanhSach_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC21_API_003_DanhSach_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC21_API_004_DanhSach_system_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC21_API_005_GuestKhongDoc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_006_CustomerKhongQuanTri": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/cards và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards.",
+      "expected": "Nhận được response từ GET /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_007_TimKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards?keyword=QA_ABSENT_${unique} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards?keyword=QA_ABSENT_${unique} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards?keyword=QA_ABSENT_${unique}.",
+      "expected": "Nhận được response từ GET /access-control/cards?keyword=QA_ABSENT_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC21_API_008_LocAvailable": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards?status=AVAILABLE cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /access-control/cards?status=AVAILABLE và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards?status=AVAILABLE.",
+      "expected": "Nhận được response từ GET /access-control/cards?status=AVAILABLE."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC21_API_009_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards?status=INVALID cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards?status=INVALID và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards?status=INVALID.",
+      "expected": "Nhận được response từ GET /access-control/cards?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_010_MaSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards/invalid cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards/invalid và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards/invalid.",
+      "expected": "Nhận được response từ GET /access-control/cards/invalid."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_011_KhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/cards/${uuid} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards/${uuid} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/cards/${uuid}.",
+      "expected": "Nhận được response từ GET /access-control/cards/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_012_CustomerKhongCap": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/cards và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards.",
+      "expected": "Nhận được response từ POST /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_013_ThieuLoaiThe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards.",
+      "expected": "Nhận được response từ POST /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_014_LoaiTheKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards.",
+      "expected": "Nhận được response từ POST /access-control/cards."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_015_SoLuongBang0": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards/batch cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards/batch và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards/batch.",
+      "expected": "Nhận được response từ POST /access-control/cards/batch."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_016_SoLuongAm": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards/batch cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards/batch và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards/batch.",
+      "expected": "Nhận được response từ POST /access-control/cards/batch."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_017_SoLuongVuot100": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards/batch cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards/batch và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards/batch.",
+      "expected": "Nhận được response từ POST /access-control/cards/batch."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC21_API_018_VongDoiTheQa": [
+    {
+      "number": 1,
+      "details": "Tạo thẻ QA.",
+      "expected": "Tạo thẻ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request PATCH /access-control/cards/{c.cardId}/block cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /access-control/cards/{c.cardId}/block và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi PATCH /access-control/cards/{c.cardId}/block.",
+      "expected": "Nhận được response từ PATCH /access-control/cards/{c.cardId}/block."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Đọc lại thẻ sau khi khóa để kiểm tra thông tin thao tác.",
+      "expected": "Thẻ BLOCKED, trước đó AVAILABLE, đúng người khóa và lý do, thời điểm nằm trong lượt chạy."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request PATCH /access-control/cards/{c.cardId}/unblock cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /access-control/cards/{c.cardId}/unblock và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 9,
+      "details": "Gửi PATCH /access-control/cards/{c.cardId}/unblock.",
+      "expected": "Nhận được response từ PATCH /access-control/cards/{c.cardId}/unblock."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận unblock must restore previous AVAILABLE state.",
+      "expected": "Unblock must restore previous AVAILABLE state."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request DELETE /access-control/cards/{c.cardId} cho vai trò partner_admin.",
+      "expected": "Request dùng DELETE, endpoint /access-control/cards/{c.cardId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 15,
+      "details": "Gửi DELETE /access-control/cards/{c.cardId}.",
+      "expected": "Nhận được response từ DELETE /access-control/cards/{c.cardId}."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Tạo request GET /access-control/cards/{c.cardId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards/{c.cardId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 20,
+      "details": "Gửi GET /access-control/cards/{c.cardId}.",
+      "expected": "Nhận được response từ GET /access-control/cards/{c.cardId}."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 23,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 24,
+      "details": "Xác nhận delete retires a card.",
+      "expected": "Delete retires a card."
+    }
+  ],
+  "TC_UC21_API_019_MaVaUIDDuyNhat": [
+    {
+      "number": 1,
+      "details": "Tạo thẻ QA.",
+      "expected": "Tạo thẻ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo thẻ QA.",
+      "expected": "Tạo thẻ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Tạo request PUT /access-control/cards/{second.cardId} cho vai trò partner_admin.",
+      "expected": "Request dùng PUT, endpoint /access-control/cards/{second.cardId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 4,
+      "details": "Gửi PUT /access-control/cards/{second.cardId}.",
+      "expected": "Nhận được response từ PUT /access-control/cards/{second.cardId}."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request GET /access-control/cards/{second.cardId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /access-control/cards/{second.cardId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 9,
+      "details": "Gửi GET /access-control/cards/{second.cardId}.",
+      "expected": "Nhận được response từ GET /access-control/cards/{second.cardId}."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận rejected identity update must leave original card identifiers intact.",
+      "expected": "Rejected identity update must leave original card identifiers intact."
+    }
+  ],
+  "TC_UC21_API_020_CapLoBaThe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/cards/batch cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /access-control/cards/batch và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/cards/batch.",
+      "expected": "Nhận được response từ POST /access-control/cards/batch."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận batch must issue three distinct cards.",
+      "expected": "Batch must issue three distinct cards."
+    }
+  ],
+  "TC_UC21_UI_001_MoQuanLyThe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/card.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/card."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/card.",
+      "expected": "URL hiện tại có path /admin/card."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Thẻ”.",
+      "expected": "Hiển thị “Thẻ”."
+    }
+  ],
+  "TC_UC21_UI_002_PartnerMoQuanLyThe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/card.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/card."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/card.",
+      "expected": "URL hiện tại có path /admin/card."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Thẻ”.",
+      "expected": "Hiển thị “Thẻ”."
+    }
+  ],
+  "TC_UC21_UI_003_ChanCustomer": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/card.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/card."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC21_UI_101_HuyCapTheMoi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/card.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Thẻ” trên trang.",
+      "expected": "Nội dung “Thẻ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút có nội dung “Cấp thẻ mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Cấp thẻ mới”.",
+      "expected": "Hiển thị “Cấp thẻ mới”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra hiển thị .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC21_UI_102_SoLuongTheVuotBien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/card.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Thẻ” trên trang.",
+      "expected": "Nội dung “Thẻ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Mở form Cấp hàng loạt từ thanh công cụ.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Cấp thẻ hàng loạt”.",
+      "expected": "Hiển thị “Cấp thẻ hàng loạt”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập '0' vào .vm-shared-modal-layer[role=\"dialog\"] input[type=\"number\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra số lượng 0 nhỏ hơn min.",
+      "expected": "Đạt điều kiện: Kiểm tra số lượng 0 nhỏ hơn min."
+    },
+    {
+      "number": 14,
+      "details": "Nhập '101' vào .vm-shared-modal-layer[role=\"dialog\"] input[type=\"number\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra số lượng 101 vượt max=100.",
+      "expected": "Đạt điều kiện: Kiểm tra số lượng 101 vượt max=100."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra .vm-shared-modal-layer[role=\"dialog\"] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC21_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/card.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Thẻ” trên trang.",
+      "expected": "Nội dung “Thẻ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Thẻ”, không lộ stack trace."
+    }
+  ],
+  "TC_UC21_API_021_ChanNgungTheDangGanPhienMo": [
+    {
+      "number": 1,
+      "details": "Tạo thẻ QA và quét vào.",
+      "expected": "Phiên mở dùng đúng thẻ vừa cấp."
+    },
+    {
+      "number": 2,
+      "details": "Gửi yêu cầu ngưng thẻ qua REST.",
+      "expected": "API trả 400 và yêu cầu hoàn tất checkout vì thẻ đang có phiên gửi xe hoạt động."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại thẻ và phiên.",
+      "expected": "Thẻ còn IN_USE và phiên vẫn OPEN."
+    }
+  ],
+  "TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin": [
+    {
+      "number": 1,
+      "details": "Tạo thẻ vãng lai mới trong bãi QA đang hoạt động.",
+      "expected": "Thẻ có mã riêng và ở trạng thái AVAILABLE."
+    },
+    {
+      "number": 2,
+      "details": "Đăng nhập quản trị đối tác, mở danh sách thẻ và tìm mã vừa tạo.",
+      "expected": "Danh sách có đúng thẻ QA và menu thao tác của thẻ đó."
+    },
+    {
+      "number": 3,
+      "details": "Chọn khóa thẻ và nhập lý do trong hộp thoại.",
+      "expected": "Thẻ chuyển BLOCKED và backend lưu trạng thái trước, người khóa, thời điểm, lý do."
+    },
+    {
+      "number": 4,
+      "details": "Mở chi tiết thẻ bị khóa trên Admin desktop.",
+      "expected": "Panel hiển thị lý do, trạng thái trước khóa và người thực hiện."
+    }
+  ]
+}

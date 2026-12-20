@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tải lại URL tab onboarding vẫn giữ màn hình duyệt | Checklist Excel: FIL-02, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC06_UI_102_TaiLaiDungTabDuyet</name>
+   <tag>webui,checklist,uc06</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8081e7b4-2887-5367-87fd-f2031bd5742c</testCaseGuid>
+</TestCaseEntity>

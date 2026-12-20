@@ -1,0 +1,1301 @@
+{
+  "TC_UC08_API_001_DocLoaiVe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/ticket-types cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/ticket-types và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/ticket-types.",
+      "expected": "Nhận được response từ GET /catalog/ticket-types."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC08_API_002_KhachHangKhongDuocQuanLyLoaiVe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/ticket-types cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /catalog/ticket-types và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/ticket-types.",
+      "expected": "Nhận được response từ GET /catalog/ticket-types."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_003_DocKeHoachGia": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-plans cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-plans.",
+      "expected": "Nhận được response từ GET /catalog/price-plans."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC08_API_004_KhachHangKhongDuocQuanLyKeHoachGia": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-plans cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-plans.",
+      "expected": "Nhận được response từ GET /catalog/price-plans."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_005_DocQuyTacGia": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-rules cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-rules.",
+      "expected": "Nhận được response từ GET /catalog/price-rules."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC08_API_006_KhachHangKhongDuocQuanLyQuyTacGia": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-rules cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-rules.",
+      "expected": "Nhận được response từ GET /catalog/price-rules."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_007_LoaiVeKhongHoTro": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /catalog/ticket-types cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/ticket-types và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /catalog/ticket-types.",
+      "expected": "Nhận được response từ POST /catalog/ticket-types."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_008_LoaiVeTrungMa": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /catalog/ticket-types cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/ticket-types và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /catalog/ticket-types.",
+      "expected": "Nhận được response từ POST /catalog/ticket-types."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_009_BangGiaThieuThongTin": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /catalog/price-plans cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/price-plans và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /catalog/price-plans.",
+      "expected": "Nhận được response từ POST /catalog/price-plans."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_010_NgayKetThucTruocNgayBatDau": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /catalog/price-plans cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/price-plans và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /catalog/price-plans.",
+      "expected": "Nhận được response từ POST /catalog/price-plans."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_011_DoiTuongApDungKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /catalog/price-plans cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/price-plans và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /catalog/price-plans.",
+      "expected": "Nhận được response từ POST /catalog/price-plans."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_012_BangGiaKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-plans/${uuid} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans/${uuid} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-plans/${uuid}.",
+      "expected": "Nhận được response từ GET /catalog/price-plans/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia": [
+    {
+      "number": 1,
+      "details": "Tạo bãi xe QA.",
+      "expected": "Tạo bãi xe QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /catalog/price-rules cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /catalog/price-rules.",
+      "expected": "Nhận được response từ GET /catalog/price-rules."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra tiền điều kiện: có rule giá đang hoạt động để làm mẫu.",
+      "expected": "Không kích hoạt điều kiện chặn seed; có rule giá đang hoạt động để làm mẫu."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request POST /catalog/price-rules cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/price-rules và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 10,
+      "details": "Gửi POST /catalog/price-rules.",
+      "expected": "Nhận được response từ POST /catalog/price-rules."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 14,
+      "details": "Đăng ký tài nguyên QA cần dọn sau TC.",
+      "expected": "Đăng ký tài nguyên QA cần dọn sau TC thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận new price rule must persist its price in DRAFT.",
+      "expected": "New price rule must persist its price in DRAFT."
+    },
+    {
+      "number": 16,
+      "details": "Tạo request PATCH /catalog/price-rules/{rule.priceRuleId}/activate cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /catalog/price-rules/{rule.priceRuleId}/activate và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 17,
+      "details": "Gửi PATCH /catalog/price-rules/{rule.priceRuleId}/activate.",
+      "expected": "Nhận được response từ PATCH /catalog/price-rules/{rule.priceRuleId}/activate."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 20,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 21,
+      "details": "Xác nhận price rule activation must persist.",
+      "expected": "Price rule activation must persist."
+    },
+    {
+      "number": 22,
+      "details": "Tạo request DELETE /catalog/price-rules/{rule.priceRuleId} cho vai trò partner_admin.",
+      "expected": "Request dùng DELETE, endpoint /catalog/price-rules/{rule.priceRuleId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 23,
+      "details": "Gửi DELETE /catalog/price-rules/{rule.priceRuleId}.",
+      "expected": "Nhận được response từ DELETE /catalog/price-rules/{rule.priceRuleId}."
+    },
+    {
+      "number": 24,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 25,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 26,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 27,
+      "details": "Tạo request GET /catalog/price-rules/{rule.priceRuleId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules/{rule.priceRuleId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 28,
+      "details": "Gửi GET /catalog/price-rules/{rule.priceRuleId}.",
+      "expected": "Nhận được response từ GET /catalog/price-rules/{rule.priceRuleId}."
+    },
+    {
+      "number": 29,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 30,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 31,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 32,
+      "details": "Xác nhận price rule deactivation must persist.",
+      "expected": "Price rule deactivation must persist."
+    }
+  ],
+  "TC_UC08_API_014_TuChoiPhiAmVaKhungGioSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-rules cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-rules.",
+      "expected": "Nhận được response từ GET /catalog/price-rules."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiền điều kiện: có rule giá được phép truy cập để lấy dữ liệu tham chiếu.",
+      "expected": "Không kích hoạt điều kiện chặn seed; có rule giá được phép truy cập để lấy dữ liệu tham chiếu."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request GET /catalog/price-plans/{seed.pricePlanId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans/{seed.pricePlanId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 9,
+      "details": "Gửi GET /catalog/price-plans/{seed.pricePlanId}.",
+      "expected": "Nhận được response từ GET /catalog/price-plans/{seed.pricePlanId}."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Tạo bảng giá QA.",
+      "expected": "Tạo bảng giá QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /catalog/price-rules.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng."
+    }
+  ],
+  "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /catalog/price-rules cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-rules và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /catalog/price-rules.",
+      "expected": "Nhận được response từ GET /catalog/price-rules."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiền điều kiện: có rule giá đang hoạt động để làm mẫu.",
+      "expected": "Không kích hoạt điều kiện chặn seed; có rule giá đang hoạt động để làm mẫu."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request GET /catalog/price-plans/{seed.pricePlanId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans/{seed.pricePlanId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 9,
+      "details": "Gửi GET /catalog/price-plans/{seed.pricePlanId}.",
+      "expected": "Nhận được response từ GET /catalog/price-plans/{seed.pricePlanId}."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Tạo bảng giá QA.",
+      "expected": "Tạo bảng giá QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 14,
+      "details": "Xác nhận new price plan must begin in DRAFT.",
+      "expected": "New price plan must begin in DRAFT."
+    },
+    {
+      "number": 15,
+      "details": "Tạo request PUT /catalog/price-plans/{plan.id} cho vai trò partner_admin.",
+      "expected": "Request dùng PUT, endpoint /catalog/price-plans/{plan.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 16,
+      "details": "Gửi PUT /catalog/price-plans/{plan.id}.",
+      "expected": "Nhận được response từ PUT /catalog/price-plans/{plan.id}."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 19,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 20,
+      "details": "Xác nhận price plan update must persist.",
+      "expected": "Price plan update must persist."
+    },
+    {
+      "number": 21,
+      "details": "Tạo request POST /catalog/price-plans cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /catalog/price-plans và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 22,
+      "details": "Gửi POST /catalog/price-plans.",
+      "expected": "Nhận được response từ POST /catalog/price-plans."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 24,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 25,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra tiền điều kiện: bảng giá gốc đang có hiệu lực trong ngày thử nghiệm.",
+      "expected": "Không kích hoạt điều kiện chặn _native20; bảng giá gốc đang có hiệu lực trong ngày thử nghiệm."
+    },
+    {
+      "number": 27,
+      "details": "Tạo request PATCH /catalog/price-plans/{plan.id}/activate cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /catalog/price-plans/{plan.id}/activate và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 28,
+      "details": "Gửi PATCH /catalog/price-plans/{plan.id}/activate.",
+      "expected": "Nhận được response từ PATCH /catalog/price-plans/{plan.id}/activate."
+    },
+    {
+      "number": 29,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 30,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 31,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 32,
+      "details": "Tạo request GET /catalog/price-plans/{plan.id} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans/{plan.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 33,
+      "details": "Gửi GET /catalog/price-plans/{plan.id}.",
+      "expected": "Nhận được response từ GET /catalog/price-plans/{plan.id}."
+    },
+    {
+      "number": 34,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 35,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 36,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 37,
+      "details": "Xác nhận rejected activation must preserve DRAFT state.",
+      "expected": "Rejected activation must preserve DRAFT state."
+    },
+    {
+      "number": 38,
+      "details": "Tạo request DELETE /catalog/price-plans/{plan.id} cho vai trò partner_admin.",
+      "expected": "Request dùng DELETE, endpoint /catalog/price-plans/{plan.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 39,
+      "details": "Gửi DELETE /catalog/price-plans/{plan.id}.",
+      "expected": "Nhận được response từ DELETE /catalog/price-plans/{plan.id}."
+    },
+    {
+      "number": 40,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 41,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 42,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 43,
+      "details": "Tạo request GET /catalog/price-plans/{plan.id} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /catalog/price-plans/{plan.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 44,
+      "details": "Gửi GET /catalog/price-plans/{plan.id}.",
+      "expected": "Nhận được response từ GET /catalog/price-plans/{plan.id}."
+    },
+    {
+      "number": 45,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 46,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 47,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 48,
+      "details": "Xác nhận price plan deactivation must persist.",
+      "expected": "Price plan deactivation must persist."
+    }
+  ],
+  "TC_UC08_UI_001_MoQuanLyKeHoachGia": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/price-plans.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/price-plans."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/price-plans.",
+      "expected": "URL hiện tại có path /admin/price-plans."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Kế hoạch giá”.",
+      "expected": "Hiển thị “Kế hoạch giá”."
+    }
+  ],
+  "TC_UC08_UI_002_MoQuanLyQuyTacGia": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/price-rules.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/price-rules."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/price-rules.",
+      "expected": "URL hiện tại có path /admin/price-rules."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Quy tắc giá”.",
+      "expected": "Hiển thị “Quy tắc giá”."
+    }
+  ],
+  "TC_UC08_UI_101_MoHuyTaoKeHoach": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/price-plans.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Kế hoạch giá” trên trang.",
+      "expected": "Nội dung “Kế hoạch giá” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Tạo kế hoạch”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Tạo kế hoạch giá”.",
+      "expected": "Hiển thị “Tạo kế hoạch giá”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra hiển thị [aria-label=\"Đóng chi tiết kế hoạch giá\"].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn [aria-label=\"Đóng chi tiết kế hoạch giá\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra #vm-price-plan-detail-title đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC08_UI_102_TimQuyTacVaXoa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/price-rules.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quy tắc giá” trên trang.",
+      "expected": "Nội dung “Quy tắc giá” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm tên quy tắc...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm tên quy tắc...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm tên quy tắc...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm tên quy tắc...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC08_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/price-plans.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Kế hoạch giá” trên trang.",
+      "expected": "Nội dung “Kế hoạch giá” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Kế hoạch giá”, không lộ stack trace."
+    }
+  ],
+  "TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe": [
+    {
+      "number": 1,
+      "details": "Tạo quy tắc giá trên một bãi thử và công bố quy tắc ban đầu.",
+      "expected": "Quy tắc QA ACTIVE với giá 12.345 đồng."
+    },
+    {
+      "number": 2,
+      "details": "Gửi sửa trực tiếp quy tắc đang công bố.",
+      "expected": "API trả 409 và hướng dẫn tạo bản nháp mới."
+    },
+    {
+      "number": 3,
+      "details": "Tạo bản nháp thay thế từ chính quy tắc đã công bố.",
+      "expected": "Bản nháp gắn đúng nguồn. Giá đang áp dụng tiếp tục giữ 12.345 đồng."
+    }
+  ],
+  "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia": [
+    {
+      "number": 1,
+      "details": "Sửa giá bản nháp QA, gửi duyệt rồi đọc lại phiên bản.",
+      "expected": "Bản chờ đúng bãi, phiên bản đã gửi và giá đề xuất 23.456 đồng."
+    },
+    {
+      "number": 2,
+      "details": "Đọc ngoài phạm vi và thử xuất bản bằng phiên bản cũ.",
+      "expected": "Vai trò ngoài bãi bị từ chối. Phiên bản cũ trả HTTP 409 và bản mới vẫn chờ."
+    },
+    {
+      "number": 3,
+      "details": "Mở yêu cầu của bãi QA trên trang Quy tắc giá desktop.",
+      "expected": "Người duyệt thấy đúng bản đang chờ và số phiên bản."
+    },
+    {
+      "number": 4,
+      "details": "Bấm duyệt và xuất bản rồi đọc lại quy tắc giá.",
+      "expected": "Bản đã xuất bản lưu người duyệt. Quy tắc hiệu lực có giá 23.456 đồng."
+    }
+  ]
+}

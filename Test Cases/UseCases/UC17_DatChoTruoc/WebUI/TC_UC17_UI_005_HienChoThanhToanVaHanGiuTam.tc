@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đặt chỗ hợp lệ hiển thị chờ thanh toán và đúng hạn giữ 10 phút</description>
+   <name>TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam</name>
+   <tag>uc17,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00cd618b-f3b5-4281-ae94-a1e303cfce6c</testCaseGuid>
+</TestCaseEntity>

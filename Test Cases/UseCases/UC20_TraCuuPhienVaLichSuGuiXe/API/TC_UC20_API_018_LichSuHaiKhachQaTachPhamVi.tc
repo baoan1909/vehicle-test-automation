@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Lịch sử gửi xe trả đúng phạm vi của hai khách QA</description>
+   <name>TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi</name>
+   <tag>uc20,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>97ae3d19-cdbb-57c4-9810-f0593121e4b4</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm mã cấu trúc bằng ký tự đặc biệt rồi xóa tìm kiếm | Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC07_UI_102_TimCauTrucVaXoa</name>
+   <tag>webui,checklist,uc07</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4fa147eb-59eb-53de-95f2-9689f99b80f2</testCaseGuid>
+</TestCaseEntity>

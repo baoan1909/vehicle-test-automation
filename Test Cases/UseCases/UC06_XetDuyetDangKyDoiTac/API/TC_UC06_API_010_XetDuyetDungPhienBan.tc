@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chặn quyết định trên phiên bản hồ sơ đối tác đã cũ</description>
+   <name>TC_UC06_API_010_XetDuyetDungPhienBan</name>
+   <tag>uc06,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d8220979-4261-4703-96ef-e302baea3760</testCaseGuid>
+</TestCaseEntity>

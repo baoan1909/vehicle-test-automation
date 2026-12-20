@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Hóa đơn chờ thanh toán không đóng phiên vãng lai</description>
+   <name>TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa</name>
+   <tag>uc19,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2323dabf-cb0c-4870-a88d-17fe7b233fb7</testCaseGuid>
+</TestCaseEntity>

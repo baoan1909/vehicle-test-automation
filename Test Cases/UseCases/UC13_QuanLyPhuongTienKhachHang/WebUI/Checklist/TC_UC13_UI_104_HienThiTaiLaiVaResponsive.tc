@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>UC13: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình | Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC13_UI_104_HienThiTaiLaiVaResponsive</name>
+   <tag>webui,checklist,uc13</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1e4c5340-aac8-5389-baf8-af7d45f73b3d</testCaseGuid>
+</TestCaseEntity>

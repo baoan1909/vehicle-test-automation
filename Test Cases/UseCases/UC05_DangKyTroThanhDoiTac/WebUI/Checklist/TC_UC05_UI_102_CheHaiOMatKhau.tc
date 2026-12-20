@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Che cả mật khẩu và xác nhận khi nhập hồ sơ đối tác | Checklist Excel: SEC-21, GUI-13; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC05_UI_102_CheHaiOMatKhau</name>
+   <tag>webui,checklist,uc05</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0b2d22e4-ddbc-5fb3-bd5a-e403d143be9a</testCaseGuid>
+</TestCaseEntity>

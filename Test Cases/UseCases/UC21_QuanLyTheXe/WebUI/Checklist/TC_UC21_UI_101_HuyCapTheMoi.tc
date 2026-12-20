@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở cấp thẻ mới và hủy trước khi phát hành | Checklist Excel: WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC21_UI_101_HuyCapTheMoi</name>
+   <tag>webui,checklist,uc21</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>27b166af-5d7b-5d87-9bc8-44c7b263f234</testCaseGuid>
+</TestCaseEntity>

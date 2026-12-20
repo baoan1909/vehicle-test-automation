@@ -1,0 +1,995 @@
+{
+  "TC_UC12_API_001_DanhSachCongKhai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots.",
+      "expected": "Nhận được response từ GET /public/parking-lots."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận danh sách không được lộ organizationId",
+      "expected": "Danh sách không được lộ organizationId"
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận danh sách không được lộ createdBy",
+      "expected": "Danh sách không được lộ createdBy"
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận danh sách không được lộ updatedBy",
+      "expected": "Danh sách không được lộ updatedBy"
+    }
+  ],
+  "TC_UC12_API_002_DanhBaCongKhai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/directory cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/directory và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/directory.",
+      "expected": "Nhận được response từ GET /public/parking-lots/directory."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC12_API_003_TimGanDay": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10.85&longitude=106.77&radiusKm=5&limit=20."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận vượt limit.",
+      "expected": "Vượt limit."
+    }
+  ],
+  "TC_UC12_API_004_ViDoVuotMax": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=91&longitude=106 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=91&longitude=106 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=91&longitude=106.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=91&longitude=106."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_005_ViDoDuoiMin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=-91&longitude=106 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=-91&longitude=106 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=-91&longitude=106.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=-91&longitude=106."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_006_KinhDoVuotMax": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=181 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=181 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=181.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=181."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_007_KinhDoDuoiMin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=-181 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=-181 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=-181.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=-181."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_008_ThieuViDo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?longitude=106 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?longitude=106 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?longitude=106.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?longitude=106."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_009_BanKinhBang0": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=0."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_010_BanKinhQuaLon": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=51."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_011_BanKinhLe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=106&radiusKm=1.5."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_012_LimitBang0": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=0 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=106&limit=0 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=0.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=0."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_013_LimitQuaLon": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=51 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=10&longitude=106&limit=51 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=51.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=10&longitude=106&limit=51."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC12_API_014_BienHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1 cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1 và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1.",
+      "expected": "Nhận được response từ GET /public/parking-lots/nearby?latitude=-90&longitude=180&radiusKm=50&limit=1."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận vượt limit.",
+      "expected": "Vượt limit."
+    }
+  ],
+  "TC_UC12_API_015_GiaCongKhaiTheoBai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/pricing/price-rules?parkingLotId=${publicLot} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/pricing/price-rules?parkingLotId=${publicLot} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/pricing/price-rules?parkingLotId=${publicLot}.",
+      "expected": "Nhận được response từ GET /public/pricing/price-rules?parkingLotId=${publicLot}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC12_API_016_LoaiXeCongKhai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/pricing/vehicle-types?parkingLotId=${publicLot} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/pricing/vehicle-types?parkingLotId=${publicLot} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/pricing/vehicle-types?parkingLotId=${publicLot}.",
+      "expected": "Nhận được response từ GET /public/pricing/vehicle-types?parkingLotId=${publicLot}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC12_API_017_KiemTraDuLieuCongBo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking-lots/directory cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking-lots/directory và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking-lots/directory.",
+      "expected": "Nhận được response từ GET /public/parking-lots/directory."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận public directory must contain usable published lots only.",
+      "expected": "Public directory must contain usable published lots only."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra danh sách công khai không lộ createdBy, updatedBy và organizationId.",
+      "expected": "Mỗi bản ghi không có các trường createdBy, updatedBy hoặc organizationId."
+    }
+  ],
+  "TC_UC12_UI_001_BanDoTimBai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /parking-lots/nearby.",
+      "expected": "Trình duyệt nhận điều hướng đến /parking-lots/nearby."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra URL hiện tại đúng trang /parking-lots/nearby.",
+      "expected": "URL hiện tại có path /parking-lots/nearby."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Tìm bãi xe gần bạn trong vài giây”.",
+      "expected": "Hiển thị “Tìm bãi xe gần bạn trong vài giây”."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra Nhập bán kính tìm kiếm hiển thị trên trang.",
+      "expected": "Phần tử Nhập bán kính tìm kiếm hiển thị."
+    }
+  ],
+  "TC_UC12_UI_002_BanKinhKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /parking-lots/nearby.",
+      "expected": "Trình duyệt nhận điều hướng đến /parking-lots/nearby."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra URL hiện tại đúng trang /parking-lots/nearby.",
+      "expected": "URL hiện tại có path /parking-lots/nearby."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Tìm bãi xe gần bạn trong vài giây”.",
+      "expected": "Hiển thị “Tìm bãi xe gần bạn trong vài giây”."
+    },
+    {
+      "number": 7,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 8,
+      "details": "Nhập 0 vào ô Nhập bán kính tìm kiếm.",
+      "expected": "Ô Nhập bán kính tìm kiếm nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 9,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút Nhập bán kính tìm kiếm.",
+      "expected": "Thao tác nhấn nút Nhập bán kính tìm kiếm được thực hiện thành công."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Nhập bán kính là số nguyên từ 1 đến 50 km.”.",
+      "expected": "Hiển thị “Nhập bán kính là số nguyên từ 1 đến 50 km.”."
+    }
+  ],
+  "TC_UC12_UI_003_BangGiaTheoBai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /pricing/${publicLot}.",
+      "expected": "Trình duyệt nhận điều hướng đến /pricing/${publicLot}."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra URL hiện tại đúng trang /pricing/${publicLot}.",
+      "expected": "URL hiện tại có path /pricing/${publicLot}."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Bảng giá”.",
+      "expected": "Hiển thị “Bảng giá”."
+    }
+  ],
+  "TC_UC12_UI_101_BanKinhAmBiChan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /parking-lots/nearby.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tìm bãi xe gần bạn trong vài giây” trên trang.",
+      "expected": "Nội dung “Tìm bãi xe gần bạn trong vài giây” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Nhập '-1' vào form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra ô tùy chỉnh không nhận dấu âm, chỉ giữ chữ số.",
+      "expected": "Đạt điều kiện: Kiểm tra ô tùy chỉnh không nhận dấu âm, chỉ giữ chữ số."
+    },
+    {
+      "number": 8,
+      "details": "Nhập '0' vào form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 9,
+      "details": "Áp dụng bán kính 0 km.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra nội dung “Nhập bán kính là số nguyên từ 1 đến 50 km.”.",
+      "expected": "Hiển thị “Nhập bán kính là số nguyên từ 1 đến 50 km.”."
+    },
+    {
+      "number": 11,
+      "details": "Nhập '51' vào form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 12,
+      "details": "Áp dụng bán kính 51 km.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Nhập bán kính là số nguyên từ 1 đến 50 km.”.",
+      "expected": "Hiển thị “Nhập bán kính là số nguyên từ 1 đến 50 km.”."
+    }
+  ],
+  "TC_UC12_UI_102_BanKinhKhongNhanChu": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /parking-lots/nearby.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tìm bãi xe gần bạn trong vài giây” trên trang.",
+      "expected": "Nội dung “Tìm bãi xe gần bạn trong vài giây” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Nhập 'abc' vào form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra chuỗi abc không trở thành giá trị số bán kính.",
+      "expected": "Đạt điều kiện: Kiểm tra chuỗi abc không trở thành giá trị số bán kính."
+    },
+    {
+      "number": 8,
+      "details": "Nhập '2' vào form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra value của form[aria-label=\"Nhập bán kính tìm kiếm\"] input.",
+      "expected": "value = '2'."
+    }
+  ],
+  "TC_UC12_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /parking-lots/nearby.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Tìm bãi xe gần bạn trong vài giây” trên trang.",
+      "expected": "Nội dung “Tìm bãi xe gần bạn trong vài giây” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 8,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 9,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 11,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Tìm bãi xe gần bạn trong vài giây”, không lộ stack trace."
+    }
+  ],
+  "TC_UC12_API_018_VungKhongCoBaiCongKhai": [
+    {
+      "number": 1,
+      "details": "Gửi yêu cầu tìm bãi hợp lệ trong bán kính 1 km tại tọa độ ngoài phạm vi dữ liệu bãi QA.",
+      "expected": "API trả phản hồi cho tham số hợp lệ."
+    },
+    {
+      "number": 2,
+      "details": "Kiểm tra mã HTTP và kết quả tìm kiếm.",
+      "expected": "HTTP 200, success = true và data là danh sách rỗng."
+    }
+  ]
+}

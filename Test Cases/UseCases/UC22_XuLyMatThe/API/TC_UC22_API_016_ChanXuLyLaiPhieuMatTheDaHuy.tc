@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chặn giải quyết và hủy lặp phiếu mất thẻ đã hủy</description>
+   <name>TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy</name>
+   <tag>uc22,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30985b21-8c6d-4f9a-beec-0d820c698051</testCaseGuid>
+</TestCaseEntity>

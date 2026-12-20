@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhân viên xác nhận biển số OCR theo quyền trong cùng ca</description>
+   <name>TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen</name>
+   <tag>uc18,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6cc75a40-d5bf-42aa-b318-07e545cc710a</testCaseGuid>
+</TestCaseEntity>

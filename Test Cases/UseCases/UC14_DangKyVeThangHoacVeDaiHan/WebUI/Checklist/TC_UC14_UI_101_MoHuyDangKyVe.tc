@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở đăng ký vé, đóng và quay về danh sách mà không gửi yêu cầu | Checklist Excel: WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC14_UI_101_MoHuyDangKyVe</name>
+   <tag>webui,checklist,uc14</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0b09e695-9279-57f1-b14a-87a4a9fff910</testCaseGuid>
+</TestCaseEntity>

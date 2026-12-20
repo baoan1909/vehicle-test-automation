@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tra cứu archive không có lý do phải được từ chối rõ ràng | Checklist Excel: GEN-01, GEN-02, SEC-05; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC30_UI_102_AuditBatBuocLyDo</name>
+   <tag>webui,checklist,uc30</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2f380684-c007-550a-8865-25345e35d0d7</testCaseGuid>
+</TestCaseEntity>

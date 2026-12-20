@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Thẻ có lượt gửi đang mở không thể ngưng sử dụng</description>
+   <name>TC_UC21_API_021_ChanNgungTheDangGanPhienMo</name>
+   <tag>uc21,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>35201ca1-0188-4faf-be3d-a6d8a162153b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Điều hướng khách QA đang chờ duyệt</description>
+   <name>TC_UC02_UI_009_KhachDangChoDuyet</name>
+   <tag>uc02,ui,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>14be2d63-d6a1-54f2-b8ea-942089f866f8</testCaseGuid>
+</TestCaseEntity>

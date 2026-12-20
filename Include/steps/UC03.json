@@ -1,0 +1,1132 @@
+{
+  "TC_UC03_API_001_DocTaiKhoan_system_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC03_API_002_DocTaiKhoan_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC03_API_003_DocTaiKhoan_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC03_API_004_TuChoiDocTaiKhoan_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_005_TuChoiDocTaiKhoan_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_006_TuChoiDocTaiKhoan_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_007_TimTaiKhoanKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned?keyword=${unique} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned?keyword=${unique} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned?keyword=${unique}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned?keyword=${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC03_API_008_TaiKhoanKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned/${uuid} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/${uuid} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned/${uuid}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_009_MaTaiKhoanSaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned/invalid-id cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/invalid-id và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned/invalid-id.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/invalid-id."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_010_CapTaiKhoanThieuDuLieu": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ POST /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_011_CapTaiKhoanSaiVaiTro": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ POST /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_012_DoiTacKhongDuocCapSystemAdmin": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ POST /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC03_API_013_CapVaQuanLyTrangThaiTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Cấp tài khoản nhân viên QA.",
+      "expected": "Cấp tài khoản nhân viên QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /iam/accounts/provisioned/{created.id} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/{created.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /iam/accounts/provisioned/{created.id}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/{created.id}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận created account must be readable in its organization.",
+      "expected": "Created account must be readable in its organization."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận provisioning must persist the requested role.",
+      "expected": "Provisioning must persist the requested role."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request POST /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 10,
+      "details": "Gửi POST /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ POST /iam/accounts/provisioned."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request PATCH /iam/accounts/provisioned/{created.id}/role cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /iam/accounts/provisioned/{created.id}/role và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 15,
+      "details": "Gửi PATCH /iam/accounts/provisioned/{created.id}/role.",
+      "expected": "Nhận được response từ PATCH /iam/accounts/provisioned/{created.id}/role."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Tạo request PATCH /iam/accounts/provisioned/{created.id}/role cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /iam/accounts/provisioned/{created.id}/role và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 20,
+      "details": "Gửi PATCH /iam/accounts/provisioned/{created.id}/role.",
+      "expected": "Nhận được response từ PATCH /iam/accounts/provisioned/{created.id}/role."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 23,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 24,
+      "details": "Tạo request PATCH /iam/accounts/provisioned/{created.id}/status cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /iam/accounts/provisioned/{created.id}/status và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 25,
+      "details": "Gửi PATCH /iam/accounts/provisioned/{created.id}/status.",
+      "expected": "Nhận được response từ PATCH /iam/accounts/provisioned/{created.id}/status."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 28,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 29,
+      "details": "Xác nhận account must become LOCKED.",
+      "expected": "Account must become LOCKED."
+    },
+    {
+      "number": 30,
+      "details": "Tạo request PATCH /iam/accounts/provisioned/{created.id}/status cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /iam/accounts/provisioned/{created.id}/status và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 31,
+      "details": "Gửi PATCH /iam/accounts/provisioned/{created.id}/status.",
+      "expected": "Nhận được response từ PATCH /iam/accounts/provisioned/{created.id}/status."
+    },
+    {
+      "number": 32,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 33,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 34,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 35,
+      "details": "Xác nhận account must become DISABLED.",
+      "expected": "Account must become DISABLED."
+    },
+    {
+      "number": 36,
+      "details": "Tạo request PATCH /iam/accounts/provisioned/{created.id}/status cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /iam/accounts/provisioned/{created.id}/status và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 37,
+      "details": "Gửi PATCH /iam/accounts/provisioned/{created.id}/status.",
+      "expected": "Nhận được response từ PATCH /iam/accounts/provisioned/{created.id}/status."
+    },
+    {
+      "number": 38,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 39,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 40,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 41,
+      "details": "Tạo request GET /iam/accounts/provisioned/{created.id} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/{created.id} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 42,
+      "details": "Gửi GET /iam/accounts/provisioned/{created.id}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/{created.id}."
+    },
+    {
+      "number": 43,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 44,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 45,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 46,
+      "details": "Xác nhận rejected status change must preserve persisted state.",
+      "expected": "Rejected status change must preserve persisted state."
+    }
+  ],
+  "TC_UC03_API_014_ChanTruyCapTaiKhoanNgoaiToChuc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request GET /iam/accounts/provisioned cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi GET /iam/accounts/provisioned.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra tiền điều kiện: có tài khoản ngoài tổ chức đối tác để thử phân quyền.",
+      "expected": "Không kích hoạt điều kiện chặn foreign; có tài khoản ngoài tổ chức đối tác để thử phân quyền."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request GET /iam/accounts/provisioned/{foreign.account.accountId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/provisioned/{foreign.account.accountId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 15,
+      "details": "Gửi GET /iam/accounts/provisioned/{foreign.account.accountId}.",
+      "expected": "Nhận được response từ GET /iam/accounts/provisioned/{foreign.account.accountId}."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC03_UI_001_MoDanhSachTaiKhoan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/account.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/account."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/account.",
+      "expected": "URL hiện tại có path /admin/account."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Danh sách tài khoản”.",
+      "expected": "Hiển thị “Danh sách tài khoản”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra Tìm tài khoản hiển thị trên trang.",
+      "expected": "Phần tử Tìm tài khoản hiển thị."
+    }
+  ],
+  "TC_UC03_UI_002_TimKiemTaiKhoanTrenGiaoDien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/account.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/account."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/account.",
+      "expected": "URL hiện tại có path /admin/account."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Danh sách tài khoản”.",
+      "expected": "Hiển thị “Danh sách tài khoản”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập qa_no_results_' + context.unique.toString() vào ô Tìm tài khoản.",
+      "expected": "Ô Tìm tài khoản nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Chưa có dữ liệu phù hợp”.",
+      "expected": "Hiển thị “Chưa có dữ liệu phù hợp”."
+    }
+  ],
+  "TC_UC03_UI_101_BoLocKyTuDacBiet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản” trên trang.",
+      "expected": "Nội dung “Danh sách tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC03_UI_102_XoaBoLocBangNut": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản” trên trang.",
+      "expected": "Nội dung “Danh sách tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH' vào input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Nhấn “Xóa bộ lọc”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra value của input[aria-label=\"Tìm tài khoản\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC03_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản” trên trang.",
+      "expected": "Nội dung “Danh sách tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Danh sách tài khoản”, không lộ stack trace."
+    }
+  ],
+  "TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa": [
+    {
+      "number": 1,
+      "details": "Tạo hồ sơ đối tác QA, xác thực và giữ phiên đăng nhập để đối chiếu.",
+      "expected": "Cùng phiên đọc được đúng hồ sơ trước khi đổi trạng thái."
+    },
+    {
+      "number": 2,
+      "details": "Quản trị khóa tài khoản QA bằng thao tác đổi trạng thái.",
+      "expected": "Đọc lại hồ sơ quản trị trả DISABLED."
+    },
+    {
+      "number": 3,
+      "details": "Gọi lại nghiệp vụ qua đúng phiên đã có trước khi tài khoản đổi trạng thái.",
+      "expected": "Ứng dụng từ chối truy cập và không trả hồ sơ."
+    }
+  ]
+}

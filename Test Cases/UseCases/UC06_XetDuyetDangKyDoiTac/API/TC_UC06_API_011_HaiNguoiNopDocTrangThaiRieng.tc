@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Hai đối tác đọc trạng thái và lý do của hồ sơ mình</description>
+   <name>TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng</name>
+   <tag>uc06,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3964df98-c64b-4cea-ac89-542edb8969b8</testCaseGuid>
+</TestCaseEntity>

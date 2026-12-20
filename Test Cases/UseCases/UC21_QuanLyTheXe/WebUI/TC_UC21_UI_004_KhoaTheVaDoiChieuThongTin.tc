@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Khóa thẻ trên Admin desktop và đối chiếu thông tin lưu</description>
+   <name>TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin</name>
+   <tag>uc21,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3cea7d6e-5ed8-4dc1-8aa7-239cc4934925</testCaseGuid>
+</TestCaseEntity>

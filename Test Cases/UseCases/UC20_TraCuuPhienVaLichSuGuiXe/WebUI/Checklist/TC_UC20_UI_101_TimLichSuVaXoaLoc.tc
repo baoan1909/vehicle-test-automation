@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm lịch sử không khớp rồi Xóa lọc để phục hồi | Checklist Excel: FIL-01, GEN-11; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC20_UI_101_TimLichSuVaXoaLoc</name>
+   <tag>webui,checklist,uc20</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>881a68e4-5b75-5943-bcc9-79a76ea042b5</testCaseGuid>
+</TestCaseEntity>

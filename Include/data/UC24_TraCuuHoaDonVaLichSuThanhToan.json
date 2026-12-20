@@ -619,7 +619,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -653,7 +653,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -689,7 +689,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -704,5 +704,76 @@
     "route": "/admin/invoices",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC24_UI_101_XoaLocHoaDon",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm hóa đơn rồi Xóa lọc xóa đúng điều kiện tìm kiếm",
+    "role": "partner_admin",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-11, FIL-04; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-11",
+      "FIL-04"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_101_XoaLocHoaDon",
+    "guid": "51f3015c-60fc-5fda-aae2-6c4110193a19",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm hóa đơn có ký tự đặc biệt rồi tải lại vẫn truy cập đúng trang",
+    "role": "partner_admin",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01, GUI-21; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01",
+      "GUI-21"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+    "guid": "31174077-d91b-5654-9774-81135e66e657",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC24",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC24: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "6cacb5f5-8ca2-5fc7-946b-a16ab601ed80",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
   }
 ]

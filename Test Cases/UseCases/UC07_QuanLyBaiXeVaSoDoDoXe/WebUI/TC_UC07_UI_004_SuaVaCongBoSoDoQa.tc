@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Thêm và chỉnh tọa độ ô đỗ rồi công bố sơ đồ từ desktop</description>
+   <name>TC_UC07_UI_004_SuaVaCongBoSoDoQa</name>
+   <tag>uc07,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e21bf32b-6183-41ca-b4fc-68c4e7c27827</testCaseGuid>
+</TestCaseEntity>

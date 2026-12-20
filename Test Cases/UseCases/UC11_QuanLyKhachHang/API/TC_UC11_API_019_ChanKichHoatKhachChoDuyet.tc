@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối kích hoạt khách QA đang chờ duyệt</description>
+   <name>TC_UC11_API_019_ChanKichHoatKhachChoDuyet</name>
+   <tag>uc11,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5637166c-a81a-590d-9c89-cba4d78e65c6</testCaseGuid>
+</TestCaseEntity>

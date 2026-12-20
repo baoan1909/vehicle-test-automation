@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giữ hãng xe Unicode khi biển số trống bị từ chối, sau đó hủy | Checklist Excel: GEN-01, GUI-10, GEN-14; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC13_UI_101_FormXeKhongNhanBienSoRong</name>
+   <tag>webui,checklist,uc13</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4300bdb4-8859-5d27-bbd3-0c9698cb6cbd</testCaseGuid>
+</TestCaseEntity>

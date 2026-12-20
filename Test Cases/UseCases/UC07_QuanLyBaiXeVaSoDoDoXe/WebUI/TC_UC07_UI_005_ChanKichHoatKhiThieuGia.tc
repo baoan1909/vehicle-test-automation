@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Bãi QA thiếu bảng giá bị chặn kích hoạt cho đến khi có giá</description>
+   <name>TC_UC07_UI_005_ChanKichHoatKhiThieuGia</name>
+   <tag>uc07,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a31e52ea-aabf-49c4-a067-6c4fa8bbada9</testCaseGuid>
+</TestCaseEntity>

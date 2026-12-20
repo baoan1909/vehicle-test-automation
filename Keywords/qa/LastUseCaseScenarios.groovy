@@ -40,15 +40,17 @@ class LastUseCaseScenarios {
         Support.check(value.supportTicketId && value.status=='OPEN','QA support ticket must start OPEN.')
         [id:value.supportTicketId,data:value,payload:body,role:role]
     }
-    static Map startTicket(String id) {
+    static Map startTicket(String id, boolean sendReply=false) {
         String path='/operations/support-tickets/'+id
         Map value=(Map)call('system_admin','GET',path)
         if(!value.assignedTo) value=(Map)call('system_admin','PATCH',path+'/assign',[assignedTo:accountId('system_admin')])
         Support.check(value.assignedTo==accountId('system_admin'),'Only this QA system-admin handler may process the QA ticket.')
-        if(value.status=='OPEN') {
+        if(value.status=='OPEN' || (sendReply && value.status=='IN_PROGRESS')) {
             Map conversation=(Map)call('system_admin','POST',path+'/requester-conversation')
             String conversationId=conversation.conversationId
             Support.check(conversationId,'Reply conversation must have an ID.')
+            List cards=Support.list('system_admin','/operations/chat/conversations/'+conversationId+'/messages')
+            Support.check(cards.any { it.messageType=='SUPPORT_REQUEST' && it.relatedId==id && it.supportTicketEventId },'Requester chat must contain the existing ticket card.')
             call('system_admin','POST','/operations/chat/conversations/'+conversationId+'/messages',[
                 content:'QA AUTOMATION: synthetic handler reply, no real support action requested.',contextTicketId:id],201)
             value=(Map)call('system_admin','GET',path)
@@ -236,9 +238,9 @@ class LastUseCaseScenarios {
             case 'ticketHandlerLifecycle':
                 Map t=ticket(f);String path='/operations/support-tickets/'+t.id
                 call('system_admin','PATCH',path+'/claim')
-                Map started=startTicket(t.id.toString())
+                Map started=startTicket(t.id.toString(),true)
                 Support.check(started.assignedTo==accountId('system_admin'),'Claim must bind current permitted handler.')
-                Support.expect(Support.api('system_admin','PATCH',path+'/resolve',[resolutionNote:' ']),400,'Resolution requires a note')
+                Support.expect(Support.api('system_admin','PATCH',path+'/resolve',[resolutionNote:null]),200,'Resolution note is intentionally optional')
                 call('system_admin','PATCH',path+'/resolve',[resolutionNote:'QA complete'])
                 call('system_admin','PATCH',path+'/close')
                 Support.expect(Support.api('system_admin','PATCH',path+'/reopen'),400,'CLOSED ticket is a terminal state')

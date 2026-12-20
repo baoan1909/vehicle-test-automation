@@ -671,7 +671,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -710,7 +710,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -756,7 +756,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -772,5 +772,134 @@
     "texts": [
       "Hỗ trợ"
     ]
+  },
+  {
+    "id": "TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở yêu cầu hỗ trợ, nhập 151 ký tự và kiểm tra chặn ở 150, giữ nội dung Unicode",
+    "role": "customer",
+    "route": "/customer/support",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-13, GUI-06, GEN-14; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-13",
+      "GUI-06",
+      "GEN-14"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+    "guid": "1ccdff14-a7e1-5331-b574-c17ab8c8730a",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm yêu cầu hỗ trợ với dấu nháy rồi xóa tìm kiếm",
+    "role": "customer",
+    "route": "/customer/support",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+    "guid": "9a7a8bde-cb26-567b-95b1-4b9e286af13d",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC26",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC26: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/support",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "b1d77479-5bb4-5cde-b223-b75d7e48b45f",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC26_API_017_DanhMucNgungHoacSaiDoiTuong",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Từ chối danh mục hỗ trợ đã ngưng hoặc sai đối tượng",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-11-04 và hợp đồng hỗ trợ CoParking.",
+    "preconditions": [
+      "Backend local và tài khoản QA Customer, System Admin đang hoạt động."
+    ],
+    "testSteps": [
+      "Đọc phiếu của khách hàng QA với dấu nhận dạng riêng của ca.",
+      "Tạo một danh mục cho khách QA rồi ngưng danh mục vừa tạo.",
+      "Gửi phiếu khách hàng với danh mục đã ngưng.",
+      "Tạo một danh mục QA dành riêng cho nhân viên.",
+      "Dùng tài khoản khách QA gửi phiếu vào danh mục dành cho nhân viên.",
+      "Đọc lại danh sách phiếu theo dấu thử."
+    ],
+    "expectedResults": [
+      "HTTP 200 và chưa có phiếu nào mang dấu thử.",
+      "Admin tạo được danh mục, sau đó nhận HTTP 200 khi ngưng.",
+      "HTTP 409 và thông báo danh mục bị vô hiệu hóa.",
+      "HTTP 201, có ID của danh mục nội bộ mới.",
+      "HTTP 403 và success=false.",
+      "HTTP 200 và danh sách phiếu vẫn rỗng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_017_DanhMucNgungHoacSaiDoiTuong",
+    "guid": "a4812759-7e0a-5853-8f3b-a545991fdb13"
+  },
+  {
+    "id": "TC_UC26_API_019_KhachGuiVaTheoDoiYeuCauHoTro",
+    "uc": "UC26",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Khách gửi yêu cầu hỗ trợ và theo dõi bằng mã được cấp",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-11-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Đọc danh mục hỗ trợ công khai.",
+      "Gửi yêu cầu hợp lệ bằng form công khai qua API.",
+      "Dùng mã được cấp để mở lại yêu cầu của khách."
+    ],
+    "expectedResults": [
+      "Có danh mục hợp lệ để gửi một yêu cầu của khách QA.",
+      "HTTP 201, mã theo dõi và mã truy cập hợp lệ.",
+      "API trả cùng mã, tiêu đề và trạng thái đang mở."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/API/TC_UC26_API_019_KhachGuiVaTheoDoiYeuCauHoTro",
+    "guid": "758b5f79-fbad-4e72-a62b-cd1e48d2b138"
   }
 ]

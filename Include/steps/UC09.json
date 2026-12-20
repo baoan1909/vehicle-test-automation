@@ -1,0 +1,934 @@
+{
+  "TC_UC09_API_001_DocNhanVien_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC09_API_002_DocNhanVien_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC09_API_003_TuChoiQuanLyNhanVien_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC09_API_004_TuChoiQuanLyNhanVien_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC09_API_005_TuChoiQuanLyNhanVien_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC09_API_006_NhanVienKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees/${uuid} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees/${uuid} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees/${uuid}.",
+      "expected": "Nhận được response từ GET /people/employees/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC09_API_007_MaNhanVienSaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees/invalid-id cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees/invalid-id và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees/invalid-id.",
+      "expected": "Nhận được response từ GET /people/employees/invalid-id."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC09_API_008_TimNhanVienKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees?keyword=${unique} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees?keyword=${unique} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees?keyword=${unique}.",
+      "expected": "Nhận được response từ GET /people/employees?keyword=${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC09_API_009_XemLichSuCaNhanVien": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees/${employee}/recent-shifts?limit=5 cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees/${employee}/recent-shifts?limit=5 và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees/${employee}/recent-shifts?limit=5.",
+      "expected": "Nhận được response từ GET /people/employees/${employee}/recent-shifts?limit=5."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC09_API_010_CapNhatHoSoNhanVienRieng": [
+    {
+      "number": 1,
+      "details": "Kiểm tra tiền điều kiện: Configure readyEmployeeId for a QA employee with completed onboarding; a newly provisioned account has no employee record yet.",
+      "expected": "Không kích hoạt điều kiện chặn id; Configure readyEmployeeId for a QA employee with completed onboarding; a newly provisioned account has no employee record yet."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /people/employees/{Support.config().readyEmployeeId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees/{Support.config().readyEmployeeId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /people/employees/{Support.config().readyEmployeeId}.",
+      "expected": "Nhận được response từ GET /people/employees/{Support.config().readyEmployeeId}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận readyEmployeeId must reference an isolated employee with a QA-prefixed code.",
+      "expected": "readyEmployeeId must reference an isolated employee with a QA-prefixed code."
+    },
+    {
+      "number": 8,
+      "details": "Lưu dữ liệu original trước khi cập nhật: employeeCode, jobTitle, hiredAt, status.",
+      "expected": "Dữ liệu original được lưu để đối chiếu hoặc khôi phục sau thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request PUT /people/employees/{employee.employeeId} cho vai trò partner_admin.",
+      "expected": "Request dùng PUT, endpoint /people/employees/{employee.employeeId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 10,
+      "details": "Gửi PUT /people/employees/{employee.employeeId}.",
+      "expected": "Nhận được response từ PUT /people/employees/{employee.employeeId}."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 14,
+      "details": "Xác nhận employee update must persist its business fields.",
+      "expected": "Employee update must persist its business fields."
+    },
+    {
+      "number": 15,
+      "details": "Tạo request PUT /people/employees/{employee.employeeId} cho vai trò partner_admin.",
+      "expected": "Request dùng PUT, endpoint /people/employees/{employee.employeeId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 16,
+      "details": "Gửi PUT /people/employees/{employee.employeeId}.",
+      "expected": "Nhận được response từ PUT /people/employees/{employee.employeeId}."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 19,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 20,
+      "details": "Tạo request GET /people/employees/{employee.employeeId} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees/{employee.employeeId} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 21,
+      "details": "Gửi GET /people/employees/{employee.employeeId}.",
+      "expected": "Nhận được response từ GET /people/employees/{employee.employeeId}."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 24,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 25,
+      "details": "Xác nhận rejected employee update must preserve prior data.",
+      "expected": "Rejected employee update must preserve prior data."
+    }
+  ],
+  "TC_UC09_API_011_ChanDocNhanVienNgoaiPhamVi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /people/employees cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request GET /people/employees cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /people/employees và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi GET /people/employees.",
+      "expected": "Nhận được response từ GET /people/employees."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra tiền điều kiện: No employee outside manager scope.",
+      "expected": "Không kích hoạt điều kiện chặn other; No employee outside manager scope."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request GET /people/employees/{other.employeeId} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /people/employees/{other.employeeId} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 15,
+      "details": "Gửi GET /people/employees/{other.employeeId}.",
+      "expected": "Nhận được response từ GET /people/employees/{other.employeeId}."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC09_UI_001_MoDanhSachNhanVien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/employee.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/employee."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/employee.",
+      "expected": "URL hiện tại có path /admin/employee."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Danh sách nhân viên”.",
+      "expected": "Hiển thị “Danh sách nhân viên”."
+    }
+  ],
+  "TC_UC09_UI_002_ChuanBiHoSoNhanVienQa": [
+    {
+      "number": 1,
+      "details": "Mở Chrome với phiên riêng.",
+      "expected": "Chrome mở thành công."
+    },
+    {
+      "number": 2,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị form Keycloak."
+    },
+    {
+      "number": 3,
+      "details": "Nhập tài khoản Partner Admin.",
+      "expected": "Form nhận username đã cấu hình."
+    },
+    {
+      "number": 4,
+      "details": "Nhập mật khẩu Partner Admin.",
+      "expected": "Form nhận mật khẩu đã cấu hình."
+    },
+    {
+      "number": 5,
+      "details": "Nhấn Đăng nhập.",
+      "expected": "Đăng nhập trở về phiên ứng dụng."
+    },
+    {
+      "number": 6,
+      "details": "Mở trang quản lý nhân viên.",
+      "expected": "Hiển thị danh sách nhân viên."
+    },
+    {
+      "number": 7,
+      "details": "Tìm nhân viên QA EMP 001.",
+      "expected": "Tìm thấy dòng của nhân viên QA được phép sử dụng."
+    },
+    {
+      "number": 8,
+      "details": "Chọn hồ sơ QA EMP 001.",
+      "expected": "Hiển thị nút Cập nhật hồ sơ QA."
+    },
+    {
+      "number": 9,
+      "details": "Nhấn Cập nhật.",
+      "expected": "Drawer cập nhật nhân viên hiển thị ô Mã nhân viên."
+    },
+    {
+      "number": 10,
+      "details": "Đặt mã nhân viên QA_EMP_001.",
+      "expected": "Ô Mã nhân viên nhận QA_EMP_001."
+    },
+    {
+      "number": 11,
+      "details": "Lưu thay đổi hồ sơ QA.",
+      "expected": "Thay đổi được lưu."
+    },
+    {
+      "number": 12,
+      "details": "Đọc lại nhân viên bằng API.",
+      "expected": "HTTP 200; đúng ID tài khoản và mã QA_EMP_001."
+    }
+  ],
+  "TC_UC09_UI_101_HuySuaNhanVienQa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/employee.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách nhân viên” trên trang.",
+      "expected": "Nội dung “Danh sách nhân viên” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA EMP 001' vào input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Mở hồ sơ QA EMP 001 đã được cho phép.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn “Cập nhật”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Cập nhật nhân viên”.",
+      "expected": "Hiển thị “Cập nhật nhân viên”."
+    },
+    {
+      "number": 14,
+      "details": "Nhập 'QA_DRAFT_NOT_SAVED' vào //label[contains(normalize-space(.),'Mã nhân viên')]//input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 17,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 18,
+      "details": "Nhập 'QA EMP 001' vào input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra nội dung “QA_EMP_001”.",
+      "expected": "Hiển thị “QA_EMP_001”."
+    }
+  ],
+  "TC_UC09_UI_102_TimNhanVienKyTuDacBiet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/employee.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách nhân viên” trên trang.",
+      "expected": "Nội dung “Danh sách nhân viên” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập '   QA EMP 001   ' vào input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “QA EMP 001”.",
+      "expected": "Hiển thị “QA EMP 001”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 15,
+      "details": "Nhập '' vào input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm tên, mã NV, email...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC09_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/employee.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách nhân viên” trên trang.",
+      "expected": "Nội dung “Danh sách nhân viên” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Danh sách nhân viên”, không lộ stack trace."
+    }
+  ]
+}

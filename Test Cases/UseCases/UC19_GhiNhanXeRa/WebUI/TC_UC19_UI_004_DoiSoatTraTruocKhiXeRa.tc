@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối soát khoản trả trước với phí cần thu hiển thị trên desktop</description>
+   <name>TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa</name>
+   <tag>uc19,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>57bcf637-c888-42e5-bcb5-a2b8b892234b</testCaseGuid>
+</TestCaseEntity>

@@ -28,19 +28,33 @@ def f = fixtures
 def context = nativeState.context
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
     LastUseCaseScenarios.deletionGuard(spec)
     def path = Support.expand('/access-control/lost-card-reports/${uuid}/cancel', context).toString()
     def payload = Support.expand(['cancelReason':'QA'], context)
     def request = NativeContext.request(findTestObject('API/UC22/TC_UC22_API_013_HuyPhieuKhongCo'), 'parking_manager', 'PATCH', path, payload, null, Support.expand([:], context))
     'Gửi request bằng keyword Web Service của Katalon'
+    CustomKeywords.'qa.StepTrace.passed'(1)
+    CustomKeywords.'qa.StepTrace.start'(2)
     def response = WS.sendRequest(request)
     NativeContext.trackUnexpectedCreation(fixtures, response, spec, path)
     'Kiểm tra HTTP status theo hợp đồng test case'
+    CustomKeywords.'qa.StepTrace.passed'(2)
+    CustomKeywords.'qa.StepTrace.start'(3)
     WS.verifyResponseStatusCode(response, 404)
+    CustomKeywords.'qa.StepTrace.passed'(3)
+    CustomKeywords.'qa.StepTrace.start'(4)
     WS.verifyElementPropertyValue(response, 'success', false)
+    CustomKeywords.'qa.StepTrace.passed'(4)
+    CustomKeywords.'qa.StepTrace.start'(5)
     assert Support.parse(response.responseBodyContent).message : 'Response lỗi phải có message.'
+    CustomKeywords.'qa.StepTrace.passed'(5)
+    CustomKeywords.'qa.StepTrace.start'(6)
     assert NativeContext.header(response, 'Content-Type')?.contains('application/json') : 'API response phải là JSON.'
+    CustomKeywords.'qa.StepTrace.passed'(6)
+    CustomKeywords.'qa.StepTrace.start'(7)
     def data = NativeContext.data(response)
+    CustomKeywords.'qa.StepTrace.passed'(7)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

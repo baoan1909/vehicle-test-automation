@@ -500,7 +500,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -535,7 +535,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -579,7 +579,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -597,5 +597,184 @@
     ],
     "searchSelector": "input[aria-label=\"Tìm biển số hoặc mã vé\"]",
     "emptyText": "Chưa có vé phù hợp với bộ lọc."
+  },
+  {
+    "id": "TC_UC14_UI_101_MoHuyDangKyVe",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở đăng ký vé, đóng và quay về danh sách mà không gửi yêu cầu",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-09",
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_101_MoHuyDangKyVe",
+    "guid": "0b09e695-9279-57f1-b14a-87a4a9fff910",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC14_UI_102_TimVeKyTuDacBiet",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm vé theo chuỗi ký tự đặc biệt rồi xóa điều kiện",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_102_TimVeKyTuDacBiet",
+    "guid": "d774b6a9-bf9c-589c-834d-9b3f37bf2ec1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC14",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC14: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "f81ebec9-239a-5c8c-9a7f-3cdc119bbc79",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC14_API_015_DangKyQrGuiLapMotLan",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Đăng ký vé QR và gửi lặp với cùng mã chống trùng",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "Mục 6.1 và Bảng 3.2 của báo cáo CoParking.",
+    "preconditions": [
+      "API local và tài khoản khách hàng QA đã duyệt.",
+      "Có bãi công khai và loại vé tháng phù hợp."
+    ],
+    "testSteps": [
+      "Tạo phương tiện QA và chuẩn bị đăng ký chỉ dùng QR.",
+      "Gửi đăng ký lần đầu với Idempotency-Key mới.",
+      "Gửi lặp năm lần bằng cùng nội dung và cùng mã chống trùng.",
+      "Đọc lại yêu cầu và danh sách vé của khách."
+    ],
+    "expectedResults": [
+      "Yêu cầu có xe thuộc khách, bãi, kỳ hạn và physicalCardRequested = false.",
+      "HTTP 201 và một vé PENDING được trả về.",
+      "Các phản hồi dùng cùng subscriptionId.",
+      "Vé thuộc xe QA, giữ lựa chọn QR và không có yêu cầu thứ hai cho xe QA."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_015_DangKyQrGuiLapMotLan",
+    "guid": "daafe50a-e045-5626-a36b-2ec18f5aca4b"
+  },
+  {
+    "id": "TC_UC14_API_016_GiuVaNhaChoDangKyVeThang",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Tự chọn, giữ và nhả ô cho đăng ký vé tháng",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-05-01 và hợp đồng API hiện hành của CoParking.",
+    "preconditions": [
+      "Môi trường local, các tài khoản QA đã đăng nhập và tổ chức dùng cho kiểm thử."
+    ],
+    "testSteps": [
+      "Tạo phương tiện QA thuộc khách và chọn bãi có vé tháng cùng ô còn trống.",
+      "Yêu cầu tự chọn và giữ ô bằng định danh form đăng ký mới.",
+      "Gửi lại yêu cầu của cùng form để kiểm tra tính nhất quán.",
+      "Đóng form bằng cách hủy lượt giữ rồi đọc lại sơ đồ đăng ký."
+    ],
+    "expectedResults": [
+      "Có đúng bãi đối tác, sơ đồ và quy tắc giá công bố.",
+      "API trả mã giữ chỗ, mã ô và thời điểm hết hạn ở tương lai.",
+      "Cùng mã giữ chỗ và cùng mã ô.",
+      "API hủy trả HTTP 204; ô vừa giữ xuất hiện lại ở trạng thái có thể chọn."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_016_GiuVaNhaChoDangKyVeThang",
+    "guid": "e1973abd-ee64-573e-a340-5020579c9add"
+  },
+  {
+    "id": "TC_UC14_API_017_TuChoiDangKyXeKhacChu",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Từ chối đăng ký vé bằng xe thuộc khách QA khác",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-05-02 và hợp đồng ứng dụng.",
+    "preconditions": [
+      "Chạy Prepare-QaPrerequisites với fixture AcceptanceCustomers trên local."
+    ],
+    "testSteps": [
+      "Xác nhận xe QA khác tồn tại, và đọc danh sách vé của khách đang đăng nhập.",
+      "Gửi biểu mẫu đăng ký hợp lệ về bãi và loại vé, dùng xe của khách QA khác.",
+      "Đọc lại danh sách vé của khách vừa gửi yêu cầu."
+    ],
+    "expectedResults": [
+      "Xe đọc được bằng phiên của chủ sở hữu và chưa có vé gắn xe đó trong danh sách của khách thử.",
+      "API từ chối vì xe không thuộc người gửi yêu cầu.",
+      "Tập ID vé giữ nguyên và không có vé gắn với xe của khách QA khác."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu",
+    "guid": "c772d1c0-4aa5-5276-a43c-a34c8f0b1ac5"
+  },
+  {
+    "id": "TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac",
+    "uc": "UC14",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Từ chối đăng ký loại vé của bãi khác",
+    "role": "customer",
+    "basis": "AC-05-02",
+    "priority": "P1",
+    "category": "acceptance",
+    "preconditions": [
+      "Khách QA đã duyệt, có hai bãi local đang hoạt động. Ca tự tạo xe QA và phục hồi danh mục nếu có thay đổi."
+    ],
+    "testSteps": [
+      "Chuẩn bị cặp bãi khác danh mục loại vé và tạo xe QA. Nếu danh mục giống nhau, tạm ẩn vé năm tại bãi đích rồi hoàn nguyên sau ca.",
+      "Đăng ký xe QA vào bãi thứ hai bằng loại vé của bãi thứ nhất.",
+      "Đọc lại danh sách vé của khách."
+    ],
+    "expectedResults": [
+      "Loại vé xuất hiện ở bãi thứ nhất nhưng không có trong danh mục của bãi thứ hai.",
+      "Phản hồi 400 hoặc 409 vì bãi không cung cấp loại vé hoặc không thuộc đối tác của loại vé.",
+      "Không có vé mới gắn với xe QA."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac",
+    "guid": "c1c5b452-e57c-458d-a3c5-d5bb5fb7403c"
   }
 ]

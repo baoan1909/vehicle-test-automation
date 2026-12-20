@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tạo đề xuất trợ lý từ hội thoại và xác nhận tạo phiếu</description>
+   <name>TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai</name>
+   <tag>uc28,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>794c7974-3a71-4b3c-aa2f-2dbdfe6dad1e</testCaseGuid>
+</TestCaseEntity>

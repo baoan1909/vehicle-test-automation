@@ -1,0 +1,38 @@
+[
+  {
+    "case": "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+    "route": "/customer/vehicles",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "case": "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+    "route": "/customer/subscriptions",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "case": "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+    "route": "/customer/reservations",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "case": "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+    "route": "/admin/parking-lots",
+    "width": 1280,
+    "height": 900
+  },
+  {
+    "case": "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+    "route": "/admin/price-plans",
+    "width": 1280,
+    "height": 900
+  },
+  {
+    "case": "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+    "route": "/admin/swipe?mode=check-in",
+    "width": 1280,
+    "height": 900
+  }
+]

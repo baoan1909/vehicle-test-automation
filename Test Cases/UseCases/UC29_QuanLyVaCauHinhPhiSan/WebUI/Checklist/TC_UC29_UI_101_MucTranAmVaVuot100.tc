@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhập mức trần -1 và 100.0001, nút Lưu phải bị khóa rồi hủy | Checklist Excel: GEN-13, GEN-26, GEN-27, WIN-09; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC29_UI_101_MucTranAmVaVuot100</name>
+   <tag>webui,checklist,uc29</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>29b57dd2-f0e9-5add-8e70-d8f0184a85b2</testCaseGuid>
+</TestCaseEntity>

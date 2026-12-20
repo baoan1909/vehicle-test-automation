@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối soát tiền đặt chỗ qua ngày và hoàn tất lượt xe ra sau thanh toán</description>
+   <name>TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay</name>
+   <tag>uc19,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cdf27089-50d2-4a8f-888b-89f24b74d10f</testCaseGuid>
+</TestCaseEntity>

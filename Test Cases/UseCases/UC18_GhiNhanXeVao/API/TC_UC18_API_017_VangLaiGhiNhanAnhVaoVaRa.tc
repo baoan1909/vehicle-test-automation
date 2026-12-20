@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Ghi nhận xe vãng lai vào, ra và ảnh của từng sự kiện</description>
+   <name>TC_UC18_API_017_VangLaiGhiNhanAnhVaoVaRa</name>
+   <tag>uc18,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>572625cc-a5da-4842-9112-7c929b47ec00</testCaseGuid>
+</TestCaseEntity>

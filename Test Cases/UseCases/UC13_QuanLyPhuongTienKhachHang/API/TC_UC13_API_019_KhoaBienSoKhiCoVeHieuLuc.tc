@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giữ nguyên biển số của xe có vé hoạt động</description>
+   <name>TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc</name>
+   <tag>uc13,api,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e462e2cc-e6de-5527-90d5-ac9a0e6b1e6f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Hai khách QA lọc và đọc lịch sử gửi xe của riêng mình</description>
+   <name>TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe</name>
+   <tag>uc20,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>32c435a8-4e76-4bb5-94e4-bd42eed30c0b</testCaseGuid>
+</TestCaseEntity>

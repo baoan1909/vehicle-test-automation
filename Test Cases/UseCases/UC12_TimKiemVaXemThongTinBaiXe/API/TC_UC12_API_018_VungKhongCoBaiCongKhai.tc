@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Kết quả tìm bãi rỗng tại vùng ngoài dữ liệu QA
+API local hoạt động. Dữ liệu bãi QA nằm trong Việt Nam.
+1. Gửi yêu cầu tìm bãi hợp lệ trong bán kính 1 km tại tọa độ ngoài phạm vi dữ liệu bãi QA. API trả phản hồi cho tham số hợp lệ.
+2. Kiểm tra mã HTTP và kết quả tìm kiếm. HTTP 200, success = true và data là danh sách rỗng.</description>
+   <name>TC_UC12_API_018_VungKhongCoBaiCongKhai</name>
+   <tag>uc12,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4c04c945-80fb-5153-b784-3a6c058b1691</testCaseGuid>
+</TestCaseEntity>

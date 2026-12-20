@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Quyền cấp và thu hồi có hiệu lực trong cùng phiên đăng nhập QA</description>
+   <name>TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong</name>
+   <tag>uc04,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31edb9f2-1564-49b9-9d43-2d4e1319c80f</testCaseGuid>
+</TestCaseEntity>

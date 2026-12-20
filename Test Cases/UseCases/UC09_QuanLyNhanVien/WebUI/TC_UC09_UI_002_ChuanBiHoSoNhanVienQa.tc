@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>UC09: Chuẩn bị hồ sơ QA đã được người dùng cho phép qua UI; kiểm tra persistence bằng API. Giữ dữ liệu để TC API sử dụng, không đụng các nhân viên ngoài pool.</description>
+   <name>TC_UC09_UI_002_ChuanBiHoSoNhanVienQa</name>
+   <tag>uc09,ui,setup,qa</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>15ef77aa-45b0-541a-b32d-30b08a3eed71</testCaseGuid>
+</TestCaseEntity>

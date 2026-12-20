@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở form đặt chỗ khách vãng lai và không cho xác nhận khi chưa đủ điều kiện | Checklist Excel: GEN-01, GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC17_UI_101_QuyDinhChuaDongYKhongDat</name>
+   <tag>webui,checklist,uc17</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1014d053-699a-507a-9028-4da1f7be30e1</testCaseGuid>
+</TestCaseEntity>

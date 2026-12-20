@@ -319,5 +319,131 @@
     "selectors": [],
     "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/TC_UC08_UI_002_MoQuanLyQuyTacGia",
     "guid": "2d9e54f7-def2-5166-94cf-76663f971699"
+  },
+  {
+    "id": "TC_UC08_UI_101_MoHuyTaoKeHoach",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở tạo kế hoạch giá, kiểm tra bắt buộc và hủy bản nháp chưa lưu",
+    "role": "partner_admin",
+    "route": "/admin/price-plans",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-01, GEN-02, WIN-09; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-01",
+      "GEN-02",
+      "WIN-09"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_101_MoHuyTaoKeHoach",
+    "guid": "17543b76-b715-5658-81da-d612d28389ad",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC08_UI_102_TimQuyTacVaXoa",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm quy tắc giá với dấu nháy và phục hồi bộ lọc",
+    "role": "parking_manager",
+    "route": "/admin/price-rules",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "FIL-04",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_102_TimQuyTacVaXoa",
+    "guid": "25c55858-6797-5aa0-b974-1f51afeae022",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC08: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/price-plans",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "605412a0-923e-5a74-a3c4-3c243805c231",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe",
+    "uc": "UC08",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Chặn sửa trực tiếp quy tắc giá công bố và cho phép tạo bản thay thế",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-15-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo quy tắc giá trên một bãi thử và công bố quy tắc ban đầu.",
+      "Gửi sửa trực tiếp quy tắc đang công bố.",
+      "Tạo bản nháp thay thế từ chính quy tắc đã công bố."
+    ],
+    "expectedResults": [
+      "Quy tắc QA ACTIVE với giá 12.345 đồng.",
+      "API trả 409 và hướng dẫn tạo bản nháp mới.",
+      "Bản nháp gắn đúng nguồn. Giá đang áp dụng tiếp tục giữ 12.345 đồng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/API/TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe",
+    "guid": "a16f4728-14ef-4f3d-a77d-c5bc0c494659"
+  },
+  {
+    "id": "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia",
+    "uc": "UC08",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Gửi duyệt và công bố đúng phiên bản quy tắc giá trên desktop",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-15-02, AC-15-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Sửa giá bản nháp QA, gửi duyệt rồi đọc lại phiên bản.",
+      "Đọc ngoài phạm vi và thử xuất bản bằng phiên bản cũ.",
+      "Mở yêu cầu của bãi QA trên trang Quy tắc giá desktop.",
+      "Bấm duyệt và xuất bản rồi đọc lại quy tắc giá."
+    ],
+    "expectedResults": [
+      "Bản chờ đúng bãi, phiên bản đã gửi và giá đề xuất 23.456 đồng.",
+      "Vai trò ngoài bãi bị từ chối. Phiên bản cũ trả HTTP 409 và bản mới vẫn chờ.",
+      "Người duyệt thấy đúng bản đang chờ và số phiên bản.",
+      "Bản đã xuất bản lưu người duyệt. Quy tắc hiệu lực có giá 23.456 đồng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia",
+    "guid": "7b4e4711-a0ac-4a22-acd4-42411f0d7ad6"
   }
 ]

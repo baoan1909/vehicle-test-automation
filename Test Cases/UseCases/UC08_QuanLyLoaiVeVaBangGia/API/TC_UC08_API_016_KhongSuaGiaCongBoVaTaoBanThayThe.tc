@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chặn sửa trực tiếp quy tắc giá công bố và cho phép tạo bản thay thế</description>
+   <name>TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe</name>
+   <tag>uc08,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a16f4728-14ef-4f3d-a77d-c5bc0c494659</testCaseGuid>
+</TestCaseEntity>

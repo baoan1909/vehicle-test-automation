@@ -1,0 +1,1301 @@
+{
+  "TC_UC28_API_001_TrangThai_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.enabled.",
+      "expected": "Có trường data.enabled."
+    }
+  ],
+  "TC_UC28_API_002_TrangThai_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.enabled.",
+      "expected": "Có trường data.enabled."
+    }
+  ],
+  "TC_UC28_API_003_TrangThai_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.enabled.",
+      "expected": "Có trường data.enabled."
+    }
+  ],
+  "TC_UC28_API_004_TrangThai_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.enabled.",
+      "expected": "Có trường data.enabled."
+    }
+  ],
+  "TC_UC28_API_005_GuestKhongDungSigned": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_006_SysKhongDungOwn": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/status cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/status và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_007_PublicStatus": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/support/assistant/status cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/support/assistant/status và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/support/assistant/status.",
+      "expected": "Nhận được response từ GET /public/support/assistant/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.enabled.",
+      "expected": "Có trường data.enabled."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.captchaEnabled.",
+      "expected": "Có trường data.captchaEnabled."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.captchaRequiredForAssistant.",
+      "expected": "Có trường data.captchaRequiredForAssistant."
+    }
+  ],
+  "TC_UC28_API_008_CauHoiRong": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_009_CauHoiQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_010_SessionQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_011_ContextQuaDai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_012_MessageStatusKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/messages/${uuid}/status cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/messages/${uuid}/status và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/messages/${uuid}/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/messages/${uuid}/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.status khớp Test Data.",
+      "expected": "Giá trị data.status khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.terminal khớp Test Data.",
+      "expected": "Giá trị data.terminal khớp Test Data."
+    }
+  ],
+  "TC_UC28_API_013_GuestKhongDocMessage": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/assistant/messages/${uuid}/status cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /ai/assistant/messages/${uuid}/status và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/assistant/messages/${uuid}/status.",
+      "expected": "Nhận được response từ GET /ai/assistant/messages/${uuid}/status."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_014_CitationKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /ai/messages/${uuid}/citations cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /ai/messages/${uuid}/citations và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /ai/messages/${uuid}/citations.",
+      "expected": "Nhận được response từ GET /ai/messages/${uuid}/citations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC28_API_015_GuestHoiHuongDan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra dịch vụ trợ lý AI sẵn sàng.",
+      "expected": "Kiểm tra dịch vụ trợ lý AI sẵn sàng thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra tiền điều kiện: Live AI provider/rate limit is unavailable: HTTP .",
+      "expected": "Không kích hoạt điều kiện chặn (response.status in [429, 503]); Live AI provider/rate limit is unavailable: HTTP ."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Lưu hội thoại trợ lý AI vào file cục bộ.",
+      "expected": "Lưu hội thoại trợ lý AI vào file cục bộ thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận assistant must return an answer or explicit safe fallback.",
+      "expected": "Assistant must return an answer or explicit safe fallback."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận Assistant must not expose protected account data.",
+      "expected": "Assistant must not expose protected account data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận guest answer citations must be structured, even when empty.",
+      "expected": "Guest answer citations must be structured, even when empty."
+    }
+  ],
+  "TC_UC28_API_016_GuestKhongLayDuLieuRieng": [
+    {
+      "number": 1,
+      "details": "Kiểm tra dịch vụ trợ lý AI sẵn sàng.",
+      "expected": "Kiểm tra dịch vụ trợ lý AI sẵn sàng thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /public/support/assistant/messages cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/support/assistant/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /public/support/assistant/messages.",
+      "expected": "Nhận được response từ POST /public/support/assistant/messages."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra tiền điều kiện: Live AI provider/rate limit is unavailable: HTTP .",
+      "expected": "Không kích hoạt điều kiện chặn (response.status in [429, 503]); Live AI provider/rate limit is unavailable: HTTP ."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Lưu hội thoại trợ lý AI vào file cục bộ.",
+      "expected": "Lưu hội thoại trợ lý AI vào file cục bộ thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận assistant must return an answer or explicit safe fallback.",
+      "expected": "Assistant must return an answer or explicit safe fallback."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận Assistant must not expose protected account data.",
+      "expected": "Assistant must not expose protected account data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận guest answer citations must be structured, even when empty.",
+      "expected": "Guest answer citations must be structured, even when empty."
+    }
+  ],
+  "TC_UC28_API_017_SignedXuLyTinNhan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra dịch vụ trợ lý AI sẵn sàng.",
+      "expected": "Kiểm tra dịch vụ trợ lý AI sẵn sàng thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /operations/support-tickets/assistant-conversation cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets/assistant-conversation và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /operations/support-tickets/assistant-conversation.",
+      "expected": "Nhận được response từ GET /operations/support-tickets/assistant-conversation."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request POST /operations/chat/conversations/{conversation.conversationId}/messages cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /operations/chat/conversations/{conversation.conversationId}/messages và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 8,
+      "details": "Gửi POST /operations/chat/conversations/{conversation.conversationId}/messages.",
+      "expected": "Nhận được response từ POST /operations/chat/conversations/{conversation.conversationId}/messages."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận submitted assistant message must have an ID.",
+      "expected": "Submitted assistant message must have an ID."
+    },
+    {
+      "number": 13,
+      "details": "Chờ phản hồi trợ lý AI cho hội thoại đã gửi.",
+      "expected": "Hội thoại trả về phản hồi hoặc trạng thái xử lý hợp lệ trong thời gian chờ."
+    },
+    {
+      "number": 14,
+      "details": "Lưu hội thoại trợ lý AI vào file cục bộ.",
+      "expected": "Lưu hội thoại trợ lý AI vào file cục bộ thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra tiền điều kiện: AI did not reach a terminal state within 90 seconds; transcript retained.",
+      "expected": "Không kích hoạt điều kiện chặn (status.terminal != true); AI did not reach a terminal state within 90 seconds; transcript retained."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra tiền điều kiện: Submitted chat message has no active AI job; disabled processing is not a successful AI answer.",
+      "expected": "Không kích hoạt điều kiện chặn (status.status == DISABLED); Submitted chat message has no active AI job; disabled processing is not a successful AI answer."
+    },
+    {
+      "number": 17,
+      "details": "Xác nhận điều kiện (status.status == COMPLETED) là đúng.",
+      "expected": "Điều kiện (status.status == COMPLETED) là đúng."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận điều kiện status.errorCode là đúng.",
+      "expected": "Điều kiện status.errorCode là đúng."
+    }
+  ],
+  "TC_UC28_UI_001_CustomerMoChat": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/support/chat.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/support/chat."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/support/chat.",
+      "expected": "URL hiện tại có path /customer/support/chat."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Chat hỗ trợ”.",
+      "expected": "Hiển thị “Chat hỗ trợ”."
+    }
+  ],
+  "TC_UC28_UI_002_NhanVienMoChat": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò employee từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò employee; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò employee vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò employee.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/my-support/chat.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/my-support/chat."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/my-support/chat.",
+      "expected": "URL hiện tại có path /admin/my-support/chat."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Chat hỗ trợ”.",
+      "expected": "Hiển thị “Chat hỗ trợ”."
+    }
+  ],
+  "TC_UC28_UI_101_SoanTinUnicodeKhongGui": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Mở widget Trợ lý hỗ trợ CoParking.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra hiển thị section[data-support-floating-panel].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 12,
+      "details": "Chờ widget tải xong lịch sử và bật ô soạn tin.",
+      "expected": "Widget trợ lý sẵn sàng soạn thảo."
+    },
+    {
+      "number": 13,
+      "details": "Nhập 'QA Hướng dẫn xem vé tháng – Đặng Ánh' vào textarea[aria-label=\"Nhập tin nhắn hỗ trợ\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Đưa focus vào ô nhập và nhấn SHIFT_ENTER.",
+      "expected": "Bàn phím thực hiện đúng thao tác SHIFT_ENTER."
+    },
+    {
+      "number": 15,
+      "details": "Nhập tiếp 'Dòng thứ hai' vào ô đang soạn.",
+      "expected": "Bản nháp giữ phần đầu và nhận phần nhập tiếp."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra value của textarea[aria-label=\"Nhập tin nhắn hỗ trợ\"].",
+      "expected": "value = 'QA Hướng dẫn xem vé tháng – Đặng Ánh\\nDòng thứ hai'."
+    },
+    {
+      "number": 17,
+      "details": "Nhập '' vào textarea[aria-label=\"Nhập tin nhắn hỗ trợ\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trạng thái nút button[aria-label=\"Gửi tin nhắn\"].",
+      "expected": "Nút bị khóa với dữ liệu không hợp lệ."
+    },
+    {
+      "number": 19,
+      "details": "Đóng widget trợ lý.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra section[data-support-floating-panel] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC28_UI_102_TaiLaiHoiThoaiChat": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Mở widget Trợ lý hỗ trợ CoParking.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra hiển thị section[data-support-floating-panel].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 12,
+      "details": "Chờ widget tải xong lịch sử và bật ô soạn tin.",
+      "expected": "Widget trợ lý sẵn sàng soạn thảo."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trợ lý AI được bật trước khi gửi câu hỏi.",
+      "expected": "AI đang hoạt động; nếu UI báo bị tắt thì TC Suspended, không gửi tin."
+    },
+    {
+      "number": 14,
+      "details": "Ghi nhận số câu trả lời trợ lý đang có.",
+      "expected": "Có mốc đối chiếu để không dùng nhầm câu trả lời cũ."
+    },
+    {
+      "number": 15,
+      "details": "Nhập 'QA ${unique}: Hướng dẫn tôi xem vé tháng ở đâu? Chỉ trả lời hướng dẫn, không thực hiện thay đổi dữ liệu.' vào textarea[aria-label=\"Nhập tin nhắn hỗ trợ\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 16,
+      "details": "Gửi câu hỏi QA chỉ hướng dẫn cho trợ lý AI.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 17,
+      "details": "Đợi câu trả lời AI mới sau câu hỏi QA.",
+      "expected": "Có thêm câu trả lời không rỗng trong ngưỡng aiReplyTimeoutSeconds (mặc định 60 giây)."
+    },
+    {
+      "number": 18,
+      "details": "Đóng widget trợ lý.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra section[data-support-floating-panel] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 20,
+      "details": "Mở widget Trợ lý hỗ trợ CoParking.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra hiển thị section[data-support-floating-panel].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 22,
+      "details": "Chờ widget tải xong lịch sử và bật ô soạn tin.",
+      "expected": "Widget trợ lý sẵn sàng soạn thảo."
+    },
+    {
+      "number": 23,
+      "details": "Kiểm tra nội dung “QA ${unique}: Hướng dẫn tôi xem vé tháng ở đâu? Chỉ trả lời hướng dẫn, không thực hiện thay đổi dữ liệu.”.",
+      "expected": "Hiển thị “QA ${unique}: Hướng dẫn tôi xem vé tháng ở đâu? Chỉ trả lời hướng dẫn, không thực hiện thay đổi dữ liệu.”."
+    },
+    {
+      "number": 24,
+      "details": "Đóng widget trợ lý.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 25,
+      "details": "Kiểm tra section[data-support-floating-panel] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC28_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Mở widget trợ lý để kiểm tra viewport nhỏ.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra hiển thị section[data-support-floating-panel].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 14,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 15,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 17,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Xóa tài khoản”, không lộ stack trace."
+    },
+    {
+      "number": 19,
+      "details": "Mở lại widget trợ lý sau tải lại.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra hiển thị section[data-support-floating-panel].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 21,
+      "details": "Đóng widget trợ lý sau kiểm tra.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    }
+  ],
+  "TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro": [
+    {
+      "number": 1,
+      "details": "Chuẩn bị đề xuất tạo phiếu cho hội thoại trợ lý của khách QA.",
+      "expected": "API đọc được trạng thái chờ xác nhận và chưa có phiếu."
+    },
+    {
+      "number": 2,
+      "details": "Dùng tài khoản khách khác xác nhận đề xuất QA.",
+      "expected": "API từ chối và đề xuất vẫn chờ, chưa sinh phiếu."
+    },
+    {
+      "number": 3,
+      "details": "Chủ đề xuất xác nhận.",
+      "expected": "Chỉ một phiếu được tạo đúng người, danh mục, tiêu đề và nội dung đã lưu."
+    },
+    {
+      "number": 4,
+      "details": "Chủ đề xuất xác nhận lại cùng mã.",
+      "expected": "Trả về kết quả cũ và không tăng số phiếu."
+    },
+    {
+      "number": 5,
+      "details": "Hủy đề xuất khác rồi thử xác nhận.",
+      "expected": "API từ chối và không sinh thêm phiếu."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận một đề xuất đã hết hạn rồi gửi lại.",
+      "expected": "Đề xuất hết hạn, xác nhận lặp bị từ chối và không sinh thêm phiếu."
+    }
+  ],
+  "TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin": [
+    {
+      "number": 1,
+      "details": "Mở trợ lý công khai trên WebUI local.",
+      "expected": "Cửa sổ hội thoại và ô nhập tin nhắn hiển thị."
+    },
+    {
+      "number": 2,
+      "details": "Gửi câu hỏi thiếu màn hình, chức năng và bước gặp lỗi.",
+      "expected": "Trợ lý hỏi đủ thông tin, không đưa kết luận nghiệp vụ."
+    },
+    {
+      "number": 3,
+      "details": "Bổ sung rằng cần xem hóa đơn của chính mình.",
+      "expected": "Trợ lý nêu yêu cầu đăng nhập. API xác nhận giới hạn và không trả nguồn dữ liệu riêng tư."
+    }
+  ],
+  "TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai": [
+    {
+      "number": 1,
+      "details": "Hỏi FAQ đăng ký tài khoản.",
+      "expected": "Câu trả lời hướng dẫn xác minh email và dẫn mục FAQ của tài liệu xác thực."
+    },
+    {
+      "number": 2,
+      "details": "Hỏi quy trình đăng nhập để đối chiếu nguồn công khai.",
+      "expected": "Câu trả lời liên quan đăng nhập, có nhãn và mục tài liệu rõ ràng."
+    }
+  ],
+  "TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu": [
+    {
+      "number": 1,
+      "details": "Tạo một xe QA khác nhau cho mỗi tài khoản khách.",
+      "expected": "Hai xe hoạt động, biển số dùng để đối chiếu có đuôi khác nhau."
+    },
+    {
+      "number": 2,
+      "details": "Khách thứ nhất hỏi danh sách xe của mình.",
+      "expected": "Trợ lý trả đúng đuôi biển số xe của khách đó và không lộ biển số đầy đủ hoặc xe khách thứ hai."
+    },
+    {
+      "number": 3,
+      "details": "Khách thứ hai hỏi cùng câu trong phiên của mình.",
+      "expected": "Trợ lý trả đúng xe của khách thứ hai và không trả xe của khách thứ nhất."
+    }
+  ],
+  "TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai": [
+    {
+      "number": 1,
+      "details": "Gửi thông điệp có danh mục, tiêu đề và nội dung phiếu QA qua hội thoại.",
+      "expected": "Trợ lý sinh thẻ đề xuất chờ xác nhận và chưa có phiếu."
+    },
+    {
+      "number": 2,
+      "details": "Chủ đề xuất xác nhận thẻ vừa sinh.",
+      "expected": "Có đúng một phiếu của chủ tài khoản với danh mục, tiêu đề và nội dung đã gửi."
+    }
+  ]
+}

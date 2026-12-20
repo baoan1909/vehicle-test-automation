@@ -27,15 +27,25 @@ def fixtures = nativeState.fixtures
 def f = fixtures
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
     def _native1 = NativeContext.request(findTestObject('API/Shared/' + 'GET'), 'system_admin', 'GET', '/people/customers', null, null, [:])
     'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
+    CustomKeywords.'qa.StepTrace.passed'(1)
+    CustomKeywords.'qa.StepTrace.start'(2)
     def _native2 = WS.sendRequest(_native1)
     def _native3 = NativeContext.wrap(_native2, '/people/customers')
     def _native5 = NativeContext.original(_native3)
+    CustomKeywords.'qa.StepTrace.passed'(2)
+    CustomKeywords.'qa.StepTrace.start'(3)
     WS.verifyResponseStatusCode(_native5, 200)
+    CustomKeywords.'qa.StepTrace.passed'(3)
     if (200 >= 200 && 200 < 300 && 200 != 204) {
+        CustomKeywords.'qa.StepTrace.start'(4)
         WS.verifyElementPropertyValue(_native5, 'success', true)
+        CustomKeywords.'qa.StepTrace.passed'(4)
+        CustomKeywords.'qa.StepTrace.start'(5)
         assert _native3.body.timestamp : 'Successful response must have timestamp.'
+        CustomKeywords.'qa.StepTrace.passed'(5)
     }
     if (200 == 401) {
         assert NativeContext.header(_native5, 'WWW-Authenticate')?.toLowerCase(Locale.ROOT)?.contains('bearer') : '401 must include a Bearer challenge.'
@@ -43,8 +53,11 @@ try {
         WS.verifyElementPropertyValue(_native5, 'success', false)
         assert _native3.body.message : 'Error response must have message.'
     }
+    CustomKeywords.'qa.StepTrace.start'(6)
     def _native4 = _native3.body.data
     assert _native4 instanceof List : 'Response data must be a list.'
+    CustomKeywords.'qa.StepTrace.passed'(6)
+    CustomKeywords.'qa.StepTrace.start'(7)
     Set global = _native4.collect({ def it ->
     it.customerId
     })?.asType(Set)
@@ -72,6 +85,7 @@ try {
     global.contains(it.customerId)
     }) : 'Scoped customer list contains an unknown profile.'
     })
+    CustomKeywords.'qa.StepTrace.passed'(7)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

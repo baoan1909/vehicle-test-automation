@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chuyển tuần sau rồi tuần trước và quay đúng khoảng tuần | Checklist Excel: GEN-28, FIL-02; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC10_UI_101_DieuHuongTuan</name>
+   <tag>webui,checklist,uc10</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>240e7200-cd9e-5376-888b-89f2e2b9fd68</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Gửi lặp gia hạn giữ nguyên yêu cầu, hóa đơn và hiệu lực vé
+Chỉ chạy trên API local.
+Có cấu hình phí và bảng giá gia hạn cho vé QA.
+Có thể duyệt vé FREE và hoàn tất chọn chỗ mà không thanh toán thật.
+1. Chuẩn bị vé FREE QA mới, duyệt, chọn chỗ nếu cần và đọc hiệu lực. Vé riêng của lần chạy ở trạng thái ACTIVE, bảng giá gia hạn có hiệu lực.
+2. Xác nhận gia hạn lần đầu với mã chống trùng mới. HTTP 201, có renewalId và invoiceId liên kết.
+3. Gửi lặp năm lần bằng cùng mã và nội dung. Giữ nguyên renewalId và invoiceId.
+4. Đọc lại hóa đơn và thời hạn vé. Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn.</description>
+   <name>TC_UC16_API_013_GiaHanLapMotHoaDon</name>
+   <tag>uc16,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>44fe372e-f6d9-5152-afe5-8cfd89ebca5a</testCaseGuid>
+</TestCaseEntity>

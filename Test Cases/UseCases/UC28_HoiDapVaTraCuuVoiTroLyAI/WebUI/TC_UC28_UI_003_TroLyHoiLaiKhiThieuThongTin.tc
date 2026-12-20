@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Trợ lý hỏi làm rõ và nêu giới hạn khi thiếu dữ liệu</description>
+   <name>TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin</name>
+   <tag>uc28,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cc6c8f4f-57cc-46be-b6e2-bf03777cf44f</testCaseGuid>
+</TestCaseEntity>

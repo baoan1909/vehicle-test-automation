@@ -9,7 +9,7 @@ Các bước:
 1. Lấy QR QA.
 2. Tạo hold ở làn IN.
 3. Hủy hold trước check-in.
-Kết quả mong đợi: Hold HELD có ID; hủy thành công và giải phóng chỗ.
+Kết quả mong đợi: Tạo hold mới HTTP 201, HELD có ID; hủy HTTP 200 và giải phóng chỗ.
 Định nghĩa: Include/data/UC18_GhiNhanXeVao.json
 Báo cáo: Reports/Latest_TemplateReport.pdf; CSV và PDF riêng từng UC.</description>
    <name>TC_UC18_API_016_GiuChoVaoVaHuy</name>

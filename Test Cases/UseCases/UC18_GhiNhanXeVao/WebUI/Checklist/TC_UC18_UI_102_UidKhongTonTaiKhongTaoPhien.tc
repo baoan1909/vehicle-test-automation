@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Lọc thẻ bằng UID QA không tồn tại, không chọn nhầm thẻ hoặc tạo phiên | Checklist Excel: FIL-01, GEN-14; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien</name>
+   <tag>webui,checklist,uc18</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5bbeba9c-450f-5752-86da-2cb685be4b17</testCaseGuid>
+</TestCaseEntity>

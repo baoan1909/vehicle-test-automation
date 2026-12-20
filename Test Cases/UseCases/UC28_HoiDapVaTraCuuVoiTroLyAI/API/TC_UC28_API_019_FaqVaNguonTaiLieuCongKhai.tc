@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối chiếu câu trả lời FAQ và tài liệu công khai của trợ lý</description>
+   <name>TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai</name>
+   <tag>uc28,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>016e3b4d-4b42-48bf-b8b3-558e5283eda1</testCaseGuid>
+</TestCaseEntity>

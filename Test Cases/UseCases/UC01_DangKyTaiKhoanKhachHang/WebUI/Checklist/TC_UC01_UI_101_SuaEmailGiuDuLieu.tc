@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Sửa email sai sau validation, giữ nguyên họ tên và username | Checklist Excel: GEN-02, GUI-10, GEN-14, MAI-02; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC01_UI_101_SuaEmailGiuDuLieu</name>
+   <tag>webui,checklist,uc01</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b4e0e16-91a6-5b59-b79c-d1f933582392</testCaseGuid>
+</TestCaseEntity>

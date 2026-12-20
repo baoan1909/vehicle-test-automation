@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <TestSuiteEntity>
-   <description>Chạy tuần tự; phân loại UC11–UC20; giữ bố cục báo cáo mẫu; giữ lỗi và chỉ retry khi FE mất kết nối.</description>
+   <description>Chạy tuần tự; phân loại UC11–UC20; giữ bố cục báo cáo mẫu; dừng TC khi step không Pass; cleanup luôn chạy và suite tiếp tục TC khác.</description>
    <name>TS_UC16_API</name>
    <tag>uc11-uc20</tag>
    <isRerun>false</isRerun>

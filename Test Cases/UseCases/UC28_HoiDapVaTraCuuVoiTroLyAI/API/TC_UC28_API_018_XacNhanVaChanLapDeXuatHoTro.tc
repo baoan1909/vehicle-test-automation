@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xác nhận, hủy, hết hạn và xác nhận lặp đề xuất tạo phiếu hỗ trợ</description>
+   <name>TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro</name>
+   <tag>uc28,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>09b1c8b1-9363-4381-aee0-a2b4eaeea368</testCaseGuid>
+</TestCaseEntity>

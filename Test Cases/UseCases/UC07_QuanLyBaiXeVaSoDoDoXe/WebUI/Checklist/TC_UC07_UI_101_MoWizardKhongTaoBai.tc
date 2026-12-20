@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở wizard thêm bãi và đóng trước khi tạo dữ liệu | Checklist Excel: WIN-05, WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC07_UI_101_MoWizardKhongTaoBai</name>
+   <tag>webui,checklist,uc07</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9d024ffe-1927-5787-a070-a6c34cac04e8</testCaseGuid>
+</TestCaseEntity>

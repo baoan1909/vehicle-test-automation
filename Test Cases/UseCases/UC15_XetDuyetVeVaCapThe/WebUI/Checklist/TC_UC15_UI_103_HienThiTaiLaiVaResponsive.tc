@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>UC15: kiểm tra tiêu đề, ảnh, viewport desktop và tải lại đúng màn hình | Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC15_UI_103_HienThiTaiLaiVaResponsive</name>
+   <tag>webui,checklist,uc15</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6b11c5eb-8985-5cdb-a963-e007833eb609</testCaseGuid>
+</TestCaseEntity>
