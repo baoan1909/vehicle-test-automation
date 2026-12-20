@@ -1,0 +1,23 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest_DoiChung_20261220",
+  "generatedAt": "2026-12-20T06:39:08.682154Z",
+  "selection": "Fail, Not Executed, Suspended and Crashed; excludes Pass; preserves source verdict and normalized report status",
+  "count": 1,
+  "statusCounts": {
+    "Fail": 1
+  },
+  "reports": [
+    {
+      "bugId": "BUG_UC16_API_011",
+      "testCaseId": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T06:38:43.987979100Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_011.docx",
+      "evidence": "UC16/BUG_UC16_API_011.evidence.json",
+      "assets": []
+    }
+  ]
+}

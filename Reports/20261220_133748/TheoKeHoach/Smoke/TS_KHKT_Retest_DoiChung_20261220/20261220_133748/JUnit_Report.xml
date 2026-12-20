@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_KHKT_Retest_DoiChung_20261220" time="61.476" tests="3" passed="2" failures="1" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_KHKT_Retest_DoiChung_20261220" tests="3" passed="2" failures="1" errors="0" incompleted="0" skipped="0" time="61.476" timestamp="2026-12-20T06:38:03.165Z" hostname="baoan - BaoAn.lan" id="Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest_DoiChung_20261220" status="FAILED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_133748\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_DoiChung_20261220\\20261220_133748"/>
+         <property name="logFiles" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_133748\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_DoiChung_20261220\\20261220_133748\\console0.log, C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_133748\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_DoiChung_20261220\\20261220_133748\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="baoan - BaoAn.lan"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="userFullName" value="Đỗ Bảo Ân"/>
+         <property name="hostAddress" value="192.168.1.95"/>
+         <property name="projectName" value="VehicleManagement_Automation"/>
+      </properties>
+      <testcase name="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon" time="36.036" classname="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon" status="PASSED" tag="uc16,api,acceptance">
+         <system-out><![CDATA[20-12-2026T13:38:04 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon
+
+20-12-2026T13:38:04 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T13:38:04 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T13:38:04 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:04 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:04 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC16_API_013_GiaHanLapMotHoaDon"): null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:05 - [TEST_STEP][PASSED] - if (!(host in ["localhost", "127.0.0.1"])): null
+
+20-12-2026T13:38:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:06 - [MESSAGE][INFO] - STEP 1: Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.
+
+20-12-2026T13:38:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:06 - [TEST_STEP][PASSED] - UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL"): VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T13:38:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T13:38:16 - [TEST_STEP][PASSED] - fixture = UseCaseScenarios.activeOwnedSubscription(true): VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types | Read fixture
+
+20-12-2026T13:38:21 - [MESSAGE][INFO] - VERIFY HTTP 201 /people/customer-vehicles/me
+
+20-12-2026T13:38:21 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T13:38:22 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:22 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T13:38:25 - [MESSAGE][INFO] - VERIFY HTTP 201 /access-control/subscriptions/me
+
+20-12-2026T13:38:26 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/fbaffab0-0256-4cf4-9969-8a7ef74e94d2
+
+20-12-2026T13:38:31 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4/approve
+
+20-12-2026T13:38:31 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:31 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:31 - [TEST_STEP][PASSED] - active = data: null
+
+20-12-2026T13:38:31 - [TEST_STEP][PASSED] - monthly = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... }): VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:32 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:32 - [TEST_STEP][PASSED] - if (!(ticketTypeId)): null
+
+20-12-2026T13:38:32 - [TEST_STEP][PASSED] - ticketTypeId = ticketTypeId.toString(): null
+
+20-12-2026T13:38:32 - [TEST_STEP][PASSED] - UseCaseScenarios.requireRenewalPrice(active, ticketTypeId): VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T13:38:32 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-06-18 | Read fixture
+
+20-12-2026T13:38:33 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:33 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:33 - [MESSAGE][INFO] - STEP 2: Xác nhận gia hạn lần đầu với mã chống trùng mới.
+
+20-12-2026T13:38:33 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - path = "/access-control/subscriptions/me/" + id + "/renewal": null
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - draft = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]: null
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - headers = ["Idempotency-Key":randomUUID().toString()]: null
+
+20-12-2026T13:38:33 - [TEST_STEP][PASSED] - request = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", path, draft, null, headers): null
+
+20-12-2026T13:38:34 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+20-12-2026T13:38:36 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_0.har
+
+20-12-2026T13:38:36 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - original = NativeContext.data(response): null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - invoiceId = invoiceId.toString(): null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - if (invoiceId): null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - fixtures.track("renewalInvoice", invoiceId, "partner_admin"): null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 201): Verify response status code successfully
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "success", true): Verify element property value successfully
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - assert renewalId && invoiceId: null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - assert subscriptionId == id: null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - assert invoiceId == invoiceId: null
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:37 - [MESSAGE][INFO] - STEP 3: Gửi lặp năm lần bằng cùng mã và nội dung.
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:37 - [TEST_STEP][PASSED] - 5).each({ -> ... }): Verify response status code successfully
+
+20-12-2026T13:38:37 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_1.har
+
+20-12-2026T13:38:37 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:37 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_2.har
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_3.har
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_4.har
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_5.har
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: 57c9cf8c-fe7d-44f7-bd18-e445e9e36a67' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T13:38:38 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:38 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:38 - [MESSAGE][INFO] - STEP 4: Đọc lại hóa đơn và thời hạn vé.
+
+20-12-2026T13:38:38 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:38 - [TEST_STEP][PASSED] - detail = UseCaseScenarios.invoice(invoiceId): VERIFY HTTP 200 /billing/invoices/6ba73d76-8d40-46ed-b380-9a684cb73c1b
+
+20-12-2026T13:38:39 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/6ba73d76-8d40-46ed-b380-9a684cb73c1b
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - savedInvoice = ((detail.invoice instanceof java.util.Map)) ? (java.util.Map) detail.invoice : detail: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - savedTicket = UseCaseScenarios.ownSubscription(id.toString()): VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:39 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - assert status == "UNPAID": null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - assert effectiveTo == effectiveTo: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:39 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T13:38:39 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T13:38:40 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan" time="4.805" classname="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan" status="FAILED" tag="uc16,api,state_transition,p1">
+         <failure type="FAILED" message="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'&#xa;	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)&#xa;	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)&#xa;	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)&#xa;	at Script800712912707501.run(Script800712912707501.groovy:53)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)&#xa;	at S1220_1.run(S1220_1.groovy:41)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;"/>
+         <system-out><![CDATA[20-12-2026T13:38:40 - [TEST_CASE][FAILED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_1.run(S1220_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T13:38:41 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC16_API_011_ChiGiaHanSauThanhToan"): null
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - spec = spec: null
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - f = fixtures: null
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+20-12-2026T13:38:42 - [TEST_STEP][FAILED] - try: Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_1.run(S1220_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:42 - [MESSAGE][INFO] - STEP 1: Kiểm tra cấu hình phí bắt buộc đã tồn tại.
+
+20-12-2026T13:38:42 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL"): VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T13:38:42 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:42 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:42 - [MESSAGE][INFO] - STEP 2: Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.
+
+20-12-2026T13:38:42 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:42 - [TEST_STEP][PASSED] - s = UseCaseScenarios.activeOwnedSubscription(): VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:42 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/fbaffab0-0256-4cf4-9969-8a7ef74e94d2
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - STEP 3: Tạo vé thuộc tài khoản kiểm thử.
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - before = UseCaseScenarios.ownSubscription(id.toString()): VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/76ca76ac-7688-4f42-bf27-e729b851eec4
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - STEP 4: Kiểm tra bảng giá gia hạn đang hiệu lực.
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - request = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]: VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - UseCaseScenarios.requireRenewalPrice(before, ticketTypeId.toString()): VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-06-18 | Read fixture
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - STEP 5: Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - _native1 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/access-control/subscriptions/me/" + id + "/renewal", request, null, [:]): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - STEP 6: Gửi POST /access-control/subscriptions/me/{s.id}/renewal.
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - _native2 = sendRequest(_native1): Send request successfully
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\requests\main\POST_6.har
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/76ca76ac-7688-4f42-bf27-e729b851eec4/renewal'
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - _native3 = NativeContext.wrap(_native2, "/access-control/subscriptions/me/" + id + "/renewal"): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - _native5 = NativeContext.original(_native3): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [MESSAGE][INFO] - STEP 7: Kiểm tra HTTP status của response bằng 201.
+
+20-12-2026T13:38:43 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:43 - [TEST_STEP][FAILED] - verifyResponseStatusCode(_native5, 201): Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_1.run(S1220_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+
+20-12-2026T13:38:43 - [MESSAGE][FAILED] - Expected status code is '201' but actual status code is '409'
+
+20-12-2026T13:38:43 - [MESSAGE][FAILED] - Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_1.run(S1220_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - catch (Throwable problem): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - nativeFailure = problem: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - throw NativeContext.failure(problem): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - Start listener action : finishCase: Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\BugReports\index.json
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - try: Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\BugReports\index.json
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T13:38:43 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\BugReports\index.json
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\BugReports\index.json]]></system-out>
+         <system-err><![CDATA[20-12-2026T13:38:40 - [TEST_CASE][FAILED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_1.run(S1220_1.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao" time="19.394" classname="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao" status="PASSED" tag="uc17,api,khkt,p1">
+         <system-out><![CDATA[20-12-2026T13:38:45 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao: Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao"): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - failure = null: null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - reservation = null: null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - visit = null: null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - STEP 1: Tạo đặt chỗ và lệnh chuyển tiền giả.
+
+20-12-2026T13:38:45 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - fixture = LocalSepayFixture.settings(): null
+
+20-12-2026T13:38:45 - [TEST_STEP][PASSED] - reservation = LocalSepayFixture.reserve(fixtures): VERIFY HTTP 201 /public/parking/reservations
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T13:38:45 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T13:38:46 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+20-12-2026T13:38:46 - [MESSAGE][INFO] - VERIFY HTTP 201 /public/parking/reservations
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - assert status == "PENDING_PAYMENT" && transactionRef: null
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - invoice = UseCaseScenarios.invoice(invoiceId.toString()): VERIFY HTTP 200 /billing/invoices/a2a29b6a-cfbf-49a2-81df-6a1a69736494
+
+20-12-2026T13:38:46 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/a2a29b6a-cfbf-49a2-81df-6a1a69736494
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - assert status == "UNPAID": null
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:46 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:46 - [MESSAGE][INFO] - STEP 2: Gửi kết quả thanh toán đã xác thực đến backend QA.
+
+20-12-2026T13:38:46 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:46 - [TEST_STEP][PASSED] - LocalSepayFixture.notifyPaid(fixture, transactionRef, prepaidAmount): null
+
+20-12-2026T13:38:47 - [TEST_STEP][PASSED] - held = UseCaseScenarios.readReservation(reservation): VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:38:51 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:38:51 - [TEST_STEP][PASSED] - assert status == "HELD" && qrPayload: null
+
+20-12-2026T13:38:51 - [TEST_STEP][PASSED] - assert Instant.parse(checkInDeadline) == parse(paidAt).plusSeconds(3600): null
+
+20-12-2026T13:38:51 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:51 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:38:51 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:51 - [MESSAGE][INFO] - STEP 3: Đọc QR đặt chỗ và ghi nhận xe vào.
+
+20-12-2026T13:38:51 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T13:38:51 - [TEST_STEP][PASSED] - visit = AcceptanceVisitor.start(fixtures, held): VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T13:38:52 - [MESSAGE][INFO] - VERIFY HTTP 200 /catalog/card-types | Read fixture
+
+20-12-2026T13:38:52 - [MESSAGE][INFO] - VERIFY HTTP 201 /access-control/cards
+
+20-12-2026T13:38:52 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T13:38:53 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T13:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T13:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+
+20-12-2026T13:39:00 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T13:39:00 - [TEST_STEP][PASSED] - used = UseCaseScenarios.readReservation(reservation): VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:00 - [TEST_STEP][PASSED] - assert status == "CHECKED_IN": null
+
+20-12-2026T13:39:00 - [TEST_STEP][PASSED] - assert LocalAcceptanceDb.reservationLinked(id.toString(), id.toString()): null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - assert status == "OPEN": null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - assert parkingLotId == parkingLotId: null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - assert zoneId == zoneId: null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - assert parkingSessionId == id: null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T13:39:01 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - try: VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - try: VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T13:39:01 - [TEST_STEP][PASSED] - AcceptanceVisitor.close(visit): VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T13:39:01 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59M411717 | Read fixture
+
+20-12-2026T13:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T13:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T13:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T13:39:03 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T13:39:03 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:03 - [TEST_STEP][PASSED] - LocalSepayFixture.release(reservation): VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:03 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/6700e632-7630-4b49-8172-284408d148f0
+
+20-12-2026T13:39:03 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T13:39:03 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T13:38:03 - [TEST_STEP][PASSED] - Start listener action : startSuite: null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - suiteId = testSuiteId: null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - results = []: null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - starts = [:]: null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - skippedReasons = [:]: null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+20-12-2026T13:38:03 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+20-12-2026T13:38:03 - [TEST_SUITE][FAILED] - TS_KHKT_Retest_DoiChung_20261220: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - Start listener action : exportTemplate: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - skippedReasons.each({ java.lang.String path, java.lang.String reason -> ... }): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - if (enabled == false || results.isEmpty()): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - try: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - output = new java.io.File(com.kms.katalon.core.configuration.RunConfiguration.getReportFolder(), TemplateReport): null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - classify = testSuiteId != ACCEPTANCE_SUITE: null
+
+20-12-2026T13:39:04 - [TEST_STEP][PASSED] - exported = TemplateReport.exportResults(testSuiteId, results, output, classify): null
+
+20-12-2026T13:39:08 - [TEST_STEP][PASSED] - logInfo("Template CSV: " + csv): Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\TestCases.csv
+
+20-12-2026T13:39:08 - [MESSAGE][INFO] - Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\TestCases.csv
+
+20-12-2026T13:39:08 - [TEST_STEP][PASSED] - logInfo("Template PDF: " + pdf): Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\TestCases.pdf
+
+20-12-2026T13:39:08 - [MESSAGE][INFO] - Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_133748\TheoKeHoach\Smoke\TS_KHKT_Retest_DoiChung_20261220\20261220_133748\TemplateReport\TestCases.pdf
+
+20-12-2026T13:39:08 - [TEST_STEP][PASSED] - if (latestPdf): OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T13:39:08 - [MESSAGE][INFO] - OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf]]></system-out>
+      <system-err><![CDATA[20-12-2026T13:38:03 - [TEST_SUITE][FAILED] - TS_KHKT_Retest_DoiChung_20261220: null]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,1874 @@
+{
+  "suiteId": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai",
+  "cases": [
+    {
+      "id": "TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien",
+      "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:02:46.902120400Z",
+      "durationMs": 12553,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo bãi QA mới trong tổ chức của đối tác.",
+          "expected": "Bãi được tạo ở trạng thái SETUP.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 8542
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đọc điều kiện kích hoạt của bãi mới.",
+          "expected": "API trả danh sách còn thiếu, gồm khu hoạt động và giá.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 1934
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi yêu cầu kích hoạt chính bãi QA vừa tạo.",
+          "expected": "HTTP 409 và thông báo điều kiện còn thiếu.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 786
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đọc lại bãi QA sau yêu cầu bị từ chối.",
+          "expected": "Bãi vẫn ở trạng thái SETUP.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 179
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC14_API_016_GiuVaNhaChoDangKyVeThang",
+      "testCaseId": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_016_GiuVaNhaChoDangKyVeThang",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:02:53.958601100Z",
+      "durationMs": 6585,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo phương tiện QA thuộc khách và chọn bãi có vé tháng cùng ô còn trống.",
+          "expected": "Có đúng bãi đối tác, sơ đồ và quy tắc giá công bố.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4521
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Yêu cầu tự chọn và giữ ô bằng định danh form đăng ký mới.",
+          "expected": "API trả mã giữ chỗ, mã ô và thời điểm hết hạn ở tương lai.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 569
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi lại yêu cầu của cùng form để kiểm tra tính nhất quán.",
+          "expected": "Cùng mã giữ chỗ và cùng mã ô.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 462
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đóng form bằng cách hủy lượt giữ rồi đọc lại sơ đồ đăng ký.",
+          "expected": "API hủy trả HTTP 204; ô vừa giữ xuất hiện lại ở trạng thái có thể chọn.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 568
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo",
+      "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:03.535289600Z",
+      "durationMs": 9434,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo cấu trúc bãi xe QA.",
+          "expected": "Tạo cấu trúc bãi xe QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 642
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo request POST /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng POST, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 25
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi POST /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ POST /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3607
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra HTTP status của response bằng 201.",
+          "expected": "HTTP status = 201.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 13
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 54
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Xác nhận draft must expose its optimistic-lock revision.",
+          "expected": "Draft must expose its optimistic-lock revision.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Tạo request PUT /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng PUT, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 35
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Gửi PUT /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ PUT /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 959
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 21
+        },
+        {
+          "number": 11,
+          "plannedNumber": 11,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 81
+        },
+        {
+          "number": 12,
+          "plannedNumber": 12,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 24
+        },
+        {
+          "number": 13,
+          "plannedNumber": 13,
+          "details": "Xác nhận saving a layout must advance its revision.",
+          "expected": "Saving a layout must advance its revision.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 12
+        },
+        {
+          "number": 14,
+          "plannedNumber": 14,
+          "details": "Tạo request PUT /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng PUT, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 26
+        },
+        {
+          "number": 15,
+          "plannedNumber": 15,
+          "details": "Gửi PUT /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ PUT /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 170
+        },
+        {
+          "number": 16,
+          "plannedNumber": 16,
+          "details": "Kiểm tra HTTP status của response bằng 409.",
+          "expected": "HTTP status = 409.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 14
+        },
+        {
+          "number": 17,
+          "plannedNumber": 17,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 83
+        },
+        {
+          "number": 18,
+          "plannedNumber": 18,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 18
+        },
+        {
+          "number": 19,
+          "plannedNumber": 19,
+          "details": "Tạo request GET /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng GET, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 43
+        },
+        {
+          "number": 20,
+          "plannedNumber": 20,
+          "details": "Gửi GET /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ GET /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 129
+        },
+        {
+          "number": 21,
+          "plannedNumber": 21,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 11
+        },
+        {
+          "number": 22,
+          "plannedNumber": 22,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 45
+        },
+        {
+          "number": 23,
+          "plannedNumber": 23,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 24,
+          "plannedNumber": 24,
+          "details": "Xác nhận rejected stale write must preserve the latest draft.",
+          "expected": "Rejected stale write must preserve the latest draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 8
+        },
+        {
+          "number": 25,
+          "plannedNumber": 25,
+          "details": "Tạo request DELETE /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng DELETE, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 25
+        },
+        {
+          "number": 26,
+          "plannedNumber": 26,
+          "details": "Gửi DELETE /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ DELETE /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 156
+        },
+        {
+          "number": 27,
+          "plannedNumber": 27,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 28,
+          "plannedNumber": 28,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 66
+        },
+        {
+          "number": 29,
+          "plannedNumber": 29,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 30,
+          "plannedNumber": 30,
+          "details": "Tạo request GET /parking/zones/{s.zone.zoneId}/layout/draft cho vai trò partner_admin.",
+          "expected": "Request dùng GET, endpoint /parking/zones/{s.zone.zoneId}/layout/draft và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 19
+        },
+        {
+          "number": 31,
+          "plannedNumber": 31,
+          "details": "Gửi GET /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "expected": "Nhận được response từ GET /parking/zones/{s.zone.zoneId}/layout/draft.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 113
+        },
+        {
+          "number": 32,
+          "plannedNumber": 32,
+          "details": "Kiểm tra HTTP status của response bằng 404.",
+          "expected": "HTTP status = 404.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 11
+        },
+        {
+          "number": 33,
+          "plannedNumber": 33,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 47
+        },
+        {
+          "number": 34,
+          "plannedNumber": 34,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 35,
+          "plannedNumber": 35,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được giá trị data từ response đã nhận.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 36,
+          "plannedNumber": 36,
+          "details": "Tạo bản nháp trống và hai ô QA trên khu độc lập.",
+          "expected": "Bản nháp có revision và dữ liệu hai ô hợp lệ.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 105
+        },
+        {
+          "number": 37,
+          "plannedNumber": 37,
+          "details": "Lưu bản nháp có hai ô cùng mã.",
+          "expected": "HTTP 400 do trùng mã.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 142
+        },
+        {
+          "number": 38,
+          "plannedNumber": 38,
+          "details": "Lưu bản nháp có hai ô chồng lấn.",
+          "expected": "HTTP 400 do chồng lấn.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 161
+        },
+        {
+          "number": 39,
+          "plannedNumber": 39,
+          "details": "Lưu bản nháp có ô vượt khung.",
+          "expected": "HTTP 400 do vượt khung.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 103
+        },
+        {
+          "number": 40,
+          "plannedNumber": 40,
+          "details": "Đọc revision và lưu hai ô hợp lệ.",
+          "expected": "Revision cũ giữ nguyên sau các lỗi; lưu thành công đúng hai ô.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 328
+        },
+        {
+          "number": 41,
+          "plannedNumber": 41,
+          "details": "Công bố và đọc lại bản đã công bố.",
+          "expected": "Bản PUBLISHED giữ nguyên đúng hai mã ô và mã phiên bản.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 585
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC21_API_018_VongDoiTheQa",
+      "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_018_VongDoiTheQa",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:05.943459100Z",
+      "durationMs": 2294,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo thẻ QA.",
+          "expected": "Tạo thẻ QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 435
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo request PATCH /access-control/cards/{c.cardId}/block cho vai trò partner_admin.",
+          "expected": "Request dùng PATCH, endpoint /access-control/cards/{c.cardId}/block và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 18
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi PATCH /access-control/cards/{c.cardId}/block.",
+          "expected": "Nhận được response từ PATCH /access-control/cards/{c.cardId}/block.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 155
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 12
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 70
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc lại thẻ sau khi khóa để kiểm tra thông tin thao tác.",
+          "expected": "Thẻ BLOCKED, trước đó AVAILABLE, đúng người khóa và lý do, thời điểm nằm trong lượt chạy.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 272
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Tạo request PATCH /access-control/cards/{c.cardId}/unblock cho vai trò partner_admin.",
+          "expected": "Request dùng PATCH, endpoint /access-control/cards/{c.cardId}/unblock và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 19
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Gửi PATCH /access-control/cards/{c.cardId}/unblock.",
+          "expected": "Nhận được response từ PATCH /access-control/cards/{c.cardId}/unblock.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 99
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 11,
+          "plannedNumber": 11,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 39
+        },
+        {
+          "number": 12,
+          "plannedNumber": 12,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 13,
+          "plannedNumber": 13,
+          "details": "Xác nhận unblock must restore previous AVAILABLE state.",
+          "expected": "Unblock must restore previous AVAILABLE state.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 14,
+          "plannedNumber": 14,
+          "details": "Tạo request DELETE /access-control/cards/{c.cardId} cho vai trò partner_admin.",
+          "expected": "Request dùng DELETE, endpoint /access-control/cards/{c.cardId} và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 16
+        },
+        {
+          "number": 15,
+          "plannedNumber": 15,
+          "details": "Gửi DELETE /access-control/cards/{c.cardId}.",
+          "expected": "Nhận được response từ DELETE /access-control/cards/{c.cardId}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 147
+        },
+        {
+          "number": 16,
+          "plannedNumber": 16,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 12
+        },
+        {
+          "number": 17,
+          "plannedNumber": 17,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 41
+        },
+        {
+          "number": 18,
+          "plannedNumber": 18,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 19,
+          "plannedNumber": 19,
+          "details": "Tạo request GET /access-control/cards/{c.cardId} cho vai trò partner_admin.",
+          "expected": "Request dùng GET, endpoint /access-control/cards/{c.cardId} và thông tin xác thực của vai trò partner_admin.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 14
+        },
+        {
+          "number": 20,
+          "plannedNumber": 20,
+          "details": "Gửi GET /access-control/cards/{c.cardId}.",
+          "expected": "Nhận được response từ GET /access-control/cards/{c.cardId}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 105
+        },
+        {
+          "number": 21,
+          "plannedNumber": 21,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 22,
+          "plannedNumber": 22,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 33
+        },
+        {
+          "number": 23,
+          "plannedNumber": 23,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 24,
+          "plannedNumber": 24,
+          "details": "Xác nhận delete retires a card.",
+          "expected": "Delete retires a card.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC16_API_010_QuoteKhongThayDoiThoiHan",
+      "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_010_QuoteKhongThayDoiThoiHan",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:07.344536300Z",
+      "durationMs": 1350,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Chọn vé còn hiệu lực của khách có giá công bố vào ngày nối kỳ. Tạo vé QA riêng nếu chưa có vé phù hợp.",
+          "expected": "Có vé thuộc khách QA, trạng thái ACTIVE và có giá gia hạn theo kỳ.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 514
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo vé thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 116
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra bảng giá gia hạn đang hiệu lực.",
+          "expected": "Kiểm tra bảng giá gia hạn đang hiệu lực thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 116
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Tạo request POST /access-control/subscriptions/me/{s.id}/renewal/quote cho vai trò customer.",
+          "expected": "Request dùng POST, endpoint /access-control/subscriptions/me/{s.id}/renewal/quote và thông tin xác thực của vai trò customer.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 21
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Gửi POST /access-control/subscriptions/me/{s.id}/renewal/quote.",
+          "expected": "Nhận được response từ POST /access-control/subscriptions/me/{s.id}/renewal/quote.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 182
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 8
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 47
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Đối chiếu ngày bắt đầu báo giá với ngày kế tiếp sau khi vé hết hạn, sau đó tính lại số tiền.",
+          "expected": "Ngày bắt đầu bằng ngày hết hạn hiện tại cộng một ngày. Tổng tiền bằng tiền vé cộng tiền cọc rồi trừ giảm giá.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 30
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Xác nhận a quote must not extend the ticket.",
+          "expected": "A quote must not extend the ticket.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 97
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc",
+      "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/API/TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:09.060467500Z",
+      "durationMs": 1667,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Chuẩn bị vé, yêu cầu thẻ và ghi tiền cọc QA nếu chưa có.",
+          "expected": "Vé QA có thẻ được cấp và mã hóa đơn tiền cọc.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 1077
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đọc lại thẻ vật lý trên vé QA qua tài khoản khách.",
+          "expected": "Vé có tình trạng ASSIGNED và đúng mã thẻ QA.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 126
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc hóa đơn tiền cọc qua tài khoản quản trị đối tác.",
+          "expected": "Hóa đơn PAID ghi đúng vé, bãi và có thời điểm thanh toán.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 168
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đối chiếu phương thức, mã hóa đơn và số tiền của giao dịch.",
+          "expected": "Một giao dịch CASH thành công đúng mã hóa đơn và đúng số tiền phải trả.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 14
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC22_API_015_BaoMatVaHuyNham",
+      "testCaseId": "Test Cases/UseCases/UC22_XuLyMatThe/API/TC_UC22_API_015_BaoMatVaHuyNham",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:10.278626100Z",
+      "durationMs": 1149,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Kiểm tra tiền điều kiện: A dedicated QA subscription with a paid physical card is required; local fee/hold prerequisites are not ready. Set qaLostCardSubscriptionId after preparing it.",
+          "expected": "Không kích hoạt điều kiện chặn subId; A dedicated QA subscription with a paid physical card is required; local fee/hold prerequisites are not ready. Set qaLostCardSubscriptionId after preparing it.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo request GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?} cho vai trò customer.",
+          "expected": "Request dùng GET, endpoint /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?} và thông tin xác thực của vai trò customer.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?}.",
+          "expected": "Nhận được response từ GET /access-control/subscriptions/{Support.config().qaLostCardSubscriptionId?}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 77
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 32
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Tạo request GET /people/customer-vehicles/{sub.customerVehicleId} cho vai trò customer.",
+          "expected": "Request dùng GET, endpoint /people/customer-vehicles/{sub.customerVehicleId} và thông tin xác thực của vai trò customer.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 11
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Gửi GET /people/customer-vehicles/{sub.customerVehicleId}.",
+          "expected": "Nhận được response từ GET /people/customer-vehicles/{sub.customerVehicleId}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 104
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 35
+        },
+        {
+          "number": 11,
+          "plannedNumber": 11,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 18
+        },
+        {
+          "number": 12,
+          "plannedNumber": 12,
+          "details": "Xác nhận lost-card test accepts a QA-owned fixture only.",
+          "expected": "Lost-card test accepts a QA-owned fixture only.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 13,
+          "plannedNumber": 13,
+          "details": "Kiểm tra tiền điều kiện: QA subscription does not have an issued physical card.",
+          "expected": "Không kích hoạt điều kiện chặn sub.cardId; QA subscription does not have an issued physical card.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 14,
+          "plannedNumber": 14,
+          "details": "Gửi báo mất cho thẻ thuộc fixture QA với đủ tên, số điện thoại, thời điểm; bỏ cả hai loại giấy tờ.",
+          "expected": "Hệ thống xử lý yêu cầu kiểm tra dữ liệu báo mất.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 146
+        },
+        {
+          "number": 15,
+          "plannedNumber": 15,
+          "details": "Đối chiếu lỗi khi thiếu cả CCCD/CMND và giấy đăng ký xe.",
+          "expected": "HTTP 400, success=false và thông báo yêu cầu giấy tờ. Yêu cầu kế tiếp đủ giấy tờ tạo được một phiếu mới.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 33
+        },
+        {
+          "number": 16,
+          "plannedNumber": 16,
+          "details": "Tạo request POST /access-control/lost-card-reports cho vai trò parking_manager.",
+          "expected": "Request dùng POST, endpoint /access-control/lost-card-reports và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 17,
+          "plannedNumber": 17,
+          "details": "Gửi POST /access-control/lost-card-reports.",
+          "expected": "Nhận được response từ POST /access-control/lost-card-reports.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 114
+        },
+        {
+          "number": 18,
+          "plannedNumber": 18,
+          "details": "Kiểm tra HTTP status của response bằng 201.",
+          "expected": "HTTP status = 201.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 19,
+          "plannedNumber": 19,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 29
+        },
+        {
+          "number": 20,
+          "plannedNumber": 20,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 21,
+          "plannedNumber": 21,
+          "details": "Lưu dữ liệu id trước khi cập nhật.",
+          "expected": "Dữ liệu id được lưu để đối chiếu hoặc khôi phục sau thao tác.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 22,
+          "plannedNumber": 22,
+          "details": "Xác nhận lost report must be recorded for the QA card.",
+          "expected": "Lost report must be recorded for the QA card.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 23,
+          "plannedNumber": 23,
+          "details": "Tạo request hủy báo mất thẻ QA vừa tạo, với lý do tìm lại thẻ.",
+          "expected": "Request PATCH dùng đúng ID báo mất thẻ QA.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 10
+        },
+        {
+          "number": 24,
+          "plannedNumber": 24,
+          "details": "Gửi request hủy báo mất thẻ.",
+          "expected": "Nhận được response hủy báo mất thẻ.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 132
+        },
+        {
+          "number": 25,
+          "plannedNumber": 25,
+          "details": "Kiểm tra HTTP status của thao tác hủy bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 26,
+          "plannedNumber": 26,
+          "details": "Kiểm tra response hủy thành công có success và timestamp.",
+          "expected": "success = true và timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 44
+        },
+        {
+          "number": 27,
+          "plannedNumber": 27,
+          "details": "Kiểm tra trạng thái báo mất thẻ sau hủy.",
+          "expected": "data.lostCardReport.status = CANCELLED.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 43
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+      "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:11.196101100Z",
+      "durationMs": 801,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở lại vé FREE của xe QA hoặc tự đăng ký và kích hoạt nếu chưa có.",
+          "expected": "Vé ACTIVE thuộc xe QA vừa tạo.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 157
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đọc lại xe QA theo tài khoản sở hữu.",
+          "expected": "API trả biển số hiện tại của xe thuộc khách QA.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 80
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi yêu cầu đổi biển số của xe đang có vé hoạt động.",
+          "expected": "HTTP 409 với lý do xe có vé đang hoạt động.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 117
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đọc lại biển số và liên kết vé của xe QA.",
+          "expected": "Biển số và liên kết xe giữ nguyên. Vé vẫn ACTIVE.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 239
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC25_API_011_BaiNgoaiPhamVi",
+      "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_011_BaiNgoaiPhamVi",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:13.406216900Z",
+      "durationMs": 2178,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /dashboard/overview?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+          "expected": "Request dùng GET, endpoint /dashboard/overview?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 1529
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /dashboard/overview?parkingLotId=${foreignLot}.",
+          "expected": "Nhận được response từ GET /dashboard/overview?parkingLotId=${foreignLot}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 264
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 45
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 25
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC07_API_006_ChanDocBaiNgoaiPhanCong",
+      "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/API/TC_UC07_API_006_ChanDocBaiNgoaiPhanCong",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:14.220442100Z",
+      "durationMs": 781,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /parking/parking-lots/${foreignLot} cho vai trò parking_manager.",
+          "expected": "Request dùng GET, endpoint /parking/parking-lots/${foreignLot} và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 449
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /parking/parking-lots/${foreignLot}.",
+          "expected": "Nhận được response từ GET /parking/parking-lots/${foreignLot}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 68
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 11
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 33
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC11_API_013_BaiNgoaiPhamVi",
+      "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_013_BaiNgoaiPhamVi",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:15.073037600Z",
+      "durationMs": 827,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /people/customers?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+          "expected": "Request dùng GET, endpoint /people/customers?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 329
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /people/customers?parkingLotId=${foreignLot}.",
+          "expected": "Nhận được response từ GET /people/customers?parkingLotId=${foreignLot}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 71
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 58
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC20_API_015_BaiNgoaiPhamVi",
+      "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_015_BaiNgoaiPhamVi",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:15.895315200Z",
+      "durationMs": 772,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /parking/parking-sessions?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+          "expected": "Request dùng GET, endpoint /parking/parking-sessions?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 396
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /parking/parking-sessions?parkingLotId=${foreignLot}.",
+          "expected": "Nhận được response từ GET /parking/parking-sessions?parkingLotId=${foreignLot}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 95
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 37
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC24_API_015_BaiNgoaiScope",
+      "testCaseId": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_015_BaiNgoaiScope",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:16.612674Z",
+      "durationMs": 685,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /billing/invoices/management?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+          "expected": "Request dùng GET, endpoint /billing/invoices/management?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 322
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /billing/invoices/management?parkingLotId=${foreignLot}.",
+          "expected": "Nhận được response từ GET /billing/invoices/management?parkingLotId=${foreignLot}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 98
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 8
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 38
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC18_API_016_GiuChoVaoVaHuy",
+      "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_016_GiuChoVaoVaHuy",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:17.963064300Z",
+      "durationMs": 1261,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở lại vé QA đang hoạt động tại bãi có sơ đồ ô đỗ.",
+          "expected": "Vé và xe QA thuộc bãi có khu quản lý theo ô.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 216
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Chuẩn bị yêu cầu giữ ô xe vào với QR QA và làn IN thuộc khu SPACE của chính bãi.",
+          "expected": "Yêu cầu dùng đúng biển số, loại xe và làn vào cùng phạm vi bãi của vé.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 421
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi POST /parking/parking-sessions/check-in/space-holds.",
+          "expected": "Nhận được response từ POST /parking/parking-sessions/check-in/space-holds.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 269
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 33
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đăng ký tài nguyên QA cần dọn sau TC.",
+          "expected": "Đăng ký tài nguyên QA cần dọn sau TC thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 7
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Xác nhận admission hold must be short-lived and HELD.",
+          "expected": "Admission hold must be short-lived and HELD.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Tạo request DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId} cho vai trò UseCaseData.operatorRole().",
+          "expected": "Request dùng DELETE, endpoint /parking/parking-sessions/check-in/space-holds/{hold.holdId} và thông tin xác thực của vai trò UseCaseData.operatorRole().",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 14
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Gửi DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId}.",
+          "expected": "Nhận được response từ DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId}.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 76
+        },
+        {
+          "number": 11,
+          "plannedNumber": 11,
+          "details": "Kiểm tra HTTP status của response bằng 200.",
+          "expected": "HTTP status = 200.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4
+        },
+        {
+          "number": 12,
+          "plannedNumber": 12,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 25
+        },
+        {
+          "number": 13,
+          "plannedNumber": 13,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 2
+        },
+        {
+          "number": 14,
+          "plannedNumber": 14,
+          "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+          "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    },
+    {
+      "id": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-19T10:03:19.759758200Z",
+      "durationMs": 1735,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.",
+          "expected": "Xe và vé QA đang hoạt động, có biểu phí gia hạn tháng hợp lệ và phí áp dụng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 557
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+          "expected": "HTTP 201, có renewalId và invoiceId liên kết.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 452
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi lặp năm lần bằng cùng mã và nội dung.",
+          "expected": "Giữ nguyên renewalId và invoiceId.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 405
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đọc lại hóa đơn và thời hạn vé.",
+          "expected": "Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 109
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "Không ghi nhận"
+      }
+    }
+  ]
+}

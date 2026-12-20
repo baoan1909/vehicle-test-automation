@@ -1,0 +1,602 @@
+{
+  "suiteId": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan",
+  "generatedAt": "2026-12-19T15:39:05.393780600Z",
+  "timezone": "Asia/Saigon",
+  "source": "Katalon Studio execution results",
+  "testCases": 12,
+  "statusCounts": {
+    "Pass": 11,
+    "Not Executed": 1
+  },
+  "useCases": {
+    "UC13": 1,
+    "UC14": 2,
+    "UC16": 1,
+    "UC24": 1,
+    "UC17": 2,
+    "UC02": 3,
+    "UC11": 1,
+    "UC20": 1
+  },
+  "granularity": "One concrete action per row; end report at first non-Pass. Continue other TCs; retain full evidence separately.",
+  "stepStatusCounts": {
+    "Pass": 53,
+    "Not Executed": 1
+  },
+  "files": {
+    "csv": "TestCases.csv",
+    "pdf": "TestCases.pdf",
+    "perCaseCsv": "csv/"
+  },
+  "cases": [
+    {
+      "id": "TC_UC13_API_009_KhongDocXeNguoiKhac",
+      "status": "Pass",
+      "csv": "csv/TC_UC13_API_009.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer.",
+          "expected": "Request dùng GET, endpoint /people/customer-vehicles/${foreignVehicle} và thông tin xác thực của vai trò customer.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 5254
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /people/customer-vehicles/${foreignVehicle}.",
+          "expected": "Nhận được response từ GET /people/customer-vehicles/${foreignVehicle}.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 599
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 19
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 75
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 8
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 15
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        }
+      ]
+    },
+    {
+      "id": "TC_UC14_API_008_KhongDocVeNguoiKhac",
+      "status": "Pass",
+      "csv": "csv/TC_UC14_API_008.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request GET /access-control/subscriptions/${foreignSubscription} cho vai trò customer.",
+          "expected": "Request dùng GET, endpoint /access-control/subscriptions/${foreignSubscription} và thông tin xác thực của vai trò customer.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 175
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi GET /access-control/subscriptions/${foreignSubscription}.",
+          "expected": "Nhận được response từ GET /access-control/subscriptions/${foreignSubscription}.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 119
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 6
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 29
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 8
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 9
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        }
+      ]
+    },
+    {
+      "id": "TC_UC16_API_008_VeNguoiKhac",
+      "status": "Pass",
+      "csv": "csv/TC_UC16_API_008.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo request POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote cho vai trò customer.",
+          "expected": "Request dùng POST, endpoint /access-control/subscriptions/me/${foreignSubscription}/renewal/quote và thông tin xác thực của vai trò customer.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 374
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.",
+          "expected": "Nhận được response từ POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 188
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 23
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận header Content-Type của response chứa application/json.",
+          "expected": "Header Content-Type của response chứa application/json.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được trường data theo response API.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        }
+      ]
+    },
+    {
+      "id": "TC_UC24_API_017_KhongDocHoaDonNguoiKhac",
+      "status": "Pass",
+      "csv": "csv/TC_UC24_API_017.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở hóa đơn do khách QA thứ hai sở hữu và xác minh chủ hóa đơn đọc được.",
+          "expected": "Hóa đơn thử tồn tại và liên kết khách QA thứ hai cùng bãi đã chuẩn bị.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 113
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo request GET /billing/invoices/{v.invoiceId} cho vai trò customer.",
+          "expected": "Request dùng GET, endpoint /billing/invoices/{v.invoiceId} và thông tin xác thực của vai trò customer.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 17
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi GET /billing/invoices/{v.invoiceId}.",
+          "expected": "Nhận được response từ GET /billing/invoices/{v.invoiceId}.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 166
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra HTTP status của response bằng 403.",
+          "expected": "HTTP status = 403.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 5
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 27
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được giá trị data từ response đã nhận.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 4
+        }
+      ]
+    },
+    {
+      "id": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "status": "Not Executed",
+      "csv": "csv/TC_UC17_API_013.csv",
+      "detail": "details/TC_UC17_API_013.txt",
+      "steps": [
+        {
+          "number": 1,
+          "details": "1. Chọn vị trí còn trống.\n2. Tạo đặt chỗ QA và kiểm tra trạng thái.\n3. Ghi nhận tiền mặt giả lập cho hóa đơn QA.\n4. Hủy trước sử dụng.",
+          "expected": "PENDING_PAYMENT trước trả; HELD sau trả; hủy chuyển CANCELLED và giải phóng vị trí.",
+          "status": "Not Executed",
+          "actual": "TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay."
+        }
+      ]
+    },
+    {
+      "id": "TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet",
+      "status": "Pass",
+      "csv": "csv/TC_UC02_API_012.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Đọc phiên của khách QA chưa có hồ sơ.",
+          "expected": "Tài khoản yêu cầu hoàn tất hồ sơ trước khi dùng nghiệp vụ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 694
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Mở danh sách xe bằng phiên của khách chưa có hồ sơ.",
+          "expected": "HTTP 403 và không trả dữ liệu phương tiện.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 104
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc hồ sơ khách QA đã gửi và đang chờ phê duyệt.",
+          "expected": "Hồ sơ của chính khách ở trạng thái PENDING.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 621
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Mở danh sách xe bằng phiên của khách đang chờ duyệt.",
+          "expected": "HTTP 403 và không trả dữ liệu phương tiện.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 107
+        }
+      ]
+    },
+    {
+      "id": "TC_UC11_API_019_ChanKichHoatKhachChoDuyet",
+      "status": "Pass",
+      "csv": "csv/TC_UC11_API_019.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Đọc hồ sơ khách QA đang chờ qua tài khoản quản trị.",
+          "expected": "Khách chưa ACTIVE và chưa được phê duyệt.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 715
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Yêu cầu kích hoạt chính khách QA đang chờ duyệt.",
+          "expected": "HTTP 400 nêu điều kiện hồ sơ phải được phê duyệt.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 104
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc lại khách QA sau yêu cầu kích hoạt.",
+          "expected": "Trạng thái và kết quả duyệt giữ nguyên.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 160
+        }
+      ]
+    },
+    {
+      "id": "TC_UC14_API_017_TuChoiDangKyXeKhacChu",
+      "status": "Pass",
+      "csv": "csv/TC_UC14_API_017.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Xác nhận xe QA khác tồn tại, và đọc danh sách vé của khách đang đăng nhập.",
+          "expected": "Xe đọc được bằng phiên của chủ sở hữu và chưa có vé gắn xe đó trong danh sách của khách thử.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 367
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi biểu mẫu đăng ký hợp lệ về bãi và loại vé, dùng xe của khách QA khác.",
+          "expected": "API từ chối vì xe không thuộc người gửi yêu cầu.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 203
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc lại danh sách vé của khách vừa gửi yêu cầu.",
+          "expected": "Tập ID vé giữ nguyên và không có vé gắn với xe của khách QA khác.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 97
+        }
+      ]
+    },
+    {
+      "id": "TC_UC02_UI_008_KhachChuaHoanTatHoSo",
+      "status": "Pass",
+      "csv": "csv/TC_UC02_UI_008.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở Chrome desktop và trang đăng nhập local.",
+          "expected": "Form đăng nhập local hiển thị.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 6708
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đăng nhập bằng tài khoản khách QA chưa hoàn tất hồ sơ.",
+          "expected": "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 4057
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+          "expected": "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 875
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.",
+          "expected": "Hồ sơ tiếp tục hiển thị đúng trạng thái: Cần hoàn tất hồ sơ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 844
+        }
+      ]
+    },
+    {
+      "id": "TC_UC02_UI_009_KhachDangChoDuyet",
+      "status": "Pass",
+      "csv": "csv/TC_UC02_UI_009.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở Chrome desktop và trang đăng nhập local.",
+          "expected": "Form đăng nhập local hiển thị.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 2824
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đăng nhập bằng tài khoản khách QA đang chờ duyệt.",
+          "expected": "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3278
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+          "expected": "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 973
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.",
+          "expected": "Hồ sơ tiếp tục hiển thị đúng trạng thái: Hồ sơ đang chờ duyệt.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 1532
+        }
+      ]
+    },
+    {
+      "id": "TC_UC17_API_016_GiuChoTamMuoiPhut",
+      "status": "Pass",
+      "csv": "csv/TC_UC17_API_016.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Chọn khu đang nhận đặt chỗ và còn sức chứa cho xe QA.",
+          "expected": "Khu còn chỗ và có loại xe được hỗ trợ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 387
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi đặt chỗ QA với chấp nhận chính sách.",
+          "expected": "HTTP 201, có mã đặt chỗ và hóa đơn, trạng thái PENDING_PAYMENT.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 295
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc lại đặt chỗ và hóa đơn bằng tài khoản sở hữu.",
+          "expected": "Hạn thanh toán cách thời điểm gửi khoảng 600 giây, hóa đơn UNPAID và chưa có hạn vào bãi.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 206
+        }
+      ]
+    },
+    {
+      "id": "TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi",
+      "status": "Pass",
+      "csv": "csv/TC_UC20_API_018.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Đọc lại vé và xe đang hoạt động của hai khách QA.",
+          "expected": "Hai tài khoản sở hữu hai vé và hai biển số khác nhau.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 253
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Ghi nhận xe vào rồi ra theo vé của từng khách QA.",
+          "expected": "Có hai phiên khác nhau đã kết thúc.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3406
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc lịch sử mới của mỗi khách theo chính biển số của mình.",
+          "expected": "Mỗi tài khoản tìm được đúng phiên CLOSED của mình.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 696
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Tìm biển số của khách còn lại bằng phiên của từng tài khoản.",
+          "expected": "Cả hai API trả danh sách rỗng khi tìm xe khác chủ.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 291
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1996 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_KHKT_Retest_SauSuaLoi_20261220" time="87.758" tests="7" passed="7" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_KHKT_Retest_SauSuaLoi_20261220" tests="7" passed="7" failures="0" errors="0" incompleted="0" skipped="0" time="87.758" timestamp="2026-12-20T07:38:39.792Z" hostname="baoan - BaoAn.lan" id="Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest_SauSuaLoi_20261220" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_143831\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_SauSuaLoi_20261220\\20261220_143831"/>
+         <property name="logFiles" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_143831\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_SauSuaLoi_20261220\\20261220_143831\\console0.log, C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261220_143831\\TheoKeHoach\\Smoke\\TS_KHKT_Retest_SauSuaLoi_20261220\\20261220_143831\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="baoan - BaoAn.lan"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 159.0.8154.108"/>
+         <property name="userFullName" value="Đỗ Bảo Ân"/>
+         <property name="hostAddress" value="192.168.1.95"/>
+         <property name="sessionId" value="9d3bd6e9c6bf55b424bfdc9cf9f0947e"/>
+         <property name="projectName" value="VehicleManagement_Automation"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon" time="20.979" classname="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon" status="PASSED" tag="uc16,api,acceptance">
+         <system-out><![CDATA[20-12-2026T14:38:40 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC16_API_013_GiaHanLapMotHoaDon"): null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - if (!(host in ["localhost", "127.0.0.1"])): null
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:41 - [MESSAGE][INFO] - STEP 1: Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.
+
+20-12-2026T14:38:41 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:41 - [TEST_STEP][PASSED] - UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL"): VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:38:55 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:38:55 - [TEST_STEP][PASSED] - fixture = UseCaseScenarios.activeOwnedSubscription(true): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+
+20-12-2026T14:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:38:56 - [TEST_STEP][PASSED] - active = data: null
+
+20-12-2026T14:38:56 - [TEST_STEP][PASSED] - monthly = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... }): VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:38:56 - [TEST_STEP][PASSED] - if (!(ticketTypeId)): null
+
+20-12-2026T14:38:56 - [TEST_STEP][PASSED] - ticketTypeId = ticketTypeId.toString(): null
+
+20-12-2026T14:38:56 - [TEST_STEP][PASSED] - UseCaseScenarios.requireRenewalPrice(active, ticketTypeId): VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T14:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-08-16 | Read fixture
+
+20-12-2026T14:38:57 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:57 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:57 - [MESSAGE][INFO] - STEP 2: Xác nhận gia hạn lần đầu với mã chống trùng mới.
+
+20-12-2026T14:38:57 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - path = "/access-control/subscriptions/me/" + id + "/renewal": null
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - draft = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]: null
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - headers = ["Idempotency-Key":randomUUID().toString()]: null
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - request = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", path, draft, null, headers): null
+
+20-12-2026T14:38:57 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_0.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - original = NativeContext.data(response): null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - invoiceId = invoiceId.toString(): null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - if (invoiceId): null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - fixtures.track("renewalInvoice", invoiceId, "partner_admin"): null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 201): Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "success", true): Verify element property value successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - assert renewalId && invoiceId: null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - assert subscriptionId == id: null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - assert invoiceId == invoiceId: null
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - STEP 3: Gửi lặp năm lần bằng cùng mã và nội dung.
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - 5).each({ -> ... }): Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_1.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_2.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_3.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_4.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_5.har
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Idempotency-Key: de9d4827-d608-46de-a13e-24ea4959fcbe' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:59 - [MESSAGE][INFO] - STEP 4: Đọc lại hóa đơn và thời hạn vé.
+
+20-12-2026T14:38:59 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:38:59 - [TEST_STEP][PASSED] - detail = UseCaseScenarios.invoice(invoiceId): VERIFY HTTP 200 /billing/invoices/3e550052-13d1-4d80-b3d8-6b970cb716a4
+
+20-12-2026T14:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/3e550052-13d1-4d80-b3d8-6b970cb716a4
+
+20-12-2026T14:39:00 - [TEST_STEP][PASSED] - savedInvoice = ((detail.invoice instanceof java.util.Map)) ? (java.util.Map) detail.invoice : detail: null
+
+20-12-2026T14:39:00 - [TEST_STEP][PASSED] - savedTicket = UseCaseScenarios.ownSubscription(id.toString()): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - assert status == "UNPAID": null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - assert effectiveTo == effectiveTo: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:01 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan" time="3.537" classname="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan" status="PASSED" tag="uc16,api,state_transition,p1">
+         <system-out><![CDATA[20-12-2026T14:39:01 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC16_API_011_ChiGiaHanSauThanhToan"): null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - spec = spec: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - f = fixtures: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:01 - [MESSAGE][INFO] - STEP 1: Kiểm tra cấu hình phí bắt buộc đã tồn tại.
+
+20-12-2026T14:39:01 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL"): VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:39:01 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:01 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:01 - [MESSAGE][INFO] - STEP 2: Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.
+
+20-12-2026T14:39:01 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:01 - [TEST_STEP][PASSED] - s = UseCaseScenarios.activeOwnedSubscription(): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 3: Tạo vé thuộc tài khoản kiểm thử.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - before = UseCaseScenarios.ownSubscription(id.toString()): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 4: Kiểm tra bảng giá gia hạn đang hiệu lực.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - request = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]: VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - UseCaseScenarios.requireRenewalPrice(before, ticketTypeId.toString()): VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-08-16 | Read fixture
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 5: Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native1 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/access-control/subscriptions/me/" + id + "/renewal", request, null, [:]): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 6: Gửi POST /access-control/subscriptions/me/{s.id}/renewal.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native2 = sendRequest(_native1): Send request successfully
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_6.har
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native3 = NativeContext.wrap(_native2, "/access-control/subscriptions/me/" + id + "/renewal"): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native5 = NativeContext.original(_native3): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 7: Kiểm tra HTTP status của response bằng 201.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - verifyResponseStatusCode(_native5, 201): Verify response status code successfully
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - if (201 >= 200 && 201 < 300 && 201 != 204): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(8): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 8: Kiểm tra trường success trong response.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - verifyElementPropertyValue(_native5, "success", true): Verify element property value successfully
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(8): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(9): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 9: Xác nhận response thành công có timestamp không rỗng.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - assert timestamp : "Successful response must have timestamp.": null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(9): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - if (201 == 401): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(10): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 10: Xác nhận renewal must expose its invoice ID.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native4 = data: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - renewed = _native4: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native6 = invoiceId: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native7 = null: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - if (_native6): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - else: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - _native7 = invoiceId: null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - invoiceId = _native7.toString(): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - assert invoiceId : "Renewal must expose its invoice ID.": null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(10): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(11): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 11: Đăng ký hóa đơn gia hạn QA để dọn sau TC.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - QA_INVOICES.add(invoiceId): null
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(11): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(12): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [MESSAGE][INFO] - STEP 12: Xác nhận an unpaid renewal must not extend validity.
+
+20-12-2026T14:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:02 - [TEST_STEP][PASSED] - assert effectiveTo == effectiveTo : "An unpaid renewal must not extend validity.": VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(12): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(13): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 13: Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - _native8 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/access-control/subscriptions/me/" + id + "/renewal", request, null, [:]): null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(13): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(14): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 14: Gửi POST /access-control/subscriptions/me/{s.id}/renewal.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - _native9 = sendRequest(_native8): Send request successfully
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_7.har
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - _native10 = NativeContext.wrap(_native9, "/access-control/subscriptions/me/" + id + "/renewal"): null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - _native11 = NativeContext.original(_native10): null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(14): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(15): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 15: Kiểm tra HTTP status của response bằng 409.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - verifyResponseStatusCode(_native11, 409): Verify response status code successfully
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(15): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - if (409 >= 200 && 409 < 300 && 409 != 204): null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - if (409 == 401): null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - else if (409 >= 400): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(16): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 16: Kiểm tra trường success trong response.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - verifyElementPropertyValue(_native11, "success", false): Verify element property value successfully
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(16): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(17): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 17: Xác nhận response lỗi có trường message không rỗng.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - assert message : "Error response must have message.": null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(17): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(18): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][INFO] - STEP 18: Đọc trường data của response.
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - data: null
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(18): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 201 /billing/invoices/6add6e07-b35b-4e6a-ba6c-7706377b4569/payments
+
+20-12-2026T14:39:03 - [TEST_STEP][PASSED] - UseCaseScenarios.recordQaCash(invoiceId, "complete isolated QA renewal"): VERIFY HTTP 201 /billing/invoices/6add6e07-b35b-4e6a-ba6c-7706377b4569/payments
+
+20-12-2026T14:39:04 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/6add6e07-b35b-4e6a-ba6c-7706377b4569
+
+20-12-2026T14:39:04 - [MESSAGE][INFO] - VERIFY HTTP 201 /billing/invoices/6add6e07-b35b-4e6a-ba6c-7706377b4569/payments
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - qa.StepTrace.start(19): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:04 - [MESSAGE][INFO] - STEP 19: Tạo vé thuộc tài khoản kiểm thử.
+
+20-12-2026T14:39:04 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - after = UseCaseScenarios.ownSubscription(id.toString()): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:04 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - qa.StepTrace.passed(19): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:04 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - qa.StepTrace.start(20): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:04 - [MESSAGE][INFO] - STEP 20: Xác nhận paid renewal must extend effectiveTo.
+
+20-12-2026T14:39:04 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - assert toString()).isAfter(LocalDate.parse(effectiveTo.toString())) : "Paid renewal must extend effectiveTo.": null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - qa.StepTrace.passed(20): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:04 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy" time="2.124" classname="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy" status="PASSED" tag="uc17,api,state_transition,p1">
+         <system-out><![CDATA[20-12-2026T14:39:04 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy: Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:04 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy"): null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - spec = spec: null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - f = fixtures: null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - STEP 1: Tạo đặt chỗ QA.
+
+20-12-2026T14:39:05 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - requestStarted = Instant.now(): null
+
+20-12-2026T14:39:05 - [TEST_STEP][PASSED] - r = UseCaseScenarios.reservation(f, workflow == "reservationGuestLifecycle"): VERIFY HTTP 201 /parking/reservations
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:05 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/reservations
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - requestCompleted = Instant.now(): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 2: Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - pending = UseCaseScenarios.readReservation(r): VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert status == "PENDING_PAYMENT" : "Reservation must be retrievable before payment.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - paymentHoldExpires = Instant.parse(paymentHoldExpiresAt.toString()): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert !(paymentHoldExpires.isBefore(requestStarted.plusSeconds(599))) : "The provisional hold ends too early.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert !(paymentHoldExpires.isAfter(requestCompleted.plusSeconds(601))) : "The provisional hold ends too late.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 3: Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - if (guest): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - else: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - _native5 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/parking/reservations/" + id + "/cancel", null, null, [:]): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - _native6 = sendRequest(_native5): Send request successfully
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_8.har
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://127.0.0.1:8082/vehicle-management/api/parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5/cancel'
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - _native7 = NativeContext.wrap(_native6, "/parking/reservations/" + id + "/cancel"): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - _native8 = NativeContext.original(_native7): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - verifyResponseStatusCode(_native8, 409): Verify response status code successfully
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - if (409 >= 200 && 409 < 300 && 409 != 204): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - if (409 == 401): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - else if (409 >= 400): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - verifyElementPropertyValue(_native8, "success", false): Verify element property value successfully
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert message : "Error response must have message.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - data: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 4: Ghi nhận thanh toán tiền mặt cho hóa đơn QA.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - UseCaseScenarios.recordQaCash(invoiceId.toString(), "QA reservation payment"): VERIFY HTTP 201 /billing/invoices/6a79f333-6fd3-432c-ad58-8c144c52239a/payments
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/6a79f333-6fd3-432c-ad58-8c144c52239a
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 201 /billing/invoices/6a79f333-6fd3-432c-ad58-8c144c52239a/payments
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 5: Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - held = UseCaseScenarios.readReservation(r): VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert status == "HELD" : "Payment must hold the chosen space.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - paid = Instant.parse(paidAt.toString()): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - deadline = Instant.parse(checkInDeadline.toString()): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - assert deadline == paid.plusSeconds(3600) : "The check-in deadline must be exactly one hour after payment.": null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 6: Hủy đặt chỗ QA chưa sử dụng.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - UseCaseScenarios.cleanupReservation(id.toString()): VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5/cancel
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/reservations/748c85a5-25dc-4595-88aa-dd73ea2cd6c5
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][INFO] - STEP 7: Bỏ theo dõi tài nguyên QA đã được hủy.
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - resources.removeAll({ java.lang.Object it -> ... }): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:06 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao" time="6.062" classname="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao" status="PASSED" tag="uc17,api,khkt,p1">
+         <system-out><![CDATA[20-12-2026T14:39:06 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao: Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao"): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - failure = null: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - reservation = null: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - visit = null: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - STEP 1: Tạo đặt chỗ và lệnh chuyển tiền giả.
+
+20-12-2026T14:39:07 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - fixture = LocalSepayFixture.settings(): null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - reservation = LocalSepayFixture.reserve(fixtures): VERIFY HTTP 201 /public/parking/reservations
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 201 /public/parking/reservations
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - assert status == "PENDING_PAYMENT" && transactionRef: null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - invoice = UseCaseScenarios.invoice(invoiceId.toString()): VERIFY HTTP 200 /billing/invoices/27585c87-7ad6-43d5-9bf3-99762bc2034e
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/27585c87-7ad6-43d5-9bf3-99762bc2034e
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - assert status == "UNPAID": null
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:07 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:07 - [MESSAGE][INFO] - STEP 2: Gửi kết quả thanh toán đã xác thực đến backend QA.
+
+20-12-2026T14:39:07 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:07 - [TEST_STEP][PASSED] - LocalSepayFixture.notifyPaid(fixture, transactionRef, prepaidAmount): null
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - held = UseCaseScenarios.readReservation(reservation): VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:08 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - assert status == "HELD" && qrPayload: null
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - assert Instant.parse(checkInDeadline) == parse(paidAt).plusSeconds(3600): null
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:08 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:08 - [MESSAGE][INFO] - STEP 3: Đọc QR đặt chỗ và ghi nhận xe vào.
+
+20-12-2026T14:39:08 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:08 - [TEST_STEP][PASSED] - visit = AcceptanceVisitor.start(fixtures, held): VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T14:39:08 - [MESSAGE][INFO] - VERIFY HTTP 200 /catalog/card-types | Read fixture
+
+20-12-2026T14:39:08 - [MESSAGE][INFO] - VERIFY HTTP 201 /access-control/cards
+
+20-12-2026T14:39:09 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T14:39:09 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T14:39:10 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T14:39:10 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+
+20-12-2026T14:39:11 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - used = UseCaseScenarios.readReservation(reservation): VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:11 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert status == "CHECKED_IN": null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert LocalAcceptanceDb.reservationLinked(id.toString(), id.toString()): null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert status == "OPEN": null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert parkingLotId == parkingLotId: null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert zoneId == zoneId: null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - assert parkingSessionId == id: null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:11 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - try: VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - try: VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T14:39:11 - [TEST_STEP][PASSED] - AcceptanceVisitor.close(visit): VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59Z126289 | Read fixture
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T14:39:12 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:12 - [TEST_STEP][PASSED] - LocalSepayFixture.release(reservation): VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:12 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/3a2ee3eb-0596-41b0-bb07-ab57fdb3fe28
+
+20-12-2026T14:39:12 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:12 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa" time="2.707" classname="Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa" status="PASSED" tag="uc23,api,khkt,p1">
+         <system-out><![CDATA[20-12-2026T14:39:13 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa: Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC23_API_016_DungLaiGiaoDichChoSepayQa"): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - failure = null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - visit = null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - instructions = null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - fixture = null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - amount = null: null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - STEP 1: Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.
+
+20-12-2026T14:39:13 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - fixture = LocalSepayFixture.settings(): null
+
+20-12-2026T14:39:13 - [TEST_STEP][PASSED] - visit = AcceptanceVisitor.start(fixtures): VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /catalog/card-types | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 201 /access-control/cards
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:13 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - prepared = AcceptanceVisitor.prepareCheckout(visit): VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - amount = finalAmount: null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - assert status == "UNPAID" && status == "OPEN": null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - invoiceId = invoiceId: null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - path = "/billing/invoices/" + invoiceId + "/payments/sepay": null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - STEP 2: Yêu cầu tạo QR hai lần cho cùng hóa đơn.
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - first = sendRequest(NativeContext.request(findTestObject("API/Shared/POST"), role, "POST", path)): Send request successfully
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_9.har
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://127.0.0.1:8082/vehicle-management/api/billing/invoices/080d6991-f552-4e6a-a54f-cdad41f039e9/payments/sepay'
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - verifyResponseStatusCode(first, 201): Verify response status code successfully
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - payment = NativeContext.data(first): null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - instructions = payment: null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - assert paymentId && invoiceId == invoiceId && transactionRef && qrCodeUrl: null
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - repeat = sendRequest(NativeContext.request(findTestObject("API/Shared/POST"), role, "POST", path)): Send request successfully
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\requests\main\POST_10.har
+
+20-12-2026T14:39:14 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://127.0.0.1:8082/vehicle-management/api/billing/invoices/080d6991-f552-4e6a-a54f-cdad41f039e9/payments/sepay'
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - Send request successfully
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - verifyResponseStatusCode(repeat, 201): Verify response status code successfully
+
+20-12-2026T14:39:14 - [MESSAGE][PASSED] - Verify response status code successfully
+
+20-12-2026T14:39:14 - [TEST_STEP][PASSED] - verifyElementPropertyValue(repeat, "data.paymentId", paymentId): Verify element property value successfully
+
+20-12-2026T14:39:15 - [MESSAGE][PASSED] - Verify element property value successfully
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:15 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:15 - [MESSAGE][INFO] - STEP 3: Đọc lại trạng thái hóa đơn và phiên.
+
+20-12-2026T14:39:15 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - after = UseCaseScenarios.expect(role, "GET", "/parking/parking-sessions/check-out/by-invoice?invoiceId=" + invoiceId): VERIFY HTTP 200 /parking/parking-sessions/check-out/by-invoice?invoiceId=080d6991-f552-4e6a-a54f-cdad41f039e9
+
+20-12-2026T14:39:15 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-out/by-invoice?invoiceId=080d6991-f552-4e6a-a54f-cdad41f039e9
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - assert status == "UNPAID" && status == "OPEN" && barrierAction != "OPEN": null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:15 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - try: VERIFY HTTP 200 /parking/parking-sessions?keyword=59W497874 | Read fixture
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - if (instructions != null && visit != null && status == "OPEN"): null
+
+20-12-2026T14:39:15 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59W497874 | Read fixture
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - LocalSepayFixture.notifyPaid(fixture, transactionRef, amount): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - AcceptanceVisitor.close(visit): VERIFY HTTP 200 /parking/parking-sessions?keyword=59W497874 | Read fixture
+
+20-12-2026T14:39:15 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59W497874 | Read fixture
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam" time="24.253" classname="Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam" status="PASSED" tag="uc17,ui,khkt,p1">
+         <system-out><![CDATA[20-12-2026T14:39:15 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam: Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam"): null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - failure = null: null
+
+20-12-2026T14:39:15 - [TEST_STEP][PASSED] - opened = false: null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - fixture = null: null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - license = null: null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - submittedAfter = null: null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - STEP 1: Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.
+
+20-12-2026T14:39:16 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - LocalAcceptanceDb.requireLocal(): null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - LocalSepayFixture.settings(): null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - webOrigin = URI.create(Support.web()): null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - assert host in ["localhost", "127.0.0.1"] : "Luồng đặt chỗ mô phỏng phải dùng frontend local.": null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - fixture = AcceptanceReservationForm.findAvailableOption(true): VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=88f1770c-e253-4390-ab4a-4377f109ba8f | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=44962ff7-f36a-4e89-a101-84b500692b01 | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=d766636f-aa03-44b0-9692-c315741787e8 | Read fixture
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - NativeContext.frontend(id.toString()): null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - NativeContext.configureDriver(): null
+
+20-12-2026T14:39:16 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+
+20-12-2026T14:39:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T14:39:24 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T14:39:24 - [TEST_STEP][PASSED] - opened = true: null
+
+20-12-2026T14:39:24 - [TEST_STEP][WARNING] - NativeContext.setViewport(1440, 1000): Viewport size mismatch (1440x1440).
+
+20-12-2026T14:39:24 - [MESSAGE][INFO] - Viewport size mismatch (1,442x732). Trying to set it again.
+
+20-12-2026T14:39:25 - [MESSAGE][WARNING] - Viewport size mismatch (1440x1440).
+
+20-12-2026T14:39:25 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/parking-lots/" + lotId + "/reserve"): Navigate to 'http://localhost:5173/parking-lots/4f1131b3-d9bd-4cae-90b7-baffe6fa1736/reserve' successfully
+
+20-12-2026T14:39:29 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/parking-lots/4f1131b3-d9bd-4cae-90b7-baffe6fa1736/reserve' successfully
+
+20-12-2026T14:39:29 - [TEST_STEP][PASSED] - type = AcceptanceDesktop.css("Loại xe đặt chỗ", "[aria-label=\"Loại xe đặt chỗ\"]"): null
+
+20-12-2026T14:39:29 - [TEST_STEP][PASSED] - waitForElementVisible(type, Support.timeout()): Object 'Loại xe đặt chỗ' is visible
+
+20-12-2026T14:39:35 - [MESSAGE][PASSED] - Object 'Loại xe đặt chỗ' is visible
+
+20-12-2026T14:39:35 - [TEST_STEP][PASSED] - click(type): Object: 'Loại xe đặt chỗ' is clicked on
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - Object: 'Loại xe đặt chỗ' is clicked on
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - vehicle = AcceptanceDesktop.xpath("Loại xe còn chỗ", AcceptanceReservationForm.optionButton("normalize-space(.)=" + JSON.toJson(vehicleName))): null
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - click(vehicle): Object: 'Loại xe còn chỗ' is clicked on
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - Object: 'Loại xe còn chỗ' is clicked on
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - area = AcceptanceDesktop.css("Khu vực đặt chỗ", "[aria-label=\"Khu vực đặt chỗ\"]"): null
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - waitForElementVisible(area, Support.timeout()): Object 'Khu vực đặt chỗ' is visible
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - Object 'Khu vực đặt chỗ' is visible
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - click(area): Object: 'Khu vực đặt chỗ' is clicked on
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - Object: 'Khu vực đặt chỗ' is clicked on
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - zone = AcceptanceDesktop.xpath("Khu vực còn chỗ", AcceptanceReservationForm.optionButton("starts-with(normalize-space(.)," + JSON.toJson(zoneName + " ·") + ")")): null
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - click(zone): Object: 'Khu vực còn chỗ' is clicked on
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - Object: 'Khu vực còn chỗ' is clicked on
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - if (spaceCode): null
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:36 - [MESSAGE][INFO] - STEP 2: Điền biển số khi chưa chấp nhận quy định.
+
+20-12-2026T14:39:36 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - plate = AcceptanceDesktop.xpath("Biển số", "//label[normalize-space(text())=\"Biển số\"]//input"): null
+
+20-12-2026T14:39:36 - [TEST_STEP][PASSED] - waitForElementVisible(plate, Support.timeout()): Object 'Biển số' is visible
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object 'Biển số' is visible
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - license = UseCaseData.plate(): null
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - setText(plate, license): Text '59U712231' is set on object 'Biển số'
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Text '59U712231' is set on object 'Biển số'
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - submit = AcceptanceDesktop.xpath("Xác nhận và thanh toán", "//button[starts-with(normalize-space(.),\"Xác nhận và thanh toán\")]"): null
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - waitForElementVisible(submit, Support.timeout()): Object 'Xác nhận và thanh toán' is visible
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object 'Xác nhận và thanh toán' is visible
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - verifyElementNotClickable(submit): Object 'Xác nhận và thanh toán' is NOT clickable
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object 'Xác nhận và thanh toán' is NOT clickable
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - verifyTextPresent("Hãy hoàn tất thanh toán trong 10 phút sau khi xác nhận đặt.", false): Text 'Hãy hoàn tất thanh toán trong 10 phút sau khi xác nhận đặt.' is present on page 
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Text 'Hãy hoàn tất thanh toán trong 10 phút sau khi xác nhận đặt.' is present on page 
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:37 - [MESSAGE][INFO] - STEP 3: Đánh dấu đã đồng ý với quy định.
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - policy = AcceptanceDesktop.xpath("Chấp nhận quy định", "//label[.//span[contains(normalize-space(.),\"Tôi đã đọc và đồng ý\")]]//input[@type=\"checkbox\"]"): null
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - click(policy): Object: 'Chấp nhận quy định' is clicked on
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object: 'Chấp nhận quy định' is clicked on
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - verifyElementClickable(submit): Object 'Xác nhận và thanh toán' is clickable
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object 'Xác nhận và thanh toán' is clickable
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:37 - [MESSAGE][INFO] - STEP 4: Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị.
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - submittedAfter = now().minusSeconds(2): null
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - click(submit): Object: 'Xác nhận và thanh toán' is clicked on
+
+20-12-2026T14:39:37 - [MESSAGE][PASSED] - Object: 'Xác nhận và thanh toán' is clicked on
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - waiting = AcceptanceDesktop.xpath("Đặt chỗ chờ thanh toán", "//h2[normalize-space(.)=\"Chờ thanh toán\"]"): null
+
+20-12-2026T14:39:37 - [TEST_STEP][PASSED] - waitForElementVisible(waiting, Support.timeout()): Object 'Đặt chỗ chờ thanh toán' is visible
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - Object 'Đặt chỗ chờ thanh toán' is visible
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - deadline = AcceptanceDesktop.xpath("Hạn thanh toán", "//p[starts-with(normalize-space(.),\"Hoàn tất thanh toán trước:\")]//strong"): null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - waitForElementVisible(deadline, Support.timeout()): Object 'Hạn thanh toán' is visible
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - Object 'Hạn thanh toán' is visible
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - hold = LocalAcceptanceDb.findGuestReservation(lotId, license, submittedAfter): null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - assert status == "PENDING_PAYMENT" && invoice == "UNPAID": null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - assert holdSeconds >= 598 && holdSeconds <= 602: null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - expected = executeJavaScript("return new Date(arguments[0]).toLocaleString(\"vi-VN\", {timeZone:\"Asia/Ho_Chi_Minh\"})", [deadline]): Execute JavaScript 'return new Date(arguments[0]).toLocaleString("vi-VN", {timeZone:"Asia/Ho_Chi_Minh"})' successfully
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - Execute JavaScript 'return new Date(arguments[0]).toLocaleString("vi-VN", {timeZone:"Asia/Ho_Chi_Minh"})' successfully
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - verifyMatch(getText(deadline), expected, false): Actual text '14:49:38 20/12/2026' and expected text '14:49:38 20/12/2026' are matched 
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - Text of object 'Hạn thanh toán' is: '14:49:38 20/12/2026'
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - Actual text '14:49:38 20/12/2026' and expected text '14:49:38 20/12/2026' are matched 
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:38 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - try: Browser is closed
+
+20-12-2026T14:39:38 - [TEST_STEP][PASSED] - if (opened): Browser is closed
+
+20-12-2026T14:39:39 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - if (submittedAfter): null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - hold = LocalAcceptanceDb.findGuestReservation(lotId, license, submittedAfter): null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - if (status == "PENDING_PAYMENT"): null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - Finally: null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:39:39 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa" time="27.508" classname="Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa" status="PASSED" tag="uc07,ui,khkt,p1">
+         <system-out><![CDATA[20-12-2026T14:39:40 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa: Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - if (suiteId == ACCEPTANCE_SUITE && requiresSepay == true): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - if (skip): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC07_UI_004_SuaVaCongBoSoDoQa"): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - failure = null: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - opened = false: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - root = null: null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:40 - [MESSAGE][INFO] - STEP 1: Tạo bãi, tầng, khu và bản nháp sơ đồ QA.
+
+20-12-2026T14:39:40 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - LocalAcceptanceDb.requireLocal(): null
+
+20-12-2026T14:39:40 - [TEST_STEP][PASSED] - lot = fixtures.newLot(): VERIFY HTTP 201 /parking/parking-lots | Create isolated parking lot
+
+20-12-2026T14:39:40 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-lots | Read fixture
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-lots | Create isolated parking lot
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - type = UseCaseData.canonicalVehicleType(): VERIFY HTTP 200 /public/pricing/vehicle-types | Read fixture
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types | Read fixture
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - level = UseCaseScenarios.expect("partner_admin", "POST", "/parking-lots/" + id + "/levels", ["parkingLotId":id, "code":Support.unique(), "name":"Tầng QA", "displayOrder":1, "elevation":0, "floorHeight":3, "canvasWidth":1000, ... ], 201): VERIFY HTTP 201 /parking-lots/cf048c10-6212-411a-ad13-d3eeffde0c16/levels
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking-lots/cf048c10-6212-411a-ad13-d3eeffde0c16/levels
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - fixtures.track("level", parkingLevelId): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - zone = UseCaseScenarios.expect("partner_admin", "POST", "/parking/zones", ["parkingLotId":id, "parkingLevelId":parkingLevelId, "name":"Khu bố cục QA", "vehicleTypeId":vehicleTypeId, "vehicleTypeIds":[vehicleTypeId], ... ], 201): VERIFY HTTP 201 /parking/zones
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/zones
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - fixtures.track("zone", zoneId): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - root = "/parking/zones/" + zoneId + "/layout": null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - draft = UseCaseScenarios.expect("partner_admin", "POST", root + "/draft", null, 201): VERIFY HTTP 201 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/draft
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/draft
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - assert items.isEmpty(): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:41 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - STEP 2: Thêm ô, đổi tọa độ X rồi lưu bản nháp.
+
+20-12-2026T14:39:41 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - account = NativeContext.account("partner_admin"): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - NativeContext.frontend(id.toString()): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - NativeContext.configureDriver(): null
+
+20-12-2026T14:39:41 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+
+20-12-2026T14:39:41 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+20-12-2026T14:39:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+20-12-2026T14:39:42 - [TEST_STEP][PASSED] - opened = true: null
+
+20-12-2026T14:39:42 - [TEST_STEP][WARNING] - NativeContext.setViewport(1440, 1000): Viewport size mismatch (1440x1440).
+
+20-12-2026T14:39:43 - [MESSAGE][INFO] - Viewport size mismatch (1,442x732). Trying to set it again.
+
+20-12-2026T14:39:44 - [MESSAGE][WARNING] - Viewport size mismatch (1440x1440).
+
+20-12-2026T14:39:44 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/login"): Navigate to 'http://localhost:5173/login' successfully
+
+20-12-2026T14:39:44 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/login' successfully
+
+20-12-2026T14:39:44 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout()): Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+20-12-2026T14:39:51 - [MESSAGE][PASSED] - Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+20-12-2026T14:39:51 - [TEST_STEP][PASSED] - setText(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString()): Text '••••••••' is set on object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+20-12-2026T14:39:51 - [MESSAGE][PASSED] - Text '••••••••' is set on object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+20-12-2026T14:39:51 - [TEST_STEP][PASSED] - sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString()): Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+20-12-2026T14:39:51 - [MESSAGE][PASSED] - Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+20-12-2026T14:39:51 - [TEST_STEP][PASSED] - click(findTestObject("WebUI/UC02/login/btn_DangNhap")): Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+20-12-2026T14:39:52 - [MESSAGE][PASSED] - Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+20-12-2026T14:39:52 - [TEST_STEP][PASSED] - assert AcceptanceCustomerData.awaitBrowserSession() == true: Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:52 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:53 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:53 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:53 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:53 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:54 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:54 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:54 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:54 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:55 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:55 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:55 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:55 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:56 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+20-12-2026T14:39:56 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+20-12-2026T14:39:56 - [TEST_STEP][PASSED] - webPath = "/admin/parking-layouts?lotId=" + id + "&levelId=" + parkingLevelId + "&zoneId=" + zoneId: null
+
+20-12-2026T14:39:56 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + webPath): Navigate to 'http://localhost:5173/admin/parking-layouts?lotId=cf048c10-6212-411a-ad13-d3eeffde0c16&levelId=b042f347-d653-438f-8cf7-d0c5dc46ab7c&zoneId=4ae80bdb-3065-438f-ae15-a3cc77d8856f' successfully
+
+20-12-2026T14:39:57 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/admin/parking-layouts?lotId=cf048c10-6212-411a-ad13-d3eeffde0c16&levelId=b042f347-d653-438f-8cf7-d0c5dc46ab7c&zoneId=4ae80bdb-3065-438f-ae15-a3cc77d8856f' successfully
+
+20-12-2026T14:39:57 - [TEST_STEP][PASSED] - add = AcceptanceDesktop.xpath("Thêm ô trên bảng vẽ", "//button[normalize-space(.)=\"Ô đỗ\"]"): null
+
+20-12-2026T14:39:57 - [TEST_STEP][PASSED] - waitForElementClickable(add, Support.timeout()): Object 'Thêm ô trên bảng vẽ' is clickable
+
+20-12-2026T14:39:59 - [MESSAGE][PASSED] - Object 'Thêm ô trên bảng vẽ' is clickable
+
+20-12-2026T14:39:59 - [TEST_STEP][PASSED] - click(add): Object: 'Thêm ô trên bảng vẽ' is clicked on
+
+20-12-2026T14:40:00 - [MESSAGE][PASSED] - Object: 'Thêm ô trên bảng vẽ' is clicked on
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - marker = AcceptanceDesktop.xpath("Ô vừa tạo", "//*[local-name()=\"title\"][starts-with(text(),\"A-01 (\")]/parent::*"): null
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - waitForElementVisible(marker, Support.timeout()): Object 'Ô vừa tạo' is visible
+
+20-12-2026T14:40:00 - [MESSAGE][PASSED] - Object 'Ô vừa tạo' is visible
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - doubleClick(marker): Object: 'Ô vừa tạo' is double clicked on
+
+20-12-2026T14:40:00 - [MESSAGE][PASSED] - Object: 'Ô vừa tạo' is double clicked on
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - code = AcceptanceDesktop.xpath("Mã ô", "//label[.//span[normalize-space(.)=\"Mã ô\"]]//input"): null
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - position = AcceptanceDesktop.xpath("Tọa độ X", "//label[.//span[normalize-space(.)=\"X (px)\"]]//input"): null
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - waitForElementVisible(code, Support.timeout()): Object 'Mã ô' is visible
+
+20-12-2026T14:40:00 - [MESSAGE][PASSED] - Object 'Mã ô' is visible
+
+20-12-2026T14:40:00 - [TEST_STEP][PASSED] - setText(position, "180"): Text '180' is set on object 'Tọa độ X'
+
+20-12-2026T14:40:01 - [MESSAGE][PASSED] - Text '180' is set on object 'Tọa độ X'
+
+20-12-2026T14:40:01 - [TEST_STEP][PASSED] - save = AcceptanceDesktop.xpath("Lưu draft", "//button[normalize-space(.)=\"Lưu draft\"]"): null
+
+20-12-2026T14:40:01 - [TEST_STEP][PASSED] - click(save): Object: 'Lưu draft' is clicked on
+
+20-12-2026T14:40:01 - [MESSAGE][PASSED] - Object: 'Lưu draft' is clicked on
+
+20-12-2026T14:40:01 - [TEST_STEP][PASSED] - savedMessage = AcceptanceDesktop.xpath("Draft đã lưu", "//span[starts-with(normalize-space(.),\"Draft revision\") and contains(.,\"Đã lưu\")]"): null
+
+20-12-2026T14:40:01 - [TEST_STEP][PASSED] - assert waitForElementVisible(savedMessage, Support.timeout()): Object 'Draft đã lưu' is visible
+
+20-12-2026T14:40:02 - [MESSAGE][PASSED] - Object 'Draft đã lưu' is visible
+
+20-12-2026T14:40:02 - [TEST_STEP][PASSED] - saved = UseCaseScenarios.expect("partner_admin", "GET", root + "/draft"): VERIFY HTTP 200 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/draft
+
+20-12-2026T14:40:03 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/draft
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - assert draftRevision > draftRevision: null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - assert items.size() == 1 && spaceCode == "A-01": null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - assert x == 180: null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:40:03 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+20-12-2026T14:40:03 - [MESSAGE][INFO] - STEP 3: Xác nhận xuất bản rồi tải lại màn hình.
+
+20-12-2026T14:40:03 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - publish = AcceptanceDesktop.xpath("Xuất bản", "//button[normalize-space(.)=\"Xuất bản\"]"): null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - click(publish): Object: 'Xuất bản' is clicked on
+
+20-12-2026T14:40:03 - [MESSAGE][PASSED] - Object: 'Xuất bản' is clicked on
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - confirm = AcceptanceDesktop.xpath("Xác nhận xuất bản", "//button[normalize-space(.)=\"Xác nhận xuất bản\"]"): null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - waitForElementClickable(confirm, Support.timeout()): Object 'Xác nhận xuất bản' is clickable
+
+20-12-2026T14:40:03 - [MESSAGE][PASSED] - Object 'Xác nhận xuất bản' is clickable
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - click(confirm): Object: 'Xác nhận xuất bản' is clicked on
+
+20-12-2026T14:40:03 - [MESSAGE][PASSED] - Object: 'Xác nhận xuất bản' is clicked on
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - publishedMessage = AcceptanceDesktop.xpath("Đã xuất bản", "//*[starts-with(normalize-space(text()),\"Đã xuất bản phiên bản\")]"): null
+
+20-12-2026T14:40:03 - [TEST_STEP][PASSED] - assert waitForElementVisible(publishedMessage, Support.timeout()): Object 'Đã xuất bản' is visible
+
+20-12-2026T14:40:04 - [MESSAGE][PASSED] - Object 'Đã xuất bản' is visible
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+20-12-2026T14:40:04 - [MESSAGE][PASSED] - Refresh successfully
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - published = UseCaseScenarios.expect("partner_admin", "GET", root + "/published"): VERIFY HTTP 200 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/published
+
+20-12-2026T14:40:04 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f/layout/published
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - assert version && items.size() == 1: null
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - assert spaceCode == "A-01" && x == 180: null
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - publishedPanel = AcceptanceDesktop.xpath("Phiên bản hiển thị sau khi tải lại", "//strong[normalize-space(.)=" + JSON.toJson("Sơ đồ phát hành · Phiên bản " + version.longValue()) + "]"): null
+
+20-12-2026T14:40:04 - [TEST_STEP][PASSED] - assert waitForElementVisible(publishedPanel, Support.timeout()): Object 'Phiên bản hiển thị sau khi tải lại' is visible
+
+20-12-2026T14:40:06 - [MESSAGE][PASSED] - Object 'Phiên bản hiển thị sau khi tải lại' is visible
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+20-12-2026T14:40:06 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c | Verify QA level cleanup
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - try: Browser is closed
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - if (opened): Browser is closed
+
+20-12-2026T14:40:06 - [MESSAGE][PASSED] - Browser is closed
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c | Verify QA level cleanup
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - if (root): null
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - draftNow = Support.api("partner_admin", "GET", root + "/draft"): null
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - if (status == 200): null
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c | Verify QA level cleanup
+
+20-12-2026T14:40:06 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c | Verify QA level cleanup
+
+20-12-2026T14:40:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones/4ae80bdb-3065-438f-ae15-a3cc77d8856f | Verify retired QA zone
+
+20-12-2026T14:40:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c/close | Close QA level retained for archived zones
+
+20-12-2026T14:40:07 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking-levels/b042f347-d653-438f-8cf7-d0c5dc46ab7c | Verify QA level cleanup
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - results.add(result): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - try: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[20-12-2026T14:38:39 - [TEST_STEP][PASSED] - Start listener action : startSuite: null
+
+20-12-2026T14:38:39 - [TEST_STEP][PASSED] - suiteId = testSuiteId: null
+
+20-12-2026T14:38:39 - [TEST_STEP][PASSED] - results = []: null
+
+20-12-2026T14:38:39 - [TEST_STEP][PASSED] - starts = [:]: null
+
+20-12-2026T14:38:39 - [TEST_STEP][PASSED] - skippedReasons = [:]: null
+
+20-12-2026T14:38:39 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+20-12-2026T14:38:40 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+20-12-2026T14:38:39 - [TEST_SUITE][PASSED] - TS_KHKT_Retest_SauSuaLoi_20261220: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - Start listener action : exportTemplate: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - skippedReasons.each({ java.lang.String path, java.lang.String reason -> ... }): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - if (enabled == false || results.isEmpty()): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - try: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - output = new java.io.File(com.kms.katalon.core.configuration.RunConfiguration.getReportFolder(), TemplateReport): null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - classify = testSuiteId != ACCEPTANCE_SUITE: null
+
+20-12-2026T14:40:07 - [TEST_STEP][PASSED] - exported = TemplateReport.exportResults(testSuiteId, results, output, classify): null
+
+20-12-2026T14:40:09 - [TEST_STEP][PASSED] - logInfo("Template CSV: " + csv): Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\TemplateReport\TestCases.csv
+
+20-12-2026T14:40:09 - [MESSAGE][INFO] - Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\TemplateReport\TestCases.csv
+
+20-12-2026T14:40:09 - [TEST_STEP][PASSED] - logInfo("Template PDF: " + pdf): Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\TemplateReport\TestCases.pdf
+
+20-12-2026T14:40:09 - [MESSAGE][INFO] - Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_143831\TheoKeHoach\Smoke\TS_KHKT_Retest_SauSuaLoi_20261220\20261220_143831\TemplateReport\TestCases.pdf
+
+20-12-2026T14:40:09 - [TEST_STEP][PASSED] - if (latestPdf): OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+20-12-2026T14:40:09 - [MESSAGE][INFO] - OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

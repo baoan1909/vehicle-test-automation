@@ -1,0 +1,301 @@
+{
+  "suiteId": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest_DoiChung_20261220",
+  "cases": [
+    {
+      "id": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-20T06:38:39.976319500Z",
+      "durationMs": 35423,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.",
+          "expected": "Xe và vé QA đang hoạt động, có biểu phí gia hạn tháng hợp lệ và phí áp dụng.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 27014
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+          "expected": "HTTP 201, có renewalId và invoiceId liên kết.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4210
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Gửi lặp năm lần bằng cùng mã và nội dung.",
+          "expected": "Giữ nguyên renewalId và invoiceId.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 1306
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Đọc lại hóa đơn và thời hạn vé.",
+          "expected": "Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 512
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "CHROME_DRIVER"
+      }
+    },
+    {
+      "id": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "status": "FAILED",
+      "detail": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan FAILED.\nReason:\ncom.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'\r\n\tat com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)\r\n\tat com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)\r\n\tat com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)\r\n\tat com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)\r\n\tat Script800712912707501.run(Script800712912707501.groovy:53)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1220_1.run(S1220_1.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+      "observedDetail": "Expected status code is '201' but actual status code is '409'",
+      "observedStatus": "FAILED",
+      "finishedAt": "2026-12-20T06:38:43.987979100Z",
+      "durationMs": 2744,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Kiểm tra cấu hình phí bắt buộc đã tồn tại.",
+          "expected": "Kiểm tra cấu hình phí bắt buộc đã tồn tại thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 405
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 382
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Tạo vé thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 128
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra bảng giá gia hạn đang hiệu lực.",
+          "expected": "Kiểm tra bảng giá gia hạn đang hiệu lực thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 362
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.",
+          "expected": "Request dùng POST, endpoint /access-control/subscriptions/me/{s.id}/renewal và thông tin xác thực của vai trò customer.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 27
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Gửi POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "expected": "Nhận được response từ POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 283
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Kiểm tra HTTP status của response bằng 201.",
+          "expected": "HTTP status = 201.",
+          "status": "FAILED",
+          "actual": "Expected status code is '201' but actual status code is '409'",
+          "durationMs": 121
+        },
+        {
+          "number": 8,
+          "plannedNumber": 8,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = true.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 9,
+          "plannedNumber": 9,
+          "details": "Xác nhận response thành công có timestamp không rỗng.",
+          "expected": "Response thành công có timestamp không rỗng.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 10,
+          "plannedNumber": 10,
+          "details": "Xác nhận renewal must expose its invoice ID.",
+          "expected": "Renewal must expose its invoice ID.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 11,
+          "plannedNumber": 11,
+          "details": "Đăng ký hóa đơn gia hạn QA để dọn sau TC.",
+          "expected": "ID hóa đơn nằm trong danh sách hóa đơn QA cần cleanup.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 12,
+          "plannedNumber": 12,
+          "details": "Xác nhận an unpaid renewal must not extend validity.",
+          "expected": "An unpaid renewal must not extend validity.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 13,
+          "plannedNumber": 13,
+          "details": "Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.",
+          "expected": "Request dùng POST, endpoint /access-control/subscriptions/me/{s.id}/renewal và thông tin xác thực của vai trò customer.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 14,
+          "plannedNumber": 14,
+          "details": "Gửi POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "expected": "Nhận được response từ POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 15,
+          "plannedNumber": 15,
+          "details": "Kiểm tra HTTP status của response bằng 409.",
+          "expected": "HTTP status = 409.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 16,
+          "plannedNumber": 16,
+          "details": "Kiểm tra trường success trong response.",
+          "expected": "success = false.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 17,
+          "plannedNumber": 17,
+          "details": "Xác nhận response lỗi có trường message không rỗng.",
+          "expected": "Response lỗi có trường message không rỗng.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 18,
+          "plannedNumber": 18,
+          "details": "Đọc trường data của response.",
+          "expected": "Đọc được giá trị data từ response đã nhận.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 19,
+          "plannedNumber": 19,
+          "details": "Tạo vé thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        },
+        {
+          "number": 20,
+          "plannedNumber": 20,
+          "details": "Xác nhận paid renewal must extend effectiveTo.",
+          "expected": "Paid renewal must extend effectiveTo.",
+          "status": "NOT_EXECUTED",
+          "actual": "Không thực hiện vì step 7 không Pass."
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "CHROME_DRIVER"
+      }
+    },
+    {
+      "id": "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+      "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+      "status": "PASSED",
+      "detail": "",
+      "observedDetail": "",
+      "observedStatus": "PASSED",
+      "finishedAt": "2026-12-20T06:39:04.226578800Z",
+      "durationMs": 18946,
+      "source": "Katalon Studio",
+      "frontendRecoveries": [],
+      "uiAttempts": [],
+      "cleanupFailures": [],
+      "screenshots": [],
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo đặt chỗ và lệnh chuyển tiền giả.",
+          "expected": "Đặt chỗ PENDING_PAYMENT và hóa đơn UNPAID.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 1448
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Gửi kết quả thanh toán đã xác thực đến backend QA.",
+          "expected": "Đặt chỗ HELD và hạn vào bằng mốc thanh toán cộng một giờ.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 4898
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc QR đặt chỗ và ghi nhận xe vào.",
+          "expected": "Đặt chỗ CHECKED_IN; có phiên OPEN và sự kiện vào tại đúng bãi, khu.",
+          "status": "PASSED",
+          "actual": "Như mong đợi",
+          "durationMs": 9437
+        }
+      ],
+      "stepGranularity": "Observed logical steps; stop this TC on first non-Pass.",
+      "environment": {
+        "os": "Windows 11 10.0",
+        "browser": "CHROME_DRIVER"
+      }
+    }
+  ]
+}

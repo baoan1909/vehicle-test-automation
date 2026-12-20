@@ -1,0 +1,724 @@
+2026-12-19 22:38:18.162 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\baoan\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-19 22:38:18.165 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\DiskD\test_automation\VehicleManagement_Automation\Include\config\log.properties
+2026-12-19 22:38:19.870 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-19 22:38:19.908 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan
+2026-12-19 22:38:20.017 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Đỗ Bảo Ân
+2026-12-19 22:38:20.019 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = VehicleManagement_Automation
+2026-12-19 22:38:20.019 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = baoan - BaoAn.lan
+2026-12-19 22:38:20.020 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-19 22:38:20.020 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.95
+2026-12-19 22:38:20.021 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-19 22:38:20.752 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:20.754 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac
+2026-12-19 22:38:21.415 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 1: nativeState = NativeContext.begin("TC_UC13_API_009_KhongDocXeNguoiKhac")
+2026-12-19 22:38:21.541 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 2: spec = spec
+2026-12-19 22:38:21.544 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 3: fixtures = fixtures
+2026-12-19 22:38:21.546 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 4: f = fixtures
+2026-12-19 22:38:21.548 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 5: context = context
+2026-12-19 22:38:21.550 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 6: nativeFailure = null
+2026-12-19 22:38:21.552 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 7: try
+2026-12-19 22:38:21.554 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:21.605 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer.
+2026-12-19 22:38:21.606 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:21.608 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 2: path = expand("/people/customer-vehicles/${foreignVehicle}", context).toString()
+2026-12-19 22:38:26.000 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01 | Verify the local QA-owned fixture
+2026-12-19 22:38:26.008 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 3: payload = Support.expand(null, context)
+2026-12-19 22:38:26.010 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 4: request = NativeContext.request(findTestObject("API/UC13/TC_UC13_API_009_KhongDocXeNguoiKhac"), "customer", "GET", path, payload, null, Support.expand([:], context))
+2026-12-19 22:38:26.825 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 5: qa.StepTrace.passed(1)
+2026-12-19 22:38:26.831 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:26.833 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 6: qa.StepTrace.start(2)
+2026-12-19 22:38:26.839 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Gửi GET /people/customer-vehicles/${foreignVehicle}.
+2026-12-19 22:38:26.839 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:26.840 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 7: response = sendRequest(request)
+2026-12-19 22:38:27.370 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC13_A...uoiKhac_0.har
+2026-12-19 22:38:27.375 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01'
+2026-12-19 22:38:27.426 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 8: NativeContext.trackUnexpectedCreation(fixtures, response, spec, path)
+2026-12-19 22:38:27.435 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 9: qa.StepTrace.passed(2)
+2026-12-19 22:38:27.436 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.437 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 10: qa.StepTrace.start(3)
+2026-12-19 22:38:27.440 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Kiểm tra HTTP status của response bằng 403.
+2026-12-19 22:38:27.441 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.442 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 11: verifyResponseStatusCode(response, 403)
+2026-12-19 22:38:27.456 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 12: qa.StepTrace.passed(3)
+2026-12-19 22:38:27.457 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.458 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 13: qa.StepTrace.start(4)
+2026-12-19 22:38:27.463 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Kiểm tra trường success trong response.
+2026-12-19 22:38:27.464 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.465 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 14: verifyElementPropertyValue(response, "success", false)
+2026-12-19 22:38:27.532 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 15: qa.StepTrace.passed(4)
+2026-12-19 22:38:27.534 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.536 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 16: qa.StepTrace.start(5)
+2026-12-19 22:38:27.540 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+2026-12-19 22:38:27.541 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.542 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 17: assert message : "Response lỗi phải có message."
+2026-12-19 22:38:27.544 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 18: qa.StepTrace.passed(5)
+2026-12-19 22:38:27.546 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.546 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 19: qa.StepTrace.start(6)
+2026-12-19 22:38:27.549 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+2026-12-19 22:38:27.550 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.550 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 20: assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON."
+2026-12-19 22:38:27.560 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 21: qa.StepTrace.passed(6)
+2026-12-19 22:38:27.563 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.563 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 22: qa.StepTrace.start(7)
+2026-12-19 22:38:27.568 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 7: Đọc trường data của response.
+2026-12-19 22:38:27.568 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.570 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 23: data = NativeContext.data(response)
+2026-12-19 22:38:27.572 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 24: qa.StepTrace.passed(7)
+2026-12-19 22:38:27.573 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:27.573 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 9: Finally
+2026-12-19 22:38:27.574 DEBUG t.TC_UC13_API_009_KhongDocXeNguoiKhac    - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:27.739 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac
+2026-12-19 22:38:27.745 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:27.746 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac
+2026-12-19 22:38:27.877 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 1: nativeState = NativeContext.begin("TC_UC14_API_008_KhongDocVeNguoiKhac")
+2026-12-19 22:38:27.887 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 2: spec = spec
+2026-12-19 22:38:27.888 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 3: fixtures = fixtures
+2026-12-19 22:38:27.889 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 4: f = fixtures
+2026-12-19 22:38:27.890 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 5: context = context
+2026-12-19 22:38:27.891 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 6: nativeFailure = null
+2026-12-19 22:38:27.892 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 7: try
+2026-12-19 22:38:27.893 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:27.896 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo request GET /access-control/subscriptions/${foreignSubscription} cho vai trò customer.
+2026-12-19 22:38:27.896 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:27.897 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 2: path = expand("/access-control/subscriptions/${foreignSubscription}", context).toString()
+2026-12-19 22:38:28.035 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+2026-12-19 22:38:28.038 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 3: payload = Support.expand(null, context)
+2026-12-19 22:38:28.038 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 4: request = NativeContext.request(findTestObject("API/UC14/TC_UC14_API_008_KhongDocVeNguoiKhac"), "customer", "GET", path, payload, null, Support.expand([:], context))
+2026-12-19 22:38:28.068 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 5: qa.StepTrace.passed(1)
+2026-12-19 22:38:28.070 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.071 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 6: qa.StepTrace.start(2)
+2026-12-19 22:38:28.073 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Gửi GET /access-control/subscriptions/${foreignSubscription}.
+2026-12-19 22:38:28.073 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.074 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 7: response = sendRequest(request)
+2026-12-19 22:38:28.183 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC14_A...uoiKhac_1.har
+2026-12-19 22:38:28.185 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5'
+2026-12-19 22:38:28.188 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 8: NativeContext.trackUnexpectedCreation(fixtures, response, spec, path)
+2026-12-19 22:38:28.189 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 9: qa.StepTrace.passed(2)
+2026-12-19 22:38:28.190 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.191 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 10: qa.StepTrace.start(3)
+2026-12-19 22:38:28.193 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Kiểm tra HTTP status của response bằng 403.
+2026-12-19 22:38:28.193 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.194 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 11: verifyResponseStatusCode(response, 403)
+2026-12-19 22:38:28.197 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 12: qa.StepTrace.passed(3)
+2026-12-19 22:38:28.198 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.199 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 13: qa.StepTrace.start(4)
+2026-12-19 22:38:28.202 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Kiểm tra trường success trong response.
+2026-12-19 22:38:28.202 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.204 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 14: verifyElementPropertyValue(response, "success", false)
+2026-12-19 22:38:28.227 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 15: qa.StepTrace.passed(4)
+2026-12-19 22:38:28.229 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.230 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 16: qa.StepTrace.start(5)
+2026-12-19 22:38:28.233 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+2026-12-19 22:38:28.234 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.235 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 17: assert message : "Response lỗi phải có message."
+2026-12-19 22:38:28.236 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 18: qa.StepTrace.passed(5)
+2026-12-19 22:38:28.239 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.240 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 19: qa.StepTrace.start(6)
+2026-12-19 22:38:28.243 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+2026-12-19 22:38:28.243 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.246 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 20: assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON."
+2026-12-19 22:38:28.249 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 21: qa.StepTrace.passed(6)
+2026-12-19 22:38:28.251 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.252 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 22: qa.StepTrace.start(7)
+2026-12-19 22:38:28.255 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 7: Đọc trường data của response.
+2026-12-19 22:38:28.256 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.257 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 23: data = NativeContext.data(response)
+2026-12-19 22:38:28.258 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 24: qa.StepTrace.passed(7)
+2026-12-19 22:38:28.259 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.260 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 9: Finally
+2026-12-19 22:38:28.262 DEBUG t.TC_UC14_API_008_KhongDocVeNguoiKhac    - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:28.288 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac
+2026-12-19 22:38:28.293 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:28.293 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac
+2026-12-19 22:38:28.400 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 1: nativeState = NativeContext.begin("TC_UC16_API_008_VeNguoiKhac")
+2026-12-19 22:38:28.407 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 2: spec = spec
+2026-12-19 22:38:28.408 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 3: fixtures = fixtures
+2026-12-19 22:38:28.409 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 4: f = fixtures
+2026-12-19 22:38:28.409 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 5: context = context
+2026-12-19 22:38:28.410 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 6: nativeFailure = null
+2026-12-19 22:38:28.412 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 7: try
+2026-12-19 22:38:28.413 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:28.415 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo request POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote cho vai trò customer.
+2026-12-19 22:38:28.415 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.416 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 2: path = expand("/access-control/subscriptions/me/${foreignSubscription}/renewal/quote", context).toString()
+2026-12-19 22:38:28.499 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+2026-12-19 22:38:28.502 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 3: payload = Support.expand(["ticketTypeId":"${ticketType}", "periodQuantity":1], context)
+2026-12-19 22:38:28.602 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-19 22:38:28.741 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-19 22:38:28.745 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 4: request = NativeContext.request(findTestObject("API/UC16/TC_UC16_API_008_VeNguoiKhac"), "customer", "POST", path, payload, null, Support.expand([:], context))
+2026-12-19 22:38:28.787 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 5: qa.StepTrace.passed(1)
+2026-12-19 22:38:28.788 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.789 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 6: qa.StepTrace.start(2)
+2026-12-19 22:38:28.790 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.
+2026-12-19 22:38:28.791 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.791 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 7: response = sendRequest(request)
+2026-12-19 22:38:28.966 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC16_A...uoiKhac_2.har
+2026-12-19 22:38:28.972 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1}' \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\r\n  --header 'Content-Type: application/json' \\n  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me/4030a84b-5af0-4b92-928d-3c71c77de0e5/renewal/quote'
+2026-12-19 22:38:28.975 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 8: NativeContext.trackUnexpectedCreation(fixtures, response, spec, path)
+2026-12-19 22:38:28.976 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 9: qa.StepTrace.passed(2)
+2026-12-19 22:38:28.977 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.977 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 10: qa.StepTrace.start(3)
+2026-12-19 22:38:28.979 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Kiểm tra HTTP status của response bằng 403.
+2026-12-19 22:38:28.979 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.979 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 11: verifyResponseStatusCode(response, 403)
+2026-12-19 22:38:28.982 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 12: qa.StepTrace.passed(3)
+2026-12-19 22:38:28.982 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:28.983 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 13: qa.StepTrace.start(4)
+2026-12-19 22:38:28.984 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Kiểm tra trường success trong response.
+2026-12-19 22:38:28.985 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:28.985 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 14: verifyElementPropertyValue(response, "success", false)
+2026-12-19 22:38:29.005 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 15: qa.StepTrace.passed(4)
+2026-12-19 22:38:29.007 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.008 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 16: qa.StepTrace.start(5)
+2026-12-19 22:38:29.010 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+2026-12-19 22:38:29.010 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.011 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 17: assert message : "Response lỗi phải có message."
+2026-12-19 22:38:29.012 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 18: qa.StepTrace.passed(5)
+2026-12-19 22:38:29.012 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.013 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 19: qa.StepTrace.start(6)
+2026-12-19 22:38:29.013 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+2026-12-19 22:38:29.015 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.015 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 20: assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON."
+2026-12-19 22:38:29.016 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 21: qa.StepTrace.passed(6)
+2026-12-19 22:38:29.017 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.029 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 22: qa.StepTrace.start(7)
+2026-12-19 22:38:29.031 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 7: Đọc trường data của response.
+2026-12-19 22:38:29.032 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.032 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 23: data = NativeContext.data(response)
+2026-12-19 22:38:29.033 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 24: qa.StepTrace.passed(7)
+2026-12-19 22:38:29.033 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.034 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 9: Finally
+2026-12-19 22:38:29.034 DEBUG testcase.TC_UC16_API_008_VeNguoiKhac     - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:29.046 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac
+2026-12-19 22:38:29.050 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:29.050 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac
+2026-12-19 22:38:29.175 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 1: nativeState = NativeContext.begin("TC_UC24_API_017_KhongDocHoaDonNguoiKhac")
+2026-12-19 22:38:29.188 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 2: spec = spec
+2026-12-19 22:38:29.189 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 3: fixtures = fixtures
+2026-12-19 22:38:29.190 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 4: f = fixtures
+2026-12-19 22:38:29.191 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 5: method = workflow.toString()
+2026-12-19 22:38:29.192 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 6: nativeFailure = null
+2026-12-19 22:38:29.192 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 7: try
+2026-12-19 22:38:29.192 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:29.194 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Mở hóa đơn do khách QA thứ hai sở hữu và xác minh chủ hóa đơn đọc được.
+2026-12-19 22:38:29.194 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.195 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 2: v = (qa.AcceptanceCustomerData.available()?.invoiceId) ? qa.AcceptanceCustomerData.invoice() : qa.LastUseCaseScenarios.invoice(f, 10000, true)
+2026-12-19 22:38:29.303 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/invoices/7b7aba22-f750-4ffd-bbbe-ac737ff05a10 | Verify the invoice can be read by its QA owner
+2026-12-19 22:38:29.305 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 3: qa.StepTrace.passed(1)
+2026-12-19 22:38:29.306 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.308 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 4: qa.StepTrace.start(2)
+2026-12-19 22:38:29.310 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Tạo request GET /billing/invoices/{v.invoiceId} cho vai trò customer.
+2026-12-19 22:38:29.310 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.312 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 5: _native1 = NativeContext.request(findTestObject("API/Shared/" + "GET"), "customer", "GET", "/billing/invoices/" + invoiceId, null, null, [:])
+2026-12-19 22:38:29.323 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 6: qa.StepTrace.passed(2)
+2026-12-19 22:38:29.326 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.328 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 7: qa.StepTrace.start(3)
+2026-12-19 22:38:29.333 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Gửi GET /billing/invoices/{v.invoiceId}.
+2026-12-19 22:38:29.334 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.336 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 8: _native2 = sendRequest(_native1)
+2026-12-19 22:38:29.487 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_3.har
+2026-12-19 22:38:29.488 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/billing/invoices/7b7aba22-f750-4ffd-bbbe-ac737ff05a10'
+2026-12-19 22:38:29.492 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 9: _native3 = NativeContext.wrap(_native2, "/billing/invoices/" + invoiceId)
+2026-12-19 22:38:29.496 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 10: _native4 = NativeContext.original(_native3)
+2026-12-19 22:38:29.497 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 11: qa.StepTrace.passed(3)
+2026-12-19 22:38:29.498 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.499 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 12: qa.StepTrace.start(4)
+2026-12-19 22:38:29.500 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Kiểm tra HTTP status của response bằng 403.
+2026-12-19 22:38:29.501 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.501 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 13: verifyResponseStatusCode(_native4, 403)
+2026-12-19 22:38:29.504 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 14: qa.StepTrace.passed(4)
+2026-12-19 22:38:29.505 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.506 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 15: if (403 >= 200 && 403 < 300 && 403 != 204)
+2026-12-19 22:38:29.506 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 16: if (403 == 401)
+2026-12-19 22:38:29.507 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 17: else if (403 >= 400)
+2026-12-19 22:38:29.508 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 1: qa.StepTrace.start(5)
+2026-12-19 22:38:29.509 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Kiểm tra trường success trong response.
+2026-12-19 22:38:29.510 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.510 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 2: verifyElementPropertyValue(_native4, "success", false)
+2026-12-19 22:38:29.535 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 3: qa.StepTrace.passed(5)
+2026-12-19 22:38:29.536 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.536 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 4: qa.StepTrace.start(6)
+2026-12-19 22:38:29.538 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 6: Xác nhận response lỗi có trường message không rỗng.
+2026-12-19 22:38:29.538 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.539 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 5: assert message : "Error response must have message."
+2026-12-19 22:38:29.540 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 6: qa.StepTrace.passed(6)
+2026-12-19 22:38:29.541 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.541 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 18: qa.StepTrace.start(7)
+2026-12-19 22:38:29.543 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 7: Đọc trường data của response.
+2026-12-19 22:38:29.543 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:29.544 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 19: data
+2026-12-19 22:38:29.545 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 20: qa.StepTrace.passed(7)
+2026-12-19 22:38:29.545 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:29.546 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 9: Finally
+2026-12-19 22:38:29.547 DEBUG .TC_UC24_API_017_KhongDocHoaDonNguoiKhac - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:29.567 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac
+2026-12-19 22:38:29.571 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:29.571 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy
+2026-12-19 22:38:29.617 INFO  com.kms.katalon.core.util.KeywordUtil    - TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.
+2026-12-19 22:38:30.198 INFO  com.kms.katalon.core.util.KeywordUtil    - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\BugReports\index.json
+2026-12-19 22:38:30.199 WARN  c.k.katalon.core.main.TestCaseExecutor   - SKIPPED 
+2026-12-19 22:38:30.200 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy
+2026-12-19 22:38:30.205 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:30.205 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet
+2026-12-19 22:38:30.334 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 1: nativeState = NativeContext.begin("TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet")
+2026-12-19 22:38:30.377 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 2: nativeFailure = null
+2026-12-19 22:38:30.382 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 3: try
+2026-12-19 22:38:30.385 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:30.394 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Đọc phiên của khách QA chưa có hồ sơ.
+2026-12-19 22:38:30.396 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:30.398 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 2: noProfile = AcceptanceCustomerData.require(NO_PROFILE)
+2026-12-19 22:38:30.404 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 3: profileResponse = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), NO_PROFILE, "GET", "/iam/accounts/current-access"))
+2026-12-19 22:38:31.034 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_4.har
+2026-12-19 22:38:31.034 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/iam/accounts/current-access'
+2026-12-19 22:38:31.037 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 4: verifyResponseStatusCode(profileResponse, 200)
+2026-12-19 22:38:31.039 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 5: verifyElementPropertyValue(profileResponse, "data.accountId", accountId)
+2026-12-19 22:38:31.061 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 6: verifyElementPropertyValue(profileResponse, "data.onboardingRequired", true)
+2026-12-19 22:38:31.081 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 7: qa.StepTrace.passed(1)
+2026-12-19 22:38:31.081 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:31.083 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 8: qa.StepTrace.start(2)
+2026-12-19 22:38:31.085 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Mở danh sách xe bằng phiên của khách chưa có hồ sơ.
+2026-12-19 22:38:31.085 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:31.086 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 9: missing = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), NO_PROFILE, "GET", "/people/customer-vehicles/me"))
+2026-12-19 22:38:31.151 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_5.har
+2026-12-19 22:38:31.152 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/me'
+2026-12-19 22:38:31.155 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 10: verifyResponseStatusCode(missing, 403)
+2026-12-19 22:38:31.159 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 11: verifyElementPropertyValue(missing, "success", false)
+2026-12-19 22:38:31.184 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 12: assert status == 403
+2026-12-19 22:38:31.186 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 13: assert !(data(missing).containsKey("customerVehicleId"))
+2026-12-19 22:38:31.187 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 14: qa.StepTrace.passed(2)
+2026-12-19 22:38:31.188 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:31.188 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 15: qa.StepTrace.start(3)
+2026-12-19 22:38:31.191 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc hồ sơ khách QA đã gửi và đang chờ phê duyệt.
+2026-12-19 22:38:31.193 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:31.194 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 16: pending = AcceptanceCustomerData.require(PENDING)
+2026-12-19 22:38:31.196 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 17: pendingResponse = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), PENDING, "GET", "/operations/approval-requests/customer-onboarding/me"))
+2026-12-19 22:38:31.751 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_6.har
+2026-12-19 22:38:31.753 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/operations/approval-requests/customer-onboarding/me'
+2026-12-19 22:38:31.756 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 18: verifyResponseStatusCode(pendingResponse, 200)
+2026-12-19 22:38:31.758 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 19: verifyElementPropertyValue(pendingResponse, "data.request.approvalRequestId", approvalId)
+2026-12-19 22:38:31.783 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 20: verifyElementPropertyValue(pendingResponse, "data.request.approvalRequestStatus", "PENDING")
+2026-12-19 22:38:31.810 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 21: qa.StepTrace.passed(3)
+2026-12-19 22:38:31.811 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:31.812 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 22: qa.StepTrace.start(4)
+2026-12-19 22:38:31.813 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Mở danh sách xe bằng phiên của khách đang chờ duyệt.
+2026-12-19 22:38:31.814 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:31.814 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 23: waiting = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), PENDING, "GET", "/people/customer-vehicles/me"))
+2026-12-19 22:38:31.874 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_7.har
+2026-12-19 22:38:31.875 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/me'
+2026-12-19 22:38:31.878 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 24: verifyResponseStatusCode(waiting, 403)
+2026-12-19 22:38:31.881 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 25: verifyElementPropertyValue(waiting, "success", false)
+2026-12-19 22:38:31.917 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 26: assert status == 403
+2026-12-19 22:38:31.918 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 27: assert !(data(waiting).containsKey("customerVehicleId"))
+2026-12-19 22:38:31.919 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 28: qa.StepTrace.passed(4)
+2026-12-19 22:38:31.919 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:31.920 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 5: Finally
+2026-12-19 22:38:31.921 DEBUG C_UC02_API_012_GioiHanQuyenHoSoChuaDuyet - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:31.998 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet
+2026-12-19 22:38:32.006 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:32.006 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet
+2026-12-19 22:38:32.219 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 1: nativeState = NativeContext.begin("TC_UC11_API_019_ChanKichHoatKhachChoDuyet")
+2026-12-19 22:38:32.233 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 2: nativeFailure = null
+2026-12-19 22:38:32.234 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 3: try
+2026-12-19 22:38:32.235 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:32.239 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Đọc hồ sơ khách QA đang chờ qua tài khoản quản trị.
+2026-12-19 22:38:32.240 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:32.241 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 2: target = AcceptanceCustomerData.require(PENDING)
+2026-12-19 22:38:32.248 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 3: path = "/people/customers/" + customerId
+2026-12-19 22:38:32.249 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 4: read = NativeContext.request(findTestObject("API/Shared/GET"), "system_admin", "GET", path)
+2026-12-19 22:38:32.833 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 5: before = sendRequest(read)
+2026-12-19 22:38:32.942 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_8.har
+2026-12-19 22:38:32.944 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907'
+2026-12-19 22:38:32.946 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 6: verifyResponseStatusCode(before, 200)
+2026-12-19 22:38:32.949 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 7: original = NativeContext.data(before)
+2026-12-19 22:38:32.949 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 8: assert customerId == customerId
+2026-12-19 22:38:32.950 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 9: assert status != "ACTIVE" && approvalStatus != "APPROVED"
+2026-12-19 22:38:32.950 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 10: qa.StepTrace.passed(1)
+2026-12-19 22:38:32.951 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:32.951 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 11: qa.StepTrace.start(2)
+2026-12-19 22:38:32.953 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Yêu cầu kích hoạt chính khách QA đang chờ duyệt.
+2026-12-19 22:38:32.953 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:32.953 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 12: activate = NativeContext.request(findTestObject("API/Shared/PATCH"), "system_admin", "PATCH", path + "/activate")
+2026-12-19 22:38:32.962 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 13: denial = sendRequest(activate)
+2026-12-19 22:38:33.048 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\PATCH_9.har
+2026-12-19 22:38:33.049 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request PATCH \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907/activate'
+2026-12-19 22:38:33.052 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 14: verifyResponseStatusCode(denial, 400)
+2026-12-19 22:38:33.055 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 15: assert message.contains("Only APPROVED customer")
+2026-12-19 22:38:33.056 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 16: qa.StepTrace.passed(2)
+2026-12-19 22:38:33.056 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:33.057 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 17: qa.StepTrace.start(3)
+2026-12-19 22:38:33.059 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lại khách QA sau yêu cầu kích hoạt.
+2026-12-19 22:38:33.060 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:33.060 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 18: after = sendRequest(read)
+2026-12-19 22:38:33.159 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_10.har
+2026-12-19 22:38:33.161 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907'
+2026-12-19 22:38:33.163 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 19: verifyResponseStatusCode(after, 200)
+2026-12-19 22:38:33.166 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 20: verifyElementPropertyValue(after, "data.status", status)
+2026-12-19 22:38:33.192 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 21: verifyElementPropertyValue(after, "data.approvalStatus", approvalStatus)
+2026-12-19 22:38:33.218 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 22: qa.StepTrace.passed(3)
+2026-12-19 22:38:33.219 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:33.220 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 5: Finally
+2026-12-19 22:38:33.220 DEBUG C_UC11_API_019_ChanKichHoatKhachChoDuyet - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:33.257 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet
+2026-12-19 22:38:33.261 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:33.261 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu
+2026-12-19 22:38:33.416 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 1: nativeState = NativeContext.begin("TC_UC14_API_017_TuChoiDangKyXeKhacChu")
+2026-12-19 22:38:33.422 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 2: nativeFailure = null
+2026-12-19 22:38:33.423 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 3: try
+2026-12-19 22:38:33.424 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:33.426 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Xác nhận xe QA khác tồn tại, và đọc danh sách vé của khách đang đăng nhập.
+2026-12-19 22:38:33.426 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:33.427 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 2: owner = AcceptanceCustomerData.require()
+2026-12-19 22:38:33.430 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 3: vehiclePath = "/people/customer-vehicles/" + vehicleId
+2026-12-19 22:38:33.431 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 4: ownRead = NativeContext.request(findTestObject("API/Shared/GET"), APPROVED, "GET", vehiclePath)
+2026-12-19 22:38:33.436 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 5: owned = sendRequest(ownRead)
+2026-12-19 22:38:33.496 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_11.har
+2026-12-19 22:38:33.497 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01'
+2026-12-19 22:38:33.499 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 6: verifyResponseStatusCode(owned, 200)
+2026-12-19 22:38:33.501 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 7: verifyElementPropertyValue(owned, "data.customerVehicleId", vehicleId)
+2026-12-19 22:38:33.524 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 8: tickets = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/access-control/subscriptions/me")
+2026-12-19 22:38:33.529 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 9: before = sendRequest(tickets)
+2026-12-19 22:38:33.772 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_12.har
+2026-12-19 22:38:33.777 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+2026-12-19 22:38:33.780 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 10: verifyResponseStatusCode(before, 200)
+2026-12-19 22:38:33.782 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 11: previous = data(before).collect({ -> ... })
+2026-12-19 22:38:33.784 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 12: assert !(data(before).any({ -> ... }))
+2026-12-19 22:38:33.789 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 13: qa.StepTrace.passed(1)
+2026-12-19 22:38:33.790 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:33.792 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 14: qa.StepTrace.start(2)
+2026-12-19 22:38:33.795 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Gửi biểu mẫu đăng ký hợp lệ về bãi và loại vé, dùng xe của khách QA khác.
+2026-12-19 22:38:33.795 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:33.796 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 15: type = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... })
+2026-12-19 22:38:33.835 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-19 22:38:33.838 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 16: assert ticketTypeId
+2026-12-19 22:38:33.839 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 17: payload = ["customerVehicleId":vehicleId, "ticketTypeId":ticketTypeId, "parkingLotId":parkingLotId, "periodQuantity":1, "requestedEffectiveFrom":of("Asia/Ho_Chi_Minh")).toString(), ... ]
+2026-12-19 22:38:33.845 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 18: create = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", "/access-control/subscriptions/me", payload)
+2026-12-19 22:38:33.856 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 19: refused = sendRequest(create)
+2026-12-19 22:38:33.982 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\POST_13.har
+2026-12-19 22:38:33.986 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"customerVehicleId":"d6237ff3-5f71-409b-9ceb-0ecbb139cb01","ticketTypeId":"6199cadb-ca95-41e1-81ff-ef5b447c1cf8","parkingLotId":"4f1131b3-d9bd-4cae-90b7-baffe6fa1736","periodQuantity":1,"requestedEffectiveFrom":"2026-12-19","physicalCardRequested":false}' \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\r\n  --header 'Content-Type: application/json' \\n  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+2026-12-19 22:38:33.991 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 20: if (statusCode == 201)
+2026-12-19 22:38:33.992 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 21: verifyResponseStatusCode(refused, 400)
+2026-12-19 22:38:33.995 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 22: assert message.contains("Customer vehicle does not belong to customer")
+2026-12-19 22:38:33.995 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 23: qa.StepTrace.passed(2)
+2026-12-19 22:38:33.996 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:33.997 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 24: qa.StepTrace.start(3)
+2026-12-19 22:38:33.998 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lại danh sách vé của khách vừa gửi yêu cầu.
+2026-12-19 22:38:33.998 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:33.998 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 25: after = sendRequest(tickets)
+2026-12-19 22:38:34.075 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_14.har
+2026-12-19 22:38:34.079 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+2026-12-19 22:38:34.082 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 26: verifyResponseStatusCode(after, 200)
+2026-12-19 22:38:34.087 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 27: assert data(after).collect({ -> ... }) == previous
+2026-12-19 22:38:34.091 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 28: assert !(data(after).any({ -> ... }))
+2026-12-19 22:38:34.094 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 29: qa.StepTrace.passed(3)
+2026-12-19 22:38:34.095 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:34.095 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 5: Finally
+2026-12-19 22:38:34.095 DEBUG t.TC_UC14_API_017_TuChoiDangKyXeKhacChu  - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:34.132 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu
+2026-12-19 22:38:34.137 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:34.137 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo
+2026-12-19 22:38:34.305 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: nativeState = NativeContext.begin("TC_UC02_UI_008_KhachChuaHoanTatHoSo")
+2026-12-19 22:38:34.310 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: nativeFailure = null
+2026-12-19 22:38:34.311 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 3: opened = false
+2026-12-19 22:38:34.312 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 4: try
+2026-12-19 22:38:34.312 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:34.314 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Mở Chrome desktop và trang đăng nhập local.
+2026-12-19 22:38:34.315 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:34.315 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: alias = NO_PROFILE
+2026-12-19 22:38:34.316 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 3: AcceptanceCustomerData.require(alias)
+2026-12-19 22:38:34.317 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 4: NativeContext.frontend(id.toString())
+2026-12-19 22:38:35.008 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 5: NativeContext.configureDriver()
+2026-12-19 22:38:35.014 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 6: openBrowser("")
+2026-12-19 22:38:35.302 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome (headless)' driver
+2026-12-19 22:38:35.390 INFO  c.k.k.core.webui.driver.DriverFactory    - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+2026-12-19 22:38:35.453 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 22:38:38.935 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 9bed906e0bc2496747bb8ec9caf4bc1c
+2026-12-19 22:38:38.937 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-19 22:38:38.937 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 22:38:38.937 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 22:38:38.942 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 22:38:38.981 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 7: opened = true
+2026-12-19 22:38:38.982 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 8: NativeContext.setViewport(1280, 900)
+2026-12-19 22:38:39.137 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 9: navigateToUrl(Support.web() + "/login")
+2026-12-19 22:38:39.837 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 10: waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout())
+2026-12-19 22:38:41.019 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 11: qa.StepTrace.passed(1)
+2026-12-19 22:38:41.021 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:41.022 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 12: qa.StepTrace.start(2)
+2026-12-19 22:38:41.026 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Đăng nhập bằng tài khoản khách QA chưa hoàn tất hồ sơ.
+2026-12-19 22:38:41.027 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:41.028 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 13: account = NativeContext.account(alias)
+2026-12-19 22:38:41.032 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 14: sendKeys(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString())
+2026-12-19 22:38:41.249 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 15: sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString())
+2026-12-19 22:38:41.370 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 16: click(findTestObject("WebUI/UC02/login/btn_DangNhap"))
+2026-12-19 22:38:42.134 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 17: origin = Support.web()
+2026-12-19 22:38:42.136 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 18: deadline = System.nanoTime() + SECONDS.toNanos(Support.timeout())
+2026-12-19 22:38:42.146 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 19: authenticated = false
+2026-12-19 22:38:42.147 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 20: while (!(authenticated) && System.nanoTime() < deadline)
+2026-12-19 22:38:42.148 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null)
+2026-12-19 22:38:42.179 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: if (!(authenticated))
+2026-12-19 22:38:42.705 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null)
+2026-12-19 22:38:42.713 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: if (!(authenticated))
+2026-12-19 22:38:43.224 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null)
+2026-12-19 22:38:43.405 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: if (!(authenticated))
+2026-12-19 22:38:43.406 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 21: assert authenticated
+2026-12-19 22:38:43.407 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 22: navigateToUrl(origin + "/customer/profile")
+2026-12-19 22:38:43.762 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 23: AcceptanceCustomerData.waitForProfileStatus("Cần hoàn tất hồ sơ")
+2026-12-19 22:38:44.958 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 24: verifyTextPresent("Cần hoàn tất hồ sơ", false)
+2026-12-19 22:38:45.080 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 25: qa.StepTrace.passed(2)
+2026-12-19 22:38:45.081 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:45.081 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 26: qa.StepTrace.start(3)
+2026-12-19 22:38:45.084 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Truy cập trực tiếp màn hình đăng ký vé của khách.
+2026-12-19 22:38:45.084 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:45.085 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 27: navigateToUrl(Support.web() + "/customer/subscriptions")
+2026-12-19 22:38:45.346 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 28: AcceptanceCustomerData.waitForPath("/")
+2026-12-19 22:38:45.923 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 29: verifyMatch(getUrl(), ".*/(?:[?#].*)?$", true)
+2026-12-19 22:38:45.956 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 30: qa.StepTrace.passed(3)
+2026-12-19 22:38:45.957 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:45.957 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 31: qa.StepTrace.start(4)
+2026-12-19 22:38:45.959 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.
+2026-12-19 22:38:45.959 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:45.960 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 32: navigateToUrl(Support.web() + "/customer/profile")
+2026-12-19 22:38:46.160 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 33: AcceptanceCustomerData.waitForProfileStatus("Cần hoàn tất hồ sơ")
+2026-12-19 22:38:46.742 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 34: verifyTextPresent("Cần hoàn tất hồ sơ", false)
+2026-12-19 22:38:46.800 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 35: qa.StepTrace.passed(4)
+2026-12-19 22:38:46.802 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:46.803 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 6: Finally
+2026-12-19 22:38:46.803 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: try
+2026-12-19 22:38:46.803 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: if (opened)
+2026-12-19 22:38:47.016 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 2: Finally
+2026-12-19 22:38:47.019 DEBUG t.TC_UC02_UI_008_KhachChuaHoanTatHoSo    - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:47.121 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo
+2026-12-19 22:38:47.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:47.127 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet
+2026-12-19 22:38:47.304 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: nativeState = NativeContext.begin("TC_UC02_UI_009_KhachDangChoDuyet")
+2026-12-19 22:38:47.312 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 2: nativeFailure = null
+2026-12-19 22:38:47.313 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 3: opened = false
+2026-12-19 22:38:47.314 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 4: try
+2026-12-19 22:38:47.314 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:47.316 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Mở Chrome desktop và trang đăng nhập local.
+2026-12-19 22:38:47.317 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:47.317 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 2: alias = PENDING
+2026-12-19 22:38:47.319 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 3: AcceptanceCustomerData.require(alias)
+2026-12-19 22:38:47.321 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 4: NativeContext.frontend(id.toString())
+2026-12-19 22:38:47.336 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 5: NativeContext.configureDriver()
+2026-12-19 22:38:47.339 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 6: openBrowser("")
+2026-12-19 22:38:47.340 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome (headless)' driver
+2026-12-19 22:38:47.343 INFO  c.k.k.core.webui.driver.DriverFactory    - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+2026-12-19 22:38:47.345 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-19 22:38:48.291 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = dcc5393865c0accf93297e6b230ced04
+2026-12-19 22:38:48.291 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-19 22:38:48.291 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-19 22:38:48.292 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-19 22:38:48.294 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-19 22:38:48.322 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 7: opened = true
+2026-12-19 22:38:48.324 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 8: NativeContext.setViewport(1280, 900)
+2026-12-19 22:38:48.469 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 9: navigateToUrl(Support.web() + "/login")
+2026-12-19 22:38:49.054 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 10: waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout())
+2026-12-19 22:38:50.139 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 11: qa.StepTrace.passed(1)
+2026-12-19 22:38:50.140 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:50.141 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 12: qa.StepTrace.start(2)
+2026-12-19 22:38:50.143 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Đăng nhập bằng tài khoản khách QA đang chờ duyệt.
+2026-12-19 22:38:50.143 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:50.143 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 13: account = NativeContext.account(alias)
+2026-12-19 22:38:50.145 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 14: sendKeys(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString())
+2026-12-19 22:38:50.322 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 15: sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString())
+2026-12-19 22:38:50.455 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 16: click(findTestObject("WebUI/UC02/login/btn_DangNhap"))
+2026-12-19 22:38:51.102 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 17: origin = Support.web()
+2026-12-19 22:38:51.104 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 18: deadline = System.nanoTime() + SECONDS.toNanos(Support.timeout())
+2026-12-19 22:38:51.106 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 19: authenticated = false
+2026-12-19 22:38:51.107 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 20: while (!(authenticated) && System.nanoTime() < deadline)
+2026-12-19 22:38:51.108 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null)
+2026-12-19 22:38:51.140 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 2: if (!(authenticated))
+2026-12-19 22:38:51.657 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null)
+2026-12-19 22:38:51.667 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 2: if (!(authenticated))
+2026-12-19 22:38:51.668 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 21: assert authenticated
+2026-12-19 22:38:51.669 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 22: navigateToUrl(origin + "/customer/profile")
+2026-12-19 22:38:52.189 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 23: AcceptanceCustomerData.waitForProfileStatus("Hồ sơ đang chờ duyệt")
+2026-12-19 22:38:53.353 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 24: verifyTextPresent("Hồ sơ đang chờ duyệt", false)
+2026-12-19 22:38:53.418 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 25: qa.StepTrace.passed(2)
+2026-12-19 22:38:53.419 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:53.420 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 26: qa.StepTrace.start(3)
+2026-12-19 22:38:53.422 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Truy cập trực tiếp màn hình đăng ký vé của khách.
+2026-12-19 22:38:53.423 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:53.423 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 27: navigateToUrl(Support.web() + "/customer/subscriptions")
+2026-12-19 22:38:53.707 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 28: AcceptanceCustomerData.waitForPath("/")
+2026-12-19 22:38:54.378 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 29: verifyMatch(getUrl(), ".*/(?:[?#].*)?$", true)
+2026-12-19 22:38:54.391 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 30: qa.StepTrace.passed(3)
+2026-12-19 22:38:54.393 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:54.394 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 31: qa.StepTrace.start(4)
+2026-12-19 22:38:54.398 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.
+2026-12-19 22:38:54.399 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:54.400 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 32: navigateToUrl(Support.web() + "/customer/profile")
+2026-12-19 22:38:54.733 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 33: AcceptanceCustomerData.waitForProfileStatus("Hồ sơ đang chờ duyệt")
+2026-12-19 22:38:55.853 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 34: verifyTextPresent("Hồ sơ đang chờ duyệt", false)
+2026-12-19 22:38:55.926 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 35: qa.StepTrace.passed(4)
+2026-12-19 22:38:55.929 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:55.929 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 6: Finally
+2026-12-19 22:38:55.929 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: try
+2026-12-19 22:38:55.930 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: if (opened)
+2026-12-19 22:38:56.180 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 2: Finally
+2026-12-19 22:38:56.181 DEBUG t.TC_UC02_UI_009_KhachDangChoDuyet       - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-19 22:38:56.241 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet
+2026-12-19 22:38:56.247 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:56.247 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut
+2026-12-19 22:38:56.607 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 1: state = NativeContext.begin("TC_UC17_API_016_GiuChoTamMuoiPhut")
+2026-12-19 22:38:56.615 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 2: failure = null
+2026-12-19 22:38:56.616 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 3: try
+2026-12-19 22:38:56.616 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:56.618 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Chọn khu đang nhận đặt chỗ và còn sức chứa cho xe QA.
+2026-12-19 22:38:56.618 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:56.618 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 2: loopback = ["localhost", "127.0.0.1"]
+2026-12-19 22:38:56.620 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 3: assert loopback.contains(host)
+2026-12-19 22:38:56.626 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 4: UseCaseScenarios.requireFees("RESERVATION_PREPAYMENT")
+2026-12-19 22:38:56.795 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+2026-12-19 22:38:56.797 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 5: lot = UseCaseData.publicLot()
+2026-12-19 22:38:56.819 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-19 22:38:56.821 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 6: vehicleType = UseCaseData.vehicleType()
+2026-12-19 22:38:56.837 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-19 22:38:56.874 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-19 22:38:56.877 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 7: path = "/public/parking/reservations/options?" + Support.query(["parkingLotId":parkingLotId, "vehicleTypeId":vehicleTypeId])
+2026-12-19 22:38:56.878 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 8: available = list("anonymous", path).findAll({ -> ... })
+2026-12-19 22:38:56.994 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+2026-12-19 22:38:56.999 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 9: option = available.find({ -> ... })
+2026-12-19 22:38:57.002 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 10: if (!(option))
+2026-12-19 22:38:57.003 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 11: qa.StepTrace.passed(1)
+2026-12-19 22:38:57.003 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:57.004 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 12: qa.StepTrace.start(2)
+2026-12-19 22:38:57.005 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Gửi đặt chỗ QA với chấp nhận chính sách.
+2026-12-19 22:38:57.005 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:57.005 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 13: input = ["parkingLotId":parkingLotId, "zoneId":zoneId, "vehicleTypeId":vehicleTypeId, "parkingSpaceId":((option.trackingMode == SPACE)) ? option.spaces.first().parkingSpaceId : null, ... ]
+2026-12-19 22:38:57.017 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 14: create = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", "/parking/reservations", input)
+2026-12-19 22:38:57.024 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 15: before = Instant.now()
+2026-12-19 22:38:57.026 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 16: creation = sendRequest(create)
+2026-12-19 22:38:57.265 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\POST_15.har
+2026-12-19 22:38:57.268 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"parkingLotId":"4f1131b3-d9bd-4cae-90b7-baffe6fa1736","zoneId":"a79e0690-6655-468e-b80d-1ffd6bf55256","vehicleTypeId":"b2a0997e-2cf1-460b-89bf-aba233565222","licensePlate":"59H687181","policyAccepted":true}' \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\r\n  --header 'Content-Type: application/json' \\n  'http://localhost:8080/vehicle-management/api/parking/reservations'
+2026-12-19 22:38:57.271 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 17: after = Instant.now()
+2026-12-19 22:38:57.272 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 18: verifyResponseStatusCode(creation, 201)
+2026-12-19 22:38:57.274 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 19: created = NativeContext.data(creation)
+2026-12-19 22:38:57.275 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 20: assert reservationId && invoiceId
+2026-12-19 22:38:57.275 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 21: verifyElementPropertyValue(creation, "data.status", "PENDING_PAYMENT")
+2026-12-19 22:38:57.298 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 22: qa.StepTrace.passed(2)
+2026-12-19 22:38:57.298 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:57.299 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 23: qa.StepTrace.start(3)
+2026-12-19 22:38:57.300 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lại đặt chỗ và hóa đơn bằng tài khoản sở hữu.
+2026-12-19 22:38:57.301 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:57.301 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 24: get = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/parking/reservations/" + reservationId)
+2026-12-19 22:38:57.306 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 25: reservation = sendRequest(get)
+2026-12-19 22:38:57.369 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_16.har
+2026-12-19 22:38:57.370 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/parking/reservations/3f3d3355-8ae3-452f-a61e-c42164bf979d'
+2026-12-19 22:38:57.371 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 26: verifyResponseStatusCode(reservation, 200)
+2026-12-19 22:38:57.373 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 27: verifyElementPropertyValue(reservation, "data.status", "PENDING_PAYMENT")
+2026-12-19 22:38:57.399 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 28: pending = NativeContext.data(reservation)
+2026-12-19 22:38:57.399 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 29: expires = toString()).toInstant()
+2026-12-19 22:38:57.406 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 30: assert !(expires.isBefore(before.plusSeconds(599)))
+2026-12-19 22:38:57.407 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 31: assert !(expires.isAfter(after.plusSeconds(601)))
+2026-12-19 22:38:57.408 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 32: assert checkInDeadline == null
+2026-12-19 22:38:57.408 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 33: getInvoice = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/billing/invoices/" + invoiceId)
+2026-12-19 22:38:57.413 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 34: invoice = sendRequest(getInvoice)
+2026-12-19 22:38:57.476 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_17.har
+2026-12-19 22:38:57.477 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/billing/invoices/d3569008-cf2d-41e9-9afb-4bea63c55f88'
+2026-12-19 22:38:57.479 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 35: verifyResponseStatusCode(invoice, 200)
+2026-12-19 22:38:57.481 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 36: verifyElementPropertyValue(invoice, "data.status", "UNPAID")
+2026-12-19 22:38:57.505 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 37: qa.StepTrace.passed(3)
+2026-12-19 22:38:57.506 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:57.506 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 5: Finally
+2026-12-19 22:38:57.507 DEBUG t.TC_UC17_API_016_GiuChoTamMuoiPhut      - 1: NativeContext.finish(state, failure)
+2026-12-19 22:38:57.540 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut
+2026-12-19 22:38:57.546 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-19 22:38:57.546 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi
+2026-12-19 22:38:57.679 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 1: state = NativeContext.begin("TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi")
+2026-12-19 22:38:57.686 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 2: failure = null
+2026-12-19 22:38:57.688 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 3: try
+2026-12-19 22:38:57.689 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 1: qa.StepTrace.start(1)
+2026-12-19 22:38:57.691 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Đọc lại vé và xe đang hoạt động của hai khách QA.
+2026-12-19 22:38:57.691 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:57.692 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 2: first = UseCaseScenarios.activeOwnedSubscription(true)
+2026-12-19 22:38:57.807 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+2026-12-19 22:38:57.846 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+2026-12-19 22:38:57.847 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 3: fixture = AcceptanceCustomerData.require()
+2026-12-19 22:38:57.849 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 4: other = APPROVED
+2026-12-19 22:38:57.849 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 5: otherTicket = UseCaseScenarios.expect(other, "GET", "/access-control/subscriptions/" + subscriptionId)
+2026-12-19 22:38:57.891 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5
+2026-12-19 22:38:57.892 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 6: otherVehicle = UseCaseScenarios.expect(other, "GET", "/people/customer-vehicles/" + vehicleId)
+2026-12-19 22:38:57.939 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01
+2026-12-19 22:38:57.940 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 7: second = ["id":subscriptionId, "data":otherTicket, "vehicle":["data":otherVehicle]]
+2026-12-19 22:38:57.942 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 8: assert id != id && customerVehicleId == vehicleId
+2026-12-19 22:38:57.942 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 9: assert status == "ACTIVE" && status == "ACTIVE"
+2026-12-19 22:38:57.943 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 10: assert licensePlate != licensePlate
+2026-12-19 22:38:57.943 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 11: qa.StepTrace.passed(1)
+2026-12-19 22:38:57.944 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:38:57.944 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 12: qa.StepTrace.start(2)
+2026-12-19 22:38:57.946 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Ghi nhận xe vào rồi ra theo vé của từng khách QA.
+2026-12-19 22:38:57.946 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:38:57.946 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 13: one = UseCaseScenarios.admission(fixtures, first)
+2026-12-19 22:38:58.037 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/qr
+2026-12-19 22:38:58.422 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-19 22:38:58.464 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-19 22:38:58.794 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-19 22:38:58.956 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+2026-12-19 22:38:59.626 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/parking-sessions/check-in
+2026-12-19 22:38:59.635 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 14: two = UseCaseScenarios.admission(fixtures, second, other)
+2026-12-19 22:38:59.704 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/me/4030a84b-5af0-4b92-928d-3c71c77de0e5/qr
+2026-12-19 22:38:59.753 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-19 22:38:59.786 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-19 22:38:59.853 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-19 22:38:59.945 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+2026-12-19 22:39:00.287 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/parking-sessions/check-in
+2026-12-19 22:39:00.291 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 15: UseCaseScenarios.checkout(one)
+2026-12-19 22:39:00.412 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-19 22:39:00.478 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-19 22:39:00.548 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-19 22:39:00.772 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+2026-12-19 22:39:00.774 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 16: UseCaseScenarios.checkout(two)
+2026-12-19 22:39:00.842 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-19 22:39:00.981 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-19 22:39:01.051 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-19 22:39:01.337 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+2026-12-19 22:39:01.346 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 17: assert id && id && id != id
+2026-12-19 22:39:01.349 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 18: qa.StepTrace.passed(2)
+2026-12-19 22:39:01.350 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:39:01.351 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 19: qa.StepTrace.start(3)
+2026-12-19 22:39:01.360 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lịch sử mới của mỗi khách theo chính biển số của mình.
+2026-12-19 22:39:01.361 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:39:01.361 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 20: path = "/parking/parking-sessions/me?keyword="
+2026-12-19 22:39:01.362 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 21: firstPlate = Support.encode(licensePlate.toString())
+2026-12-19 22:39:01.363 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 22: secondPlate = Support.encode(licensePlate.toString())
+2026-12-19 22:39:01.363 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 23: firstOwn = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", path + firstPlate))
+2026-12-19 22:39:01.737 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_18.har
+2026-12-19 22:39:01.750 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59N705548'
+2026-12-19 22:39:01.760 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 24: secondOwn = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), other, "GET", path + secondPlate))
+2026-12-19 22:39:02.010 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_19.har
+2026-12-19 22:39:02.015 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59R928308'
+2026-12-19 22:39:02.022 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 25: verifyResponseStatusCode(firstOwn, 200)
+2026-12-19 22:39:02.025 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 26: verifyResponseStatusCode(secondOwn, 200)
+2026-12-19 22:39:02.027 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 27: assert data(firstOwn).any({ -> ... })
+2026-12-19 22:39:02.038 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 28: assert data(secondOwn).any({ -> ... })
+2026-12-19 22:39:02.047 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 29: qa.StepTrace.passed(3)
+2026-12-19 22:39:02.048 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:39:02.048 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 30: qa.StepTrace.start(4)
+2026-12-19 22:39:02.058 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Tìm biển số của khách còn lại bằng phiên của từng tài khoản.
+2026-12-19 22:39:02.058 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-19 22:39:02.059 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 31: firstCross = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", path + secondPlate))
+2026-12-19 22:39:02.193 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_20.har
+2026-12-19 22:39:02.194 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59R928308'
+2026-12-19 22:39:02.199 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 32: secondCross = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), other, "GET", path + firstPlate))
+2026-12-19 22:39:02.331 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_21.har
+2026-12-19 22:39:02.332 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59N705548'
+2026-12-19 22:39:02.334 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 33: verifyResponseStatusCode(firstCross, 200)
+2026-12-19 22:39:02.336 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 34: verifyResponseStatusCode(secondCross, 200)
+2026-12-19 22:39:02.338 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 35: assert NativeContext.data(firstCross) == []
+2026-12-19 22:39:02.339 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 36: assert NativeContext.data(secondCross) == []
+2026-12-19 22:39:02.340 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 37: qa.StepTrace.passed(4)
+2026-12-19 22:39:02.341 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-19 22:39:02.341 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 5: Finally
+2026-12-19 22:39:02.342 DEBUG _UC20_API_018_LichSuHaiKhachQaTachPhamVi - 1: NativeContext.finish(state, failure)
+2026-12-19 22:39:02.621 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59R928308 | Read fixture
+2026-12-19 22:39:02.904 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59R928308 | Read fixture
+2026-12-19 22:39:03.557 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+2026-12-19 22:39:03.915 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+2026-12-19 22:39:03.976 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi
+2026-12-19 22:39:06.515 INFO  com.kms.katalon.core.util.KeywordUtil    - Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.csv
+2026-12-19 22:39:06.516 INFO  com.kms.katalon.core.util.KeywordUtil    - Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.pdf
+2026-12-19 22:39:06.517 INFO  com.kms.katalon.core.util.KeywordUtil    - OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+2026-12-19 22:39:06.569 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-19 22:39:06.569 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan
+2026-12-19 22:39:06.569 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

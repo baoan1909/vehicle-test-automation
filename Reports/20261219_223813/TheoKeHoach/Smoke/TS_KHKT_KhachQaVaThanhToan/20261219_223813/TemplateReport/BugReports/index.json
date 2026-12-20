@@ -1,0 +1,23 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan",
+  "generatedAt": "2026-12-19T15:39:06.507951300Z",
+  "selection": "Fail, Not Executed, Suspended and Crashed; excludes Pass; preserves source verdict and normalized report status",
+  "count": 1,
+  "statusCounts": {
+    "Not Executed": 1
+  },
+  "reports": [
+    {
+      "bugId": "BUG_UC17_API_013",
+      "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "uc": "UC17",
+      "status": "Not Executed",
+      "finishedAt": "2026-12-19T15:38:29.621315700Z",
+      "source": "Katalon Studio",
+      "docx": "UC17/BUG_UC17_API_013.docx",
+      "evidence": "UC17/BUG_UC17_API_013.evidence.json",
+      "assets": []
+    }
+  ]
+}

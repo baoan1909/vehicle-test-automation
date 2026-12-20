@@ -1,0 +1,51 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC17_API_013",
+  "status": "Not Executed",
+  "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-19T15:39:06.498439200Z",
+  "result": {
+    "id": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "status": "NOT_EXECUTED",
+    "finishedAt": "2026-12-19T15:38:29.621315700Z",
+    "durationMs": 10,
+    "source": "Katalon Studio",
+    "cleanupFailures": [],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "HEADLESS_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.",
+  "stepResults": [],
+  "steps": [
+    "TC chưa được thực thi; không có thao tác đã chạy để tái hiện từ lượt này."
+  ],
+  "expected": "PENDING_PAYMENT trước trả; HELD sau trả; hủy chuyển CANCELLED và giải phóng vị trí.",
+  "actual": "TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Chọn vị trí còn trống.",
+      "Tạo đặt chỗ QA và kiểm tra trạng thái.",
+      "Ghi nhận tiền mặt giả lập cho hóa đơn QA.",
+      "Hủy trước sử dụng."
+    ],
+    "expectedResults": [
+      "PENDING_PAYMENT trước trả; HELD sau trả; hủy chuyển CANCELLED và giải phóng vị trí."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest6_20261220",
+  "generatedAt": "2026-12-20T06:35:55.002652700Z",
+  "selection": "Fail, Not Executed, Suspended and Crashed; excludes Pass; preserves source verdict and normalized report status",
+  "count": 3,
+  "statusCounts": {
+    "Fail": 3
+  },
+  "reports": [
+    {
+      "bugId": "BUG_UC16_API_011",
+      "testCaseId": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T06:30:33.472804300Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_011.docx",
+      "evidence": "UC16/BUG_UC16_API_011.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC16_API_013",
+      "testCaseId": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T06:30:39.453514400Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_013.docx",
+      "evidence": "UC16/BUG_UC16_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC17_API_013",
+      "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "uc": "UC17",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T06:30:52.434112500Z",
+      "source": "Katalon Studio",
+      "docx": "UC17/BUG_UC17_API_013.docx",
+      "evidence": "UC17/BUG_UC17_API_013.evidence.json",
+      "assets": []
+    }
+  ]
+}

@@ -1,0 +1,2357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_KHKT_KhachQaVaThanhToan" time="43.987" tests="12" passed="11" failures="0" errors="0" incompleted="0" skipped="1">
+   <testsuite name="TS_KHKT_KhachQaVaThanhToan" tests="12" passed="11" failures="0" errors="0" incompleted="0" skipped="1" time="43.987" timestamp="2026-12-19T15:38:19.989Z" hostname="baoan - BaoAn.lan" id="Test Suites/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261219_223813\\TheoKeHoach\\Smoke\\TS_KHKT_KhachQaVaThanhToan\\20261219_223813"/>
+         <property name="logFiles" value="C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261219_223813\\TheoKeHoach\\Smoke\\TS_KHKT_KhachQaVaThanhToan\\20261219_223813\\console0.log, C:\\DiskD\\test_automation\\VehicleManagement_Automation\\Reports\\20261219_223813\\TheoKeHoach\\Smoke\\TS_KHKT_KhachQaVaThanhToan\\20261219_223813\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="baoan - BaoAn.lan"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.7.0"/>
+         <property name="browser" value="Chrome 159.0.8154.108"/>
+         <property name="userFullName" value="Đỗ Bảo Ân"/>
+         <property name="hostAddress" value="192.168.1.95"/>
+         <property name="sessionId" value="dcc5393865c0accf93297e6b230ced04"/>
+         <property name="projectName" value="VehicleManagement_Automation"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac" time="6.984" classname="Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac" status="PASSED" tag="uc13,api,ownership,p1">
+         <system-out><![CDATA[19-12-2026T22:38:20 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac: Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC13_API_009_KhongDocXeNguoiKhac"): null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - spec = spec: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - f = fixtures: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - context = context: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:21 - [MESSAGE][INFO] - STEP 1: Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer.
+
+19-12-2026T22:38:21 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:21 - [TEST_STEP][PASSED] - path = expand("/people/customer-vehicles/${foreignVehicle}", context).toString(): VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:26 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:26 - [TEST_STEP][PASSED] - payload = Support.expand(null, context): null
+
+19-12-2026T22:38:26 - [TEST_STEP][PASSED] - request = NativeContext.request(findTestObject("API/UC13/TC_UC13_API_009_KhongDocXeNguoiKhac"), "customer", "GET", path, payload, null, Support.expand([:], context)): null
+
+19-12-2026T22:38:26 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:26 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:26 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:26 - [MESSAGE][INFO] - STEP 2: Gửi GET /people/customer-vehicles/${foreignVehicle}.
+
+19-12-2026T22:38:26 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:26 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC13_A...uoiKhac_0.har
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01'
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - NativeContext.trackUnexpectedCreation(fixtures, response, spec, path): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 3: Kiểm tra HTTP status của response bằng 403.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 403): Verify response status code successfully
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 4: Kiểm tra trường success trong response.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - assert message : "Response lỗi phải có message.": null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON.": null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 7: Đọc trường data của response.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - data = NativeContext.data(response): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac" time="0.543" classname="Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac" status="PASSED" tag="uc14,api,ownership,p1">
+         <system-out><![CDATA[19-12-2026T22:38:27 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac: Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_008_KhongDocVeNguoiKhac
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC14_API_008_KhongDocVeNguoiKhac"): null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - spec = spec: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - f = fixtures: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - context = context: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [MESSAGE][INFO] - STEP 1: Tạo request GET /access-control/subscriptions/${foreignSubscription} cho vai trò customer.
+
+19-12-2026T22:38:27 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:27 - [TEST_STEP][PASSED] - path = expand("/access-control/subscriptions/${foreignSubscription}", context).toString(): VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - payload = Support.expand(null, context): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - request = NativeContext.request(findTestObject("API/UC14/TC_UC14_API_008_KhongDocVeNguoiKhac"), "customer", "GET", path, payload, null, Support.expand([:], context)): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 2: Gửi GET /access-control/subscriptions/${foreignSubscription}.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC14_A...uoiKhac_1.har
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5'
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - NativeContext.trackUnexpectedCreation(fixtures, response, spec, path): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 3: Kiểm tra HTTP status của response bằng 403.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 403): Verify response status code successfully
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 4: Kiểm tra trường success trong response.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - assert message : "Response lỗi phải có message.": null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON.": null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 7: Đọc trường data của response.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - data = NativeContext.data(response): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac" time="0.754" classname="Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac" status="PASSED" tag="uc16,api,ownership,p1">
+         <system-out><![CDATA[19-12-2026T22:38:28 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac: Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_008_VeNguoiKhac
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC16_API_008_VeNguoiKhac"): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - spec = spec: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - f = fixtures: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - context = context: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 1: Tạo request POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote cho vai trò customer.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - path = expand("/access-control/subscriptions/me/${foreignSubscription}/renewal/quote", context).toString(): VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5 | Verify the local QA-owned fixture
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - payload = Support.expand(["ticketTypeId":"${ticketType}", "periodQuantity":1], context): VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - request = NativeContext.request(findTestObject("API/UC16/TC_UC16_API_008_VeNguoiKhac"), "customer", "POST", path, payload, null, Support.expand([:], context)): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 2: Gửi POST /access-control/subscriptions/me/${foreignSubscription}/renewal/quote.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - response = sendRequest(request): Send request successfully
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\TC_UC16_A...uoiKhac_2.har
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me/4030a84b-5af0-4b92-928d-3c71c77de0e5/renewal/quote'
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - NativeContext.trackUnexpectedCreation(fixtures, response, spec, path): null
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 3: Kiểm tra HTTP status của response bằng 403.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - verifyResponseStatusCode(response, 403): Verify response status code successfully
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [MESSAGE][INFO] - STEP 4: Kiểm tra trường success trong response.
+
+19-12-2026T22:38:28 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:28 - [TEST_STEP][PASSED] - verifyElementPropertyValue(response, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 5: Xác nhận response lỗi có trường message không rỗng.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - assert message : "Response lỗi phải có message.": null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 6: Xác nhận header Content-Type của response chứa application/json.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - assert header(response, "Content-Type").contains("application/json") : "API response phải là JSON.": null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 7: Đọc trường data của response.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - data = NativeContext.data(response): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac" time="0.517" classname="Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac" status="PASSED" tag="uc24,api,state_transition,p1">
+         <system-out><![CDATA[19-12-2026T22:38:29 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac: Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/API/TC_UC24_API_017_KhongDocHoaDonNguoiKhac
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC24_API_017_KhongDocHoaDonNguoiKhac"): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - spec = spec: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - fixtures = fixtures: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - f = fixtures: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - method = workflow.toString(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 1: Mở hóa đơn do khách QA thứ hai sở hữu và xác minh chủ hóa đơn đọc được.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - v = (qa.AcceptanceCustomerData.available()?.invoiceId) ? qa.AcceptanceCustomerData.invoice() : qa.LastUseCaseScenarios.invoice(f, 10000, true): VERIFY HTTP 200 /billing/invoices/7b7aba22-f750-4ffd-bbbe-ac737ff05a10 | Verify the invoice can be read by its QA owner
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/invoices/7b7aba22-f750-4ffd-bbbe-ac737ff05a10 | Verify the invoice can be read by its QA owner
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 2: Tạo request GET /billing/invoices/{v.invoiceId} cho vai trò customer.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - _native1 = NativeContext.request(findTestObject("API/Shared/" + "GET"), "customer", "GET", "/billing/invoices/" + invoiceId, null, null, [:]): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 3: Gửi GET /billing/invoices/{v.invoiceId}.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - _native2 = sendRequest(_native1): Send request successfully
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_3.har
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/billing/invoices/7b7aba22-f750-4ffd-bbbe-ac737ff05a10'
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - _native3 = NativeContext.wrap(_native2, "/billing/invoices/" + invoiceId): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - _native4 = NativeContext.original(_native3): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 4: Kiểm tra HTTP status của response bằng 403.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - verifyResponseStatusCode(_native4, 403): Verify response status code successfully
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (403 >= 200 && 403 < 300 && 403 != 204): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (403 == 401): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - else if (403 >= 400): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(5): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 5: Kiểm tra trường success trong response.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - verifyElementPropertyValue(_native4, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(5): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(6): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 6: Xác nhận response lỗi có trường message không rỗng.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - assert message : "Error response must have message.": null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(6): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.start(7): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - STEP 7: Đọc trường data của response.
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - data: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - qa.StepTrace.passed(7): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy" time="0.629" classname="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy" status="SKIPPED" tag="uc17,api,state_transition,p1">
+         <skipped message="Test was skipped"/>
+         <system-out><![CDATA[19-12-2026T22:38:29 - [TEST_CASE][SKIPPED] - Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy: 
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Start listener action : startCase: TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - if (skip): TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skippedReasons[testCaseId] = skip: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - context.skipThisTestCase(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - logInfo(skip): TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.
+
+19-12-2026T22:38:29 - [MESSAGE][INFO] - TEMP-SKIP-SEPAY: Test phụ thuộc tích hợp SePay được tạm bỏ qua theo yêu cầu; không đổi cấu hình SePay.
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Start listener action : finishCase: Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\BugReports\index.json
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - try: Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\BugReports\index.json
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:29 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\BugReports\index.json
+
+19-12-2026T22:38:30 - [MESSAGE][INFO] - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\BugReports\index.json]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet" time="1.793" classname="Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet" status="PASSED" tag="uc02,api,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:30 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet: Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet"): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:30 - [MESSAGE][INFO] - STEP 1: Đọc phiên của khách QA chưa có hồ sơ.
+
+19-12-2026T22:38:30 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - noProfile = AcceptanceCustomerData.require(NO_PROFILE): null
+
+19-12-2026T22:38:30 - [TEST_STEP][PASSED] - profileResponse = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), NO_PROFILE, "GET", "/iam/accounts/current-access")): Send request successfully
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_4.har
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/iam/accounts/current-access'
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyResponseStatusCode(profileResponse, 200): Verify response status code successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(profileResponse, "data.accountId", accountId): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(profileResponse, "data.onboardingRequired", true): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - STEP 2: Mở danh sách xe bằng phiên của khách chưa có hồ sơ.
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - missing = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), NO_PROFILE, "GET", "/people/customer-vehicles/me")): Send request successfully
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_5.har
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/me'
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyResponseStatusCode(missing, 403): Verify response status code successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(missing, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - assert status == 403: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - assert !(data(missing).containsKey("customerVehicleId")): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - STEP 3: Đọc hồ sơ khách QA đã gửi và đang chờ phê duyệt.
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - pending = AcceptanceCustomerData.require(PENDING): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - pendingResponse = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), PENDING, "GET", "/operations/approval-requests/customer-onboarding/me")): Send request successfully
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_6.har
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/operations/approval-requests/customer-onboarding/me'
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyResponseStatusCode(pendingResponse, 200): Verify response status code successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(pendingResponse, "data.request.approvalRequestId", approvalId): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(pendingResponse, "data.request.approvalRequestStatus", "PENDING"): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - STEP 4: Mở danh sách xe bằng phiên của khách đang chờ duyệt.
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - waiting = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), PENDING, "GET", "/people/customer-vehicles/me")): Send request successfully
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_7.har
+
+19-12-2026T22:38:31 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/me'
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyResponseStatusCode(waiting, 403): Verify response status code successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - verifyElementPropertyValue(waiting, "success", false): Verify element property value successfully
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - assert status == 403: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - assert !(data(waiting).containsKey("customerVehicleId")): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:31 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet" time="1.251" classname="Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet" status="PASSED" tag="uc11,api,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:32 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet: Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC11_API_019_ChanKichHoatKhachChoDuyet"): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:32 - [MESSAGE][INFO] - STEP 1: Đọc hồ sơ khách QA đang chờ qua tài khoản quản trị.
+
+19-12-2026T22:38:32 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - target = AcceptanceCustomerData.require(PENDING): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - path = "/people/customers/" + customerId: null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - read = NativeContext.request(findTestObject("API/Shared/GET"), "system_admin", "GET", path): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - before = sendRequest(read): Send request successfully
+
+19-12-2026T22:38:32 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_8.har
+
+19-12-2026T22:38:32 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907'
+
+19-12-2026T22:38:32 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - verifyResponseStatusCode(before, 200): Verify response status code successfully
+
+19-12-2026T22:38:32 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - original = NativeContext.data(before): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - assert customerId == customerId: null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - assert status != "ACTIVE" && approvalStatus != "APPROVED": null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:32 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:32 - [MESSAGE][INFO] - STEP 2: Yêu cầu kích hoạt chính khách QA đang chờ duyệt.
+
+19-12-2026T22:38:32 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - activate = NativeContext.request(findTestObject("API/Shared/PATCH"), "system_admin", "PATCH", path + "/activate"): null
+
+19-12-2026T22:38:32 - [TEST_STEP][PASSED] - denial = sendRequest(activate): Send request successfully
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\PATCH_9.har
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request PATCH \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907/activate'
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(denial, 400): Verify response status code successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - assert message.contains("Only APPROVED customer"): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - STEP 3: Đọc lại khách QA sau yêu cầu kích hoạt.
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - after = sendRequest(read): Send request successfully
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_10.har
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customers/d400892a-769c-41e0-ae92-e16de325f907'
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(after, 200): Verify response status code successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(after, "data.status", status): Verify element property value successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(after, "data.approvalStatus", approvalStatus): Verify element property value successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu" time="0.871" classname="Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu" status="PASSED" tag="uc14,api,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:33 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu: Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/API/TC_UC14_API_017_TuChoiDangKyXeKhacChu
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC14_API_017_TuChoiDangKyXeKhacChu"): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - STEP 1: Xác nhận xe QA khác tồn tại, và đọc danh sách vé của khách đang đăng nhập.
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - owner = AcceptanceCustomerData.require(): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - vehiclePath = "/people/customer-vehicles/" + vehicleId: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - ownRead = NativeContext.request(findTestObject("API/Shared/GET"), APPROVED, "GET", vehiclePath): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - owned = sendRequest(ownRead): Send request successfully
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_11.har
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01'
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(owned, 200): Verify response status code successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyElementPropertyValue(owned, "data.customerVehicleId", vehicleId): Verify element property value successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - tickets = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/access-control/subscriptions/me"): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - before = sendRequest(tickets): Send request successfully
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_12.har
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(before, 200): Verify response status code successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - previous = data(before).collect({ -> ... }): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - assert !(data(before).any({ -> ... })): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - STEP 2: Gửi biểu mẫu đăng ký hợp lệ về bãi và loại vé, dùng xe của khách QA khác.
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - type = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... }): VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - assert ticketTypeId: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - payload = ["customerVehicleId":vehicleId, "ticketTypeId":ticketTypeId, "parkingLotId":parkingLotId, "periodQuantity":1, "requestedEffectiveFrom":of("Asia/Ho_Chi_Minh")).toString(), ... ]: null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - create = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", "/access-control/subscriptions/me", payload): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - refused = sendRequest(create): Send request successfully
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\POST_13.har
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"customerVehicleId":"d6237ff3-5f71-409b-9ceb-0ecbb139cb01","ticketTypeId":"6199cadb-ca95-41e1-81ff-ef5b447c1cf8","parkingLotId":"4f1131b3-d9bd-4cae-90b7-baffe6fa1736","periodQuantity":1,"requestedEffectiveFrom":"2026-12-19","physicalCardRequested":false}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - if (statusCode == 201): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - verifyResponseStatusCode(refused, 400): Verify response status code successfully
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - assert message.contains("Customer vehicle does not belong to customer"): null
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [MESSAGE][INFO] - STEP 3: Đọc lại danh sách vé của khách vừa gửi yêu cầu.
+
+19-12-2026T22:38:33 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:33 - [TEST_STEP][PASSED] - after = sendRequest(tickets): Send request successfully
+
+19-12-2026T22:38:34 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_14.har
+
+19-12-2026T22:38:34 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/access-control/subscriptions/me'
+
+19-12-2026T22:38:34 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - verifyResponseStatusCode(after, 200): Verify response status code successfully
+
+19-12-2026T22:38:34 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - assert data(after).collect({ -> ... }) == previous: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - assert !(data(after).any({ -> ... })): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:34 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo" time="12.984" classname="Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo" status="PASSED" tag="uc02,ui,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:34 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo: Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC02_UI_008_KhachChuaHoanTatHoSo"): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - opened = false: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:34 - [MESSAGE][INFO] - STEP 1: Mở Chrome desktop và trang đăng nhập local.
+
+19-12-2026T22:38:34 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - alias = NO_PROFILE: null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - AcceptanceCustomerData.require(alias): null
+
+19-12-2026T22:38:34 - [TEST_STEP][PASSED] - NativeContext.frontend(id.toString()): null
+
+19-12-2026T22:38:35 - [TEST_STEP][PASSED] - NativeContext.configureDriver(): null
+
+19-12-2026T22:38:35 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+19-12-2026T22:38:35 - [MESSAGE][INFO] - Starting 'Chrome (headless)' driver
+
+19-12-2026T22:38:35 - [MESSAGE][INFO] - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+
+19-12-2026T22:38:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T22:38:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T22:38:38 - [TEST_STEP][PASSED] - opened = true: null
+
+19-12-2026T22:38:38 - [TEST_STEP][PASSED] - NativeContext.setViewport(1280, 900): Viewport is set to new size with width = 1280 and height = 900
+
+19-12-2026T22:38:39 - [MESSAGE][PASSED] - Viewport is set to new size with width = 1280 and height = 900
+
+19-12-2026T22:38:39 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/login"): Navigate to 'http://localhost:5173/login' successfully
+
+19-12-2026T22:38:39 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/login' successfully
+
+19-12-2026T22:38:39 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout()): Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+19-12-2026T22:38:41 - [MESSAGE][PASSED] - Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:41 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:41 - [MESSAGE][INFO] - STEP 2: Đăng nhập bằng tài khoản khách QA chưa hoàn tất hồ sơ.
+
+19-12-2026T22:38:41 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - account = NativeContext.account(alias): null
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - sendKeys(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString()): Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+19-12-2026T22:38:41 - [MESSAGE][PASSED] - Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString()): Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+19-12-2026T22:38:41 - [MESSAGE][PASSED] - Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+19-12-2026T22:38:41 - [TEST_STEP][PASSED] - click(findTestObject("WebUI/UC02/login/btn_DangNhap")): Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+19-12-2026T22:38:42 - [MESSAGE][PASSED] - Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - origin = Support.web(): null
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - deadline = System.nanoTime() + SECONDS.toNanos(Support.timeout()): null
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - authenticated = false: null
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - while (!(authenticated) && System.nanoTime() < deadline): null
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null): Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:42 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - if (!(authenticated)): Delayed 0.5 second(s)
+
+19-12-2026T22:38:42 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null): Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:42 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:42 - [TEST_STEP][PASSED] - if (!(authenticated)): Delayed 0.5 second(s)
+
+19-12-2026T22:38:43 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:43 - [TEST_STEP][PASSED] - authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null): Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:43 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:43 - [TEST_STEP][PASSED] - if (!(authenticated)): null
+
+19-12-2026T22:38:43 - [TEST_STEP][PASSED] - assert authenticated: null
+
+19-12-2026T22:38:43 - [TEST_STEP][PASSED] - navigateToUrl(origin + "/customer/profile"): Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:43 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:43 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForProfileStatus("Cần hoàn tất hồ sơ"): Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:43 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:44 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:44 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:44 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:44 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:44 - [TEST_STEP][PASSED] - verifyTextPresent("Cần hoàn tất hồ sơ", false): Text 'Cần hoàn tất hồ sơ' is present on page 
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Text 'Cần hoàn tất hồ sơ' is present on page 
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:45 - [MESSAGE][INFO] - STEP 3: Truy cập trực tiếp màn hình đăng ký vé của khách.
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/customer/subscriptions"): Navigate to 'http://localhost:5173/customer/subscriptions' successfully
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/subscriptions' successfully
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForPath("/"): Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - verifyMatch(getUrl(), ".*/(?:[?#].*)?$", true): Actual text 'http://localhost:5173/' and expected text '.*/(?:[?#].*)?$' are matched  using regular expression
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:5173/'
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - Actual text 'http://localhost:5173/' and expected text '.*/(?:[?#].*)?$' are matched  using regular expression
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:45 - [MESSAGE][INFO] - STEP 4: Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.
+
+19-12-2026T22:38:45 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:45 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/customer/profile"): Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForProfileStatus("Cần hoàn tất hồ sơ"): Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - verifyTextPresent("Cần hoàn tất hồ sơ", false): Text 'Cần hoàn tất hồ sơ' is present on page 
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - Text 'Cần hoàn tất hồ sơ' is present on page 
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:46 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - try: Browser is closed
+
+19-12-2026T22:38:46 - [TEST_STEP][PASSED] - if (opened): Browser is closed
+
+19-12-2026T22:38:47 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet" time="9.115" classname="Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet" status="PASSED" tag="uc02,ui,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:47 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet: Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - nativeState = NativeContext.begin("TC_UC02_UI_009_KhachDangChoDuyet"): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - nativeFailure = null: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - opened = false: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:47 - [MESSAGE][INFO] - STEP 1: Mở Chrome desktop và trang đăng nhập local.
+
+19-12-2026T22:38:47 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - alias = PENDING: null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - AcceptanceCustomerData.require(alias): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - NativeContext.frontend(id.toString()): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - NativeContext.configureDriver(): null
+
+19-12-2026T22:38:47 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+19-12-2026T22:38:47 - [MESSAGE][INFO] - Starting 'Chrome (headless)' driver
+
+19-12-2026T22:38:47 - [MESSAGE][INFO] - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+
+19-12-2026T22:38:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+19-12-2026T22:38:48 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+19-12-2026T22:38:48 - [TEST_STEP][PASSED] - opened = true: null
+
+19-12-2026T22:38:48 - [TEST_STEP][PASSED] - NativeContext.setViewport(1280, 900): Viewport is set to new size with width = 1280 and height = 900
+
+19-12-2026T22:38:48 - [MESSAGE][PASSED] - Viewport is set to new size with width = 1280 and height = 900
+
+19-12-2026T22:38:48 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/login"): Navigate to 'http://localhost:5173/login' successfully
+
+19-12-2026T22:38:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/login' successfully
+
+19-12-2026T22:38:49 - [TEST_STEP][PASSED] - waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout()): Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+19-12-2026T22:38:50 - [MESSAGE][PASSED] - Object 'Object Repository/WebUI/UC02/login/input_EmailDangNhap' is visible
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:50 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:50 - [MESSAGE][INFO] - STEP 2: Đăng nhập bằng tài khoản khách QA đang chờ duyệt.
+
+19-12-2026T22:38:50 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - account = NativeContext.account(alias): null
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - sendKeys(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString()): Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+19-12-2026T22:38:50 - [MESSAGE][PASSED] - Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_EmailDangNhap'
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString()): Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+19-12-2026T22:38:50 - [MESSAGE][PASSED] - Keys '••••••••' sent to object: 'Object Repository/WebUI/UC02/login/input_MatKhauDangNhap'
+
+19-12-2026T22:38:50 - [TEST_STEP][PASSED] - click(findTestObject("WebUI/UC02/login/btn_DangNhap")): Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+19-12-2026T22:38:51 - [MESSAGE][PASSED] - Object: 'Object Repository/WebUI/UC02/login/btn_DangNhap' is clicked on
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - origin = Support.web(): null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - deadline = System.nanoTime() + SECONDS.toNanos(Support.timeout()): null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - authenticated = false: null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - while (!(authenticated) && System.nanoTime() < deadline): null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null): Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:51 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - if (!(authenticated)): Delayed 0.5 second(s)
+
+19-12-2026T22:38:51 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - authenticated = executeJavaScript("return location.origin === " + JSON.toJson(origin) + " && location.pathname !== \"/login\" && Object.keys(sessionStorage).some(k => k.startsWith(\"oidc.user:\"));", null): Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:51 - [MESSAGE][PASSED] - Execute JavaScript 'return location.origin === "http://localhost:5173" && location.pathname !== "/login" && Object.keys(sessionStorage).some(k => k.startsWith("oidc.user:"));' successfully
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - if (!(authenticated)): null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - assert authenticated: null
+
+19-12-2026T22:38:51 - [TEST_STEP][PASSED] - navigateToUrl(origin + "/customer/profile"): Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:52 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:52 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForProfileStatus("Hồ sơ đang chờ duyệt"): Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:52 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:52 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:52 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:53 - [TEST_STEP][PASSED] - verifyTextPresent("Hồ sơ đang chờ duyệt", false): Text 'Hồ sơ đang chờ duyệt' is present on page 
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - Text 'Hồ sơ đang chờ duyệt' is present on page 
+
+19-12-2026T22:38:53 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:53 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:53 - [MESSAGE][INFO] - STEP 3: Truy cập trực tiếp màn hình đăng ký vé của khách.
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:53 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/customer/subscriptions"): Navigate to 'http://localhost:5173/customer/subscriptions' successfully
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/subscriptions' successfully
+
+19-12-2026T22:38:53 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForPath("/"): Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:53 - [MESSAGE][PASSED] - Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Execute JavaScript 'return location.pathname === arguments[0];' successfully
+
+19-12-2026T22:38:54 - [TEST_STEP][PASSED] - verifyMatch(getUrl(), ".*/(?:[?#].*)?$", true): Actual text 'http://localhost:5173/' and expected text '.*/(?:[?#].*)?$' are matched  using regular expression
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Current window's url is: 'http://localhost:5173/'
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Actual text 'http://localhost:5173/' and expected text '.*/(?:[?#].*)?$' are matched  using regular expression
+
+19-12-2026T22:38:54 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:54 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:54 - [MESSAGE][INFO] - STEP 4: Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:54 - [TEST_STEP][PASSED] - navigateToUrl(Support.web() + "/customer/profile"): Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:5173/customer/profile' successfully
+
+19-12-2026T22:38:54 - [TEST_STEP][PASSED] - AcceptanceCustomerData.waitForProfileStatus("Hồ sơ đang chờ duyệt"): Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:54 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - Delayed 0.5 second(s)
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - Execute JavaScript 'return [...document.querySelectorAll("h2")].some(heading => heading.textContent.trim() === arguments[0] && heading.getClientRects().length > 0);' successfully
+
+19-12-2026T22:38:55 - [TEST_STEP][PASSED] - verifyTextPresent("Hồ sơ đang chờ duyệt", false): Text 'Hồ sơ đang chờ duyệt' is present on page 
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - Text 'Hồ sơ đang chờ duyệt' is present on page 
+
+19-12-2026T22:38:55 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:55 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:55 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:55 - [TEST_STEP][PASSED] - try: Browser is closed
+
+19-12-2026T22:38:55 - [TEST_STEP][PASSED] - if (opened): Browser is closed
+
+19-12-2026T22:38:56 - [MESSAGE][PASSED] - Browser is closed
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - NativeContext.finish(nativeState, nativeFailure): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut" time="1.295" classname="Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut" status="PASSED" tag="uc17,api,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:56 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut: Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC17_API_016_GiuChoTamMuoiPhut"): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - failure = null: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - STEP 1: Chọn khu đang nhận đặt chỗ và còn sức chứa cho xe QA.
+
+19-12-2026T22:38:56 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - loopback = ["localhost", "127.0.0.1"]: null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - assert loopback.contains(host): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - UseCaseScenarios.requireFees("RESERVATION_PREPAYMENT"): VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - lot = UseCaseData.publicLot(): VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - vehicleType = UseCaseData.vehicleType(): VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking-lots | Read fixture
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - path = "/public/parking/reservations/options?" + Support.query(["parkingLotId":parkingLotId, "vehicleTypeId":vehicleTypeId]): null
+
+19-12-2026T22:38:56 - [TEST_STEP][PASSED] - available = list("anonymous", path).findAll({ -> ... }): VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+19-12-2026T22:38:56 - [MESSAGE][INFO] - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - option = available.find({ -> ... }): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - if (!(option)): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - STEP 2: Gửi đặt chỗ QA với chấp nhận chính sách.
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - input = ["parkingLotId":parkingLotId, "zoneId":zoneId, "vehicleTypeId":vehicleTypeId, "parkingSpaceId":((option.trackingMode == SPACE)) ? option.spaces.first().parkingSpaceId : null, ... ]: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - create = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", "/parking/reservations", input): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - before = Instant.now(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - creation = sendRequest(create): Send request successfully
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\POST_15.har
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --request POST \
+  --data '{"parkingLotId":"4f1131b3-d9bd-4cae-90b7-baffe6fa1736","zoneId":"a79e0690-6655-468e-b80d-1ffd6bf55256","vehicleTypeId":"b2a0997e-2cf1-460b-89bf-aba233565222","licensePlate":"59H687181","policyAccepted":true}' \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  --header 'Content-Type: application/json' \
+  'http://localhost:8080/vehicle-management/api/parking/reservations'
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - after = Instant.now(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyResponseStatusCode(creation, 201): Verify response status code successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - created = NativeContext.data(creation): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert reservationId && invoiceId: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyElementPropertyValue(creation, "data.status", "PENDING_PAYMENT"): Verify element property value successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - STEP 3: Đọc lại đặt chỗ và hóa đơn bằng tài khoản sở hữu.
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - get = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/parking/reservations/" + reservationId): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - reservation = sendRequest(get): Send request successfully
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_16.har
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/parking/reservations/3f3d3355-8ae3-452f-a61e-c42164bf979d'
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyResponseStatusCode(reservation, 200): Verify response status code successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyElementPropertyValue(reservation, "data.status", "PENDING_PAYMENT"): Verify element property value successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - pending = NativeContext.data(reservation): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - expires = toString()).toInstant(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert !(expires.isBefore(before.plusSeconds(599))): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert !(expires.isAfter(after.plusSeconds(601))): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert checkInDeadline == null: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - getInvoice = NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", "/billing/invoices/" + invoiceId): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - invoice = sendRequest(getInvoice): Send request successfully
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_17.har
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/billing/invoices/d3569008-cf2d-41e9-9afb-4bea63c55f88'
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyResponseStatusCode(invoice, 200): Verify response status code successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - verifyElementPropertyValue(invoice, "data.status", "UNPAID"): Verify element property value successfully
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - Verify element property value successfully
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - Finally: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi" time="6.429" classname="Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi" status="PASSED" tag="uc20,api,acceptance">
+         <system-out><![CDATA[19-12-2026T22:38:57 - [TEST_CASE][PASSED] - Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi: Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - Start listener action : startCase: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - starts[testCaseId] = System.nanoTime(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - LAST_RESULTS.remove(testCaseId): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - spec = cases().find({ -> ... }): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - skip = (spec) ? qa.QaPrerequisites.skipReason(spec) : null: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - if (skip): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - state = NativeContext.begin("TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi"): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - failure = null: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - try: qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.start(1): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - STEP 1: Đọc lại vé và xe đang hoạt động của hai khách QA.
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - first = UseCaseScenarios.activeOwnedSubscription(true): VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - fixture = AcceptanceCustomerData.require(): null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - other = APPROVED: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - otherTicket = UseCaseScenarios.expect(other, "GET", "/access-control/subscriptions/" + subscriptionId): VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/4030a84b-5af0-4b92-928d-3c71c77de0e5
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - otherVehicle = UseCaseScenarios.expect(other, "GET", "/people/customer-vehicles/" + vehicleId): VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - VERIFY HTTP 200 /people/customer-vehicles/d6237ff3-5f71-409b-9ceb-0ecbb139cb01
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - second = ["id":subscriptionId, "data":otherTicket, "vehicle":["data":otherVehicle]]: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert id != id && customerVehicleId == vehicleId: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert status == "ACTIVE" && status == "ACTIVE": null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - assert licensePlate != licensePlate: null
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.passed(1): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - qa.StepTrace.start(2): qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [MESSAGE][INFO] - STEP 2: Ghi nhận xe vào rồi ra theo vé của từng khách QA.
+
+19-12-2026T22:38:57 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:38:57 - [TEST_STEP][PASSED] - one = UseCaseScenarios.admission(fixtures, first): VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+19-12-2026T22:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/qr
+
+19-12-2026T22:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+19-12-2026T22:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+19-12-2026T22:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+19-12-2026T22:38:58 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+19-12-2026T22:38:59 - [TEST_STEP][PASSED] - two = UseCaseScenarios.admission(fixtures, second, other): VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 200 /access-control/subscriptions/me/4030a84b-5af0-4b92-928d-3c71c77de0e5/qr
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+19-12-2026T22:38:59 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 201 /parking/parking-sessions/check-in
+
+19-12-2026T22:39:00 - [TEST_STEP][PASSED] - UseCaseScenarios.checkout(one): VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+
+19-12-2026T22:39:00 - [TEST_STEP][PASSED] - UseCaseScenarios.checkout(two): VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/zones | Read fixture
+
+19-12-2026T22:39:00 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/gates | Read fixture
+
+19-12-2026T22:39:01 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/lanes | Read fixture
+
+19-12-2026T22:39:01 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions/check-out | Complete isolated QA subscription session
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - assert id && id && id != id: null
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.passed(2): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:01 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - qa.StepTrace.start(3): qa.StepTrace.start is PASSED
+
+19-12-2026T22:39:01 - [MESSAGE][INFO] - STEP 3: Đọc lịch sử mới của mỗi khách theo chính biển số của mình.
+
+19-12-2026T22:39:01 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - path = "/parking/parking-sessions/me?keyword=": null
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - firstPlate = Support.encode(licensePlate.toString()): null
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - secondPlate = Support.encode(licensePlate.toString()): null
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - firstOwn = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", path + firstPlate)): Send request successfully
+
+19-12-2026T22:39:01 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_18.har
+
+19-12-2026T22:39:01 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59N705548'
+
+19-12-2026T22:39:01 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:39:01 - [TEST_STEP][PASSED] - secondOwn = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), other, "GET", path + secondPlate)): Send request successfully
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_19.har
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59R928308'
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - verifyResponseStatusCode(firstOwn, 200): Verify response status code successfully
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - verifyResponseStatusCode(secondOwn, 200): Verify response status code successfully
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - assert data(firstOwn).any({ -> ... }): null
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - assert data(secondOwn).any({ -> ... }): null
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(3): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.start(4): qa.StepTrace.start is PASSED
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - STEP 4: Tìm biển số của khách còn lại bằng phiên của từng tài khoản.
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - qa.StepTrace.start is PASSED
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - firstCross = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), "customer", "GET", path + secondPlate)): Send request successfully
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_20.har
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59R928308'
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - secondCross = sendRequest(NativeContext.request(findTestObject("API/Shared/GET"), other, "GET", path + firstPlate)): Send request successfully
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\requests\main\GET_21.har
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - cURL Command:
+curl \
+  --location \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer ••••••••' \
+  'http://localhost:8080/vehicle-management/api/parking/parking-sessions/me?keyword=59N705548'
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Send request successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - verifyResponseStatusCode(firstCross, 200): Verify response status code successfully
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - verifyResponseStatusCode(secondCross, 200): Verify response status code successfully
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - Verify response status code successfully
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - assert NativeContext.data(firstCross) == []: null
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - assert NativeContext.data(secondCross) == []: null
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - qa.StepTrace.passed(4): qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:02 - [MESSAGE][PASSED] - qa.StepTrace.passed is PASSED
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - Finally: VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+
+19-12-2026T22:39:02 - [TEST_STEP][PASSED] - NativeContext.finish(state, failure): VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59R928308 | Read fixture
+
+19-12-2026T22:39:02 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59R928308 | Read fixture
+
+19-12-2026T22:39:03 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+
+19-12-2026T22:39:03 - [MESSAGE][INFO] - VERIFY HTTP 200 /parking/parking-sessions?keyword=59N705548 | Read fixture
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - Start listener action : finishCase: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - path = testCaseId: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - started = (starts.remove(path)) ? starts.remove(path) : java.lang.System.nanoTime(): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - observed = (qa.NativeContext.LAST_RESULTS[path]) ? qa.NativeContext.LAST_RESULTS[path] : (qa.Automation.LAST_RESULTS[path]) ? qa.Automation.LAST_RESULTS[path] : [:]: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - skipped = skippedReasons[path]: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - result = ["id":tokenize("/").last(), "testCaseId":path, "status":(skipped) ? NOT_EXECUTED : context.testCaseStatus, "detail":Support.redact((skipped) ? skipped : (context.message) ? context.message : (observed.detail) ? observed.detail : ), ... ]: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - results.add(result): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - try: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - reportPath = getReportFolder(): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - Support.check(reportPath.trim(), "Katalon has not supplied a report folder for this execution."): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - reportRoot = new java.io.File(reportPath): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - evidence = new java.io.File(reportRoot, TemplateReport/execution-results.json): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - parentFile.mkdirs(): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - evidence.setText(JSON.toJson(["suiteId":suiteId, "cases":results]), "UTF-8"): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - exported = BugReport.exportResults(path, [result], new java.io.File(reportRoot, TemplateReport/BugReports)): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - if (BugReport.shouldExport(result) && count): null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[19-12-2026T22:38:20 - [TEST_STEP][PASSED] - Start listener action : startSuite: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - suiteId = testSuiteId: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - results = []: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - starts = [:]: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - skippedReasons = [:]: null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+19-12-2026T22:38:20 - [TEST_STEP][PASSED] - LAST_RESULTS.clear(): null
+
+19-12-2026T22:38:19 - [TEST_SUITE][PASSED] - TS_KHKT_KhachQaVaThanhToan: null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - Start listener action : exportTemplate: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - skippedReasons.each({ java.lang.String path, java.lang.String reason -> ... }): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - if (enabled == false || results.isEmpty()): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - try: OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - output = new java.io.File(com.kms.katalon.core.configuration.RunConfiguration.getReportFolder(), TemplateReport): null
+
+19-12-2026T22:39:03 - [TEST_STEP][PASSED] - exported = TemplateReport.exportResults(testSuiteId, results, output): null
+
+19-12-2026T22:39:06 - [TEST_STEP][PASSED] - logInfo("Template CSV: " + csv): Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.csv
+
+19-12-2026T22:39:06 - [MESSAGE][INFO] - Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.csv
+
+19-12-2026T22:39:06 - [TEST_STEP][PASSED] - logInfo("Template PDF: " + pdf): Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.pdf
+
+19-12-2026T22:39:06 - [MESSAGE][INFO] - Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261219_223813\TheoKeHoach\Smoke\TS_KHKT_KhachQaVaThanhToan\20261219_223813\TemplateReport\TestCases.pdf
+
+19-12-2026T22:39:06 - [TEST_STEP][PASSED] - if (latestPdf): OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+
+19-12-2026T22:39:06 - [MESSAGE][INFO] - OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

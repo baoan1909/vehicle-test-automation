@@ -1,0 +1,146 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_TongHop",
+  "generatedAt": "2026-12-19T09:54:03.640310700Z",
+  "selection": "Fail, Not Executed, Suspended and Crashed; excludes Pass; preserves source verdict and normalized report status",
+  "count": 12,
+  "statusCounts": {
+    "Suspended": 9,
+    "Fail": 2,
+    "Not Executed": 1
+  },
+  "reports": [
+    {
+      "bugId": "BUG_UC07_API_006",
+      "testCaseId": "TC_UC07_API_006_ChanDocBaiNgoaiPhanCong",
+      "uc": "UC07",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:17.204317300Z",
+      "source": "Katalon Studio",
+      "docx": "UC07/BUG_UC07_API_006.docx",
+      "evidence": "UC07/BUG_UC07_API_006.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC11_API_013",
+      "testCaseId": "TC_UC11_API_013_BaiNgoaiPhamVi",
+      "uc": "UC11",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:18.699324600Z",
+      "source": "Katalon Studio",
+      "docx": "UC11/BUG_UC11_API_013.docx",
+      "evidence": "UC11/BUG_UC11_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC13_API_009",
+      "testCaseId": "TC_UC13_API_009_KhongDocXeNguoiKhac",
+      "uc": "UC13",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:20.469777200Z",
+      "source": "Katalon Studio",
+      "docx": "UC13/BUG_UC13_API_009.docx",
+      "evidence": "UC13/BUG_UC13_API_009.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC14_API_008",
+      "testCaseId": "TC_UC14_API_008_KhongDocVeNguoiKhac",
+      "uc": "UC14",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:45:07.458747100Z",
+      "source": "Katalon Studio",
+      "docx": "UC14/BUG_UC14_API_008.docx",
+      "evidence": "UC14/BUG_UC14_API_008.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC16_API_008",
+      "testCaseId": "TC_UC16_API_008_VeNguoiKhac",
+      "uc": "UC16",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:20.942066400Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_008.docx",
+      "evidence": "UC16/BUG_UC16_API_008.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC16_API_013",
+      "testCaseId": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-19T09:45:13.090778900Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_013.docx",
+      "evidence": "UC16/BUG_UC16_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC17_API_013",
+      "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "uc": "UC17",
+      "status": "Not Executed",
+      "finishedAt": "2026-12-19T09:45:21.701582100Z",
+      "source": "Katalon Studio",
+      "docx": "UC17/BUG_UC17_API_013.docx",
+      "evidence": "UC17/BUG_UC17_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC18_API_016",
+      "testCaseId": "TC_UC18_API_016_GiuChoVaoVaHuy",
+      "uc": "UC18",
+      "status": "Fail",
+      "finishedAt": "2026-12-19T09:45:23.191899400Z",
+      "source": "Katalon Studio",
+      "docx": "UC18/BUG_UC18_API_016.docx",
+      "evidence": "UC18/BUG_UC18_API_016.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC20_API_015",
+      "testCaseId": "TC_UC20_API_015_BaiNgoaiPhamVi",
+      "uc": "UC20",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:19.581366500Z",
+      "source": "Katalon Studio",
+      "docx": "UC20/BUG_UC20_API_015.docx",
+      "evidence": "UC20/BUG_UC20_API_015.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC24_API_015",
+      "testCaseId": "TC_UC24_API_015_BaiNgoaiScope",
+      "uc": "UC24",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:19.927248900Z",
+      "source": "Katalon Studio",
+      "docx": "UC24/BUG_UC24_API_015.docx",
+      "evidence": "UC24/BUG_UC24_API_015.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC24_API_017",
+      "testCaseId": "TC_UC24_API_017_KhongDocHoaDonNguoiKhac",
+      "uc": "UC24",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:50:21.589934Z",
+      "source": "Katalon Studio",
+      "docx": "UC24/BUG_UC24_API_017.docx",
+      "evidence": "UC24/BUG_UC24_API_017.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC25_API_011",
+      "testCaseId": "TC_UC25_API_011_BaiNgoaiPhamVi",
+      "uc": "UC25",
+      "status": "Suspended",
+      "finishedAt": "2026-12-19T09:47:58.975345300Z",
+      "source": "Katalon Studio",
+      "docx": "UC25/BUG_UC25_API_011.docx",
+      "evidence": "UC25/BUG_UC25_API_011.evidence.json",
+      "assets": []
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC17_API_013",
+  "status": "Fail",
+  "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+  "scope": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-20T02:54:18.794390300Z",
+  "result": {
+    "id": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-20T02:54:18.675882500Z",
+    "durationMs": 2812,
+    "source": "Katalon Studio",
+    "cleanupFailures": [
+      "reservation: cleanup request failed"
+    ],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "CHROME_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy FAILED.\nReason:\njava.lang.AssertionError: Payment must hold the chosen space.. Expression: (held.status == HELD)\r\n\tat Script375143786219788.run(Script375143786219788.groovy:86)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1220_6.run(S1220_6.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Tạo đặt chỗ QA.",
+      "expected": "Tạo đặt chỗ QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 407
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu.",
+      "expected": "Trạng thái PENDING_PAYMENT; hạn chờ 10 phút, tính trong khoảng thời gian gửi và nhận yêu cầu.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 92
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 108
+    },
+    {
+      "number": 4,
+      "plannedNumber": 4,
+      "details": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA.",
+      "expected": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 1642
+    },
+    {
+      "number": 5,
+      "plannedNumber": 5,
+      "details": "Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi.",
+      "expected": "Trạng thái HELD; hạn vào bãi đúng 60 phút sau thời điểm thanh toán.",
+      "status": "FAILED",
+      "actual": "Payment must hold the chosen space.. Expression: (held.status == HELD)",
+      "durationMs": 89
+    },
+    {
+      "number": 6,
+      "plannedNumber": 6,
+      "details": "Hủy đặt chỗ QA chưa sử dụng.",
+      "expected": "Hủy đặt chỗ QA chưa sử dụng thành công; dữ liệu trả về sẵn sàng cho TC.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 5 không Pass."
+    },
+    {
+      "number": 7,
+      "plannedNumber": 7,
+      "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+      "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 5 không Pass."
+    }
+  ],
+  "steps": [
+    "Tạo đặt chỗ QA. [Pass]",
+    "Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu. [Pass]",
+    "Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel. [Pass]",
+    "Ghi nhận thanh toán tiền mặt cho hóa đơn QA. [Pass]",
+    "Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi. [Fail]"
+  ],
+  "expected": "Trạng thái HELD; hạn vào bãi đúng 60 phút sau thời điểm thanh toán.\nCleanup hoàn tất và xác nhận tài nguyên QA đã về trạng thái yêu cầu, không còn lỗi dọn dữ liệu.",
+  "actual": "Step 5: Payment must hold the chosen space.. Expression: (held.status == HELD)",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/CustomerReservationController.java",
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/PublicCustomerReservationController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Chọn vị trí còn trống.",
+      "Tạo đặt chỗ QA và kiểm tra trạng thái.",
+      "Ghi nhận tiền mặt giả lập cho hóa đơn QA.",
+      "Hủy trước sử dụng."
+    ],
+    "expectedResults": [
+      "PENDING_PAYMENT trước trả; HELD sau trả; hủy chuyển CANCELLED và giải phóng vị trí."
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "scope": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong",
+  "generatedAt": "2026-12-20T03:06:16.793999900Z",
+  "selection": "Fail, Not Executed, Suspended and Crashed; excludes Pass; preserves source verdict and normalized report status",
+  "count": 6,
+  "statusCounts": {
+    "Fail": 6
+  },
+  "reports": [
+    {
+      "bugId": "BUG_UC07_UI_004",
+      "testCaseId": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+      "uc": "UC07",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T03:02:19.841330800Z",
+      "source": "Katalon Studio",
+      "docx": "UC07/BUG_UC07_UI_004.docx",
+      "evidence": "UC07/BUG_UC07_UI_004.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC16_API_011",
+      "testCaseId": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T02:54:08.748783700Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_011.docx",
+      "evidence": "UC16/BUG_UC16_API_011.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC16_API_013",
+      "testCaseId": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "uc": "UC16",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T02:54:10.343097400Z",
+      "source": "Katalon Studio",
+      "docx": "UC16/BUG_UC16_API_013.docx",
+      "evidence": "UC16/BUG_UC16_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC17_API_013",
+      "testCaseId": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "uc": "UC17",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T02:54:18.675882500Z",
+      "source": "Katalon Studio",
+      "docx": "UC17/BUG_UC17_API_013.docx",
+      "evidence": "UC17/BUG_UC17_API_013.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC17_UI_005",
+      "testCaseId": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+      "uc": "UC17",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T03:00:59.701473300Z",
+      "source": "Katalon Studio",
+      "docx": "UC17/BUG_UC17_UI_005.docx",
+      "evidence": "UC17/BUG_UC17_UI_005.evidence.json",
+      "assets": []
+    },
+    {
+      "bugId": "BUG_UC23_API_016",
+      "testCaseId": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+      "uc": "UC23",
+      "status": "Fail",
+      "finishedAt": "2026-12-20T03:00:19.022044100Z",
+      "source": "Katalon Studio",
+      "docx": "UC23/BUG_UC23_API_016.docx",
+      "evidence": "UC23/BUG_UC23_API_016.evidence.json",
+      "assets": []
+    }
+  ]
+}

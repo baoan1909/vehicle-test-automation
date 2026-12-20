@@ -1,0 +1,664 @@
+2026-12-20 13:29:48.332 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\baoan\.katalon\packages\KS-11.7.0\configuration\org.eclipse.osgi\166\0\.cp\resources\logback\logback-execution.xml
+2026-12-20 13:29:48.374 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\DiskD\test_automation\VehicleManagement_Automation\Include\config\log.properties
+2026-12-20 13:29:51.287 WARN  c.k.execution.application.ExecutionMain  - No AI service configuration provided, skipping AI service initialization
+2026-12-20 13:29:51.359 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest6_20261220
+2026-12-20 13:29:51.546 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Đỗ Bảo Ân
+2026-12-20 13:29:51.548 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = VehicleManagement_Automation
+2026-12-20 13:29:51.550 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = baoan - BaoAn.lan
+2026-12-20 13:29:51.550 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-12-20 13:29:51.551 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.95
+2026-12-20 13:29:51.552 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.7.0
+2026-12-20 13:29:52.517 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:29:52.519 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan
+2026-12-20 13:29:54.777 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 1: nativeState = NativeContext.begin("TC_UC16_API_011_ChiGiaHanSauThanhToan")
+2026-12-20 13:29:54.995 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 2: spec = spec
+2026-12-20 13:29:55.002 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 3: fixtures = fixtures
+2026-12-20 13:29:55.005 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 4: f = fixtures
+2026-12-20 13:29:55.010 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 5: nativeFailure = null
+2026-12-20 13:29:55.015 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 6: try
+2026-12-20 13:29:55.021 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 1: qa.StepTrace.start(1)
+2026-12-20 13:29:55.111 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Kiểm tra cấu hình phí bắt buộc đã tồn tại.
+2026-12-20 13:29:55.115 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:29:55.121 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 2: UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL")
+2026-12-20 13:30:21.729 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+2026-12-20 13:30:21.860 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 3: qa.StepTrace.passed(1)
+2026-12-20 13:30:21.937 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:21.942 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 4: qa.StepTrace.start(2)
+2026-12-20 13:30:21.963 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.
+2026-12-20 13:30:21.964 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:21.974 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 5: s = UseCaseScenarios.activeOwnedSubscription()
+2026-12-20 13:30:26.266 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+2026-12-20 13:30:26.470 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+2026-12-20 13:30:26.482 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 6: qa.StepTrace.passed(2)
+2026-12-20 13:30:26.486 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:26.488 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 7: qa.StepTrace.start(3)
+2026-12-20 13:30:26.502 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Tạo vé thuộc tài khoản kiểm thử.
+2026-12-20 13:30:26.504 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:26.508 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 8: before = UseCaseScenarios.ownSubscription(id.toString())
+2026-12-20 13:30:26.692 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+2026-12-20 13:30:26.705 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 9: qa.StepTrace.passed(3)
+2026-12-20 13:30:26.711 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:26.716 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 10: qa.StepTrace.start(4)
+2026-12-20 13:30:26.734 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Kiểm tra bảng giá gia hạn đang hiệu lực.
+2026-12-20 13:30:26.737 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:26.742 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 11: request = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]
+2026-12-20 13:30:27.162 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:30:27.775 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:30:27.792 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 12: UseCaseScenarios.requireRenewalPrice(before, ticketTypeId.toString())
+2026-12-20 13:30:28.295 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-07-17 | Read fixture
+2026-12-20 13:30:28.862 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+2026-12-20 13:30:28.977 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 13: qa.StepTrace.passed(4)
+2026-12-20 13:30:28.990 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:28.996 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 14: qa.StepTrace.start(5)
+2026-12-20 13:30:29.024 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.
+2026-12-20 13:30:29.027 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:29.034 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 15: _native1 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/access-control/subscriptions/me/" + id + "/renewal", request, null, [:])
+2026-12-20 13:30:30.583 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 16: qa.StepTrace.passed(5)
+2026-12-20 13:30:30.589 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:30.591 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 17: qa.StepTrace.start(6)
+2026-12-20 13:30:30.598 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 6: Gửi POST /access-control/subscriptions/me/{s.id}/renewal.
+2026-12-20 13:30:30.599 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:30.601 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 18: _native2 = sendRequest(_native1)
+2026-12-20 13:30:32.958 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_0.har
+2026-12-20 13:30:33.052 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\r\n  --header 'Content-Type: application/json' \\n  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+2026-12-20 13:30:33.156 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 19: _native3 = NativeContext.wrap(_native2, "/access-control/subscriptions/me/" + id + "/renewal")
+2026-12-20 13:30:33.189 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 20: _native5 = NativeContext.original(_native3)
+2026-12-20 13:30:33.193 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 21: qa.StepTrace.passed(6)
+2026-12-20 13:30:33.197 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:33.200 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 22: qa.StepTrace.start(7)
+2026-12-20 13:30:33.204 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 7: Kiểm tra HTTP status của response bằng 201.
+2026-12-20 13:30:33.205 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:33.206 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 23: verifyResponseStatusCode(_native5, 201)
+2026-12-20 13:30:33.275 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Expected status code is '201' but actual status code is '409'
+2026-12-20 13:30:33.289 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+2026-12-20 13:30:33.295 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 7: catch (Throwable problem)
+2026-12-20 13:30:33.298 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 1: nativeFailure = problem
+2026-12-20 13:30:33.302 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 2: throw NativeContext.failure(problem)
+2026-12-20 13:30:33.355 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 8: Finally
+2026-12-20 13:30:33.361 DEBUG t.TC_UC16_API_011_ChiGiaHanSauThanhToan  - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-20 13:30:33.425 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script800712912707501.run(Script800712912707501.groovy:53)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-20 13:30:36.184 INFO  com.kms.katalon.core.util.KeywordUtil    - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\TemplateReport\BugReports\index.json
+2026-12-20 13:30:36.192 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_011_ChiGiaHanSauThanhToan
+2026-12-20 13:30:36.228 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:30:36.228 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon
+2026-12-20 13:30:37.208 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 1: nativeState = NativeContext.begin("TC_UC16_API_013_GiaHanLapMotHoaDon")
+2026-12-20 13:30:37.232 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 2: fixtures = fixtures
+2026-12-20 13:30:37.236 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 3: nativeFailure = null
+2026-12-20 13:30:37.239 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 4: try
+2026-12-20 13:30:37.240 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 1: if (!(host in ["localhost", "127.0.0.1"]))
+2026-12-20 13:30:37.244 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 2: qa.StepTrace.start(1)
+2026-12-20 13:30:37.248 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.
+2026-12-20 13:30:37.252 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:37.254 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 3: UseCaseScenarios.requireFees("SUBSCRIPTION_RENEWAL")
+2026-12-20 13:30:37.389 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+2026-12-20 13:30:37.392 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 4: fixture = UseCaseScenarios.activeOwnedSubscription(true)
+2026-12-20 13:30:37.654 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+2026-12-20 13:30:37.792 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+2026-12-20 13:30:37.796 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 5: active = data
+2026-12-20 13:30:37.800 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 6: monthly = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... })
+2026-12-20 13:30:37.876 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:30:37.886 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 7: if (!(ticketTypeId))
+2026-12-20 13:30:37.888 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 8: ticketTypeId = ticketTypeId.toString()
+2026-12-20 13:30:37.894 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 9: UseCaseScenarios.requireRenewalPrice(active, ticketTypeId)
+2026-12-20 13:30:37.938 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-07-17 | Read fixture
+2026-12-20 13:30:38.036 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+2026-12-20 13:30:38.043 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 10: qa.StepTrace.passed(1)
+2026-12-20 13:30:38.044 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:38.046 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 11: qa.StepTrace.start(2)
+2026-12-20 13:30:38.052 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Xác nhận gia hạn lần đầu với mã chống trùng mới.
+2026-12-20 13:30:38.053 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:38.054 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 12: path = "/access-control/subscriptions/me/" + id + "/renewal"
+2026-12-20 13:30:38.057 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 13: draft = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]
+2026-12-20 13:30:37.654 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /people/customer-vehicles/ff517f59-2c8c-48f3-a21e-99695ef7cbe4
+2026-12-20 13:30:37.792 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /access-control/subscriptions/a9d8b985-171f-47a4-b771-e74b7879848d
+2026-12-20 13:30:37.796 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 5: active = data
+2026-12-20 13:30:37.800 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 6: monthly = list("anonymous", "/public/pricing/ticket-types?parkingLotId=" + parkingLotId).find({ -> ... })
+2026-12-20 13:30:37.876 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/ticket-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:30:37.886 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 7: if (!(ticketTypeId))
+2026-12-20 13:30:37.888 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 8: ticketTypeId = ticketTypeId.toString()
+2026-12-20 13:30:37.894 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 9: UseCaseScenarios.requireRenewalPrice(active, ticketTypeId)
+2026-12-20 13:30:37.938 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-plans?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&appliesTo=CUSTOMER&effectiveDate=2027-07-17 | Read fixture
+2026-12-20 13:30:38.036 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/price-rules?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&ticketTypeId=0c5a7f0a-17bf-4f35-afc6-3569717f2b47 | Read fixture
+2026-12-20 13:30:38.043 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 10: qa.StepTrace.passed(1)
+2026-12-20 13:30:38.044 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:38.046 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 11: qa.StepTrace.start(2)
+2026-12-20 13:30:38.052 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Xác nhận gia hạn lần đầu với mã chống trùng mới.
+2026-12-20 13:30:38.053 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:38.054 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 12: path = "/access-control/subscriptions/me/" + id + "/renewal"
+2026-12-20 13:30:38.057 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 13: draft = ["ticketTypeId":ticketTypeId, "periodQuantity":1, "physicalCardRequested":false]
+2026-12-20 13:30:38.062 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 14: headers = ["Idempotency-Key":randomUUID().toString()]
+2026-12-20 13:30:38.067 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 15: request = NativeContext.request(findTestObject("API/Shared/POST"), "customer", "POST", path, draft, null, headers)
+2026-12-20 13:30:38.091 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 16: response = sendRequest(request)
+2026-12-20 13:30:39.366 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_1.har
+2026-12-20 13:30:39.373 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --data '{"ticketTypeId":"0c5a7f0a-17bf-4f35-afc6-3569717f2b47","periodQuantity":1,"physicalCardRequested":false}' \\r\n  --header 'Accept: application/json' \\r\n  --header 'Idempotency-Key: 815ab6a9-3aeb-4a08-aacf-85657ac1ab74' \\r\n  --header 'Authorization: Bearer ••••••••' \\r\n  --header 'Content-Type: application/json' \\n  'http://127.0.0.1:8082/vehicle-management/api/access-control/subscriptions/me/a9d8b985-171f-47a4-b771-e74b7879848d/renewal'
+2026-12-20 13:30:39.382 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 17: original = NativeContext.data(response)
+2026-12-20 13:30:39.386 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 18: invoiceId = invoiceId.toString()
+2026-12-20 13:30:39.389 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 19: if (invoiceId)
+2026-12-20 13:30:39.391 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 20: verifyResponseStatusCode(response, 201)
+2026-12-20 13:30:39.396 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Expected status code is '201' but actual status code is '409'
+2026-12-20 13:30:39.403 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Unable to verify response status code (Root cause: com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script1213738211306901.run(Script1213738211306901.groovy:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+)
+2026-12-20 13:30:39.407 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 5: catch (Throwable problem)
+2026-12-20 13:30:39.408 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 1: nativeFailure = problem
+2026-12-20 13:30:39.410 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 2: throw NativeContext.failure(problem)
+2026-12-20 13:30:39.416 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 6: Finally
+2026-12-20 13:30:39.419 DEBUG t.TC_UC16_API_013_GiaHanLapMotHoaDon     - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-20 13:30:39.431 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '409'
+	at com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)
+	at com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)
+	at com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)
+	at com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)
+	at Script1213738211306901.run(Script1213738211306901.groovy:46)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-20 13:30:39.875 INFO  com.kms.katalon.core.util.KeywordUtil    - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\TemplateReport\BugReports\index.json
+2026-12-20 13:30:39.877 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon
+2026-12-20 13:30:39.887 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:30:39.887 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy
+2026-12-20 13:30:40.202 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: nativeState = NativeContext.begin("TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy")
+2026-12-20 13:30:40.262 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 2: spec = spec
+2026-12-20 13:30:40.264 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 3: fixtures = fixtures
+2026-12-20 13:30:40.265 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 4: f = fixtures
+2026-12-20 13:30:40.266 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 5: nativeFailure = null
+2026-12-20 13:30:40.268 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 6: try
+2026-12-20 13:30:40.270 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: qa.StepTrace.start(1)
+2026-12-20 13:30:40.273 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo đặt chỗ QA.
+2026-12-20 13:30:40.273 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:40.274 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 2: requestStarted = Instant.now()
+2026-12-20 13:30:40.275 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 3: r = UseCaseScenarios.reservation(f, workflow == "reservationGuestLifecycle")
+2026-12-20 13:30:40.371 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/admin/platform-fees/preview | Check required platform fee configuration
+2026-12-20 13:30:40.400 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:30:40.436 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:30:40.567 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:30:41.900 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+2026-12-20 13:30:43.930 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/reservations
+2026-12-20 13:30:43.954 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 4: requestCompleted = Instant.now()
+2026-12-20 13:30:43.956 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 5: qa.StepTrace.passed(1)
+2026-12-20 13:30:43.958 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:43.959 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 6: qa.StepTrace.start(2)
+2026-12-20 13:30:43.961 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu.
+2026-12-20 13:30:43.963 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:43.965 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 7: pending = UseCaseScenarios.readReservation(r)
+2026-12-20 13:30:44.071 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/reservations/80054227-2168-4ed1-a238-f7e0bb8ad039
+2026-12-20 13:30:44.076 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 8: assert status == "PENDING_PAYMENT" : "Reservation must be retrievable before payment."
+2026-12-20 13:30:44.078 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 9: paymentHoldExpires = Instant.parse(paymentHoldExpiresAt.toString())
+2026-12-20 13:30:44.082 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 10: assert !(paymentHoldExpires.isBefore(requestStarted.plusSeconds(599))) : "The provisional hold ends too early."
+2026-12-20 13:30:44.085 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 11: assert !(paymentHoldExpires.isAfter(requestCompleted.plusSeconds(601))) : "The provisional hold ends too late."
+2026-12-20 13:30:44.088 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 12: qa.StepTrace.passed(2)
+2026-12-20 13:30:44.090 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:44.092 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 13: qa.StepTrace.start(3)
+2026-12-20 13:30:44.096 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.
+2026-12-20 13:30:44.096 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:44.097 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 14: if (guest)
+2026-12-20 13:30:44.098 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 15: else
+2026-12-20 13:30:44.098 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: _native5 = NativeContext.request(findTestObject("API/Shared/" + "POST"), "customer", "POST", "/parking/reservations/" + id + "/cancel", null, null, [:])
+2026-12-20 13:30:44.110 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 2: _native6 = sendRequest(_native5)
+2026-12-20 13:30:44.229 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_2.har
+2026-12-20 13:30:44.230 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://127.0.0.1:8082/vehicle-management/api/parking/reservations/80054227-2168-4ed1-a238-f7e0bb8ad039/cancel'
+2026-12-20 13:30:44.236 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 3: _native7 = NativeContext.wrap(_native6, "/parking/reservations/" + id + "/cancel")
+2026-12-20 13:30:44.239 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 4: _native8 = NativeContext.original(_native7)
+2026-12-20 13:30:44.241 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 5: verifyResponseStatusCode(_native8, 409)
+2026-12-20 13:30:44.245 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 6: if (409 >= 200 && 409 < 300 && 409 != 204)
+2026-12-20 13:30:44.246 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 7: if (409 == 401)
+2026-12-20 13:30:44.247 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 8: else if (409 >= 400)
+2026-12-20 13:30:44.248 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: verifyElementPropertyValue(_native8, "success", false)
+2026-12-20 13:30:44.381 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 2: assert message : "Error response must have message."
+2026-12-20 13:30:44.383 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 9: data
+2026-12-20 13:30:44.384 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 16: qa.StepTrace.passed(3)
+2026-12-20 13:30:44.385 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:44.387 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 17: qa.StepTrace.start(4)
+2026-12-20 13:30:44.390 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Ghi nhận thanh toán tiền mặt cho hóa đơn QA.
+2026-12-20 13:30:44.391 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:44.392 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 18: UseCaseScenarios.recordQaCash(invoiceId.toString(), "QA reservation payment")
+2026-12-20 13:30:49.760 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/invoices/71f7111a-e97a-40aa-bf3c-4bec1a2df75c
+2026-12-20 13:30:51.953 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /billing/invoices/71f7111a-e97a-40aa-bf3c-4bec1a2df75c/payments
+2026-12-20 13:30:51.958 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 19: qa.StepTrace.passed(4)
+2026-12-20 13:30:51.960 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:30:51.961 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 20: qa.StepTrace.start(5)
+2026-12-20 13:30:51.963 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 5: Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi.
+2026-12-20 13:30:51.964 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:51.965 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 21: held = UseCaseScenarios.readReservation(r)
+2026-12-20 13:30:52.058 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/reservations/80054227-2168-4ed1-a238-f7e0bb8ad039
+2026-12-20 13:30:52.060 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 22: assert status == "HELD" : "Payment must hold the chosen space."
+2026-12-20 13:30:52.063 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 7: catch (Throwable problem)
+2026-12-20 13:30:52.064 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: nativeFailure = problem
+2026-12-20 13:30:52.065 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 2: throw NativeContext.failure(problem)
+2026-12-20 13:30:52.086 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 8: Finally
+2026-12-20 13:30:52.089 DEBUG 17_API_013_DatChoKhachHangThanhToanVaHuy - 1: NativeContext.finish(nativeState, nativeFailure)
+2026-12-20 13:30:52.181 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/reservations/80054227-2168-4ed1-a238-f7e0bb8ad039
+2026-12-20 13:30:52.294 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /billing/invoices/71f7111a-e97a-40aa-bf3c-4bec1a2df75c
+2026-12-20 13:30:52.393 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /billing/invoices/71f7111a-e97a-40aa-bf3c-4bec1a2df75c/payments
+2026-12-20 13:30:52.413 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy FAILED.
+Reason:
+java.lang.AssertionError: Payment must hold the chosen space.. Expression: (held.status == HELD)
+	at Script375143786219788.run(Script375143786219788.groovy:86)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-20 13:30:52.419 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy FAILED.
+Reason:
+java.lang.AssertionError: Payment must hold the chosen space.. Expression: (held.status == HELD)
+	at Script375143786219788.run(Script375143786219788.groovy:86)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)
+	at S1220_0.run(S1220_0.groovy:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+
+2026-12-20 13:30:53.060 INFO  com.kms.katalon.core.util.KeywordUtil    - Bug reports: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\TemplateReport\BugReports\index.json
+2026-12-20 13:30:53.061 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy
+2026-12-20 13:30:53.073 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:30:53.073 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa
+2026-12-20 13:30:53.392 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: state = NativeContext.begin("TC_UC23_API_016_DungLaiGiaoDichChoSepayQa")
+2026-12-20 13:30:53.530 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 2: failure = null
+2026-12-20 13:30:53.532 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 3: visit = null
+2026-12-20 13:30:53.533 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 4: instructions = null
+2026-12-20 13:30:53.534 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 5: fixture = null
+2026-12-20 13:30:53.535 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 6: amount = null
+2026-12-20 13:30:53.535 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 7: try
+2026-12-20 13:30:53.536 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: qa.StepTrace.start(1)
+2026-12-20 13:30:53.540 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.
+2026-12-20 13:30:53.541 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:30:53.542 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 2: fixture = LocalSepayFixture.settings()
+2026-12-20 13:30:53.638 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 3: visit = AcceptanceVisitor.start(fixtures)
+2026-12-20 13:30:53.699 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:30:53.952 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /catalog/card-types | Read fixture
+2026-12-20 13:30:54.486 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /access-control/cards
+2026-12-20 13:30:55.147 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-20 13:30:55.457 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-20 13:30:59.682 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-20 13:30:59.733 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:30:59.782 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:31:00.234 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-in/preview
+2026-12-20 13:31:07.385 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/parking-sessions/check-in
+2026-12-20 13:31:07.401 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 4: prepared = AcceptanceVisitor.prepareCheckout(visit)
+2026-12-20 13:31:07.943 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones | Read fixture
+2026-12-20 13:31:08.091 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/gates | Read fixture
+2026-12-20 13:31:08.276 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/lanes | Read fixture
+2026-12-20 13:31:09.333 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/parking-sessions/check-out/prepare
+2026-12-20 13:31:09.346 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 5: amount = finalAmount
+2026-12-20 13:31:09.351 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 6: assert status == "UNPAID" && status == "OPEN"
+2026-12-20 13:31:09.370 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 7: invoiceId = invoiceId
+2026-12-20 13:31:09.379 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 8: path = "/billing/invoices/" + invoiceId + "/payments/sepay"
+2026-12-20 13:31:09.384 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 9: qa.StepTrace.passed(1)
+2026-12-20 13:31:09.398 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:31:09.403 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 10: qa.StepTrace.start(2)
+2026-12-20 13:31:09.418 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Yêu cầu tạo QR hai lần cho cùng hóa đơn.
+2026-12-20 13:31:09.420 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:31:09.427 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 11: first = sendRequest(NativeContext.request(findTestObject("API/Shared/POST"), role, "POST", path))
+2026-12-20 13:31:10.096 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_3.har
+2026-12-20 13:31:10.102 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://127.0.0.1:8082/vehicle-management/api/billing/invoices/a6dd65fe-7345-47e1-8be3-5445831c1ee2/payments/sepay'
+2026-12-20 13:31:10.148 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 12: verifyResponseStatusCode(first, 201)
+2026-12-20 13:31:10.164 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 13: payment = NativeContext.data(first)
+2026-12-20 13:31:10.168 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 14: instructions = payment
+2026-12-20 13:31:10.169 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 15: assert paymentId && invoiceId == invoiceId && transactionRef && qrCodeUrl
+2026-12-20 13:31:10.174 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 16: repeat = sendRequest(NativeContext.request(findTestObject("API/Shared/POST"), role, "POST", path))
+2026-12-20 13:31:10.416 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_4.har
+2026-12-20 13:31:10.423 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://127.0.0.1:8082/vehicle-management/api/billing/invoices/a6dd65fe-7345-47e1-8be3-5445831c1ee2/payments/sepay'
+2026-12-20 13:31:10.430 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 17: verifyResponseStatusCode(repeat, 201)
+2026-12-20 13:31:10.440 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 18: verifyElementPropertyValue(repeat, "data.paymentId", paymentId)
+2026-12-20 13:31:10.610 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 19: qa.StepTrace.passed(2)
+2026-12-20 13:31:10.614 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:31:10.617 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 20: qa.StepTrace.start(3)
+2026-12-20 13:31:10.628 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lại trạng thái hóa đơn và phiên.
+2026-12-20 13:31:10.148 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 12: verifyResponseStatusCode(first, 201)
+2026-12-20 13:31:10.164 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 13: payment = NativeContext.data(first)
+2026-12-20 13:31:10.168 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 14: instructions = payment
+2026-12-20 13:31:10.169 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 15: assert paymentId && invoiceId == invoiceId && transactionRef && qrCodeUrl
+2026-12-20 13:31:10.174 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 16: repeat = sendRequest(NativeContext.request(findTestObject("API/Shared/POST"), role, "POST", path))
+2026-12-20 13:31:10.416 INFO  c.k.k.core.webservice.common.HarLogger   - HAR: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\requests\main\POST_4.har
+2026-12-20 13:31:10.423 INFO  c.k.k.core.webservice.common.HarLogger   - cURL Command:\ncurl \\r\n  --location \\r\n  --request POST \\r\n  --header 'Accept: application/json' \\r\n  --header 'Authorization: Bearer ••••••••' \\n  'http://127.0.0.1:8082/vehicle-management/api/billing/invoices/a6dd65fe-7345-47e1-8be3-5445831c1ee2/payments/sepay'
+2026-12-20 13:31:10.430 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 17: verifyResponseStatusCode(repeat, 201)
+2026-12-20 13:31:10.440 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 18: verifyElementPropertyValue(repeat, "data.paymentId", paymentId)
+2026-12-20 13:31:10.610 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 19: qa.StepTrace.passed(2)
+2026-12-20 13:31:10.614 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:31:10.617 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 20: qa.StepTrace.start(3)
+2026-12-20 13:31:10.628 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đọc lại trạng thái hóa đơn và phiên.
+2026-12-20 13:31:10.629 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:31:10.632 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 21: after = UseCaseScenarios.expect(role, "GET", "/parking/parking-sessions/check-out/by-invoice?invoiceId=" + invoiceId)
+2026-12-20 13:31:10.905 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions/check-out/by-invoice?invoiceId=a6dd65fe-7345-47e1-8be3-5445831c1ee2
+2026-12-20 13:31:10.915 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 22: assert status == "UNPAID" && status == "OPEN" && barrierAction != "OPEN"
+2026-12-20 13:31:10.924 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 23: qa.StepTrace.passed(3)
+2026-12-20 13:31:10.932 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:31:10.938 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 9: Finally
+2026-12-20 13:31:10.942 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: try
+2026-12-20 13:31:10.944 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: if (instructions != null && visit != null && status == "OPEN")
+2026-12-20 13:31:11.693 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59X607888 | Read fixture
+2026-12-20 13:31:11.705 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: LocalSepayFixture.notifyPaid(fixture, transactionRef, amount)
+2026-12-20 13:31:12.525 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 2: AcceptanceVisitor.close(visit)
+2026-12-20 13:31:12.757 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-sessions?keyword=59X607888 | Read fixture
+2026-12-20 13:31:12.764 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 2: Finally
+2026-12-20 13:31:12.765 DEBUG C_UC23_API_016_DungLaiGiaoDichChoSepayQa - 1: NativeContext.finish(state, failure)
+2026-12-20 13:31:13.494 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa
+2026-12-20 13:31:13.523 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:31:13.523 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam
+2026-12-20 13:31:15.986 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: state = NativeContext.begin("TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam")
+2026-12-20 13:31:16.091 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 2: failure = null
+2026-12-20 13:31:16.097 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 3: opened = false
+2026-12-20 13:31:16.111 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 4: fixture = null
+2026-12-20 13:31:16.112 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 5: license = null
+2026-12-20 13:31:16.122 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 6: submittedAfter = null
+2026-12-20 13:31:16.128 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 7: try
+2026-12-20 13:31:16.141 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: qa.StepTrace.start(1)
+2026-12-20 13:31:16.153 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.
+2026-12-20 13:31:16.154 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:31:16.158 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 2: LocalAcceptanceDb.requireLocal()
+2026-12-20 13:31:16.175 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 3: LocalSepayFixture.settings()
+2026-12-20 13:31:16.203 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 4: webOrigin = URI.create(Support.web())
+2026-12-20 13:31:16.224 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 5: assert host in ["localhost", "127.0.0.1"] : "Luồng đặt chỗ mô phỏng phải dùng frontend local."
+2026-12-20 13:31:16.232 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 6: fixture = AcceptanceReservationForm.findAvailableOption(true)
+2026-12-20 13:31:16.365 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking-lots | Read fixture
+2026-12-20 13:31:16.503 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/vehicle-types?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736 | Read fixture
+2026-12-20 13:31:16.690 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=88f1770c-e253-4390-ab4a-4377f109ba8f | Read fixture
+2026-12-20 13:31:16.847 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=44962ff7-f36a-4e89-a101-84b500692b01 | Read fixture
+2026-12-20 13:31:16.929 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=d766636f-aa03-44b0-9692-c315741787e8 | Read fixture
+2026-12-20 13:31:17.096 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/parking/reservations/options?parkingLotId=4f1131b3-d9bd-4cae-90b7-baffe6fa1736&vehicleTypeId=b2a0997e-2cf1-460b-89bf-aba233565222 | Read fixture
+2026-12-20 13:31:17.117 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 7: NativeContext.frontend(id.toString())
+2026-12-20 13:31:19.698 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 8: NativeContext.configureDriver()
+2026-12-20 13:31:19.732 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 9: openBrowser("")
+2026-12-20 13:31:21.527 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 13:31:21.795 INFO  c.k.k.core.webui.driver.DriverFactory    - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+2026-12-20 13:31:21.887 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 13:31:37.394 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ed7c727885535f18b6ae37b7eba3fffc
+2026-12-20 13:31:37.402 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-20 13:31:37.403 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 13:31:37.403 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 13:31:37.420 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 13:31:37.740 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 10: opened = true
+2026-12-20 13:31:37.742 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 11: NativeContext.setViewport(1440, 1000)
+2026-12-20 13:31:40.008 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Viewport size mismatch (1,442x732). Trying to set it again.
+2026-12-20 13:31:41.651 WARN  c.k.k.c.w.k.b.SetViewPortSizeKeyword     - Viewport size mismatch (1440x1440).
+2026-12-20 13:31:41.731 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 12: navigateToUrl(Support.web() + "/parking-lots/" + lotId + "/reserve")
+2026-12-20 13:31:56.487 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 13: type = AcceptanceDesktop.css("Loại xe đặt chỗ", "[aria-label=\"Loại xe đặt chỗ\"]")
+2026-12-20 13:31:56.753 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 14: waitForElementVisible(type, Support.timeout())
+2026-12-20 13:32:29.663 WARN  k.k.c.w.k.b.WaitForElementVisibleKeyword - Web element with id: 'Loại xe đặt chỗ' located by 'By.cssSelector: [aria-label="Loại xe đặt chỗ"]' not found
+2026-12-20 13:32:29.724 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 15: click(type)
+2026-12-20 13:32:40.447 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2026-12-20 13:32:41.074 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 16: vehicle = AcceptanceDesktop.xpath("Loại xe còn chỗ", AcceptanceReservationForm.optionButton("normalize-space(.)=" + JSON.toJson(vehicleName)))
+2026-12-20 13:32:41.088 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 17: click(vehicle)
+2026-12-20 13:32:44.123 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 18: area = AcceptanceDesktop.css("Khu vực đặt chỗ", "[aria-label=\"Khu vực đặt chỗ\"]")
+2026-12-20 13:32:44.126 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 19: waitForElementVisible(area, Support.timeout())
+2026-12-20 13:32:45.089 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 20: click(area)
+2026-12-20 13:32:45.608 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 21: zone = AcceptanceDesktop.xpath("Khu vực còn chỗ", AcceptanceReservationForm.optionButton("starts-with(normalize-space(.)," + JSON.toJson(zoneName + " ·") + ")"))
+2026-12-20 13:32:45.614 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 22: click(zone)
+2026-12-20 13:32:45.964 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 23: if (spaceCode)
+2026-12-20 13:32:45.969 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 24: qa.StepTrace.passed(1)
+2026-12-20 13:32:46.004 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:32:46.008 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 25: qa.StepTrace.start(2)
+2026-12-20 13:32:46.030 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Điền biển số khi chưa chấp nhận quy định.
+2026-12-20 13:32:46.032 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:32:46.033 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 26: plate = AcceptanceDesktop.xpath("Biển số", "//label[normalize-space(text())=\"Biển số\"]//input")
+2026-12-20 13:32:46.039 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 27: waitForElementVisible(plate, Support.timeout())
+2026-12-20 13:32:46.125 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 28: license = UseCaseData.plate()
+2026-12-20 13:32:46.157 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 29: setText(plate, license)
+2026-12-20 13:32:46.917 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 30: submit = AcceptanceDesktop.xpath("Xác nhận và thanh toán", "//button[starts-with(normalize-space(.),\"Xác nhận và thanh toán\")]")
+2026-12-20 13:32:46.920 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 31: waitForElementVisible(submit, Support.timeout())
+2026-12-20 13:32:46.971 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 32: verifyElementNotClickable(submit)
+2026-12-20 13:32:47.058 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 33: verifyTextPresent("Hãy hoàn tất thanh toán trong 10 phút sau khi xác nhận đặt.", false)
+2026-12-20 13:32:47.194 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 34: qa.StepTrace.passed(2)
+2026-12-20 13:32:47.196 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:32:47.198 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 35: qa.StepTrace.start(3)
+2026-12-20 13:32:47.203 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Đánh dấu đã đồng ý với quy định.
+2026-12-20 13:32:47.204 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:32:47.206 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 36: policy = AcceptanceDesktop.xpath("Chấp nhận quy định", "//label[.//span[contains(normalize-space(.),\"Tôi đã đọc và đồng ý\")]]//input[@type=\"checkbox\"]")
+2026-12-20 13:32:47.207 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 37: click(policy)
+2026-12-20 13:32:47.422 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 38: verifyElementClickable(submit)
+2026-12-20 13:32:47.559 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 39: qa.StepTrace.passed(3)
+2026-12-20 13:32:47.562 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:32:47.565 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 40: qa.StepTrace.start(4)
+2026-12-20 13:32:47.568 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 4: Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị.
+2026-12-20 13:32:47.570 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:32:47.573 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 41: submittedAfter = now().minusSeconds(2)
+2026-12-20 13:32:47.622 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 42: click(submit)
+2026-12-20 13:32:47.986 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 43: waiting = AcceptanceDesktop.xpath("Đặt chỗ chờ thanh toán", "//h2[normalize-space(.)=\"Chờ thanh toán\"]")
+2026-12-20 13:32:47.992 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 44: waitForElementVisible(waiting, Support.timeout())
+2026-12-20 13:32:50.565 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 45: deadline = AcceptanceDesktop.xpath("Hạn thanh toán", "//p[starts-with(normalize-space(.),\"Hoàn tất thanh toán trước:\")]//strong")
+2026-12-20 13:32:50.569 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 46: waitForElementVisible(deadline, Support.timeout())
+2026-12-20 13:32:50.675 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 47: hold = LocalAcceptanceDb.findGuestReservation(lotId, license, submittedAfter)
+2026-12-20 13:32:54.019 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 48: assert status == "PENDING_PAYMENT" && invoice == "UNPAID"
+2026-12-20 13:32:54.028 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 49: assert holdSeconds >= 598 && holdSeconds <= 602
+2026-12-20 13:32:54.034 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 50: expected = executeJavaScript("return new Date(arguments[0]).toLocaleString(\"vi-VN\", {timeZone:\"Asia/Ho_Chi_Minh\"})", [deadline])
+2026-12-20 13:32:54.139 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 51: verifyMatch(getText(deadline), expected, false)
+2026-12-20 13:32:54.440 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 52: qa.StepTrace.passed(4)
+2026-12-20 13:32:54.446 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:32:54.447 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 9: Finally
+2026-12-20 13:32:54.452 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: try
+2026-12-20 13:32:54.453 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: try
+2026-12-20 13:32:54.454 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: if (opened)
+2026-12-20 13:33:25.919 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 2: Finally
+2026-12-20 13:33:25.945 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: if (submittedAfter)
+2026-12-20 13:33:25.956 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: hold = LocalAcceptanceDb.findGuestReservation(lotId, license, submittedAfter)
+2026-12-20 13:33:26.541 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 2: if (status == "PENDING_PAYMENT")
+2026-12-20 13:33:26.963 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 2: Finally
+2026-12-20 13:33:26.968 DEBUG _UC17_UI_005_HienChoThanhToanVaHanGiuTam - 1: NativeContext.finish(state, failure)
+2026-12-20 13:33:27.755 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam
+2026-12-20 13:33:27.927 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-12-20 13:33:27.927 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa
+2026-12-20 13:33:29.269 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: state = NativeContext.begin("TC_UC07_UI_004_SuaVaCongBoSoDoQa")
+2026-12-20 13:33:29.384 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 2: failure = null
+2026-12-20 13:33:29.387 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 3: opened = false
+2026-12-20 13:33:29.389 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 4: root = null
+2026-12-20 13:33:29.396 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 5: try
+2026-12-20 13:33:29.403 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: qa.StepTrace.start(1)
+2026-12-20 13:33:29.410 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 1: Tạo bãi, tầng, khu và bản nháp sơ đồ QA.
+2026-12-20 13:33:29.411 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:33:29.413 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 2: LocalAcceptanceDb.requireLocal()
+2026-12-20 13:33:29.418 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 3: lot = fixtures.newLot()
+2026-12-20 13:33:29.609 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/parking-lots | Read fixture
+2026-12-20 13:33:30.931 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/parking-lots | Create isolated parking lot
+2026-12-20 13:33:30.939 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 4: type = UseCaseData.canonicalVehicleType()
+2026-12-20 13:33:31.003 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /public/pricing/vehicle-types | Read fixture
+2026-12-20 13:33:31.015 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 5: level = UseCaseScenarios.expect("partner_admin", "POST", "/parking-lots/" + id + "/levels", ["parkingLotId":id, "code":Support.unique(), "name":"Tầng QA", "displayOrder":1, "elevation":0, "floorHeight":3, "canvasWidth":1000, ... ], 201)
+2026-12-20 13:33:31.507 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking-lots/8475d2c2-e76c-4f82-8dbe-5e99394699c6/levels
+2026-12-20 13:33:31.510 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 6: fixtures.track("level", parkingLevelId)
+2026-12-20 13:33:31.515 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 7: zone = UseCaseScenarios.expect("partner_admin", "POST", "/parking/zones", ["parkingLotId":id, "parkingLevelId":parkingLevelId, "name":"Khu bố cục QA", "vehicleTypeId":vehicleTypeId, "vehicleTypeIds":[vehicleTypeId], ... ], 201)
+2026-12-20 13:33:32.058 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/zones
+2026-12-20 13:33:32.062 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 8: fixtures.track("zone", zoneId)
+2026-12-20 13:33:32.065 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 9: root = "/parking/zones/" + zoneId + "/layout"
+2026-12-20 13:33:32.068 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 10: draft = UseCaseScenarios.expect("partner_admin", "POST", root + "/draft", null, 201)
+2026-12-20 13:33:32.376 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 201 /parking/zones/443e8e5b-7da5-464a-9b79-cc8a39e7c718/layout/draft
+2026-12-20 13:33:32.378 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 11: assert items.isEmpty()
+2026-12-20 13:33:32.384 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 12: qa.StepTrace.passed(1)
+2026-12-20 13:33:32.390 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:33:32.393 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 13: qa.StepTrace.start(2)
+2026-12-20 13:33:32.397 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 2: Thêm ô, đổi tọa độ X rồi lưu bản nháp.
+2026-12-20 13:33:32.398 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:33:32.400 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 14: account = NativeContext.account("partner_admin")
+2026-12-20 13:33:32.411 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 15: NativeContext.frontend(id.toString())
+2026-12-20 13:33:32.953 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 16: NativeContext.configureDriver()
+2026-12-20 13:33:32.965 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 17: openBrowser("")
+2026-12-20 13:33:32.983 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-12-20 13:33:33.025 INFO  c.k.k.core.webui.driver.DriverFactory    - Custom Chrome detected at location: C:\DiskD\test_automation\VehicleManagement_Automation\Include\drivers\chromedriver_win64\chromedriver.exe
+2026-12-20 13:33:33.034 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-12-20 13:33:36.198 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = ddc7349a92c602479313938c463ee39d
+2026-12-20 13:33:36.200 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 159.0.8154.108
+2026-12-20 13:33:36.201 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-12-20 13:33:36.203 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-12-20 13:33:36.208 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-12-20 13:33:36.430 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 18: opened = true
+2026-12-20 13:33:36.432 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 19: NativeContext.setViewport(1440, 1000)
+2026-12-20 13:33:37.013 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Viewport size mismatch (1,442x732). Trying to set it again.
+2026-12-20 13:33:38.179 WARN  c.k.k.c.w.k.b.SetViewPortSizeKeyword     - Viewport size mismatch (1440x1440).
+2026-12-20 13:33:38.208 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 20: navigateToUrl(Support.web() + "/login")
+2026-12-20 13:33:42.033 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 21: waitForElementVisible(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), Support.timeout())
+2026-12-20 13:33:58.134 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 22: setText(findTestObject("WebUI/UC02/login/input_EmailDangNhap"), username.toString())
+2026-12-20 13:33:59.282 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 23: sendKeys(findTestObject("WebUI/UC02/login/input_MatKhauDangNhap"), password.toString())
+2026-12-20 13:33:59.835 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 24: click(findTestObject("WebUI/UC02/login/btn_DangNhap"))
+2026-12-20 13:34:08.194 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 25: assert AcceptanceCustomerData.awaitBrowserSession() == true
+2026-12-20 13:34:20.755 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 26: webPath = "/admin/parking-layouts?lotId=" + id + "&levelId=" + parkingLevelId + "&zoneId=" + zoneId
+2026-12-20 13:34:20.780 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 27: navigateToUrl(Support.web() + webPath)
+2026-12-20 13:34:27.585 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 28: add = AcceptanceDesktop.xpath("Thêm ô trên bảng vẽ", "//button[normalize-space(.)=\"Ô đỗ\"]")
+2026-12-20 13:34:27.810 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 29: waitForElementClickable(add, Support.timeout())
+2026-12-20 13:34:45.740 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 30: click(add)
+2026-12-20 13:34:46.527 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 31: marker = AcceptanceDesktop.xpath("Ô vừa tạo", "//*[local-name()=\"title\"][starts-with(text(),\"A-01 (\")]/parent::*")
+2026-12-20 13:34:46.544 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 32: waitForElementVisible(marker, Support.timeout())
+2026-12-20 13:34:46.694 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 33: doubleClick(marker)
+2026-12-20 13:34:47.811 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 34: code = AcceptanceDesktop.xpath("Mã ô", "//label[.//span[normalize-space(.)=\"Mã ô\"]]//input")
+2026-12-20 13:34:47.815 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 35: position = AcceptanceDesktop.xpath("Tọa độ X", "//label[.//span[normalize-space(.)=\"X (px)\"]]//input")
+2026-12-20 13:34:47.819 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 36: waitForElementVisible(code, Support.timeout())
+2026-12-20 13:34:47.869 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 37: setText(position, "180")
+2026-12-20 13:34:48.642 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 38: save = AcceptanceDesktop.xpath("Lưu draft", "//button[normalize-space(.)=\"Lưu draft\"]")
+2026-12-20 13:34:48.647 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 39: click(save)
+2026-12-20 13:34:48.955 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 40: savedMessage = AcceptanceDesktop.xpath("Draft đã lưu", "//span[starts-with(normalize-space(.),\"Draft revision\") and contains(.,\"Đã lưu\")]")
+2026-12-20 13:34:48.957 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 41: assert waitForElementVisible(savedMessage, Support.timeout())
+2026-12-20 13:34:51.042 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 42: saved = UseCaseScenarios.expect("partner_admin", "GET", root + "/draft")
+2026-12-20 13:34:51.481 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones/443e8e5b-7da5-464a-9b79-cc8a39e7c718/layout/draft
+2026-12-20 13:34:51.571 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 43: assert draftRevision > draftRevision
+2026-12-20 13:34:51.578 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 44: assert items.size() == 1 && spaceCode == "A-01"
+2026-12-20 13:34:51.589 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 45: assert x == 180
+2026-12-20 13:34:51.597 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 46: qa.StepTrace.passed(2)
+2026-12-20 13:34:51.630 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:34:51.636 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 47: qa.StepTrace.start(3)
+2026-12-20 13:34:51.655 INFO  com.kms.katalon.core.util.KeywordUtil    - STEP 3: Xác nhận xuất bản rồi tải lại màn hình.
+2026-12-20 13:34:51.657 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.start is PASSED
+2026-12-20 13:34:51.661 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 48: publish = AcceptanceDesktop.xpath("Xuất bản", "//button[normalize-space(.)=\"Xuất bản\"]")
+2026-12-20 13:34:51.666 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 49: click(publish)
+2026-12-20 13:34:52.122 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 50: confirm = AcceptanceDesktop.xpath("Xác nhận xuất bản", "//button[normalize-space(.)=\"Xác nhận xuất bản\"]")
+2026-12-20 13:34:52.129 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 51: waitForElementClickable(confirm, Support.timeout())
+2026-12-20 13:34:52.446 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 52: click(confirm)
+2026-12-20 13:34:52.776 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 53: publishedMessage = AcceptanceDesktop.xpath("Đã xuất bản", "//*[starts-with(normalize-space(text()),\"Đã xuất bản phiên bản\")]")
+2026-12-20 13:34:52.782 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 54: assert waitForElementVisible(publishedMessage, Support.timeout())
+2026-12-20 13:34:59.698 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 55: refresh()
+2026-12-20 13:35:02.895 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 56: published = UseCaseScenarios.expect("partner_admin", "GET", root + "/published")
+2026-12-20 13:35:03.487 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones/443e8e5b-7da5-464a-9b79-cc8a39e7c718/layout/published
+2026-12-20 13:35:03.521 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 57: assert version && items.size() == 1
+2026-12-20 13:35:03.536 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 58: assert spaceCode == "A-01" && x == 180
+2026-12-20 13:35:03.544 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 59: publishedPanel = AcceptanceDesktop.xpath("Phiên bản hiển thị sau khi tải lại", "//strong[normalize-space(.)=" + JSON.toJson("Sơ đồ phát hành · Phiên bản " + version.longValue()) + "]")
+2026-12-20 13:35:03.583 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 60: assert waitForElementVisible(publishedPanel, Support.timeout())
+2026-12-20 13:35:07.580 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 61: qa.StepTrace.passed(3)
+2026-12-20 13:35:07.627 INFO  k.k.c.m.CustomKeywordDelegatingMetaClass - qa.StepTrace.passed is PASSED
+2026-12-20 13:35:07.638 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 7: Finally
+2026-12-20 13:35:07.642 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: try
+2026-12-20 13:35:07.644 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: if (opened)
+2026-12-20 13:35:39.136 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 2: Finally
+2026-12-20 13:35:39.170 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: try
+2026-12-20 13:35:39.176 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: if (root)
+2026-12-20 13:35:39.191 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: draftNow = Support.api("partner_admin", "GET", root + "/draft")
+2026-12-20 13:35:45.057 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 2: if (status == 200)
+2026-12-20 13:35:45.062 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 2: Finally
+2026-12-20 13:35:45.065 DEBUG t.TC_UC07_UI_004_SuaVaCongBoSoDoQa       - 1: NativeContext.finish(state, failure)
+2026-12-20 13:35:46.311 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking/zones/443e8e5b-7da5-464a-9b79-cc8a39e7c718 | Verify retired QA zone
+2026-12-20 13:35:46.604 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking-levels/0a9864b6-2433-47d8-9198-5287c00a1d9e/close | Close QA level retained for archived zones
+2026-12-20 13:35:46.745 INFO  com.kms.katalon.core.util.KeywordUtil    - VERIFY HTTP 200 /parking-levels/0a9864b6-2433-47d8-9198-5287c00a1d9e | Verify QA level cleanup
+2026-12-20 13:35:47.817 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa
+2026-12-20 13:35:55.032 INFO  com.kms.katalon.core.util.KeywordUtil    - Template CSV: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\TemplateReport\TestCases.csv
+2026-12-20 13:35:55.036 INFO  com.kms.katalon.core.util.KeywordUtil    - Template PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\20261220_132935\TheoKeHoach\Smoke\TS_KHKT_Retest6_20261220\20261220_132936\TemplateReport\TestCases.pdf
+2026-12-20 13:35:55.039 INFO  com.kms.katalon.core.util.KeywordUtil    - OPEN CUSTOM LAYOUT PDF: C:\DiskD\test_automation\VehicleManagement_Automation\Reports\Latest_TemplateReport.pdf
+2026-12-20 13:35:55.137 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-12-20 13:35:55.138 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest6_20261220
+2026-12-20 13:35:55.138 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

@@ -1,0 +1,102 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC16_API_013",
+  "status": "Fail",
+  "testCaseId": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_TongHop",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-19T09:54:02.945931900Z",
+  "result": {
+    "id": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-19T09:45:13.090778900Z",
+    "durationMs": 1359,
+    "source": "Katalon Studio",
+    "cleanupFailures": [
+      "subscription: HTTP 409"
+    ],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "HEADLESS_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon FAILED.\nReason:\njava.lang.AssertionError: subscription: HTTP 409\r\n\tat qa.NativeContext.finish(NativeContext.groovy:180)\r\n\tat Script1213738211306901.run(Script1213738211306901.groovy:77)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1219_2.run(S1219_2.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Chuẩn bị vé FREE QA mới, duyệt, chọn chỗ nếu cần và đọc hiệu lực.",
+      "expected": "Vé riêng của lần chạy ở trạng thái ACTIVE, bảng giá gia hạn có hiệu lực.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 505
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+      "expected": "HTTP 201, có renewalId và invoiceId liên kết.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 109
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Gửi lặp năm lần bằng cùng mã và nội dung.",
+      "expected": "Giữ nguyên renewalId và invoiceId.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 296
+    },
+    {
+      "number": 4,
+      "plannedNumber": 4,
+      "details": "Đọc lại hóa đơn và thời hạn vé.",
+      "expected": "Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 72
+    },
+    {
+      "number": 5,
+      "details": "Hoàn tất TC và dọn tài nguyên QA.",
+      "expected": "Đóng trình duyệt, khôi phục và dọn dữ liệu QA thành công.",
+      "status": "FAILED",
+      "actual": "subscription: HTTP 409"
+    }
+  ],
+  "steps": [
+    "Chuẩn bị vé FREE QA mới, duyệt, chọn chỗ nếu cần và đọc hiệu lực. [Pass]",
+    "Xác nhận gia hạn lần đầu với mã chống trùng mới. [Pass]",
+    "Gửi lặp năm lần bằng cùng mã và nội dung. [Pass]",
+    "Đọc lại hóa đơn và thời hạn vé. [Pass]",
+    "Hoàn tất TC và dọn tài nguyên QA. [Fail]"
+  ],
+  "expected": "Đóng trình duyệt, khôi phục và dọn dữ liệu QA thành công.\nCleanup hoàn tất và xác nhận tài nguyên QA đã về trạng thái yêu cầu, không còn lỗi dọn dữ liệu.",
+  "actual": "Step 5: subscription: HTTP 409",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "preconditions": [
+      "Chỉ chạy trên API local.",
+      "Có cấu hình phí và bảng giá gia hạn cho vé QA.",
+      "Có thể duyệt vé FREE và hoàn tất chọn chỗ mà không thanh toán thật."
+    ],
+    "testSteps": [
+      "Chuẩn bị vé FREE QA mới, duyệt, chọn chỗ nếu cần và đọc hiệu lực.",
+      "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+      "Gửi lặp năm lần bằng cùng mã và nội dung.",
+      "Đọc lại hóa đơn và thời hạn vé."
+    ],
+    "expectedResults": [
+      "Vé riêng của lần chạy ở trạng thái ACTIVE, bảng giá gia hạn có hiệu lực.",
+      "HTTP 201, có renewalId và invoiceId liên kết.",
+      "Giữ nguyên renewalId và invoiceId.",
+      "Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn."
+    ]
+  }
+}

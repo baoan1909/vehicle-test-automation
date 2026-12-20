@@ -1,0 +1,85 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC17_UI_005",
+  "status": "Fail",
+  "testCaseId": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+  "scope": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-20T03:00:59.823504800Z",
+  "result": {
+    "id": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-20T03:00:59.701473300Z",
+    "durationMs": 439,
+    "source": "Katalon Studio",
+    "cleanupFailures": [],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "CHROME_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam FAILED.\nReason:\nAssertion failed: \r\n\r\nassert Support.web() == 'http://127.0.0.1:5174'\n               |     |\n               |     false\n               'http://localhost:5173'\r\n\r\n\tat TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam.run(TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam:29)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1220_6.run(S1220_6.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "expected": "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+      "status": "FAILED",
+      "actual": "assert Support.web() == 'http://127.0.0.1:5174'\n               |     |\n               |     false\n               'http://localhost:5173'",
+      "durationMs": 193
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Điền biển số khi chưa chấp nhận quy định.",
+      "expected": "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Đánh dấu đã đồng ý với quy định.",
+      "expected": "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 4,
+      "plannedNumber": 4,
+      "details": "Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị.",
+      "expected": "UI hiển thị Chờ thanh toán và đúng hạn từ bản ghi QA. Hóa đơn UNPAID và giữ chờ 10 phút.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    }
+  ],
+  "steps": [
+    "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô. [Fail]"
+  ],
+  "expected": "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+  "actual": "Step 1: assert Support.web() == 'http://127.0.0.1:5174'",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local.",
+      "Frontend 5174 và backend SePay mô phỏng 8082 chạy loopback trong profile local-sepay-web."
+    ],
+    "testSteps": [
+      "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "Điền biển số khi chưa chấp nhận quy định.",
+      "Đánh dấu đã đồng ý với quy định.",
+      "Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị."
+    ],
+    "expectedResults": [
+      "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+      "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút.",
+      "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện.",
+      "UI hiển thị Chờ thanh toán và đúng hạn từ bản ghi QA. Hóa đơn UNPAID và giữ chờ 10 phút."
+    ]
+  }
+}

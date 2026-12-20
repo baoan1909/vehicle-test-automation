@@ -1,0 +1,88 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC23_API_016",
+  "status": "Fail",
+  "testCaseId": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+  "scope": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-20T03:00:19.205598300Z",
+  "result": {
+    "id": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-20T03:00:19.022044100Z",
+    "durationMs": 1518,
+    "source": "Katalon Studio",
+    "cleanupFailures": [
+      "qaVisitorCard: HTTP 400"
+    ],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "CHROME_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa FAILED.\nReason:\njava.lang.AssertionError: qaVisitorCard: HTTP 400\r\n\tat qa.NativeContext.finish(NativeContext.groovy:180)\r\n\tat TC_UC23_API_016_DungLaiGiaoDichChoSepayQa.run(TC_UC23_API_016_DungLaiGiaoDichChoSepayQa:56)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1220_6.run(S1220_6.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.",
+      "expected": "Hóa đơn UNPAID và phiên OPEN.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 808
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Yêu cầu tạo QR hai lần cho cùng hóa đơn.",
+      "expected": "Có mã QR, cùng ID giao dịch và đúng mã hóa đơn.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 249
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Đọc lại trạng thái hóa đơn và phiên.",
+      "expected": "UNPAID và OPEN vẫn được giữ, chưa có lệnh mở rào.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 49
+    },
+    {
+      "number": 4,
+      "details": "Hoàn tất TC và dọn tài nguyên QA.",
+      "expected": "Đóng trình duyệt, khôi phục và dọn dữ liệu QA thành công.",
+      "status": "FAILED",
+      "actual": "qaVisitorCard: HTTP 400"
+    }
+  ],
+  "steps": [
+    "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra. [Pass]",
+    "Yêu cầu tạo QR hai lần cho cùng hóa đơn. [Pass]",
+    "Đọc lại trạng thái hóa đơn và phiên. [Pass]",
+    "Hoàn tất TC và dọn tài nguyên QA. [Fail]"
+  ],
+  "expected": "Đóng trình duyệt, khôi phục và dọn dữ liệu QA thành công.\nCleanup hoàn tất và xác nhận tài nguyên QA đã về trạng thái yêu cầu, không còn lỗi dọn dữ liệu.",
+  "actual": "Step 4: qaVisitorCard: HTTP 400",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "preconditions": [
+      "Dùng profile local-sepay và backend mô phỏng loopback cổng 8082."
+    ],
+    "testSteps": [
+      "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.",
+      "Yêu cầu tạo QR hai lần cho cùng hóa đơn.",
+      "Đọc lại trạng thái hóa đơn và phiên."
+    ],
+    "expectedResults": [
+      "Hóa đơn UNPAID và phiên OPEN.",
+      "Có mã QR, cùng ID giao dịch và đúng mã hóa đơn.",
+      "UNPAID và OPEN vẫn được giữ, chưa có lệnh mở rào."
+    ]
+  }
+}

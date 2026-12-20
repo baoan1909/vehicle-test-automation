@@ -1,0 +1,290 @@
+{
+  "suiteId": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_Retest6_20261220",
+  "generatedAt": "2026-12-20T06:35:53.360780200Z",
+  "timezone": "Asia/Saigon",
+  "source": "Katalon Studio execution results",
+  "testCases": 6,
+  "statusCounts": {
+    "Fail": 3,
+    "Pass": 3
+  },
+  "useCases": {
+    "UC16": 2,
+    "UC17": 2,
+    "UC23": 1,
+    "UC07": 1
+  },
+  "granularity": "One concrete action per row; end report at first non-Pass. Continue other TCs; retain full evidence separately.",
+  "stepStatusCounts": {
+    "Pass": 21,
+    "Fail": 3
+  },
+  "files": {
+    "csv": "TestCases.csv",
+    "pdf": "TestCases.pdf",
+    "perCaseCsv": "csv/"
+  },
+  "cases": [
+    {
+      "id": "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+      "status": "Fail",
+      "csv": "csv/TC_UC16_API_011.csv",
+      "detail": "details/TC_UC16_API_011.txt",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Kiểm tra cấu hình phí bắt buộc đã tồn tại.",
+          "expected": "Kiểm tra cấu hình phí bắt buộc đã tồn tại thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 26842
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 4530
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Tạo vé thuộc tài khoản kiểm thử.",
+          "expected": "Tạo vé thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 217
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Kiểm tra bảng giá gia hạn đang hiệu lực.",
+          "expected": "Kiểm tra bảng giá gia hạn đang hiệu lực thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 2267
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Tạo request POST /access-control/subscriptions/me/{s.id}/renewal cho vai trò customer.",
+          "expected": "Request dùng POST, endpoint /access-control/subscriptions/me/{s.id}/renewal và thông tin xác thực của vai trò customer.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 1580
+        },
+        {
+          "number": 6,
+          "plannedNumber": 6,
+          "details": "Gửi POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "expected": "Nhận được response từ POST /access-control/subscriptions/me/{s.id}/renewal.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 2601
+        },
+        {
+          "number": 7,
+          "plannedNumber": 7,
+          "details": "Kiểm tra HTTP status của response bằng 201.",
+          "expected": "HTTP status = 201.",
+          "status": "Fail",
+          "actual": "Expected status code is '201' but actual status code is '409'\nLog đầy đủ: details/TC_UC16_API_011.txt",
+          "durationMs": 147
+        }
+      ]
+    },
+    {
+      "id": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+      "status": "Fail",
+      "csv": "csv/TC_UC16_API_013.csv",
+      "detail": "details/TC_UC16_API_013.txt",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở lại vé local của xe QA và đọc cấu hình gia hạn tháng đang hiệu lực tại bãi của vé.",
+          "expected": "Xe và vé QA đang hoạt động, có biểu phí gia hạn tháng hợp lệ và phí áp dụng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 798
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+          "expected": "HTTP 201, có renewalId và invoiceId liên kết.",
+          "status": "Fail",
+          "actual": "Expected status code is '201' but actual status code is '409'\nLog đầy đủ: details/TC_UC16_API_013.txt",
+          "durationMs": 1366
+        }
+      ]
+    },
+    {
+      "id": "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+      "status": "Fail",
+      "csv": "csv/TC_UC17_API_013.csv",
+      "detail": "details/TC_UC17_API_013.txt",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo đặt chỗ QA.",
+          "expected": "Tạo đặt chỗ QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 3688
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu.",
+          "expected": "Trạng thái PENDING_PAYMENT; hạn chờ 10 phút, tính trong khoảng thời gian gửi và nhận yêu cầu.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 130
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.",
+          "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 291
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA.",
+          "expected": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 7571
+        },
+        {
+          "number": 5,
+          "plannedNumber": 5,
+          "details": "Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi.",
+          "expected": "Trạng thái HELD; hạn vào bãi đúng 60 phút sau thời điểm thanh toán.",
+          "status": "Fail",
+          "actual": "Payment must hold the chosen space.. Expression: (held.status == HELD)\nLog đầy đủ: details/TC_UC17_API_013.txt",
+          "durationMs": 123
+        }
+      ]
+    },
+    {
+      "id": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+      "status": "Pass",
+      "csv": "csv/TC_UC23_API_016.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.",
+          "expected": "Hóa đơn UNPAID và phiên OPEN.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 15859
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Yêu cầu tạo QR hai lần cho cùng hóa đơn.",
+          "expected": "Có mã QR, cùng ID giao dịch và đúng mã hóa đơn.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 1204
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đọc lại trạng thái hóa đơn và phiên.",
+          "expected": "UNPAID và OPEN vẫn được giữ, chưa có lệnh mở rào.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 308
+        }
+      ]
+    },
+    {
+      "id": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+      "status": "Pass",
+      "csv": "csv/TC_UC17_UI_005.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+          "expected": "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 89842
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Điền biển số khi chưa chấp nhận quy định.",
+          "expected": "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 1183
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Đánh dấu đã đồng ý với quy định.",
+          "expected": "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 363
+        },
+        {
+          "number": 4,
+          "plannedNumber": 4,
+          "details": "Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị.",
+          "expected": "UI hiển thị Chờ thanh toán và đúng hạn từ bản ghi QA. Hóa đơn UNPAID và giữ chờ 10 phút.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 6877
+        }
+      ]
+    },
+    {
+      "id": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+      "status": "Pass",
+      "csv": "csv/TC_UC07_UI_004.csv",
+      "steps": [
+        {
+          "number": 1,
+          "plannedNumber": 1,
+          "details": "Tạo bãi, tầng, khu và bản nháp sơ đồ QA.",
+          "expected": "Bản nháp của khu riêng chưa có ô.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 2982
+        },
+        {
+          "number": 2,
+          "plannedNumber": 2,
+          "details": "Thêm ô, đổi tọa độ X rồi lưu bản nháp.",
+          "expected": "Mã ô A-01 và X = 180 xuất hiện trong bản nháp mới.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 79224
+        },
+        {
+          "number": 3,
+          "plannedNumber": 3,
+          "details": "Xác nhận xuất bản rồi tải lại màn hình.",
+          "expected": "Bản đã công bố chứa đúng mã ô và tọa độ đã lưu.",
+          "status": "Pass",
+          "actual": "Như mong đợi",
+          "durationMs": 15973
+        }
+      ]
+    }
+  ]
+}

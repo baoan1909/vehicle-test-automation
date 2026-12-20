@@ -1,0 +1,113 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC13_API_009",
+  "status": "Suspended",
+  "testCaseId": "TC_UC13_API_009_KhongDocXeNguoiKhac",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_TongHop",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-19T09:54:03.520923100Z",
+  "result": {
+    "id": "TC_UC13_API_009_KhongDocXeNguoiKhac",
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac",
+    "status": "FAILED",
+    "observedStatus": "BLOCKED",
+    "finishedAt": "2026-12-19T09:50:20.469777200Z",
+    "durationMs": 425,
+    "source": "Katalon Studio",
+    "cleanupFailures": [],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "HEADLESS_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_009_KhongDocXeNguoiKhac FAILED.\nReason:\njava.lang.AssertionError: BLOCKED: No other-owner vehicle is available for an IDOR check.\r\n\tat qa.NativeContext.failure(NativeContext.groovy:173)\r\n\tat Script279284170994836.run(Script279284170994836.groovy:59)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1219_2.run(S1219_2.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /people/customer-vehicles/${foreignVehicle} và thông tin xác thực của vai trò customer.",
+      "status": "SUSPENDED",
+      "actual": "No other-owner vehicle is available for an IDOR check.",
+      "durationMs": 324
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Gửi GET /people/customer-vehicles/${foreignVehicle}.",
+      "expected": "Nhận được response từ GET /people/customer-vehicles/${foreignVehicle}.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 4,
+      "plannedNumber": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 5,
+      "plannedNumber": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 6,
+      "plannedNumber": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    },
+    {
+      "number": 7,
+      "plannedNumber": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 1 không Pass."
+    }
+  ],
+  "steps": [
+    "Tạo request GET /people/customer-vehicles/${foreignVehicle} cho vai trò customer. [Suspended]"
+  ],
+  "expected": "Request dùng GET, endpoint /people/customer-vehicles/${foreignVehicle} và thông tin xác thực của vai trò customer.",
+  "actual": "Step 1: No other-owner vehicle is available for an IDOR check.",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/people/CustomerVehicleController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Đăng nhập bằng vai trò customer.",
+      "Gửi GET /people/customer-vehicles/${foreignVehicle}.",
+      "Đối chiếu HTTP status, response envelope và các điều kiện trong expected."
+    ],
+    "expectedResults": [
+      "HTTP 403; yêu cầu bị từ chối, không thay đổi nghiệp vụ."
+    ],
+    "method": "GET",
+    "path": "/people/customer-vehicles/${foreignVehicle}",
+    "expected": {
+      "status": 403.0
+    }
+  }
+}

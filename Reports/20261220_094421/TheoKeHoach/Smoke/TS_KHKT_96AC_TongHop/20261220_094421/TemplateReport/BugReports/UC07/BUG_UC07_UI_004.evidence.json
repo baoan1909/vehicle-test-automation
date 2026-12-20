@@ -1,0 +1,76 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC07_UI_004",
+  "status": "Fail",
+  "testCaseId": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+  "scope": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-20T03:02:19.994040300Z",
+  "result": {
+    "id": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+    "testCaseId": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-20T03:02:19.841330800Z",
+    "durationMs": 58023,
+    "source": "Katalon Studio",
+    "cleanupFailures": [],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "CHROME_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/TC_UC07_UI_004_SuaVaCongBoSoDoQa FAILED.\nReason:\ncom.kms.katalon.core.exception.StepFailedException: Unable to double click on object 'Ô vừa tạo'\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)\r\n\tat com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.doubleClick(DoubleClickKeyword.groovy:95)\r\n\tat com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword.execute(DoubleClickKeyword.groovy:67)\r\n\tat com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)\r\n\tat com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.doubleClick(WebUiBuiltInKeywords.groovy:829)\r\n\tat TC_UC07_UI_004_SuaVaCongBoSoDoQa.run(TC_UC07_UI_004_SuaVaCongBoSoDoQa:53)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1220_6.run(S1220_6.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\nCaused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Ô vừa tạo' located by 'By.xpath: //*[local-name()=\"title\"][starts-with(text(),\"A-01 (\")]/parent::*' not found\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:92)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)\r\n\tat com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)\r\n\tat com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)\r\n\tat com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:112)\r\n\tat com.kms.katalon.core.webui.keyword.builtin.DoubleClickKeyword$_doubleClick_closure1.doCall(DoubleClickKeyword.groovy:81)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat jdk.proxy2/jdk.proxy2.$Proxy64.execute(Unknown Source)\r\n\tat com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)\r\n\tat com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)\r\n\tat com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)\r\n\t... 19 more\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Tạo bãi, tầng, khu và bản nháp sơ đồ QA.",
+      "expected": "Bản nháp của khu riêng chưa có ô.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 658
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Thêm ô, đổi tọa độ X rồi lưu bản nháp.",
+      "expected": "Mã ô A-01 và X = 180 xuất hiện trong bản nháp mới.",
+      "status": "FAILED",
+      "actual": "Unable to double click on object 'Ô vừa tạo'",
+      "durationMs": 53001
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Xác nhận xuất bản rồi tải lại màn hình.",
+      "expected": "Bản đã công bố chứa đúng mã ô và tọa độ đã lưu.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 2 không Pass."
+    }
+  ],
+  "steps": [
+    "Tạo bãi, tầng, khu và bản nháp sơ đồ QA. [Pass]",
+    "Thêm ô, đổi tọa độ X rồi lưu bản nháp. [Fail]"
+  ],
+  "expected": "Mã ô A-01 và X = 180 xuất hiện trong bản nháp mới.",
+  "actual": "Step 2: Unable to double click on object 'Ô vừa tạo'",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi, tầng, khu và bản nháp sơ đồ QA.",
+      "Thêm ô, đổi tọa độ X rồi lưu bản nháp.",
+      "Xác nhận xuất bản rồi tải lại màn hình."
+    ],
+    "expectedResults": [
+      "Bản nháp của khu riêng chưa có ô.",
+      "Mã ô A-01 và X = 180 xuất hiện trong bản nháp mới.",
+      "Bản đã công bố chứa đúng mã ô và tọa độ đã lưu."
+    ]
+  }
+}

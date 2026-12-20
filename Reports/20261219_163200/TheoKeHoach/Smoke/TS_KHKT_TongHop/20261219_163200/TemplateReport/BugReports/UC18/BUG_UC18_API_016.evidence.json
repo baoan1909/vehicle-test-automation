@@ -1,0 +1,170 @@
+{
+  "producer": "VehicleManagement BugReport v1",
+  "bugId": "BUG_UC18_API_016",
+  "status": "Fail",
+  "testCaseId": "TC_UC18_API_016_GiuChoVaoVaHuy",
+  "scope": "Test Suites/TheoKeHoach/Smoke/TS_KHKT_TongHop",
+  "source": "Katalon Studio",
+  "generatedAt": "2026-12-19T09:54:03.098926100Z",
+  "result": {
+    "id": "TC_UC18_API_016_GiuChoVaoVaHuy",
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_016_GiuChoVaoVaHuy",
+    "status": "FAILED",
+    "observedStatus": "FAILED",
+    "finishedAt": "2026-12-19T09:45:23.191899400Z",
+    "durationMs": 1345,
+    "source": "Katalon Studio",
+    "cleanupFailures": [],
+    "environment": {
+      "os": "Windows 11 10.0",
+      "browser": "HEADLESS_DRIVER"
+    },
+    "screenshots": []
+  },
+  "detail": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_016_GiuChoVaoVaHuy FAILED.\nReason:\ncom.kms.katalon.core.exception.StepFailedException: Expected status code is '201' but actual status code is '400'\r\n\tat com.kms.katalon.core.keyword.internal.KeywordMain.stepFailed(KeywordMain.groovy:51)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyStatusCode(VerifyResponseStatusCodeKeyword.groovy:52)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.access$0(VerifyResponseStatusCodeKeyword.groovy)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.doCall(VerifyResponseStatusCodeKeyword.groovy:42)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword$_verifyResponseStatusCode_closure1.call(VerifyResponseStatusCodeKeyword.groovy)\r\n\tat com.kms.katalon.core.keyword.internal.KeywordMain.runKeyword(KeywordMain.groovy:75)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.verifyResponseStatusCode(VerifyResponseStatusCodeKeyword.groovy:37)\r\n\tat com.kms.katalon.core.webservice.keyword.builtin.VerifyResponseStatusCodeKeyword.execute(VerifyResponseStatusCodeKeyword.groovy:32)\r\n\tat com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:110)\r\n\tat com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords.verifyResponseStatusCode(WSBuiltInKeywords.groovy:345)\r\n\tat Script276712251839546.run(Script276712251839546.groovy:44)\r\n\tat com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)\r\n\tat com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:533)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:524)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:503)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:495)\r\n\tat com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:359)\r\n\tat com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:188)\r\n\tat com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:115)\r\n\tat com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:241)\r\n\tat S1219_2.run(S1219_2.groovy:41)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n",
+  "stepResults": [
+    {
+      "number": 1,
+      "plannedNumber": 1,
+      "details": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử.",
+      "expected": "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 286
+    },
+    {
+      "number": 2,
+      "plannedNumber": 2,
+      "details": "Tạo request POST /parking/parking-sessions/check-in/space-holds cho vai trò UseCaseData.operatorRole().",
+      "expected": "Request dùng POST, endpoint /parking/parking-sessions/check-in/space-holds và thông tin xác thực của vai trò UseCaseData.operatorRole().",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 493
+    },
+    {
+      "number": 3,
+      "plannedNumber": 3,
+      "details": "Gửi POST /parking/parking-sessions/check-in/space-holds.",
+      "expected": "Nhận được response từ POST /parking/parking-sessions/check-in/space-holds.",
+      "status": "PASSED",
+      "actual": "Như mong đợi",
+      "durationMs": 357
+    },
+    {
+      "number": 4,
+      "plannedNumber": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200.",
+      "status": "FAILED",
+      "actual": "Expected status code is '201' but actual status code is '400'",
+      "durationMs": 34
+    },
+    {
+      "number": 5,
+      "plannedNumber": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 6,
+      "plannedNumber": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 7,
+      "plannedNumber": 7,
+      "details": "Đăng ký tài nguyên QA cần dọn sau TC.",
+      "expected": "Đăng ký tài nguyên QA cần dọn sau TC thành công; dữ liệu trả về sẵn sàng cho TC.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 8,
+      "plannedNumber": 8,
+      "details": "Xác nhận admission hold must be short-lived and HELD.",
+      "expected": "Admission hold must be short-lived and HELD.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 9,
+      "plannedNumber": 9,
+      "details": "Tạo request DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId} cho vai trò UseCaseData.operatorRole().",
+      "expected": "Request dùng DELETE, endpoint /parking/parking-sessions/check-in/space-holds/{hold.holdId} và thông tin xác thực của vai trò UseCaseData.operatorRole().",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 10,
+      "plannedNumber": 10,
+      "details": "Gửi DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId}.",
+      "expected": "Nhận được response từ DELETE /parking/parking-sessions/check-in/space-holds/{hold.holdId}.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 11,
+      "plannedNumber": 11,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 12,
+      "plannedNumber": 12,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 13,
+      "plannedNumber": 13,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    },
+    {
+      "number": 14,
+      "plannedNumber": 14,
+      "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+      "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup.",
+      "status": "NOT_EXECUTED",
+      "actual": "Không thực hiện vì step 4 không Pass."
+    }
+  ],
+  "steps": [
+    "Tạo vé còn hiệu lực thuộc tài khoản kiểm thử. [Pass]",
+    "Tạo request POST /parking/parking-sessions/check-in/space-holds cho vai trò UseCaseData.operatorRole(). [Pass]",
+    "Gửi POST /parking/parking-sessions/check-in/space-holds. [Pass]",
+    "Kiểm tra HTTP status của response bằng 200. [Fail]"
+  ],
+  "expected": "HTTP status = 200.\nTại điểm kiểm tra thất bại: HTTP 201.",
+  "actual": "Step 4: Expected status code is '201' but actual status code is '400'",
+  "screenshotAttachments": [],
+  "definition": {
+    "priority": "P1",
+    "sourceRefs": [
+      "vehicle-management-backend/vehicle-management/src/main/java/com/ban/vehicle_management/entrypoint/controller/parking/ParkingSessionController.java"
+    ],
+    "preconditions": [
+      "API local và Keycloak hoạt động.",
+      "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo."
+    ],
+    "testSteps": [
+      "Lấy QR QA.",
+      "Tạo hold ở làn IN.",
+      "Hủy hold trước check-in."
+    ],
+    "expectedResults": [
+      "Tạo hold mới HTTP 201, HELD có ID; hủy HTTP 200 và giải phóng chỗ."
+    ]
+  }
+}
