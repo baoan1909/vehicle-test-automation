@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giới hạn nghiệp vụ khi khách chưa hoàn tất hồ sơ hoặc đang chờ duyệt</description>
+   <name>TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet</name>
+   <tag>uc02,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f02a4001-628a-5f6b-a24c-87480df86f45</testCaseGuid>
+</TestCaseEntity>

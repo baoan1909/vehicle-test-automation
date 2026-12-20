@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Dùng bàn phím mở và đóng bộ lọc bãi xe trên dashboard | Checklist Excel: GUI-13, GUI-18; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC25_UI_102_DieuHuongBanPhimBieuDo</name>
+   <tag>webui,checklist,uc25</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>96215f3e-f660-5ad2-95f6-8b9c0b2099f4</testCaseGuid>
+</TestCaseEntity>

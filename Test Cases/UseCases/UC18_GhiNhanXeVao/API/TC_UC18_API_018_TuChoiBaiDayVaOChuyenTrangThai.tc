@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xe vào bị từ chối khi hết suất hoặc ô đã thay đổi trạng thái</description>
+   <name>TC_UC18_API_018_TuChoiBaiDayVaOChuyenTrangThai</name>
+   <tag>uc18,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>66d3e55a-e2bf-4c16-8c45-40082461fdba</testCaseGuid>
+</TestCaseEntity>

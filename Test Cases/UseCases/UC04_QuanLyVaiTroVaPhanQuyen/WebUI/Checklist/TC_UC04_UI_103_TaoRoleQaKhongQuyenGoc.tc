@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tạo role QA không sao chép quyền, tải lại xác nhận và ngưng dùng | Checklist Excel: DAB-01, DAB-09, GEN-07, GUI-22, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc</name>
+   <tag>webui,checklist,uc04</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a9d00d1e-5263-5cf1-85a4-c871899c5a9a</testCaseGuid>
+</TestCaseEntity>

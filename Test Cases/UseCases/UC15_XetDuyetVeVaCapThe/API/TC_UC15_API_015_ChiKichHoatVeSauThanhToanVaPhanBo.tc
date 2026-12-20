@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Vé tháng chỉ hoạt động sau thanh toán và có vị trí phân bổ</description>
+   <name>TC_UC15_API_015_ChiKichHoatVeSauThanhToanVaPhanBo</name>
+   <tag>uc15,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10e8ab54-72b7-4c3d-a139-a2c7cd213d3c</testCaseGuid>
+</TestCaseEntity>

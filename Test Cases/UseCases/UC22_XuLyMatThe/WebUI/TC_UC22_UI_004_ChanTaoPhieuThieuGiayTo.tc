@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giao diện báo mất chặn tạo phiếu thiếu cả hai giấy tờ</description>
+   <name>TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo</name>
+   <tag>uc22,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6a6838d0-5d73-4a57-9ed3-534fcc4e2112</testCaseGuid>
+</TestCaseEntity>

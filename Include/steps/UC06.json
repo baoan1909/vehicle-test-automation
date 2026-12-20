@@ -1,0 +1,814 @@
+{
+  "TC_UC06_API_001_DocHoSoChoDuyet": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations?status=PENDING cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations?status=PENDING và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations?status=PENDING.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations?status=PENDING."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC06_API_002_TuChoiXetDuyet_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_003_TuChoiXetDuyet_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_004_TuChoiXetDuyet_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_005_TuChoiXetDuyet_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_006_HoSoKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/partner-registrations/${uuid} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations/${uuid} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/partner-registrations/${uuid}.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_007_TuChoiThieuLyDo": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/partner-registrations/${uuid}/reject cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/${uuid}/reject và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/partner-registrations/${uuid}/reject.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/${uuid}/reject."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_008_KhongDuyetLaiHoSoDaXuLy": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/partner-registrations/${existingPartnerRequest}/approve cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/${existingPartnerRequest}/approve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/partner-registrations/${existingPartnerRequest}/approve.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/${existingPartnerRequest}/approve."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo": [
+    {
+      "number": 1,
+      "details": "Tạo hồ sơ đối tác QA độc lập.",
+      "expected": "Tạo hồ sơ đối tác QA độc lập thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /iam/partner-registrations/{created.data.approvalRequestId}/approve cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/{created.data.approvalRequestId}/approve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /iam/partner-registrations/{created.data.approvalRequestId}/approve.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/{created.data.approvalRequestId}/approve."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request POST /iam/partner-registrations/{created.data.approvalRequestId}/reject cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/{created.data.approvalRequestId}/reject và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi POST /iam/partner-registrations/{created.data.approvalRequestId}/reject.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/{created.data.approvalRequestId}/reject."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/partner-registrations/{created.data.approvalRequestId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/partner-registrations/{created.data.approvalRequestId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/partner-registrations/{created.data.approvalRequestId}.",
+      "expected": "Nhận được response từ GET /iam/partner-registrations/{created.data.approvalRequestId}."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Xác nhận invalid review must not change the pending request.",
+      "expected": "Invalid review must not change the pending request."
+    },
+    {
+      "number": 18,
+      "details": "Tạo request POST /iam/partner-registrations/{created.data.approvalRequestId}/reject cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/{created.data.approvalRequestId}/reject và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 19,
+      "details": "Gửi POST /iam/partner-registrations/{created.data.approvalRequestId}/reject.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/{created.data.approvalRequestId}/reject."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 22,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 23,
+      "details": "Xác nhận valid rejection must persist REJECTED state.",
+      "expected": "Valid rejection must persist REJECTED state."
+    },
+    {
+      "number": 24,
+      "details": "Tạo request POST /iam/partner-registrations/{created.data.approvalRequestId}/reject cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/{created.data.approvalRequestId}/reject và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 25,
+      "details": "Gửi POST /iam/partner-registrations/{created.data.approvalRequestId}/reject.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/{created.data.approvalRequestId}/reject."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 28,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 29,
+      "details": "Tạo request POST /iam/partner-registrations/{created.data.approvalRequestId}/approve cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/partner-registrations/{created.data.approvalRequestId}/approve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 30,
+      "details": "Gửi POST /iam/partner-registrations/{created.data.approvalRequestId}/approve.",
+      "expected": "Nhận được response từ POST /iam/partner-registrations/{created.data.approvalRequestId}/approve."
+    },
+    {
+      "number": 31,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 32,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 33,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 34,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC06_UI_001_MoKhuVucDuyetOnboarding": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/account?tab=onboarding.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/account?tab=onboarding."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/account?tab=onboarding.",
+      "expected": "URL hiện tại có path /admin/account?tab=onboarding."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Duyệt onboarding”.",
+      "expected": "Hiển thị “Duyệt onboarding”."
+    }
+  ],
+  "TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account?tab=onboarding.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Duyệt onboarding” trên trang.",
+      "expected": "Nội dung “Duyệt onboarding” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Danh sách tài khoản”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản”.",
+      "expected": "Hiển thị “Danh sách tài khoản”."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn nút có nội dung “Duyệt onboarding”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Duyệt onboarding”.",
+      "expected": "Hiển thị “Duyệt onboarding”."
+    }
+  ],
+  "TC_UC06_UI_102_TaiLaiDungTabDuyet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account?tab=onboarding.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Duyệt onboarding” trên trang.",
+      "expected": "Nội dung “Duyệt onboarding” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Duyệt onboarding”.",
+      "expected": "Hiển thị “Duyệt onboarding”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra query tab=onboarding vẫn được giữ sau tải lại.",
+      "expected": "Đạt điều kiện: Kiểm tra query tab=onboarding vẫn được giữ sau tải lại."
+    }
+  ],
+  "TC_UC06_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account?tab=onboarding.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Duyệt onboarding” trên trang.",
+      "expected": "Nội dung “Duyệt onboarding” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Duyệt onboarding”, không lộ stack trace."
+    }
+  ],
+  "TC_UC06_API_010_XetDuyetDungPhienBan": [
+    {
+      "number": 1,
+      "details": "Tạo hồ sơ đối tác QA và hoàn tất xác thực email.",
+      "expected": "Có ID hồ sơ và phiên đăng nhập độc lập của người nộp."
+    },
+    {
+      "number": 2,
+      "details": "Đọc hồ sơ từ tài khoản quản trị hệ thống.",
+      "expected": "Hồ sơ PENDING và API trả reviewRevision ban đầu."
+    },
+    {
+      "number": 3,
+      "details": "Người nộp hoàn tất thông tin cá nhân và thông tin tổ chức.",
+      "expected": "API onboarding trả 200."
+    },
+    {
+      "number": 4,
+      "details": "Đọc chi tiết hồ sơ đã cập nhật từ phía quản trị hệ thống.",
+      "expected": "Tên tổ chức thay đổi và reviewRevision tăng đúng một."
+    },
+    {
+      "number": 5,
+      "details": "Duyệt hồ sơ bằng reviewRevision đã đọc trước khi người nộp cập nhật.",
+      "expected": "HTTP 409 và hồ sơ vẫn PENDING ở phiên bản mới."
+    }
+  ],
+  "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng": [
+    {
+      "number": 1,
+      "details": "Tạo và xác thực hai người nộp hồ sơ QA.",
+      "expected": "Hai hồ sơ và hai phiên đăng nhập khác nhau."
+    },
+    {
+      "number": 2,
+      "details": "Quản trị hệ thống từ chối hồ sơ của người thứ nhất với lý do cụ thể.",
+      "expected": "HTTP 200 cho quyết định từ chối."
+    },
+    {
+      "number": 3,
+      "details": "Người thứ nhất đọc hồ sơ cá nhân.",
+      "expected": "ID khớp hồ sơ thứ nhất, trạng thái REJECTED và đúng lý do."
+    },
+    {
+      "number": 4,
+      "details": "Người thứ hai đọc hồ sơ cá nhân.",
+      "expected": "ID khớp hồ sơ thứ hai, trạng thái PENDING và không có lý do của người thứ nhất."
+    }
+  ],
+  "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop": [
+    {
+      "number": 1,
+      "details": "Tạo hai hồ sơ đối tác QA và xác thực email.",
+      "expected": "Có hai mã tổ chức khác nhau và hai danh tính QA có thể đăng nhập."
+    },
+    {
+      "number": 2,
+      "details": "Đăng nhập quản trị hệ thống và mở nhóm xét duyệt Đối tác.",
+      "expected": "Hiển thị danh sách hồ sơ đối tác trên Admin desktop."
+    },
+    {
+      "number": 3,
+      "details": "Tìm đúng mã tổ chức QA và gửi quyết định từ chối kèm lý do trên desktop.",
+      "expected": "Máy chủ ghi trạng thái REJECTED cho đúng ID và đúng lý do đã nhập."
+    },
+    {
+      "number": 4,
+      "details": "Đăng nhập người nộp thứ nhất và đọc hồ sơ.",
+      "expected": "Hồ sơ hiển thị trạng thái cần bổ sung và đúng lý do vừa lưu."
+    },
+    {
+      "number": 5,
+      "details": "Đăng nhập người nộp thứ hai bằng phiên mới rồi đọc hồ sơ.",
+      "expected": "Trạng thái vẫn chờ duyệt và không hiển thị lý do của người thứ nhất."
+    }
+  ]
+}

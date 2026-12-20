@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chặn ký tự âm và bán kính 0/51 km; giữ thông báo validation đúng phạm vi 1–50 | Checklist Excel: GEN-13, GEN-25, GEN-26, FIL-05; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC12_UI_101_BanKinhAmBiChan</name>
+   <tag>webui,checklist,uc12</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00d82444-731f-5155-9623-32f1178a6f70</testCaseGuid>
+</TestCaseEntity>

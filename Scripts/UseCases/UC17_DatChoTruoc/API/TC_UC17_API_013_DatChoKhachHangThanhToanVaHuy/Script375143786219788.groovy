@@ -27,8 +27,19 @@ def fixtures = nativeState.fixtures
 def f = fixtures
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
+    Instant requestStarted = Instant.now()
     Map r = UseCaseScenarios.reservation(f, spec.workflow == 'reservationGuestLifecycle')
-    assert UseCaseScenarios.readReservation(r).status == 'PENDING_PAYMENT' : 'Reservation must be retrievable before payment.'
+    Instant requestCompleted = Instant.now()
+    CustomKeywords.'qa.StepTrace.passed'(1)
+    CustomKeywords.'qa.StepTrace.start'(2)
+    Map pending = UseCaseScenarios.readReservation(r)
+    assert pending.status == 'PENDING_PAYMENT' : 'Reservation must be retrievable before payment.'
+    Instant paymentHoldExpires = Instant.parse(pending.paymentHoldExpiresAt.toString())
+    assert !paymentHoldExpires.isBefore(requestStarted.plusSeconds(599)) : 'The provisional hold ends too early.'
+    assert !paymentHoldExpires.isAfter(requestCompleted.plusSeconds(601)) : 'The provisional hold ends too late.'
+    CustomKeywords.'qa.StepTrace.passed'(2)
+    CustomKeywords.'qa.StepTrace.start'(3)
     if (r.guest) {
         def _native1 = NativeContext.guestRequest(findTestObject('API/Shared/' + 'GET'), 'GET', r.id.toString(), 'qa-invalid-access', null)
         'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
@@ -66,9 +77,21 @@ try {
         }
         _native7.body.data
     }
+    CustomKeywords.'qa.StepTrace.passed'(3)
+    CustomKeywords.'qa.StepTrace.start'(4)
     UseCaseScenarios.recordQaCash(r.data.invoiceId.toString(), 'QA reservation payment')
-    assert UseCaseScenarios.readReservation(r).status == 'HELD' : 'Payment must hold the chosen space.'
+    CustomKeywords.'qa.StepTrace.passed'(4)
+    CustomKeywords.'qa.StepTrace.start'(5)
+    Map held = UseCaseScenarios.readReservation(r)
+    assert held.status == 'HELD' : 'Payment must hold the chosen space.'
+    Instant paid = Instant.parse(held.paidAt.toString())
+    Instant deadline = Instant.parse(held.checkInDeadline.toString())
+    assert deadline == paid.plusSeconds(3600) : 'The check-in deadline must be exactly one hour after payment.'
+    CustomKeywords.'qa.StepTrace.passed'(5)
+    CustomKeywords.'qa.StepTrace.start'(6)
     UseCaseScenarios.cleanupReservation(r.id.toString())
+    CustomKeywords.'qa.StepTrace.passed'(6)
+    CustomKeywords.'qa.StepTrace.start'(7)
     f.resources.removeAll({ def it ->
     def _native9 = !(!(it.type == 'reservation'))
     if (_native9) {
@@ -76,6 +99,7 @@ try {
     }
     _native9
     })
+    CustomKeywords.'qa.StepTrace.passed'(7)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

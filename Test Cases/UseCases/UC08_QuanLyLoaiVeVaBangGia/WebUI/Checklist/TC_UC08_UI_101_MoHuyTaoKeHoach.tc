@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở tạo kế hoạch giá, kiểm tra bắt buộc và hủy bản nháp chưa lưu | Checklist Excel: GEN-01, GEN-02, WIN-09; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC08_UI_101_MoHuyTaoKeHoach</name>
+   <tag>webui,checklist,uc08</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>17543b76-b715-5658-81da-d612d28389ad</testCaseGuid>
+</TestCaseEntity>

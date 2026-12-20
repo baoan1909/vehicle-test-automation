@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối chiếu bản ghi audit gắn và thu hồi quyền vai trò QA</description>
+   <name>TC_UC04_API_013_TruyVetGanVaThuHoiQuyen</name>
+   <tag>uc04,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>33a1d283-319f-41f2-9e8a-0b2e577f890a</testCaseGuid>
+</TestCaseEntity>

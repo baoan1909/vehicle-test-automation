@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Thanh toán thử đến muộn phải chuyển sang cần kiểm tra</description>
+   <name>TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra</name>
+   <tag>uc17,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d5b22e51-8cf5-45c2-a8a0-d27c0c5ec7c0</testCaseGuid>
+</TestCaseEntity>

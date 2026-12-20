@@ -95,3 +95,11 @@ Tài khoản EMPLOYEE mới cấp chỉ có thông tin tối thiểu. Việc có
 - Duyệt lịch đủ nhân sự, thay/swap nhân viên, mở và đóng ca thành công cần roster, nhân viên, cổng và thời điểm ca phù hợp.
 
 Các điểm này không được tính là đã kiểm chứng tự động trong báo cáo kết quả.
+
+## Hồi quy tìm bãi gần ngày 19/12/2026
+
+Ba lượt gọi API local cho từng nhóm đều trả HTTP 200 với hai bãi tại tọa độ kiểm tra, HTTP 200 với danh sách rỗng tại vùng ngoài dữ liệu và HTTP 400 khi bán kính bằng 0. Ca Katalon TC_UC12_API_018_VungKhongCoBaiCongKhai và 28 ca NearbyParkingLotIntegrationTest trên PostgreSQL/PostGIS cô lập đều đạt. Chưa tái hiện HTTP 500 của lượt trước.
+
+## BUG-UC15-CAPACITY-TYPE Duyệt vé QA trả HTTP 500
+
+Lỗi tái hiện khi chuẩn bị thẻ vật lý trước và sau khi khởi động lại backend. PostgreSQL trả SQLSTATE P0001 với thông báo Capacity allocation subscription, zone and vehicle type are incompatible. Truy vấn chỉ đọc xác nhận vé vẫn ở PENDING và khu vực CAPACITY dùng ID loại xe khác ID trên phương tiện của khách. Luồng duyệt truyền loại xe của quy tắc giá vào phân bổ. Trigger phân bổ yêu cầu chính ID loại xe trên phương tiện. Nhánh báo mất thẻ còn chờ vé QA được duyệt và cấp thẻ.

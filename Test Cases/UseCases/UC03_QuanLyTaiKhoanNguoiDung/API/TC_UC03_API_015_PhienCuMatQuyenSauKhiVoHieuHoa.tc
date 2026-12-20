@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xác minh phiên hiện tại sau khi vô hiệu hóa tài khoản QA</description>
+   <name>TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa</name>
+   <tag>uc03,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cb31853a-6116-4419-8a49-e01213800f41</testCaseGuid>
+</TestCaseEntity>

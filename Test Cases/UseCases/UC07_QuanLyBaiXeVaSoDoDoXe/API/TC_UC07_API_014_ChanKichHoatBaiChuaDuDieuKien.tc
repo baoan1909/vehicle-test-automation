@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Bãi mới thiếu cấu hình và giá phải giữ trạng thái SETUP</description>
+   <name>TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien</name>
+   <tag>uc07,api,p2</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0c4e0cef-8bf6-53cd-a159-6442988ce8fb</testCaseGuid>
+</TestCaseEntity>

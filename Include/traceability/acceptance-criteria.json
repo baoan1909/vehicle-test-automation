@@ -1,0 +1,2584 @@
+{
+  "source": "BaoCaoKLTN-HeThongBaiXeThongMinh-CapNhatTienDo.docx / Bảng 3.1–3.3 và Mục 6.1",
+  "criteria": [
+    {
+      "ac": "AC-01-01",
+      "story": "US-01",
+      "flow": "L09",
+      "expected": "Hệ thống tạo tài khoản và trả hướng dẫn xác thực email.",
+      "cases": [
+        "TC_UC01_API_014_DangKyVaBaoVeQuyenTaiKhoan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-01-02",
+      "story": "US-01",
+      "flow": "L09",
+      "expected": "Hệ thống từ chối và không tạo thêm tài khoản.",
+      "cases": [
+        "TC_UC01_API_013_EmailDaTonTai",
+        "TC_UC01_API_014_DangKyVaBaoVeQuyenTaiKhoan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-01-03",
+      "story": "US-01",
+      "flow": "L09",
+      "expected": "Hệ thống thông báo lỗi và không chấp nhận dữ liệu.",
+      "cases": [
+        "TC_UC01_UI_003_EmailSaiDinhDang",
+        "TC_UC01_API_005_EmailKhongHopLe",
+        "TC_UC01_API_006_MatKhauQuaNgan",
+        "TC_UC01_API_007_MatKhauThieuDoPhucTap"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-02-01",
+      "story": "US-02",
+      "flow": "L09",
+      "expected": "Ứng dụng tiếp nhận kết quả và tải thông tin quyền truy cập hiện hành.",
+      "cases": [
+        "TC_UC02_UI_001_DangNhapThanhCong",
+        "TC_UC02_API_001_PhienDangNhap_customer"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-02-02",
+      "story": "US-02",
+      "flow": "L09",
+      "expected": "Hệ thống thông báo thất bại và không thiết lập phiên đăng nhập thành công cho ứng dụng.",
+      "cases": [
+        "TC_UC02_UI_006_DangNhapSaiThongTin"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-02-03",
+      "story": "US-02",
+      "flow": "L09",
+      "expected": "Hệ thống hiển thị trạng thái cần hoàn tất và không cấp các chức năng nghiệp vụ chưa đủ điều kiện.",
+      "cases": [
+        "TC_UC02_API_001_PhienDangNhap_customer",
+        "TC_UC02_UI_001_DangNhapThanhCong",
+        "TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet",
+        "TC_UC02_UI_008_KhachChuaHoanTatHoSo",
+        "TC_UC02_UI_009_KhachDangChoDuyet"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet",
+        "source": "Reports/20261219_223813/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan/20261219_223813/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API từ chối nghiệp vụ xe ở hai trạng thái. Hai ca UI xác nhận banner hồ sơ, chuyển về trang chủ khi mở đăng ký vé và giữ đúng banner khi vào lại hồ sơ."
+      }
+    },
+    {
+      "ac": "AC-03-01",
+      "story": "US-03",
+      "flow": "L03",
+      "expected": "Giao diện hiển thị dữ liệu công khai phù hợp, không trả dữ liệu quản trị nội bộ.",
+      "cases": [
+        "TC_UC12_UI_001_BanDoTimBai",
+        "TC_UC12_API_017_KiemTraDuLieuCongBo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-03-02",
+      "story": "US-03",
+      "flow": "L03",
+      "expected": "Hệ thống trả các bãi đáp ứng điều kiện tìm kiếm cùng thông tin khoảng cách được hỗ trợ.",
+      "cases": [
+        "TC_UC12_API_003_TimGanDay",
+        "TC_UC12_API_014_BienHopLe"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/infrastructure/persistence/NearbyParkingLotIntegrationTest.java",
+          "methods": [
+            "shouldApplyBoundaryStatusLocationOrderingAndLimitRules",
+            "shouldExposePublicEndpointWithFiveKilometreAndTwentyItemDefaults"
+          ]
+        }
+      ]
+    },
+    {
+      "ac": "AC-03-03",
+      "story": "US-03",
+      "flow": "L03",
+      "expected": "Hệ thống trả danh sách rỗng và giao diện thể hiện không có kết quả phù hợp.",
+      "cases": [
+        "TC_UC12_API_018_VungKhongCoBaiCongKhai"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-04-01",
+      "story": "US-04",
+      "flow": "L09",
+      "expected": "Hệ thống lưu phương tiện gắn với khách hàng hiện tại.",
+      "cases": [
+        "TC_UC13_UI_103_TaoSuaNgungXeQa",
+        "TC_UC13_API_016_VongDoiPhuongTien"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-04-02",
+      "story": "US-04",
+      "flow": "L09",
+      "expected": "Hệ thống từ chối thay đổi để bảo toàn liên kết nghiệp vụ.",
+      "cases": [
+        "TC_UC13_API_016_VongDoiPhuongTien",
+        "TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+        "TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo",
+        "source": "Reports/20261219_232912/TheoKeHoach/Smoke/TS_KHKT_BoSungDuLieuQa/20261219_232912/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Xe QA chưa có vé hiệu lực, đang có phiên OPEN. Sửa biển số trả 409 do phiên mở và giữ nguyên biển số."
+      },
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/people/customervehicle/usecase/CustomerVehicleUseCaseImplTest.java",
+          "methods": [
+            "shouldKeepOriginalPlateWhenVehicleHasAnActiveSubscription",
+            "shouldKeepOriginalPlateWhenVehicleHasAnOpenParkingSession"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.people.customervehicle.usecase.CustomerVehicleUseCaseImplTest.xml",
+          "methods": [
+            "shouldKeepOriginalPlateWhenVehicleHasAnOpenParkingSession"
+          ],
+          "result": "PASSED",
+          "scope": "Phiên đang mở chặn đổi biển số và phép kiểm tra khẳng định không ghi biển số mới."
+        }
+      ],
+      "previousVerifiedEvidence": {
+        "case": "TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+        "source": "Reports/20261219_165753/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai/20261219_165753/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API từ chối đổi biển số của xe QA đang có vé hoạt động với HTTP 409. Đọc lại thấy biển số, trạng thái vé và liên kết xe giữ nguyên."
+      }
+    },
+    {
+      "ac": "AC-04-03",
+      "story": "US-04",
+      "flow": "L09",
+      "expected": "Hệ thống từ chối yêu cầu không hợp lệ.",
+      "cases": [
+        "TC_UC13_API_018_MotXeMacDinh"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-05-01",
+      "story": "US-05",
+      "flow": "L03",
+      "expected": "Hệ thống tạo yêu cầu vé chờ duyệt và ghi nhận thông tin giá, kỳ hạn liên quan.",
+      "cases": [
+        "TC_UC14_API_013_DangKyTheoDoiVaHuy",
+        "TC_UC14_API_015_DangKyQrGuiLapMotLan",
+        "TC_UC14_API_016_GiuVaNhaChoDangKyVeThang"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-05-02",
+      "story": "US-05",
+      "flow": "L03",
+      "expected": "Hệ thống từ chối và không tạo vé.",
+      "cases": [
+        "TC_UC14_API_005_XeKhongTonTai",
+        "TC_UC14_API_008_KhongDocVeNguoiKhac",
+        "TC_UC14_API_017_TuChoiDangKyXeKhacChu",
+        "TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/subscription/usecase/SubscriptionUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectNewSubscriptionWhenTicketTypeIsNotOfferedAtLot"
+          ]
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac",
+        "source": "Reports/20261219_231456/TheoKeHoach/Smoke/TS_KHKT_XacMinhDieuKienVe/20261219_231456/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API local từ chối loại vé năm không có ở bãi đích, không tạo vé gắn với xe QA. Danh mục bãi được hoàn nguyên."
+      },
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.subscription.usecase.SubscriptionUseCaseImplTest.xml",
+          "methods": [
+            "shouldRejectNewSubscriptionWhenTicketTypeIsNotOfferedAtLot"
+          ],
+          "result": "PASSED",
+          "scope": "Bãi không cung cấp loại vé được yêu cầu. Use case trả lỗi và không lưu vé."
+        }
+      ],
+      "previousVerifiedEvidence": {
+        "case": "TC_UC14_API_017_TuChoiDangKyXeKhacChu",
+        "source": "Reports/20261219_223813/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan/20261219_223813/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API kiểm tra xe có thật và thuộc khách QA thứ hai. Yêu cầu bị từ chối và số vé giữ nguyên."
+      }
+    },
+    {
+      "ac": "AC-05-03",
+      "story": "US-05",
+      "flow": "L03",
+      "expected": "Trả lại kết quả đã có và không tạo thêm vé.",
+      "cases": [
+        "TC_UC14_API_015_DangKyQrGuiLapMotLan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-05-04",
+      "story": "US-05",
+      "flow": "L03",
+      "expected": "Hệ thống ghi nhận lựa chọn và không mặc định gán thẻ vật lý cho vé.",
+      "cases": [
+        "TC_UC14_API_015_DangKyQrGuiLapMotLan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-06-01",
+      "story": "US-06",
+      "flow": "L03",
+      "expected": "Hệ thống trả kỳ gia hạn bắt đầu từ ngày kế tiếp ngày hết hạn hiện tại cùng các khoản phải thanh toán.",
+      "cases": [
+        "TC_UC16_API_010_QuoteKhongThayDoiThoiHan"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/subscription/usecase/SubscriptionUseCaseImplTest.java",
+          "methods": [
+            "shouldQuoteRenewalFromNextDayUsingPublishedPriceWithoutPersistingChanges"
+          ]
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC16_API_010_QuoteKhongThayDoiThoiHan",
+        "source": "Reports/20261219_161149/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai/20261219_161149/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Ca Katalon đã dùng vé thuộc khách để đối chiếu ngày nối kỳ, số tiền và trạng thái trước/sau. JUnit bổ sung dữ liệu giá độc lập."
+      }
+    },
+    {
+      "ac": "AC-06-02",
+      "story": "US-06",
+      "flow": "L03",
+      "expected": "Hệ thống tạo bản ghi gia hạn và hóa đơn liên quan.",
+      "cases": [
+        "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+        "TC_UC16_API_013_GiaHanLapMotHoaDon"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-06-03",
+      "story": "US-06",
+      "flow": "L03",
+      "expected": "Hệ thống trả bản ghi đã có và không tạo hóa đơn mới.",
+      "cases": [
+        "TC_UC16_API_013_GiaHanLapMotHoaDon"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+        "source": "Reports/20261219_170222/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai/20261219_170222/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Gửi lặp yêu cầu gia hạn trên vé QA đang hoạt động trả về cùng bản ghi và hóa đơn. Cleanup hủy hóa đơn QA và giữ vé tái sử dụng."
+      }
+    },
+    {
+      "ac": "AC-06-04",
+      "story": "US-06",
+      "flow": "L03",
+      "expected": "Hệ thống từ chối. Vé đã hết hạn phải được xử lý bằng đăng ký mới theo luồng hiện tại.",
+      "cases": [
+        "TC_UC16_API_012_VePendingKhongGiaHan",
+        "TC_UC16_API_014_TuChoiGiaHanVeDaHetHan"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/subscription/usecase/SubscriptionUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectRenewalAfterSubscriptionHasExpired"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.subscription.usecase.SubscriptionUseCaseImplTest.xml",
+          "methods": [
+            "shouldRejectRenewalAfterSubscriptionHasExpired"
+          ],
+          "result": "PASSED",
+          "scope": "Vé ở trạng thái EXPIRED không được tạo hóa đơn gia hạn."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC16_API_014_TuChoiGiaHanVeDaHetHan",
+        "source": "Reports/20261219_232912/TheoKeHoach/Smoke/TS_KHKT_BoSungDuLieuQa/20261219_232912/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Vé EXPIRED của khách QA bị từ chối ở cả báo giá và tạo yêu cầu gia hạn."
+      }
+    },
+    {
+      "ac": "AC-07-01",
+      "story": "US-07",
+      "flow": "L04",
+      "expected": "Hệ thống tạo yêu cầu chờ thanh toán và giữ chờ trong 10 phút.",
+      "cases": [
+        "TC_UC17_API_008_ChuaChapNhanChinhSach",
+        "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+        "TC_UC17_API_016_GiuChoTamMuoiPhut",
+        "TC_UC17_UI_004_ChanDatChoKhiChuaDongYQuyDinh",
+        "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+        "source": "Reports/20261220_001244/TheoKeHoach/Smoke/TS_KHKT_DatChoChoThanhToanWeb/20261220_001244/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "WebUI chặn đặt khi chưa chấp nhận quy định. Gửi hợp lệ trên môi trường SePay mô phỏng hiển thị Chờ thanh toán và mốc trùng với bản ghi QA. API bổ sung xác nhận hạn giữ chính xác 600 giây."
+      }
+    },
+    {
+      "ac": "AC-07-02",
+      "story": "US-07",
+      "flow": "L04",
+      "expected": "Đặt chỗ chuyển sang được giữ và có hạn vào bãi bằng thời điểm thanh toán cộng 1 giờ.",
+      "cases": [
+        "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+        "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/customerreservation/usecase/CustomerReservationUseCaseImplTest.java",
+          "methods": [
+            "paidReservationGetsOneHourFromConfirmedPayment",
+            "paidReservationFromSimulatedSepayCanBeUsedForCheckIn"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.customerreservation.usecase.CustomerReservationUseCaseImplTest.xml",
+          "methods": [
+            "paidReservationGetsOneHourFromConfirmedPayment",
+            "paidReservationFromSimulatedSepayCanBeUsedForCheckIn"
+          ],
+          "result": "PASSED",
+          "scope": "Xác nhận HELD và thời hạn vào bãi bằng thời điểm thanh toán cộng một giờ trong mô phỏng."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+        "source": "Reports/20261219_235012/TheoKeHoach/Smoke/TS_KHKT_ThanhToanMoPhongNoiBo/20261219_235012/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Callback mô phỏng xác thực thành công. Đặt chỗ HELD và hạn dùng bằng thời điểm nhận thanh toán cộng một giờ."
+      }
+    },
+    {
+      "ac": "AC-07-03",
+      "story": "US-07",
+      "flow": "L04",
+      "expected": "Hệ thống chuyển sang trạng thái cần kiểm tra và không tự khôi phục quyền giữ chỗ.",
+      "cases": [
+        "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+        "TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/customerreservation/usecase/CustomerReservationUseCaseImplTest.java",
+          "methods": [
+            "latePaymentWhileReservationStillAwaitsPaymentRequiresManualReview",
+            "latePaymentAfterSchedulerExpirationNeedsManualReview",
+            "lateSimulatedSepayPaymentLeavesReservationInReview"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.customerreservation.usecase.CustomerReservationUseCaseImplTest.xml",
+          "methods": [
+            "latePaymentAfterSchedulerExpirationNeedsManualReview",
+            "lateSimulatedSepayPaymentLeavesReservationInReview"
+          ],
+          "result": "PASSED",
+          "scope": "Thanh toán muộn chuyển PAYMENT_REVIEW và không tạo thời hạn vào bãi."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra",
+        "source": "Reports/20261219_235012/TheoKeHoach/Smoke/TS_KHKT_ThanhToanMoPhongNoiBo/20261219_235012/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Callback mô phỏng cho đặt chỗ đã hết thời gian giữ. API đọc lại PAYMENT_REVIEW và không có hạn vào bãi."
+      }
+    },
+    {
+      "ac": "AC-07-04",
+      "story": "US-07",
+      "flow": "L04",
+      "expected": "Đặt chỗ được ghi nhận đã sử dụng và liên kết với lượt gửi xe.",
+      "cases": [
+        "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
+        "TC_UC18_API_016_GiuChoVaoVaHuy",
+        "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/customerreservation/usecase/CustomerReservationUseCaseImplTest.java",
+          "methods": [
+            "paidReservationFromSimulatedSepayCanBeUsedForCheckIn"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.customerreservation.usecase.CustomerReservationUseCaseImplTest.xml",
+          "methods": [
+            "paidReservationFromSimulatedSepayCanBeUsedForCheckIn"
+          ],
+          "result": "PASSED",
+          "scope": "Đặt chỗ đã thanh toán được sử dụng và gắn với phiên gửi trong mô phỏng."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+        "source": "Reports/20261219_235012/TheoKeHoach/Smoke/TS_KHKT_ThanhToanMoPhongNoiBo/20261219_235012/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Đặt chỗ đã giữ được dùng để vào đúng bãi và khu. Trạng thái CHECKED_IN; PostgreSQL có đúng ID phiên và thời điểm check-in, sự kiện gắn đúng phiên."
+      }
+    },
+    {
+      "ac": "AC-08-01",
+      "story": "US-08",
+      "flow": "L07",
+      "expected": "Hệ thống chỉ trả các lượt gửi xe liên quan đến phương tiện thuộc khách hàng đó.",
+      "cases": [
+        "TC_UC20_UI_001_LichSuKhachHang",
+        "TC_UC20_API_016_LichSuOpenSangClosed",
+        "TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi",
+        "TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe",
+        "source": "Reports/20261219_230429/TheoKeHoach/Smoke/TS_KHKT_XacMinhLichSuHaiKhach/20261219_230430/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai phiên Chrome desktop dùng hai tài khoản. Mỗi khách thấy phiên của mình và danh sách trống với biển số của khách kia. API đối chứng cũng Pass."
+      },
+      "previousVerifiedEvidence": {
+        "case": "TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi",
+        "source": "Reports/20261219_223813/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan/20261219_223813/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API xác nhận hai khách có phiên CLOSED riêng. Tìm biển số của khách kia trả danh sách rỗng ở cả hai chiều."
+      }
+    },
+    {
+      "ac": "AC-08-02",
+      "story": "US-08",
+      "flow": "L07",
+      "expected": "Hệ thống trả các lượt phù hợp trong dữ liệu của khách hàng.",
+      "cases": [
+        "TC_UC20_API_017_LocTheoBaiVaVaiTro",
+        "TC_UC20_UI_101_TimLichSuVaXoaLoc"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-08-03",
+      "story": "US-08",
+      "flow": "L07",
+      "expected": "Hệ thống thông báo khoảng thời gian không hợp lệ.",
+      "cases": [
+        "TC_UC20_API_013_KhoangNgayNguoc"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-09-01",
+      "story": "US-09",
+      "flow": "L05",
+      "expected": "Hệ thống tạo hoặc trả giao dịch chờ hợp lệ cùng thông tin thanh toán, chưa đánh dấu hóa đơn đã trả.",
+      "cases": [
+        "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+        "TC_UC24_API_016_TaoDocVaHuyHoaDon",
+        "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/SepayPaymentUseCaseImplTest.java",
+          "methods": [
+            "createsSepayPaymentForAmountBelowTenThousand",
+            "createsCheckoutQrWithoutCompletingParkingSession",
+            "reusesCheckoutQrForTheSameInvoiceWithoutConsumingQuotaTwice"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/VnpayPaymentUseCaseImplTest.java",
+          "methods": [
+            "shouldCreatePendingVnpayPayment",
+            "shouldReusePendingVnpayPaymentWhilePaymentLinkIsActive"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.billing.payment.usecase.SepayPaymentUseCaseImplTest.xml",
+          "methods": [
+            "createsCheckoutQrWithoutCompletingParkingSession",
+            "reusesCheckoutQrForTheSameInvoiceWithoutConsumingQuotaTwice"
+          ],
+          "result": "PASSED",
+          "scope": "Tạo hoặc dùng lại giao dịch QR đang chờ cho đúng hóa đơn và giữ phiên gửi mở."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+        "source": "Reports/20261219_235012/TheoKeHoach/Smoke/TS_KHKT_ThanhToanMoPhongNoiBo/20261219_235012/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai yêu cầu trả cùng giao dịch QR và đúng hóa đơn. Hóa đơn vẫn UNPAID, phiên OPEN tới khi hoàn tất bằng callback mô phỏng trong bước dọn."
+      }
+    },
+    {
+      "ac": "AC-09-02",
+      "story": "US-09",
+      "flow": "L05",
+      "expected": "Giao dịch và hóa đơn được cập nhật, đồng thời xử lý nghiệp vụ liên quan theo mục đích hóa đơn.",
+      "cases": [
+        "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/SepayPaymentUseCaseImplTest.java",
+          "methods": [
+            "completesReservationPaymentOnlyOnceAfterVerifiedDeliveryAndReplay",
+            "rejectsWebhookWithWrongAmount"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/VnpayPaymentUseCaseImplTest.java",
+          "methods": [
+            "shouldCompleteInvoiceAndSubscriptionOnceWhenSuccessfulIpnIsRedelivered"
+          ]
+        }
+      ],
+      "backendEvidenceScope": "Hai adapter mô phỏng trả sự kiện đã xác thực. Kiểm tra trạng thái giao dịch, hóa đơn và nghiệp vụ; gửi lại cùng sự kiện chỉ xử lý một lần."
+    },
+    {
+      "ac": "AC-09-03",
+      "story": "US-09",
+      "flow": "L05",
+      "expected": "Hệ thống không ghi nhận thu tiền hoặc hoàn tất nghiệp vụ lần thứ hai.",
+      "cases": [
+        "TC_UC23_API_014_GhiNhanCashVaChanThuTrung"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/SepayPaymentUseCaseImplTest.java",
+          "methods": [
+            "completesReservationPaymentOnlyOnceAfterVerifiedDeliveryAndReplay",
+            "checkoutCompletesOnceAfterVerifiedSepayPayment"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/billing/payment/usecase/VnpayPaymentUseCaseImplTest.java",
+          "methods": [
+            "shouldCompleteInvoiceAndSubscriptionOnceWhenSuccessfulIpnIsRedelivered"
+          ]
+        }
+      ],
+      "backendEvidenceScope": "Hai adapter mô phỏng trả sự kiện đã xác thực. Kiểm tra trạng thái giao dịch, hóa đơn và nghiệp vụ; gửi lại cùng sự kiện chỉ xử lý một lần."
+    },
+    {
+      "ac": "AC-09-04",
+      "story": "US-09",
+      "flow": "L05",
+      "expected": "Hệ thống từ chối và không ghi nhận hóa đơn đã thanh toán.",
+      "cases": [
+        "TC_UC23_API_015_ViKhongDuSoDuGiuHoaDon"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-11-01",
+      "story": "US-10",
+      "flow": "L08",
+      "expected": "Hệ thống tạo phiếu hỗ trợ và khách hàng có thể xem yêu cầu của mình.",
+      "cases": [
+        "TC_UC26_UI_002_MoFormHoTro",
+        "TC_UC26_API_017_NguoiGuiTheoDoiMoLaiVaDong"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-11-02",
+      "story": "US-10",
+      "flow": "L08",
+      "expected": "Hệ thống tiếp nhận và cung cấp cơ chế truy cập theo dõi dành cho yêu cầu đó.",
+      "cases": [
+        "TC_UC26_API_014_GuestFormThieuTruong",
+        "TC_UC26_API_016_CapabilityThieu",
+        "TC_UC26_API_019_KhachGuiVaTheoDoiYeuCauHoTro"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/operations/guestsupport/service/GuestSupportServiceTest.java",
+          "methods": [
+            "createsRequestAndReturnsVerifiableCapability",
+            "replaysSameIdempotencyKeyWithoutSecondInsert"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.operations.guestsupport.service.GuestSupportServiceTest.xml",
+          "methods": [
+            "createsRequestAndReturnsVerifiableCapability"
+          ],
+          "result": "PASSED",
+          "scope": "Use case tạo yêu cầu và cấp mã truy cập theo dõi trong môi trường kiểm thử có CAPTCHA giả lập hợp lệ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC26_API_019_KhachGuiVaTheoDoiYeuCauHoTro",
+        "source": "Reports/20261220_000212/TheoKeHoach/Smoke/TS_KHKT_KhachGuiYeuCauHoTro/20261220_000212/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Khách QA gửi yêu cầu công khai thành công, nhận mã theo dõi và truy cập lại đúng phiếu bằng mã đã cấp."
+      }
+    },
+    {
+      "ac": "AC-11-03",
+      "story": "US-10",
+      "flow": "L08",
+      "expected": "Hệ thống từ chối cung cấp dữ liệu.",
+      "cases": [
+        "TC_UC26_API_013_OwnKhongTonTai"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-11-04",
+      "story": "US-10",
+      "flow": "L08",
+      "expected": "Hệ thống từ chối lựa chọn không hợp lệ.",
+      "cases": [
+        "TC_UC26_API_012_DanhMucKhongCo",
+        "TC_UC26_API_017_DanhMucNgungHoacSaiDoiTuong"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-12-01",
+      "story": "US-11",
+      "flow": "L08",
+      "expected": "Hệ thống trả nội dung hỗ trợ dựa trên nguồn tương ứng và cung cấp nguồn tham chiếu theo nhánh trả lời được hỗ trợ.",
+      "cases": [
+        "TC_UC28_API_015_GuestHoiHuongDan",
+        "TC_UC28_API_017_SignedXuLyTinNhan",
+        "TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/ai/service/AssistantOrchestratorTest.java",
+          "methods": [
+            "exactFaqPersistsCitationAndAuditWithoutProvider",
+            "staticKnowledgeUsesOneGroundedSchemaAndPersistsNormalizedCitation",
+            "canonicalFaqUsesSourceSnapshotWithoutModelIndexOrRun"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.ai.service.AssistantOrchestratorTest.xml",
+          "methods": [
+            "canonicalFaqUsesSourceSnapshotWithoutModelIndexOrRun",
+            "staticKnowledgeUsesOneGroundedSchemaAndPersistsNormalizedCitation"
+          ],
+          "result": "PASSED",
+          "scope": "Nguồn FAQ đã duyệt và đoạn truy xuất được ghi kèm tham chiếu; kiểm tra bằng dữ liệu nguồn cố định."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC28_API_019_FaqVaNguonTaiLieuCongKhai",
+        "source": "Reports/20261220_010341/TheoKeHoach/Smoke/TS_KHKT_TroLyThamChieuTaiLieu/20261220_010341/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai câu hỏi công khai đăng ký và đăng nhập được trả lời với nguồn tài liệu xác thực. Nhánh đăng ký đối chiếu đúng mục FAQ."
+      }
+    },
+    {
+      "ac": "AC-12-02",
+      "story": "US-11",
+      "flow": "L08",
+      "expected": "Hệ thống kiểm tra quyền và chỉ trả dữ liệu thuộc người hỏi.",
+      "cases": [
+        "TC_UC28_API_017_SignedXuLyTinNhan",
+        "TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/ai/service/AssistantOrchestratorTest.java",
+          "methods": [
+            "personalDataShouldRejectModelTextWhenNoToolWasCalled",
+            "dependentKnowledgeFetchesOnlyPastQuestionsFromSameActorBeforeRetrieval",
+            "explicitOwnListsUseAuthorizedToolAndAuditWithZeroProviderCalls",
+            "deniedReadStopsAfterOneModelCallAndDoesNotDiscloseResourceExistence",
+            "directOwnReadNeverFallsBackToModelWhenPermissionIsRevoked"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.ai.service.AssistantOrchestratorTest.xml",
+          "methods": [
+            "explicitOwnListsUseAuthorizedToolAndAuditWithZeroProviderCalls",
+            "deniedReadStopsAfterOneModelCallAndDoesNotDiscloseResourceExistence",
+            "directOwnReadNeverFallsBackToModelWhenPermissionIsRevoked"
+          ],
+          "result": "PASSED",
+          "scope": "Chỉ dùng công cụ đọc dữ liệu theo phạm vi người hỏi. Không trả dữ liệu khi thiếu hoặc bị thu hồi quyền."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu",
+        "source": "Reports/20261220_010341/TheoKeHoach/Smoke/TS_KHKT_TroLyThamChieuTaiLieu/20261220_010341/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai khách QA có danh sách xe riêng. Các biển số đã che khớp API danh sách xe của từng khách, giới hạn năm mục, không trả biển số đầy đủ."
+      }
+    },
+    {
+      "ac": "AC-12-03",
+      "story": "US-11",
+      "flow": "L08",
+      "expected": "Trợ lý yêu cầu làm rõ hoặc thông báo giới hạn thông tin, không trình bày kết luận nghiệp vụ thiếu căn cứ như kết quả đã xác nhận.",
+      "cases": [
+        "TC_UC28_API_015_GuestHoiHuongDan",
+        "TC_UC28_API_017_SignedXuLyTinNhan",
+        "TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/ai/service/AssistantOrchestratorTest.java",
+          "methods": [
+            "clarificationCompletesWithoutModelOrRetrievalAndFiltersOtherActorsContext",
+            "staticKnowledgeWithoutEvidenceHandsOffWithoutGeneration"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.ai.service.AssistantOrchestratorTest.xml",
+          "methods": [
+            "clarificationCompletesWithoutModelOrRetrievalAndFiltersOtherActorsContext",
+            "staticKnowledgeWithoutEvidenceHandsOffWithoutGeneration"
+          ],
+          "result": "PASSED",
+          "scope": "Thiếu dữ kiện thì yêu cầu làm rõ. Thiếu nguồn thì không sinh câu trả lời khẳng định nghiệp vụ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC28_UI_003_TroLyHoiLaiKhiThieuThongTin",
+        "source": "Reports/20261220_005255/TheoKeHoach/Smoke/TS_KHKT_TroLyHoiLamRo/20261220_005255/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "WebUI hỏi chức năng và bước gặp lỗi khi khách chưa cung cấp dữ kiện. Khi khách nói rõ muốn xem hóa đơn của mình, giao diện yêu cầu đăng nhập và API không trả nguồn dữ liệu riêng."
+      }
+    },
+    {
+      "ac": "AC-12-04",
+      "story": "US-11",
+      "flow": "L08",
+      "expected": "Hệ thống đưa hành động về trạng thái chờ xác nhận. Chỉ sau khi chủ yêu cầu xác nhận hợp lệ mới thực hiện với nội dung đã lưu.",
+      "cases": [
+        "TC_UC28_API_017_SignedXuLyTinNhan",
+        "TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro",
+        "TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/ai/service/AiToolCallUseCaseImplTest.java",
+          "methods": [
+            "confirmedRetryExecutesOnceWithFrozenArgumentsAndSameIdempotencyKey",
+            "anotherAccountCannotConfirmOrDeny"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.ai.service.AiToolCallUseCaseImplTest.xml",
+          "methods": [
+            "confirmedRetryExecutesOnceWithFrozenArgumentsAndSameIdempotencyKey",
+            "anotherAccountCannotConfirmOrDeny"
+          ],
+          "result": "PASSED",
+          "scope": "Chỉ chủ yêu cầu xác nhận được hành động; dùng dữ liệu đã lưu và gọi nghiệp vụ một lần."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC28_API_021_TroLyTaoDeXuatTuHoiThoai",
+        "source": "Reports/20261220_010341/TheoKeHoach/Smoke/TS_KHKT_TroLyThamChieuTaiLieu/20261220_010341/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hội thoại sinh thẻ xác nhận và chưa có phiếu. Chủ xác nhận tạo đúng một phiếu với dữ liệu đã gửi; lượt 20261220_003133 xác nhận tài khoản khác bị từ chối."
+      }
+    },
+    {
+      "ac": "AC-12-05",
+      "story": "US-11",
+      "flow": "L08",
+      "expected": "Hệ thống không tạo thêm phiếu hỗ trợ từ cùng hành động đó.",
+      "cases": [
+        "TC_UC28_API_017_SignedXuLyTinNhan",
+        "TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/ai/service/AiToolCallUseCaseImplTest.java",
+          "methods": [
+            "deniedActionCannotLaterBeConfirmed",
+            "expiredConfirmationNeverExecutes",
+            "confirmedRetryExecutesOnceWithFrozenArgumentsAndSameIdempotencyKey",
+            "executingRetryCannotExecuteAgain"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.ai.service.AiToolCallUseCaseImplTest.xml",
+          "methods": [
+            "deniedActionCannotLaterBeConfirmed",
+            "expiredConfirmationNeverExecutes",
+            "confirmedRetryExecutesOnceWithFrozenArgumentsAndSameIdempotencyKey",
+            "executingRetryCannotExecuteAgain"
+          ],
+          "result": "PASSED",
+          "scope": "Từ chối, hết hạn và gửi lại xác nhận đều không thực hiện lặp hành động."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC28_API_018_XacNhanVaChanLapDeXuatHoTro",
+        "source": "Reports/20261220_003133/TheoKeHoach/Smoke/TS_KHKT_XacNhanDeXuatTroLyQa/20261220_003133/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Xác nhận lại yêu cầu đã xử lý, đã hủy và đã hết hạn không sinh phiếu mới. Chủ và nội dung của phiếu gốc giữ đúng theo dữ liệu thử."
+      }
+    },
+    {
+      "ac": "AC-13-01",
+      "story": "US-12",
+      "flow": "L10",
+      "expected": "Hệ thống tạo tài khoản đối tác và yêu cầu xét duyệt ở trạng thái chờ, đồng thời hướng dẫn xác thực email.",
+      "cases": [
+        "TC_UC05_UI_001_HienThiFormDangKyDoiTac",
+        "TC_UC05_API_008_DangKyDoiTacChoXacThucVaXetDuyet"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-13-02",
+      "story": "US-12",
+      "flow": "L10",
+      "expected": "Hệ thống từ chối và nêu thông tin xung đột.",
+      "cases": [
+        "TC_UC05_API_007_TrungEmailTaiKhoan",
+        "TC_UC05_API_008_DangKyDoiTacChoXacThucVaXetDuyet"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/partnerregistration/usecase/PartnerRegistrationUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectDuplicateUsernameBeforeCreatingIdentity"
+          ]
+        }
+      ]
+    },
+    {
+      "ac": "AC-13-03",
+      "story": "US-12",
+      "flow": "L10",
+      "expected": "Hệ thống trả hồ sơ gắn với tài khoản hiện tại và trạng thái xét duyệt tương ứng.",
+      "cases": [
+        "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo",
+        "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+        "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/partnerregistration/usecase/PartnerRegistrationTransactionIT.java",
+          "methods": [
+            "eachApplicantReadsTheirOwnRegistrationStatusAndDecisionNote"
+          ]
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop",
+        "source": "Reports/20261219_232651/TheoKeHoach/Smoke/TS_KHKT_HoSoVaNhatKyQuyen/20261219_232651/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai người nộp đăng nhập ở hai phiên desktop, đọc đúng trạng thái và chỉ người bị từ chối thấy lý do của mình."
+      },
+      "previousVerifiedEvidence": {
+        "case": "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+        "source": "Reports/20261219_225418/TheoKeHoach/Smoke/TS_KHKT_XacMinhHoSoDoiTac/20261219_225418/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai ứng viên QA đọc đúng ID của hồ sơ mình trên API local. Người bị từ chối thấy đúng lý do, người còn chờ duyệt không thấy lý do của hồ sơ kia."
+      }
+    },
+    {
+      "ac": "AC-14-01",
+      "story": "US-13",
+      "flow": "L01",
+      "expected": "Hệ thống tạo bãi ở trạng thái thiết lập và gắn đúng tổ chức quản lý.",
+      "cases": [
+        "TC_UC07_API_012_TaoCauTrucBaiTangKhuCongLan",
+        "TC_UC07_UI_101_MoWizardKhongTaoBai"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-14-02",
+      "story": "US-13",
+      "flow": "L01",
+      "expected": "Hệ thống lưu phiên bản được công bố.",
+      "cases": [
+        "TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo",
+        "TC_UC07_UI_002_MoCauTrucBaiXe",
+        "TC_UC07_UI_004_SuaVaCongBoSoDoQa"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC07_UI_004_SuaVaCongBoSoDoQa",
+        "source": "Reports/20261220_003746/TheoKeHoach/Smoke/TS_KHKT_CongBoSoDoBaiQa/20261220_003746/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Desktop thêm ô A-01, chỉnh tọa độ X = 180, lưu và công bố. Sau khi tải lại, giao diện hiển thị phiên bản đã phát hành và API trả đúng mã ô cùng tọa độ."
+      }
+    },
+    {
+      "ac": "AC-14-03",
+      "story": "US-13",
+      "flow": "L01",
+      "expected": "Hệ thống báo xung đột và không ghi đè bản mới.",
+      "cases": [
+        "TC_UC07_API_013_LuuBanNhapVaChanXungDotSoDo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-14-04",
+      "story": "US-13",
+      "flow": "L01",
+      "expected": "Hệ thống từ chối và trả danh sách điều kiện chưa đáp ứng.",
+      "cases": [
+        "TC_UC07_API_012_TaoCauTrucBaiTangKhuCongLan",
+        "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+        "TC_UC07_API_014_ChanKichHoatBaiChuaDuDieuKien",
+        "TC_UC07_UI_005_ChanKichHoatKhiThieuGia"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkinglot/usecase/ParkingLotUseCaseImplTest.java",
+          "methods": [
+            "shouldKeepLotInSetupWhenPublishedPricesAreMissing",
+            "shouldKeepLotInSetupWhenSpaceLayoutIsUnpublished",
+            "missingPublishedPricingMustBlockActivationAndAppearInReadiness"
+          ]
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC07_UI_005_ChanKichHoatKhiThieuGia",
+        "source": "Reports/20261220_003916/TheoKeHoach/Smoke/TS_KHKT_DieuKienKichHoatBaiQa/20261220_003916/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Bãi QA chỉ thiếu giá; API từ chối kích hoạt và desktop báo lý do. Công bố giá rồi xác nhận trên desktop đưa bãi sang ACTIVE."
+      },
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkinglot.usecase.ParkingLotUseCaseImplTest.xml",
+          "methods": [
+            "missingPublishedPricingMustBlockActivationAndAppearInReadiness"
+          ],
+          "result": "PASSED",
+          "scope": "Đủ các điều kiện khác nhưng thiếu bảng giá đã công bố; không kích hoạt, trả đúng mục thiếu."
+        }
+      ]
+    },
+    {
+      "ac": "AC-15-01",
+      "story": "US-14",
+      "flow": "L01",
+      "expected": "Hệ thống lưu bản nháp để tiếp tục cấu hình và công bố theo quyền được cấp.",
+      "cases": [
+        "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+        "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-15-02",
+      "story": "US-14",
+      "flow": "L01",
+      "expected": "Hệ thống hiển thị yêu cầu và nội dung đang chờ xét duyệt.",
+      "cases": [
+        "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia",
+        "TC_UC08_UI_002_MoQuanLyQuyTacGia",
+        "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/catalog/revision/usecase/CatalogRevisionCatalogServiceTest.java",
+          "methods": [
+            "assignedPermissionAllowsRuleEditsButCannotPublish",
+            "deniedSourceScopeStopsBeforeLoadingOrLockingRow"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/catalog/price_rules/usecase/PriceRuleUseCaseImplTest.java",
+          "methods": [
+            "submittingRequiresAssignedParkingScopeBeforeReadingTheRule",
+            "shouldSubmitDraftWithoutPublishingIt",
+            "submittedContentCanBeEditedWithANewApprovalVersionButCannotBeDiscarded"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.catalog.price_rules.usecase.PriceRuleUseCaseImplTest.xml",
+          "methods": [
+            "submittingRequiresAssignedParkingScopeBeforeReadingTheRule",
+            "shouldSubmitDraftWithoutPublishingIt",
+            "submittedContentCanBeEditedWithANewApprovalVersionButCannotBeDiscarded"
+          ],
+          "result": "PASSED",
+          "scope": "Xác nhận phạm vi bãi, giữ bản chờ và tăng phiên bản khi sửa nội dung."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia",
+        "source": "Reports/20261220_002741/TheoKeHoach/Smoke/TS_KHKT_DuyetPhienBanQuyTacGia/20261220_002741/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API và desktop hiển thị bản chờ với đúng bãi, phiên bản và giá 23.456 đồng. Vai trò ngoài phạm vi bị từ chối."
+      }
+    },
+    {
+      "ac": "AC-15-03",
+      "story": "US-14",
+      "flow": "L01",
+      "expected": "Hệ thống công bố quy tắc nếu đáp ứng các điều kiện liên quan.",
+      "cases": [
+        "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+        "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia",
+        "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/catalog/revision/usecase/CatalogRevisionUseCaseImplTest.java",
+          "methods": [
+            "sourceChangedSinceCloneCannotPublish"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/infrastructure/persistence/adapter/catalog/CatalogRevisionPersistenceIT.java",
+          "methods": [
+            "pendingEditPersistsNewRevisionAndRejectsOldReview",
+            "failedReplacementPublicationRollsBackOldRuleDeactivation"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/catalog/price_rules/usecase/PriceRuleUseCaseImplTest.java",
+          "methods": [
+            "partnerApprovalPublishesRuleAndRecordsReviewer",
+            "staleReviewerCannotApproveOrRejectAfterAnEditButCanReviewTheLatestVersion"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.catalog.price_rules.usecase.PriceRuleUseCaseImplTest.xml",
+          "methods": [
+            "partnerApprovalPublishesRuleAndRecordsReviewer",
+            "staleReviewerCannotApproveOrRejectAfterAnEditButCanReviewTheLatestVersion"
+          ],
+          "result": "PASSED",
+          "scope": "Từ chối xét bản cũ; xét phiên bản hiện tại thì quy tắc công bố và lưu người duyệt."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia",
+        "source": "Reports/20261220_002741/TheoKeHoach/Smoke/TS_KHKT_DuyetPhienBanQuyTacGia/20261220_002741/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Phiên bản cũ bị chặn HTTP 409. Phiên bản hiện hành được duyệt trên desktop, có người duyệt và giá có hiệu lực 23.456 đồng."
+      }
+    },
+    {
+      "ac": "AC-15-04",
+      "story": "US-14",
+      "flow": "L01",
+      "expected": "Hệ thống từ chối và yêu cầu sử dụng luồng điều chỉnh hoặc bản thay thế phù hợp.",
+      "cases": [
+        "TC_UC08_API_013_TaoSuaKichHoatVaNgungBangGia",
+        "TC_UC08_API_015_TaoSuaVaChanTrungThoiGianBangGia",
+        "TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/infrastructure/persistence/adapter/catalog/CatalogRevisionPersistenceIT.java",
+          "methods": [
+            "externallyChangedSourceCannotBeOverwrittenByOldDraft",
+            "rejectedProposalLeavesOriginalActive"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/catalog/price_rules/usecase/PriceRuleUseCaseImplTest.java",
+          "methods": [
+            "activeRuleCannotBeEditedEvenWithPublishPermissionAndNoUsage"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.catalog.price_rules.usecase.PriceRuleUseCaseImplTest.xml",
+          "methods": [
+            "activeRuleCannotBeEditedEvenWithPublishPermissionAndNoUsage"
+          ],
+          "result": "PASSED",
+          "scope": "Quy tắc đang hiệu lực không thể bị sửa trực tiếp qua use case."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC08_API_016_KhongSuaGiaCongBoVaTaoBanThayThe",
+        "source": "Reports/20261219_235133/TheoKeHoach/Smoke/TS_KHKT_BanThayTheQuyTacGia/20261219_235133/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API từ chối sửa quy tắc giá đang công bố với 409. Tạo bản thay thế từ đúng nguồn; quy tắc cũ vẫn ACTIVE và giữ giá khi bản thay thế còn DRAFT."
+      }
+    },
+    {
+      "ac": "AC-16-01",
+      "story": "US-15",
+      "flow": "L02",
+      "expected": "Hệ thống trả các nhân viên phù hợp trong phạm vi đó.",
+      "cases": [
+        "TC_UC09_API_001_DocNhanVien_partner_admin",
+        "TC_UC09_UI_001_MoDanhSachNhanVien"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-16-02",
+      "story": "US-15",
+      "flow": "L02",
+      "expected": "Hệ thống cập nhật và trả thông tin hiện hành.",
+      "cases": [
+        "TC_UC09_API_010_CapNhatHoSoNhanVienRieng"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-16-03",
+      "story": "US-15",
+      "flow": "L02",
+      "expected": "Hệ thống từ chối thao tác.",
+      "cases": [
+        "TC_UC09_API_011_ChanDocNhanVienNgoaiPhamVi"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-17-01",
+      "story": "US-16",
+      "flow": "L07",
+      "expected": "Hệ thống trả các chỉ tiêu được hỗ trợ như lượt xe vào, lượt xe ra, xe đang gửi và doanh thu đã thanh toán theo định nghĩa của từng chỉ tiêu.",
+      "cases": [
+        "TC_UC25_API_013_ChiSoVaPhamVi",
+        "TC_UC25_API_014_DoiSoatChiSoBaiQa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/infrastructure/persistence/database/repository/dashboard/DashboardScopedRepositoryIT.java",
+          "methods": [
+            "scopedDashboardCountsOnlySelectedSessionsAndPaidRevenue"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.infrastructure.persistence.database.repository.dashboard.DashboardScopedRepositoryIT.xml",
+          "methods": [
+            "scopedDashboardCountsOnlySelectedSessionsAndPaidRevenue"
+          ],
+          "result": "PASSED",
+          "scope": "PostgreSQL Testcontainers: 2 lượt vào, 1 lượt ra, 1 xe còn gửi và 30.000 đồng doanh thu trong đúng bãi/kỳ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC25_API_014_DoiSoatChiSoBaiQa",
+        "source": "Reports/20261219_232912/TheoKeHoach/Smoke/TS_KHKT_BoSungDuLieuQa/20261219_232912/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API dashboard theo kỳ và bãi trả 2 lượt vào, 1 lượt ra, 1 xe còn gửi và 30.000 đồng."
+      }
+    },
+    {
+      "ac": "AC-17-02",
+      "story": "US-16",
+      "flow": "L07",
+      "expected": "Hóa đơn chưa thanh toán không được cộng như khoản đã thu.",
+      "cases": [
+        "TC_UC25_API_013_ChiSoVaPhamVi",
+        "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+        "TC_UC25_API_014_DoiSoatChiSoBaiQa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/infrastructure/persistence/database/repository/dashboard/DashboardScopedRepositoryIT.java",
+          "methods": [
+            "scopedDashboardCountsOnlySelectedSessionsAndPaidRevenue"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.infrastructure.persistence.database.repository.dashboard.DashboardScopedRepositoryIT.xml",
+          "methods": [
+            "scopedDashboardCountsOnlySelectedSessionsAndPaidRevenue"
+          ],
+          "result": "PASSED",
+          "scope": "PostgreSQL chỉ cộng hóa đơn đã trả trong bãi/kỳ. Loại hóa đơn chưa trả, khoản nạp ví, hóa đơn bãi khác và hóa đơn tại biên cuối kỳ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC25_API_014_DoiSoatChiSoBaiQa",
+        "source": "Reports/20261219_232912/TheoKeHoach/Smoke/TS_KHKT_BoSungDuLieuQa/20261219_232912/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API chỉ cộng hóa đơn PAID 30.000 đồng, không cộng hóa đơn UNPAID 45.000 đồng hay nạp ví thử."
+      }
+    },
+    {
+      "ac": "AC-17-03",
+      "story": "US-16",
+      "flow": "L07",
+      "expected": "Hệ thống từ chối hoặc giới hạn kết quả theo phạm vi thực tế được cấp.",
+      "cases": [
+        "TC_UC25_API_011_BaiNgoaiPhamVi",
+        "TC_UC25_API_013_ChiSoVaPhamVi"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-18-01",
+      "story": "US-17",
+      "flow": "L02",
+      "expected": "Hệ thống lưu phân công gắn đúng nhân viên, ca và bãi.",
+      "cases": [
+        "TC_UC10_API_013_Sinh21CaVaBaoVeTrangThaiLich",
+        "TC_UC10_API_014_PhanCaTrungGioVaMoSom",
+        "TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/operations/shiftassignment/usecase/ShiftAssignmentUseCaseImplTest.java",
+          "methods": [
+            "shouldCreateAssignmentWhenCandidateIsValid"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.operations.shiftassignment.usecase.ShiftAssignmentUseCaseImplTest.xml",
+          "methods": [
+            "shouldCreateAssignmentWhenCandidateIsValid"
+          ],
+          "result": "PASSED",
+          "scope": "Phân công hợp lệ lưu đúng ca, nhân viên và làn trong bãi."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien",
+        "source": "Reports/20261220_005131/TheoKeHoach/Smoke/TS_KHKT_PhanCaDesktopVaLichQa/20261220_005131/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Phân công thành công qua desktop. API đọc đúng người, ca, cổng và bãi; sau duyệt, lịch của chính nhân viên QA hiển thị ca SCHEDULED."
+      }
+    },
+    {
+      "ac": "AC-18-02",
+      "story": "US-17",
+      "flow": "L02",
+      "expected": "Hệ thống từ chối và không tạo phân công mới.",
+      "cases": [
+        "TC_UC10_API_013_Sinh21CaVaBaoVeTrangThaiLich",
+        "TC_UC10_API_014_PhanCaTrungGioVaMoSom"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/operations/shiftassignment/usecase/ShiftAssignmentUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectSecondAssignmentOfTheSameEmployeeToTheSameShift",
+            "shouldRejectAssignmentWhenAnotherShiftOverlapsForTheSameEmployee"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.operations.shiftassignment.usecase.ShiftAssignmentUseCaseImplTest.xml",
+          "methods": [
+            "shouldRejectAssignmentWhenAnotherShiftOverlapsForTheSameEmployee"
+          ],
+          "result": "PASSED",
+          "scope": "Ca trùng giờ bị từ chối và không gọi lưu phân công."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC10_API_014_PhanCaTrungGioVaMoSom",
+        "source": "Reports/20261220_000244/TheoKeHoach/Smoke/TS_KHKT_XacMinhCaTrucQa/20261220_000244/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API từ chối ca chồng giờ và xác nhận không sinh phân công mới cho nhân viên QA đã được phân vào bãi."
+      }
+    },
+    {
+      "ac": "AC-18-03",
+      "story": "US-17",
+      "flow": "L02",
+      "expected": "Hệ thống ghi nhận ca được mở. Nếu thiếu điều kiện thì từ chối.",
+      "cases": [
+        "TC_UC10_API_003_NhanVienDocLichCuaMinh",
+        "TC_UC10_UI_001_MoLichCaTruc",
+        "TC_UC10_API_014_PhanCaTrungGioVaMoSom",
+        "TC_UC10_API_015_MoCaDungGioVaChanCaMoTrung"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/operations/shift/usecase/ShiftUseCaseImplTest.java",
+          "methods": [
+            "employeeCannotOpenShiftAfterLosingParkingLotAssignment",
+            "shouldOpenScheduledShiftWhenOperationalRequirementsAreValid",
+            "rejectsOpeningAnotherShiftAtTheSameParkingLot",
+            "rejectsOpeningScheduledShiftBeforeItsStart"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.operations.shift.usecase.ShiftUseCaseImplTest.xml",
+          "methods": [
+            "shouldOpenScheduledShiftWhenOperationalRequirementsAreValid",
+            "employeeCannotOpenShiftAfterLosingParkingLotAssignment",
+            "rejectsOpeningAnotherShiftAtTheSameParkingLot",
+            "rejectsOpeningScheduledShiftBeforeItsStart"
+          ],
+          "result": "PASSED",
+          "scope": "Mở ca hợp lệ. Chặn khi mất phân công bãi, bãi đã có ca mở hoặc chưa tới giờ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC10_API_015_MoCaDungGioVaChanCaMoTrung",
+        "source": "Reports/20261220_005737/TheoKeHoach/Smoke/TS_KHKT_MoCaTheoDieuKienQa/20261220_005737/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Nhân viên đúng phân công mở ca đúng giờ. Người ngoài bãi bị chặn HTTP 403, ca trùng bị chặn HTTP 409. Bổ sung lượt 20261220_000244 đối chiếu mở ca trước giờ."
+      }
+    },
+    {
+      "ac": "AC-19-01",
+      "story": "US-18",
+      "flow": "L03",
+      "expected": "Hệ thống ghi nhận người duyệt, thời điểm và lập nghĩa vụ thanh toán tương ứng.",
+      "cases": [
+        "TC_UC15_API_011_DuyetChoThanhToan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-19-02",
+      "story": "US-18",
+      "flow": "L03",
+      "expected": "Vé chuyển sang trạng thái hoạt động theo luồng hiện hành.",
+      "cases": [
+        "TC_UC16_API_011_ChiGiaHanSauThanhToan",
+        "TC_UC18_API_014_PreviewVeQaHopLe",
+        "TC_UC15_API_015_ChiKichHoatVeSauThanhToanVaPhanBo",
+        "TC_UC15_API_016_ChanKichHoatKhiKhongConO"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/subscription/usecase/SubscriptionUseCaseImplTest.java",
+          "methods": [
+            "shouldActivateAfterPaymentWithoutAskingAgainForTheRegistrationSpace",
+            "shouldActivateQrSubscriptionWhenPaymentIsCompleted",
+            "shouldRejectPaymentCompletedWhenPaidInvoiceDoesNotExist"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.subscription.usecase.SubscriptionUseCaseImplTest.xml",
+          "methods": [
+            "shouldActivateAfterPaymentWithoutAskingAgainForTheRegistrationSpace",
+            "shouldRejectPaymentCompletedWhenPaidInvoiceDoesNotExist"
+          ],
+          "result": "PASSED",
+          "scope": "Đối chiếu chuyển trạng thái sau thanh toán và từ chối khi chưa có hóa đơn đã trả."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC15_API_016_ChanKichHoatKhiKhongConO",
+        "source": "Reports/20261220_012011/TheoKeHoach/Smoke/TS_KHKT_VeHetOTrongQa/20261220_012011/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hai xe tranh ô duy nhất. Xe thứ hai bị từ chối giữ ô và đăng ký khi ô đang được giữ. Khi nhả ô, xe thứ hai giữ thành công."
+      },
+      "supportingVerifiedEvidence": [
+        {
+          "case": "TC_UC15_API_015_ChiKichHoatVeSauThanhToanVaPhanBo",
+          "source": "Reports/20261220_010621/TheoKeHoach/Smoke/TS_KHKT_TuChoiXeVaoKhiDay/20261220_010621/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Vé chờ thanh toán chưa có hiệu lực. Sau khi trả và có phân bổ, vé chuyển ACTIVE và đúng ô được xác nhận."
+        }
+      ]
+    },
+    {
+      "ac": "AC-19-03",
+      "story": "US-18",
+      "flow": "L03",
+      "expected": "Hệ thống liên kết thẻ với vé. Thẻ không đủ điều kiện không được cấp.",
+      "cases": [
+        "TC_UC15_API_011_DuyetChoThanhToan",
+        "TC_UC21_API_018_VongDoiTheQa",
+        "TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc",
+        "source": "Reports/20261219_165753/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai/20261219_165753/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Vé QA có thẻ ASSIGNED và hóa đơn tiền cọc PAID liên kết đúng vé và bãi. Một khoản CASH QA thành công bằng số tiền phải trả. Ca TC_UC15_API_011 trong lượt tổng hợp 20261219_163200 kiểm tra từ chối cấp thẻ khi chưa thanh toán."
+      }
+    },
+    {
+      "ac": "AC-19-04",
+      "story": "US-18",
+      "flow": "L03",
+      "expected": "Hệ thống lưu trạng thái từ chối cùng thông tin quyết định.",
+      "cases": [
+        "TC_UC15_API_012_TuChoiCoLyDo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-20-01",
+      "story": "US-19",
+      "flow": "L02",
+      "expected": "Hệ thống lưu thẻ gắn đúng bãi và loại thẻ.",
+      "cases": [
+        "TC_UC21_API_018_VongDoiTheQa",
+        "TC_UC21_API_020_CapLoBaThe"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-20-02",
+      "story": "US-19",
+      "flow": "L02",
+      "expected": "Hệ thống từ chối.",
+      "cases": [
+        "TC_UC21_API_019_MaVaUIDDuyNhat"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-20-03",
+      "story": "US-19",
+      "flow": "L02",
+      "expected": "Hệ thống từ chối và yêu cầu hoàn tất nghiệp vụ liên quan trước.",
+      "cases": [
+        "TC_UC21_API_018_VongDoiTheQa",
+        "TC_UC21_API_021_ChanNgungTheDangGanPhienMo"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/card/usecase/CardUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectDeleteWhenCardHasActiveUsage"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.card.usecase.CardUseCaseImplTest.xml",
+          "methods": [
+            "shouldRejectDeleteWhenCardHasActiveUsage"
+          ],
+          "result": "PASSED",
+          "scope": "Chặn ngưng/xóa thẻ còn được nghiệp vụ sử dụng."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC21_API_021_ChanNgungTheDangGanPhienMo",
+        "source": "Reports/20261219_233519/TheoKeHoach/Smoke/TS_KHKT_VanHanhXeVangLai/20261219_233519/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API trả 400 và hướng dẫn checkout, giữ thẻ IN_USE và phiên OPEN."
+      }
+    },
+    {
+      "ac": "AC-20-04",
+      "story": "US-19",
+      "flow": "L02",
+      "expected": "Hệ thống lưu trạng thái trước khi khóa cùng người thực hiện, thời điểm và lý do.",
+      "cases": [
+        "TC_UC21_API_018_VongDoiTheQa",
+        "TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin",
+        "source": "Reports/20261219_233702/TheoKeHoach/Smoke/TS_KHKT_ThaoTacKhoaThe/20261219_233702/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Khóa thẻ qua desktop, đọc lý do và trạng thái trước khóa trên UI; đối chiếu người khóa, thời điểm và lý do trong REST."
+      },
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/card/usecase/CardUseCaseImplTest.java",
+          "methods": [
+            "shouldBlockCardAndRememberPreviousStatus",
+            "shouldRestorePreviousStatusWhenUnblocking"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.card.usecase.CardUseCaseImplTest.xml",
+          "methods": [
+            "shouldBlockCardAndRememberPreviousStatus",
+            "shouldRestorePreviousStatusWhenUnblocking"
+          ],
+          "result": "PASSED",
+          "scope": "Đối chiếu trạng thái lưu trước khi khóa và giá trị được khôi phục."
+        }
+      ],
+      "previousVerifiedEvidence": {
+        "case": "TC_UC21_API_018_VongDoiTheQa",
+        "source": "Reports/20261219_161149/TheoKeHoach/Smoke/TS_KHKT_XacMinhBaBai/20261219_161149/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API đọc lại trạng thái trước, người khóa, lý do và thời điểm trên chính thẻ QA."
+      }
+    },
+    {
+      "ac": "AC-21-01",
+      "story": "US-20",
+      "flow": "L05",
+      "expected": "Hệ thống kiểm tra lại, tạo lượt gửi xe đang mở, lưu sự kiện và cập nhật trạng thái liên quan.",
+      "cases": [
+        "TC_UC18_API_014_PreviewVeQaHopLe",
+        "TC_UC18_API_015_GhiNhanVaChanXeVaoTrung",
+        "TC_UC18_UI_001_MoManHinhXeVao",
+        "TC_UC18_API_017_VangLaiGhiNhanAnhVaoVaRa",
+        "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/usecase/ParkingCheckInUseCaseImplTest.java",
+          "methods": [
+            "shouldCheckInVisitorCard",
+            "shouldUploadParkingEventImagesWhenFilesAreProvided"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.usecase.ParkingCheckInUseCaseImplTest.xml",
+          "methods": [
+            "shouldCheckInVisitorCard",
+            "shouldUploadParkingEventImagesWhenFilesAreProvided"
+          ],
+          "result": "PASSED",
+          "scope": "Đối chiếu lượt gửi theo thẻ vãng lai và lưu ảnh khi có tệp."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+        "source": "Reports/20261219_235012/TheoKeHoach/Smoke/TS_KHKT_ThanhToanMoPhongNoiBo/20261219_235012/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Bổ sung nhánh đặt chỗ đã thanh toán mô phỏng. QR hợp lệ tạo phiên OPEN và sự kiện vào đúng bãi, khu. Đặt chỗ chuyển CHECKED_IN."
+      }
+    },
+    {
+      "ac": "AC-21-02",
+      "story": "US-20",
+      "flow": "L05",
+      "expected": "Hệ thống từ chối và không tạo thêm lượt.",
+      "cases": [
+        "TC_UC18_API_015_GhiNhanVaChanXeVaoTrung"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-21-03",
+      "story": "US-20",
+      "flow": "L05",
+      "expected": "Hệ thống từ chối và thông báo nguyên nhân.",
+      "cases": [
+        "TC_UC18_API_016_GiuChoVaoVaHuy",
+        "TC_UC18_API_018_TuChoiBaiDayVaOChuyenTrangThai"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/usecase/ParkingCheckInSpaceAssignmentTest.java",
+          "methods": [
+            "shouldRejectVisitorWhenNoCompatibleSpaceCanBeAutoAssigned",
+            "shouldRejectOccupiedSpace"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.usecase.ParkingCheckInSpaceAssignmentTest.xml",
+          "methods": [
+            "shouldRejectVisitorWhenNoCompatibleSpaceCanBeAutoAssigned",
+            "shouldRejectOccupiedSpace"
+          ],
+          "result": "PASSED",
+          "scope": "Xác nhận từ chối khi không còn ô tương thích hoặc ô đã bị chiếm."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC18_API_018_TuChoiBaiDayVaOChuyenTrangThai",
+        "source": "Reports/20261220_010446/TheoKeHoach/Smoke/TS_KHKT_TuChoiXeVaoKhiDay/20261220_010446/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Bãi QA có một suất và khu theo từng ô. Hết suất trả HTTP 409. Ô giữ chuyển bảo trì trước xác nhận cũng trả HTTP 409; hai yêu cầu đều không mở lượt gửi."
+      }
+    },
+    {
+      "ac": "AC-21-04",
+      "story": "US-20",
+      "flow": "L05",
+      "expected": "Hệ thống từ chối thao tác.",
+      "cases": [
+        "TC_UC18_API_019_QuyenNgoaiLeBienSoTheoVaiTroQa",
+        "TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/authorization/ParkingSessionAccessGuardTest.java",
+          "methods": [
+            "checkInPermissionAloneDoesNotAllowPlateIdentityOverride",
+            "explicitlyGrantedPlateIdentityOverrideAllowsExceptionReview"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.authorization.ParkingSessionAccessGuardTest.xml",
+          "methods": [
+            "checkInPermissionAloneDoesNotAllowPlateIdentityOverride",
+            "explicitlyGrantedPlateIdentityOverrideAllowsExceptionReview"
+          ],
+          "result": "PASSED",
+          "scope": "Quyền ghi nhận xe vào không tự cấp quyền ngoại lệ biển số. Vai trò QA có quyền ngoại lệ được phép xét."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen",
+        "source": "Reports/20261220_090409/TheoKeHoach/Smoke/TS_KHKT_XacNhanOcrTheoQuyenQa/20261220_090409/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "inputImage": "xemay775.jpg",
+        "scope": "Hai nhân viên QA dùng cùng ảnh xemay775.jpg qua OCR local, trong cùng ca và làn. Người thiếu quyền nhận thông báo từ chối và không tạo phiên. Người có quyền xác nhận thành công. Hệ thống lưu đúng một sự kiện với người thực hiện, thời điểm, ghi chú và ba ảnh."
+      },
+      "lastWebUiExecution": {
+        "case": "TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen",
+        "source": "Reports/20261220_090409/TheoKeHoach/Smoke/TS_KHKT_XacNhanOcrTheoQuyenQa/20261220_090409/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "inputImage": "xemay775.jpg",
+        "steps": [
+          {
+            "number": 1,
+            "status": "PASSED"
+          },
+          {
+            "number": 2,
+            "status": "PASSED"
+          },
+          {
+            "number": 3,
+            "status": "PASSED"
+          },
+          {
+            "number": 4,
+            "status": "PASSED"
+          }
+        ]
+      },
+      "supportingVerifiedEvidence": [
+        {
+          "case": "TC_UC18_API_019_QuyenNgoaiLeBienSoTheoVaiTroQa",
+          "source": "Reports/20261220_013019/TheoKeHoach/Smoke/TS_KHKT_QuyenNgoaiLeBienSoQa/20261220_013019/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Cùng ca, làn và dữ liệu xe QA. API trả 400 cho biển số chưa xác nhận, trả 403 cho người thiếu quyền và không tạo phiên. Vai trò có quyền tạo đúng phiên, sự kiện lưu người thực hiện, giờ và lý do."
+        }
+      ]
+    },
+    {
+      "ac": "AC-22-01",
+      "story": "US-21",
+      "flow": "L05",
+      "expected": "Hệ thống đóng lượt gửi xe, lưu sự kiện và cập nhật thẻ, chỗ hoặc sức chứa theo loại dịch vụ.",
+      "cases": [
+        "TC_UC19_API_012_DongPhienGuiXe",
+        "TC_UC19_UI_001_MoManHinhXeRa",
+        "TC_UC18_API_017_VangLaiGhiNhanAnhVaoVaRa",
+        "TC_UC19_API_015_TraOThueBaoVaSuKienXeRa",
+        "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/usecase/ParkingCheckOutSpaceReleaseTest.java",
+          "methods": [
+            "shouldReleaseSpaceToAvailableWhenNoAllocationRemains",
+            "shouldReleaseSpaceToReservedWhenAllocationRemains"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.usecase.ParkingCheckOutSpaceReleaseTest.xml",
+          "methods": [
+            "shouldReleaseSpaceToAvailableWhenNoAllocationRemains",
+            "shouldReleaseSpaceToReservedWhenAllocationRemains"
+          ],
+          "result": "PASSED",
+          "scope": "Xác nhận hai kết quả sau khi xe ra: vị trí trống và vị trí còn phân bổ."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay",
+        "source": "Reports/20261220_010946/TheoKeHoach/Smoke/TS_KHKT_DoiSoatDatChoXeRaQa/20261220_010946/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Lượt có đặt chỗ ra bãi: ghi đúng một sự kiện có ba ảnh, đóng phiên sau thanh toán và hoàn thẻ."
+      },
+      "supportingVerifiedEvidence": [
+        {
+          "case": "TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa",
+          "source": "Reports/20261220_000911/TheoKeHoach/Smoke/TS_KHKT_VanHanhXeVangLai/20261220_000911/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Đối chiếu phiên vãng lai đang mở, hóa đơn chưa trả và kết quả sau khi thanh toán."
+        },
+        {
+          "case": "TC_UC19_API_015_TraOThueBaoVaSuKienXeRa",
+          "source": "Reports/20261220_010621/TheoKeHoach/Smoke/TS_KHKT_TuChoiXeVaoKhiDay/20261220_010621/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Vé thuê bao ra bãi: đóng phiên, ghi sự kiện, trả tài nguyên theo loại vé."
+        }
+      ]
+    },
+    {
+      "ac": "AC-22-02",
+      "story": "US-21",
+      "flow": "L05",
+      "expected": "Hệ thống xác định khoản phải thu và hóa đơn. Lượt xe chưa được coi là hoàn tất chỉ vì đã tạo yêu cầu thanh toán.",
+      "cases": [
+        "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+        "TC_UC23_API_014_GhiNhanCashVaChanThuTrung",
+        "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay",
+        "TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/service/ParkingSessionChargeServiceTest.java",
+          "methods": [
+            "subtractsReservationAndSuccessfulSessionPrepaymentsOnce"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.service.ParkingSessionChargeServiceTest.xml",
+          "methods": [
+            "subtractsReservationAndSuccessfulSessionPrepaymentsOnce"
+          ],
+          "result": "PASSED",
+          "scope": "Đối soát không trừ lặp tiền đặt chỗ và khoản trả trước thành công."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa",
+        "source": "Reports/20261220_012719/TheoKeHoach/Smoke/TS_KHKT_TraTruocXeRaDesktopQa/20261220_012720/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Luồng khách vãng lai trả trước qua SePay mô phỏng. Phí cần thu trên desktop khớp số tính độc lập và hóa đơn UNPAID; phiên vẫn OPEN và chưa tạo sự kiện xe ra."
+      },
+      "supportingVerifiedEvidence": [
+        {
+          "case": "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay",
+          "source": "Reports/20261220_010946/TheoKeHoach/Smoke/TS_KHKT_DoiSoatDatChoXeRaQa/20261220_010946/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Tính phí độc lập cho lượt có đặt chỗ qua ngày, lập đúng một hóa đơn phần còn lại và giữ phiên mở đến khi trả."
+        }
+      ]
+    },
+    {
+      "ac": "AC-22-03",
+      "story": "US-21",
+      "flow": "L05",
+      "expected": "Hệ thống chưa đóng lượt gửi xe.",
+      "cases": [
+        "TC_UC19_API_012_DongPhienGuiXe",
+        "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc",
+        "TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/parking/parkingsession/usecase/ParkingCheckOutUseCaseImplTest.java",
+          "methods": [
+            "shouldPrepareVisitorCheckoutWithoutClosingSession",
+            "shouldNotCloseSessionWhenPrepaymentInvoiceIsPaid"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.parking.parkingsession.usecase.ParkingCheckOutUseCaseImplTest.xml",
+          "methods": [
+            "shouldPrepareVisitorCheckoutWithoutClosingSession",
+            "shouldNotCloseSessionWhenPrepaymentInvoiceIsPaid"
+          ],
+          "result": "PASSED",
+          "scope": "Chuẩn bị hóa đơn vãng lai hoặc thanh toán hóa đơn trả trước không tự đóng phiên."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa",
+        "source": "Reports/20261220_000911/TheoKeHoach/Smoke/TS_KHKT_VanHanhXeVangLai/20261220_000911/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Đối chiếu cả trước thanh toán và sau khi hóa đơn QA có giao dịch thất bại. Phiên vẫn OPEN, hóa đơn UNPAID, cổng không mở và không sinh sự kiện CHECK_OUT."
+      }
+    },
+    {
+      "ac": "AC-22-04",
+      "story": "US-21",
+      "flow": "L05",
+      "expected": "Hệ thống từ chối luồng thông thường và yêu cầu xác minh.",
+      "cases": [
+        "TC_UC19_API_013_BienSoRaKhongKhop",
+        "TC_UC19_API_004_TheKhongCo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-23-01",
+      "story": "US-22",
+      "flow": "L06",
+      "expected": "Hệ thống lưu báo mất đang mở cùng ngữ cảnh sự cố được xác định.",
+      "cases": [
+        "TC_UC22_API_015_BaoMatVaHuyNham",
+        "TC_UC22_UI_002_FormMatThe"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-23-02",
+      "story": "US-22",
+      "flow": "L06",
+      "expected": "Hệ thống từ chối và yêu cầu bổ sung.",
+      "cases": [
+        "TC_UC22_API_011_ThieuNguCanh",
+        "TC_UC22_UI_002_FormMatThe",
+        "TC_UC22_API_015_BaoMatVaHuyNham",
+        "TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC22_UI_004_ChanTaoPhieuThieuGiayTo",
+        "source": "Reports/20261219_235611/TheoKeHoach/Smoke/TS_KHKT_BaoMatTheThieuGiayTo/20261219_235612/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Trên desktop, thiếu cả hai giấy tờ khiến form yêu cầu bổ sung. Đối chiếu API xác nhận không tạo phiếu cho phiên QA."
+      },
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/domain/accesscontrol/lostcardreport/policy/LostCardReportPolicyTest.java",
+          "methods": [
+            "shouldRequireIdentifyCardOrRegistrationLicense"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.domain.accesscontrol.lostcardreport.policy.LostCardReportPolicyTest.xml",
+          "methods": [
+            "shouldRequireIdentifyCardOrRegistrationLicense"
+          ],
+          "result": "PASSED",
+          "scope": "Từ chối khi thiếu cả căn cước và đăng ký xe."
+        }
+      ]
+    },
+    {
+      "ac": "AC-23-03",
+      "story": "US-22",
+      "flow": "L06",
+      "expected": "Hệ thống lưu kết quả, người xử lý, thời điểm và cập nhật thẻ, vé hoặc lượt gửi xe theo ngữ cảnh tương ứng.",
+      "cases": [
+        "TC_UC22_API_015_BaoMatVaHuyNham",
+        "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap",
+        "TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/lostcardreport/usecase/LostCardReportUseCaseImplTest.java",
+          "methods": [
+            "shouldResolveVisitorLostCardReportAfterPaidInvoice",
+            "shouldResolveRegisteredOutsideReportWithNewCard"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.lostcardreport.usecase.LostCardReportUseCaseImplTest.xml",
+          "methods": [
+            "shouldResolveVisitorLostCardReportAfterPaidInvoice",
+            "shouldResolveRegisteredOutsideReportWithNewCard"
+          ],
+          "result": "PASSED",
+          "scope": "Đã xác nhận nhánh vãng lai và nhánh thuê bao báo mất bên ngoài; nhánh thuê bao trong bãi còn phải kiểm tra."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC22_API_018_GiaiQuyetMatTheThueBaoHaiNguCanh",
+        "source": "Reports/20261220_011905/TheoKeHoach/Smoke/TS_KHKT_MatTheThueBaoQa/20261220_011905/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Giải quyết mất thẻ thuê bao trong bãi và ngoài bãi. Đọc thời điểm, người giải quyết, thẻ thay thế và trạng thái phiên/vé theo bối cảnh."
+      },
+      "supportingVerifiedEvidence": [
+        {
+          "case": "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap",
+          "source": "Reports/20261220_000911/TheoKeHoach/Smoke/TS_KHKT_VanHanhXeVangLai/20261220_000911/TemplateReport/execution-results.json",
+          "result": "PASSED",
+          "scope": "Giải quyết mất thẻ vãng lai và chặn xử lý lại."
+        }
+      ]
+    },
+    {
+      "ac": "AC-23-04",
+      "story": "US-22",
+      "flow": "L06",
+      "expected": "Hệ thống từ chối và không lặp lại tác động nghiệp vụ.",
+      "cases": [
+        "TC_UC22_API_015_BaoMatVaHuyNham",
+        "TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy",
+        "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/domain/accesscontrol/lostcardreport/policy/LostCardReportPolicyTest.java",
+          "methods": [
+            "shouldRejectProcessingAnAlreadyCancelledReportWithoutChangingDecision",
+            "shouldRejectProcessingAnAlreadyResolvedReportWithoutChangingDecision"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/accesscontrol/lostcardreport/usecase/LostCardReportUseCaseImplTest.java",
+          "methods": [
+            "finalizedReportsCannotRepeatBillingOrParkingEffects"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.accesscontrol.lostcardreport.usecase.LostCardReportUseCaseImplTest.xml",
+          "methods": [
+            "finalizedReportsCannotRepeatBillingOrParkingEffects"
+          ],
+          "result": "PASSED",
+          "scope": "Thử giải quyết và hủy lặp sau CANCELLED/RESOLVED. Không cập nhật hóa đơn, thanh toán, thẻ hoặc phiên gửi xe."
+        }
+      ],
+      "additionalVerifiedEvidence": [
+        {
+          "case": "TC_UC22_API_016_ChanXuLyLaiPhieuMatTheDaHuy",
+          "source": "Reports/20261219_232912/TheoKeHoach/Smoke/TS_KHKT_BoSungDuLieuQa/20261219_232912/TemplateReport/execution-results.json",
+          "result": "PASSED"
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap",
+        "source": "Reports/20261219_233519/TheoKeHoach/Smoke/TS_KHKT_VanHanhXeVangLai/20261219_233519/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hủy/giải quyết lặp sau RESOLVED trả 409. Ca TC_UC22_API_016 cũng xác nhận hai thao tác trả 409 sau CANCELLED và phiếu không đổi."
+      }
+    },
+    {
+      "ac": "AC-24-01",
+      "story": "US-23",
+      "flow": "L08",
+      "expected": "Hệ thống lưu người phụ trách và thông tin thay đổi liên quan.",
+      "cases": [
+        "TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-24-02",
+      "story": "US-23",
+      "flow": "L08",
+      "expected": "Phiếu chuyển sang đã giải quyết và kết quả được lưu để người gửi theo dõi.",
+      "cases": [
+        "TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet",
+        "TC_UC26_API_017_NguoiGuiTheoDoiMoLaiVaDong"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-24-03",
+      "story": "US-23",
+      "flow": "L08",
+      "expected": "Hệ thống từ chối và không thay đổi phiếu.",
+      "cases": [
+        "TC_UC27_API_004_KhongPhanCong_customer",
+        "TC_UC27_API_014_ChanStartProgressThuCong"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/operations/supportticket/service/SupportTicketUseCaseImplTest.java",
+          "methods": [
+            "manualStartProgressIsRejectedBecauseClaimOwnsTheTransition"
+          ]
+        }
+      ]
+    },
+    {
+      "ac": "AC-24-04",
+      "story": "US-23",
+      "flow": "L08",
+      "expected": "Hệ thống cung cấp hội thoại đúng ngữ cảnh. Quyền xử lý phiếu không tự cấp quyền xem mọi hội thoại riêng của người gửi.",
+      "cases": [
+        "TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet",
+        "TC_UC27_UI_102_TimHoiThoaiKhongMoNham"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-25-01",
+      "story": "US-24",
+      "flow": "L11",
+      "expected": "Hệ thống tạo tài khoản cùng thông tin nghiệp vụ liên quan theo vai trò được chọn.",
+      "cases": [
+        "TC_UC03_API_013_CapVaQuanLyTrangThaiTaiKhoan"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-25-02",
+      "story": "US-24",
+      "flow": "L11",
+      "expected": "Hệ thống từ chối truy cập.",
+      "cases": [
+        "TC_UC03_API_014_ChanTruyCapTaiKhoanNgoaiToChuc"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-25-03",
+      "story": "US-24",
+      "flow": "L11",
+      "expected": "Hệ thống lưu thay đổi và cập nhật quyền truy cập hiện hành của tài khoản.",
+      "cases": [
+        "TC_UC03_API_013_CapVaQuanLyTrangThaiTaiKhoan",
+        "TC_UC02_API_001_PhienDangNhap_customer",
+        "TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/account/usecase/ProvisionedAccountUseCaseImplTest.java",
+          "methods": [
+            "shouldInvalidateTargetAccountAfterProvisionedRoleUpdate",
+            "shouldRevokeParkingManagerMembershipScopesAndSessionsWhenDisabledByPartnerAdmin"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/rolepermission/usecase/AssignPermissionsToRoleUseCaseImplTest.java",
+          "methods": [
+            "changedPermissionsInvalidateAllActiveAccountsUsingTheRole"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.iam.rolepermission.usecase.AssignPermissionsToRoleUseCaseImplTest.xml",
+          "methods": [
+            "changedPermissionsInvalidateAllActiveAccountsUsingTheRole"
+          ],
+          "result": "PASSED",
+          "scope": "Thay quyền vai trò làm mới quyền hiện hành của các tài khoản đang sử dụng vai trò đó."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC03_API_015_PhienCuMatQuyenSauKhiVoHieuHoa",
+        "source": "Reports/20261220_000123/TheoKeHoach/Smoke/TS_KHKT_XacMinhPhienSauDoiTrangThai/20261220_000123/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Cùng phiên truy cập hồ sơ hợp lệ trước khi vô hiệu hóa tài khoản QA. Sau khi lưu DISABLED, ứng dụng từ chối phiên cũ và không trả hồ sơ."
+      }
+    },
+    {
+      "ac": "AC-26-01",
+      "story": "US-25",
+      "flow": "L11",
+      "expected": "Hệ thống cập nhật các liên kết quyền và trả lại tập quyền hiện hành.",
+      "cases": [
+        "TC_UC04_API_011_TaoSuaGanThuHoiQuyenVaNgungVaiTro",
+        "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-26-02",
+      "story": "US-25",
+      "flow": "L11",
+      "expected": "Hệ thống từ chối thay đổi.",
+      "cases": [
+        "TC_UC04_API_012_BaoVeVaiTroHeThong"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-26-03",
+      "story": "US-25",
+      "flow": "L11",
+      "expected": "Có bản ghi thay đổi và quyền hiện hành được làm mới theo cơ chế của hệ thống.",
+      "cases": [
+        "TC_UC04_API_011_TaoSuaGanThuHoiQuyenVaNgungVaiTro",
+        "TC_UC04_API_013_TruyVetGanVaThuHoiQuyen",
+        "TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/rolepermission/usecase/RevokePermissionFromRolePortInImplTest.java",
+          "methods": [
+            "revokedPermissionInvalidatesAllActiveAccountsUsingTheRole"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.iam.rolepermission.usecase.RevokePermissionFromRolePortInImplTest.xml",
+          "methods": [
+            "revokedPermissionInvalidatesAllActiveAccountsUsingTheRole"
+          ],
+          "result": "PASSED",
+          "scope": "Thu hồi quyền làm mất hiệu lực cache của các tài khoản ảnh hưởng; còn nhánh đọc lại bản ghi audit."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong",
+        "source": "Reports/20261220_003415/TheoKeHoach/Smoke/TS_KHKT_HieuLucQuyenVaiTroQa/20261220_003415/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Cùng phiên QA nhận quyền đọc danh mục hỗ trợ sau cấp và bị từ chối ngay sau thu hồi. Nhật ký lưu đúng người, thời điểm và quyền trước/sau. Vai trò của nhân viên QA đã được khôi phục."
+      }
+    },
+    {
+      "ac": "AC-27-01",
+      "story": "US-26",
+      "flow": "L10",
+      "expected": "Yêu cầu chuyển sang đã duyệt và hệ thống thiết lập tổ chức, tài khoản cùng liên kết thành viên theo luồng phê duyệt.",
+      "cases": [
+        "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-27-02",
+      "story": "US-26",
+      "flow": "L10",
+      "expected": "Hệ thống lưu quyết định, lý do và kết quả để người đăng ký theo dõi.",
+      "cases": [
+        "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo",
+        "TC_UC06_API_007_TuChoiThieuLyDo",
+        "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+        "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/partnerregistration/usecase/PartnerRegistrationTransactionIT.java",
+          "methods": [
+            "eachApplicantReadsTheirOwnRegistrationStatusAndDecisionNote",
+            "rejectionIsFinalWithoutActivatingPartnerScope"
+          ]
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop",
+        "source": "Reports/20261219_232651/TheoKeHoach/Smoke/TS_KHKT_HoSoVaNhatKyQuyen/20261219_232651/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Admin desktop gửi từ chối đúng hồ sơ. API và UI người nộp hiển thị đúng lý do."
+      },
+      "previousVerifiedEvidence": {
+        "case": "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+        "source": "Reports/20261219_225418/TheoKeHoach/Smoke/TS_KHKT_XacMinhHoSoDoiTac/20261219_225418/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API local lưu quyết định từ chối và lý do. Người nộp đọc lại đúng trạng thái và lý do."
+      }
+    },
+    {
+      "ac": "AC-27-03",
+      "story": "US-26",
+      "flow": "L10",
+      "expected": "Hệ thống từ chối và yêu cầu xử lý điều kiện còn thiếu.",
+      "cases": [
+        "TC_UC06_API_009_XetDuyetVaBaoVeTrangThaiHoSo",
+        "TC_UC06_API_010_XetDuyetDungPhienBan"
+      ],
+      "pending": [],
+      "backendTests": [
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/partnerregistration/usecase/PartnerRegistrationUseCaseImplTest.java",
+          "methods": [
+            "shouldRejectApprovalWhenApplicantEmailIsNotVerified"
+          ]
+        },
+        {
+          "path": "vehicle-management-backend/vehicle-management/src/test/java/com/ban/vehicle_management/application/iam/partnerregistration/usecase/PartnerRegistrationTransactionIT.java",
+          "methods": [
+            "approvalOfAnEarlierProfileRevisionCreatesNoOrganizationOrMembership"
+          ]
+        }
+      ],
+      "lastVerifiedBackendEvidence": [
+        {
+          "source": "vehicle-management-backend/vehicle-management/target/surefire-reports/TEST-com.ban.vehicle_management.application.iam.partnerregistration.usecase.PartnerRegistrationTransactionIT.xml",
+          "methods": [
+            "approvalOfAnEarlierProfileRevisionCreatesNoOrganizationOrMembership"
+          ],
+          "result": "PASSED",
+          "scope": "Hồ sơ tăng từ 0 đến 2 sau hai lần cập nhật. Quyết định trên bản cũ không tạo tổ chức hay thành viên; duyệt phiên bản mới tạo đúng một tổ chức."
+        }
+      ],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC06_API_010_XetDuyetDungPhienBan",
+        "source": "Reports/20261219_225418/TheoKeHoach/Smoke/TS_KHKT_XacMinhHoSoDoiTac/20261219_225418/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "Hoàn tất hồ sơ từ API local tăng reviewRevision từ 0 lên 1. Gửi quyết định với bản 0 trả HTTP 409; hồ sơ vẫn PENDING ở bản 1."
+      }
+    },
+    {
+      "ac": "AC-28-01",
+      "story": "US-27",
+      "flow": "L11",
+      "expected": "Hệ thống trả thông tin khách hàng tương ứng.",
+      "cases": [
+        "TC_UC11_API_017_PhamViDanhSach",
+        "TC_UC11_UI_001_DanhSachKhachHang"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-28-02",
+      "story": "US-27",
+      "flow": "L11",
+      "expected": "Hệ thống lưu thay đổi. Người chỉ có phạm vi đối tác không được sửa hồ sơ dùng chung qua chức năng này.",
+      "cases": [
+        "TC_UC11_API_014_NguoiVanHanhKhongSuaHoSo",
+        "TC_UC11_API_018_CapNhatVaKhoiPhucHoSo"
+      ],
+      "pending": []
+    },
+    {
+      "ac": "AC-28-03",
+      "story": "US-27",
+      "flow": "L11",
+      "expected": "Hệ thống từ chối và không chuyển khách hàng sang trạng thái hoạt động.",
+      "cases": [
+        "TC_UC11_API_015_KhongDuyetOnboarding",
+        "TC_UC11_API_019_ChanKichHoatKhachChoDuyet"
+      ],
+      "pending": [],
+      "lastVerifiedEvidence": {
+        "case": "TC_UC11_API_019_ChanKichHoatKhachChoDuyet",
+        "source": "Reports/20261219_223813/TheoKeHoach/Smoke/TS_KHKT_KhachQaVaThanhToan/20261219_223813/TemplateReport/execution-results.json",
+        "result": "PASSED",
+        "scope": "API trả HTTP 400 và giữ nguyên trạng thái, kết quả duyệt của khách QA đang chờ."
+      }
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-01",
+      "title": "Quyền nghiệp vụ và phạm vi tương ứng",
+      "design": "AC-02-01, AC-16-03, AC-25-02, NFR-02",
+      "evidence": "Đối chiếu hành động trong phạm vi và hành động ngoài phạm vi với tài khoản QA."
+    },
+    {
+      "id": "BR-02",
+      "title": "Phạm vi theo tổ chức và tư cách thành viên",
+      "design": "AC-14-01, AC-16-03, AC-17-03",
+      "evidence": "Dùng hai tổ chức, kiểm tra thành viên có hiệu lực và thành viên đã hết hiệu lực theo dữ liệu thử."
+    },
+    {
+      "id": "BR-03",
+      "title": "Điều kiện kích hoạt bãi",
+      "design": "AC-14-04, AC-15-03",
+      "evidence": "Kiểm tra bãi thiếu cấu hình, thiếu giá và bãi đủ điều kiện."
+    },
+    {
+      "id": "BR-04",
+      "title": "Quản lý bãi lập và gửi duyệt giá nháp",
+      "design": "AC-15-02, AC-15-03, AC-15-04",
+      "evidence": "Kiểm tra đúng bãi, sai phiên bản và luồng thay thế giá đã công bố."
+    },
+    {
+      "id": "BR-05",
+      "title": "Loại xe, vé và dịch vụ đúng bãi",
+      "design": "AC-05-02, AC-07-04, AC-21-01",
+      "evidence": "Thử dịch vụ khác bãi và loại xe khác cấu hình đã công bố."
+    },
+    {
+      "id": "BR-06",
+      "title": "Điều kiện dùng vé khi vào bãi",
+      "design": "AC-19-01, AC-19-02, AC-21-01",
+      "evidence": "Đối chiếu duyệt, nghĩa vụ thanh toán, hiệu lực và chỗ."
+    },
+    {
+      "id": "BR-07",
+      "title": "Thẻ vật lý là lựa chọn theo nhu cầu",
+      "design": "AC-05-04, AC-19-03",
+      "evidence": "Tách kịch bản QR và cấp thẻ đủ điều kiện, đối chiếu tiền cọc riêng."
+    },
+    {
+      "id": "BR-08",
+      "title": "Kỳ hạn, phí và lưu dữ liệu gia hạn",
+      "design": "AC-06-01 đến AC-06-04",
+      "evidence": "Đo ngày nối tiếp kỳ hiện tại và kiểm tra gửi lại cùng yêu cầu."
+    },
+    {
+      "id": "BR-09",
+      "title": "Hạn chờ thanh toán và hạn vào bãi",
+      "design": "AC-07-01 đến AC-07-03",
+      "evidence": "Đo hạn 10 phút và 1 giờ, kiểm tra riêng các mốc sát hạn."
+    },
+    {
+      "id": "BR-10",
+      "title": "Điều kiện dùng đặt chỗ và liên kết lượt",
+      "design": "AC-07-04, AC-21-01",
+      "evidence": "Kiểm tra dữ liệu đặt chỗ đúng phạm vi, quá hạn và sự kiện xe vào thành công."
+    },
+    {
+      "id": "BR-11",
+      "title": "Chấp nhận chính sách và hủy đặt chỗ đã trả",
+      "design": "AC-07-01, L04",
+      "evidence": "Kiểm tra thiếu chấp nhận điều khoản và hủy chỗ giữ chưa dùng. Đối chiếu khoản thanh toán theo quy định không tự hoàn."
+    },
+    {
+      "id": "BR-12",
+      "title": "Trạng thái thẻ khi tiếp nhận",
+      "design": "AC-20-01, AC-21-01",
+      "evidence": "Tách thẻ vãng lai sẵn sàng và thẻ gắn vé theo trạng thái được phép."
+    },
+    {
+      "id": "BR-13",
+      "title": "Mỗi thẻ hoặc vé có tối đa một lượt đang mở",
+      "design": "AC-21-02",
+      "evidence": "Đếm phiên và sự kiện sau các yêu cầu vào lặp trên dữ liệu QA."
+    },
+    {
+      "id": "BR-14",
+      "title": "Tổ hợp định danh xe vào hợp lệ",
+      "design": "AC-21-01, L05",
+      "evidence": "Chuẩn bị lần lượt tổ hợp được hỗ trợ và tổ hợp bị cấm theo Bảng 3.1. Đối chiếu phản hồi và phiên."
+    },
+    {
+      "id": "BR-15",
+      "title": "Vé còn hiệu lực, đúng bãi và phương tiện",
+      "design": "AC-19-02, AC-21-01",
+      "evidence": "Tách vé quá hạn, bị khóa, sai bãi và sai phương tiện."
+    },
+    {
+      "id": "BR-16",
+      "title": "Đối chiếu biển số và xử lý ngoại lệ",
+      "design": "AC-21-04, AC-22-04",
+      "evidence": "Dùng dữ liệu OCR thử và tài khoản QA đúng quyền, thiếu quyền cho trường hợp ngoại lệ."
+    },
+    {
+      "id": "BR-17",
+      "title": "Điều kiện sức chứa và chỗ đỗ",
+      "design": "AC-07-04, AC-21-03",
+      "evidence": "Tách chế độ vị trí và sức chứa, thử biên hết chỗ."
+    },
+    {
+      "id": "BR-18",
+      "title": "Kiểm tra lại khi xác nhận xe vào",
+      "design": "AC-21-01, AC-21-03",
+      "evidence": "Tạo điều kiện sau khi xem trước đã thay đổi. Đối chiếu kết quả ở mốc xác nhận thực tế."
+    },
+    {
+      "id": "BR-19",
+      "title": "Ảnh, biển số và chiều làn khi xe vào ra",
+      "design": "AC-21-01, AC-22-01, L05",
+      "evidence": "Tách thiếu ảnh, thiếu biển số và sai chiều làn."
+    },
+    {
+      "id": "BR-20",
+      "title": "Điều kiện hoàn tất xe ra",
+      "design": "AC-22-01, AC-22-03, AC-22-04",
+      "evidence": "Đối chiếu phiên mở, đúng bãi, khớp biển số và thanh toán."
+    },
+    {
+      "id": "BR-21",
+      "title": "Thời điểm xe ra và phí hợp lệ",
+      "design": "AC-22-01, AC-22-02, L05",
+      "evidence": "Kiểm tra mốc qua ngày, thời điểm không hợp lệ và bất biến giá không âm."
+    },
+    {
+      "id": "BR-22",
+      "title": "Phân biệt tính phí vé đăng ký và vãng lai",
+      "design": "AC-22-01, AC-22-02, L05",
+      "evidence": "Chạy riêng hai loại vé, cấn trừ trả trước nếu nghiệp vụ áp dụng."
+    },
+    {
+      "id": "BR-23",
+      "title": "Trạng thái giao dịch và nghĩa vụ thanh toán",
+      "design": "AC-09-01, AC-22-03",
+      "evidence": "Thử giao dịch chờ, thất bại và chưa xác nhận."
+    },
+    {
+      "id": "BR-24",
+      "title": "Trạng thái thẻ và chỗ sau xe ra",
+      "design": "AC-22-01, L05",
+      "evidence": "Đọc dữ liệu sau đóng phiên theo loại thẻ và chế độ quản lý chỗ."
+    },
+    {
+      "id": "BR-25",
+      "title": "Số tiền hóa đơn và giảm giá",
+      "design": "AC-22-02, L05",
+      "evidence": "Tính độc lập tiền gốc, tiền giảm và tiền cuối. Đối chiếu bất biến số tiền theo Bảng 3.1."
+    },
+    {
+      "id": "BR-26",
+      "title": "Đối chiếu kết quả VNPay và SePay",
+      "design": "AC-09-02, L05",
+      "evidence": "Dùng bộ dữ liệu tích hợp thử do nhóm kiểm soát. Đối chiếu đúng giao dịch, phương thức, số tiền và kết quả từ nhà cung cấp."
+    },
+    {
+      "id": "BR-27",
+      "title": "Xử lý kết quả thanh toán lặp",
+      "design": "AC-09-03, NFR-03",
+      "evidence": "So sánh số lần ghi thu tiền và hoàn tất nghiệp vụ."
+    },
+    {
+      "id": "BR-28",
+      "title": "Điều kiện áp dụng voucher",
+      "design": "AC-22-02, L05",
+      "evidence": "Tách voucher hoạt động, hết hạn và không đúng điều kiện. So sánh số tiền được giảm."
+    },
+    {
+      "id": "BR-29",
+      "title": "Căn cứ xác minh khi báo mất thẻ",
+      "design": "AC-23-01, AC-23-02",
+      "evidence": "Dùng giấy tờ thử, tách có một căn cứ hợp lệ và thiếu cả hai."
+    },
+    {
+      "id": "BR-30",
+      "title": "Xử lý ba bối cảnh mất thẻ",
+      "design": "AC-23-03, AC-23-04",
+      "evidence": "Đối chiếu thẻ, vé và phiên trước, sau cho từng bối cảnh."
+    },
+    {
+      "id": "BR-31",
+      "title": "Quyền tra cứu và chỉ tiêu doanh thu đã thanh toán",
+      "design": "AC-08-01, AC-17-01 đến AC-17-03, NFR-02",
+      "evidence": "Đối chiếu dữ liệu đã thanh toán với dữ liệu chờ và bản ghi ngoài phạm vi."
+    }
+  ],
+  "nonFunctional": [
+    {
+      "id": "NFR-01",
+      "title": "Hiệu năng tra cứu",
+      "design": "5 người dùng ảo đồng thời, dữ liệu ít nhất 1.000 lượt gửi. Đo ≥100 yêu cầu hợp lệ cho mỗi API được chọn về lượt gửi, hóa đơn và bãi xe. Tách kết quả theo endpoint và loại trừ thời gian tải ảnh, OCR, AI và nhà cung cấp thanh toán.",
+      "evidence": "Ít nhất 95% yêu cầu hợp lệ của từng nhóm trả thành công trong ≤3 giây. Lưu số mẫu, số đạt, lỗi, thời gian và bản build."
+    },
+    {
+      "id": "NFR-02",
+      "title": "Phân quyền backend",
+      "design": "Ít nhất 20 tình huống hồi quy quyền trên dữ liệu QA. Phân bố theo thiếu xác thực, thiếu quyền, khác tổ chức, ngoài bãi phân công và khác chủ sở hữu. Có ca đọc tài nguyên và yêu cầu URL đọc tệp riêng tư trong phạm vi QA.",
+      "evidence": "0 ca cấp quyền ngoài phạm vi. Lưu vai trò, phạm vi được cấp, quyết định kỳ vọng và kết quả thực tế với định danh QA."
+    },
+    {
+      "id": "NFR-03",
+      "title": "Nhất quán khi gửi lặp",
+      "design": "Với từng tình huống đăng ký vé, gia hạn và tiếp nhận kết quả thanh toán, gửi yêu cầu đầu tiên rồi gửi lặp ít nhất 5 lần bằng cùng dữ liệu chống trùng QA.",
+      "evidence": "Số yêu cầu, hóa đơn và giao dịch giữ đúng kỳ vọng. Nghiệp vụ tương ứng chỉ hoàn tất một lần. Lưu số lượng trước và sau."
+    },
+    {
+      "id": "NFR-04",
+      "title": "Tương thích giao diện",
+      "design": "Customer 390 × 844 trên xe, vé và đặt chỗ. Admin desktop 1280 × 900 trên bãi xe, quy tắc giá và vận hành xe vào/ra. Xác minh viewport thực tế khi chạy.",
+      "evidence": "Ít nhất 6 màn hình đại diện có minh chứng. Biểu mẫu và nút chính thao tác được, bảng rộng cuộn trong vùng chứa. Lưu ảnh, kích thước, bước và kết quả."
+    },
+    {
+      "id": "NFR-05",
+      "title": "Khả năng sử dụng",
+      "design": "Ít nhất 10 người đúng nhóm sử dụng, có sẵn tài khoản và phương tiện. Đo từ lúc bắt đầu thao tác gửi yêu cầu đến khi gửi thành công. Ghi người hoàn thành, người chưa hoàn thành và lỗi cần hỗ trợ.",
+      "evidence": "Thời gian trung bình gửi thành công ≤3 phút. Loại thời gian chờ duyệt và thanh toán khỏi phép đo. Tổng hợp cùng Chương 8."
+    },
+    {
+      "id": "NFR-06",
+      "title": "Khả dụng staging",
+      "design": "Trong một phiên 30 phút, thực hiện ít nhất 6 lượt kiểm tra phân bố trong phiên. Mỗi lượt kiểm tra trang web và một API tra cứu có xác thực bằng tài khoản QA.",
+      "evidence": "Tất cả lượt kiểm tra truy cập được và đúng nội dung. Phiên thử không cần khởi động lại ngoài dự kiến. Lưu timestamp, trạng thái và bản build."
+    },
+    {
+      "id": "NFR-07",
+      "title": "Bảo vệ thông tin bí mật",
+      "design": "Quét bản bàn giao và rà các tệp cấu hình được quản lý bằng công cụ CI đã có. Ghi phạm vi và cách xử lý cảnh báo, báo cáo chỉ hiển thị dữ liệu đã che.",
+      "evidence": "0 phát hiện bí mật có hiệu lực chưa xử lý trong phạm vi quét. Lưu báo cáo và căn cứ của trường hợp dữ liệu thử hoặc cảnh báo nhầm."
+    },
+    {
+      "id": "NFR-08",
+      "title": "Dựng môi trường và bàn giao",
+      "design": "Dựng ít nhất một môi trường từ commit xác định bằng tài liệu bàn giao. Cấp cấu hình, chạy migration và xác minh đăng nhập, tra cứu, một nghiệp vụ ghi bằng tài khoản QA.",
+      "evidence": "Khởi động và chạy đủ ba bước trên cùng bản build. Lưu commit, thời gian, log khởi động và kết quả nghiệp vụ."
+    }
+  ]
+}

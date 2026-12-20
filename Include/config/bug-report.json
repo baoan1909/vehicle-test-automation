@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "template": "Include/templates/BugReportTemplate.docx",
+  "reporter": "Katalon Studio",
+  "defaultSeverity": "Chưa đánh giá",
+  "assignedTo": "Chưa phân công"
+}

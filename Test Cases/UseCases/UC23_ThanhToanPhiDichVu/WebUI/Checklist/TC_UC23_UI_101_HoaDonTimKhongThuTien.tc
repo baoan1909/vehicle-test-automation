@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm hóa đơn với chuỗi không hợp lệ, xóa tìm kiếm, không kích hoạt thu tiền | Checklist Excel: FIL-01, SEC-01, GEN-31; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC23_UI_101_HoaDonTimKhongThuTien</name>
+   <tag>webui,checklist,uc23</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6603c506-e48d-593b-aa48-17c1e269fd76</testCaseGuid>
+</TestCaseEntity>

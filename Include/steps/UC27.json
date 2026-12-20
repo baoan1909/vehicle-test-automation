@@ -1,0 +1,1037 @@
+{
+  "TC_UC27_API_001_DanhSachQuanTri": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/support-tickets cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/support-tickets.",
+      "expected": "Nhận được response từ GET /operations/support-tickets."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC27_API_002_GuestKhongQuanTri": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/support-tickets cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/support-tickets.",
+      "expected": "Nhận được response từ GET /operations/support-tickets."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_003_TicketKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/support-tickets/${uuid} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets/${uuid} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/support-tickets/${uuid}.",
+      "expected": "Nhận được response từ GET /operations/support-tickets/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_004_KhongPhanCong_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/assign cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/assign và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/assign."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_005_KhongPhanCong_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/assign cho vai trò employee.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/assign và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/assign."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_006_KhongPhanCong_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/assign cho vai trò parking_manager.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/assign và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/assign."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_007_KhongPhanCong_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/assign cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/assign và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/assign."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_008_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/support-tickets?status=INVALID cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets?status=INVALID và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/support-tickets?status=INVALID.",
+      "expected": "Nhận được response từ GET /operations/support-tickets?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_009_TimKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/support-tickets?keyword=QA_ABSENT_${unique} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /operations/support-tickets?keyword=QA_ABSENT_${unique} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/support-tickets?keyword=QA_ABSENT_${unique}.",
+      "expected": "Nhận được response từ GET /operations/support-tickets?keyword=QA_ABSENT_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC27_API_010_PhanCongKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/assign cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/assign và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/assign.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/assign."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_011_GiaiQuyetKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request PATCH /operations/support-tickets/${uuid}/resolve cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/${uuid}/resolve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PATCH /operations/support-tickets/${uuid}/resolve.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/${uuid}/resolve."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_012_GuestKhongTraoDoi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /operations/chat/conversations/${uuid}/messages cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /operations/chat/conversations/${uuid}/messages và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /operations/chat/conversations/${uuid}/messages.",
+      "expected": "Nhận được response từ GET /operations/chat/conversations/${uuid}/messages."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet": [
+    {
+      "number": 1,
+      "details": "Tạo ticket hỗ trợ QA.",
+      "expected": "Tạo ticket hỗ trợ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/claim cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/claim và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/claim.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/claim."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Mở hội thoại của ticket đã nhận, xác minh thẻ ticket và gửi phản hồi QA.",
+      "expected": "Chat có thẻ SUPPORT_REQUEST liên kết đúng ticket cũ; admin gửi phản hồi thành công."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận claim must bind current permitted handler.",
+      "expected": "Claim must bind current permitted handler."
+    },
+    {
+      "number": 9,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/resolve cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/resolve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 10,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/resolve.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/resolve."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra resolve không bắt buộc ghi chú trả HTTP 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra resolve thành công.",
+      "expected": "success = true."
+    },
+    {
+      "number": 13,
+      "details": "Đọc trạng thái và ghi chú sau resolve không có note.",
+      "expected": "status = RESOLVED; resolutionNote = null."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/resolve cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/resolve và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 15,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/resolve.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/resolve."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/close cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/close và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 20,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/close.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/close."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 23,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 24,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/reopen cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/reopen và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 25,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/reopen.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/reopen."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 28,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 29,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC27_API_014_ChanStartProgressThuCong": [
+    {
+      "number": 1,
+      "details": "Tạo ticket hỗ trợ QA.",
+      "expected": "Tạo ticket hỗ trợ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "details": "Đọc phiếu QA trước thao tác chuyển trạng thái.",
+      "expected": "API trả HTTP 200 và trạng thái, người phụ trách, thời điểm cập nhật của phiếu.",
+      "number": 2
+    },
+    {
+      "number": 3,
+      "details": "Tạo request PATCH /operations/support-tickets/{t.id}/start-progress cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /operations/support-tickets/{t.id}/start-progress và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 4,
+      "details": "Gửi PATCH /operations/support-tickets/{t.id}/start-progress.",
+      "expected": "Nhận được response từ PATCH /operations/support-tickets/{t.id}/start-progress."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    },
+    {
+      "details": "Đọc lại chính phiếu QA sau khi yêu cầu bị từ chối.",
+      "expected": "API trả HTTP 200 cho cùng phiếu.",
+      "number": 9
+    },
+    {
+      "details": "So sánh phiếu với dữ liệu trước yêu cầu.",
+      "expected": "Trạng thái, người phụ trách và thời điểm cập nhật giữ nguyên.",
+      "number": 10
+    }
+  ],
+  "TC_UC27_UI_001_QuanTriHoTro": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/support-tickets.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/support-tickets."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/support-tickets.",
+      "expected": "URL hiện tại có path /admin/support-tickets."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Yêu cầu hỗ trợ”.",
+      "expected": "Hiển thị “Yêu cầu hỗ trợ”."
+    }
+  ],
+  "TC_UC27_UI_002_TrungTamHoTro": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/support-center.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/support-center."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/support-center.",
+      "expected": "URL hiện tại có path /admin/support-center."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Trung tâm hỗ trợ vận hành”.",
+      "expected": "Hiển thị “Trung tâm hỗ trợ vận hành”."
+    }
+  ],
+  "TC_UC27_UI_003_ChanCustomer": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/support-tickets.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/support-tickets."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC27_UI_101_LamMoiTicketQuanTri": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/support-tickets.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Yêu cầu hỗ trợ” trên trang.",
+      "expected": "Nội dung “Yêu cầu hỗ trợ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Làm mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Yêu cầu hỗ trợ”.",
+      "expected": "Hiển thị “Yêu cầu hỗ trợ”."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn button[aria-label=\"Xóa bộ lọc\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Yêu cầu hỗ trợ”.",
+      "expected": "Hiển thị “Yêu cầu hỗ trợ”."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    }
+  ],
+  "TC_UC27_UI_102_TimHoiThoaiKhongMoNham": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/support-center.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Trung tâm hỗ trợ vận hành” trên trang.",
+      "expected": "Nội dung “Trung tâm hỗ trợ vận hành” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm kiếm theo SĐT, biển số, mã ticket...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm kiếm theo SĐT, biển số, mã ticket...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm kiếm theo SĐT, biển số, mã ticket...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm kiếm theo SĐT, biển số, mã ticket...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC27_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/support-tickets.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Yêu cầu hỗ trợ” trên trang.",
+      "expected": "Nội dung “Yêu cầu hỗ trợ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Yêu cầu hỗ trợ”, không lộ stack trace."
+    }
+  ]
+}

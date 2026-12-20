@@ -455,7 +455,9 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy",
     "guid": "57557feb-493e-5ac9-b045-12a3abe1090c",
-    "workflow": "reservationCustomerLifecycle"
+    "workflow": "reservationCustomerLifecycle",
+    "temporarySkipReason": "Tạm bỏ qua theo yêu cầu: luồng đặt chỗ cần settlement qua tích hợp thanh toán; CASH tổng quát không kích hoạt reservation.",
+    "requiresSepay": true
   },
   {
     "id": "TC_UC17_API_014_DatChoGuestBaoVeToken",
@@ -485,7 +487,9 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_014_DatChoGuestBaoVeToken",
     "guid": "843cf71a-9100-574f-8a54-bb7e2ae26b7c",
-    "workflow": "reservationGuestLifecycle"
+    "workflow": "reservationGuestLifecycle",
+    "requiresSepay": true,
+    "temporarySkipReason": "Tạm bỏ qua theo yêu cầu: luồng đặt chỗ cần settlement qua tích hợp thanh toán; CASH tổng quát không kích hoạt reservation."
   },
   {
     "id": "TC_UC17_API_015_KhongDatTrungBienSo",
@@ -515,7 +519,9 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_015_KhongDatTrungBienSo",
     "guid": "634675e1-3f92-5639-acd6-55123e066d16",
-    "workflow": "reservationDuplicate"
+    "workflow": "reservationDuplicate",
+    "requiresSepay": true,
+    "temporarySkipReason": "Tạm bỏ qua theo yêu cầu: luồng đặt chỗ cần settlement qua tích hợp thanh toán; CASH tổng quát không kích hoạt reservation."
   },
   {
     "id": "TC_UC17_UI_001_MoDatChoCuaToi",
@@ -534,7 +540,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -568,7 +574,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt chưa đăng nhập.",
@@ -605,7 +611,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt chưa đăng nhập.",
@@ -621,5 +627,209 @@
     "texts": [
       "Đặt chỗ"
     ]
+  },
+  {
+    "id": "TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở form đặt chỗ khách vãng lai và không cho xác nhận khi chưa đủ điều kiện",
+    "role": "anonymous",
+    "route": "@reserve",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-01, GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-01",
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+    "guid": "1014d053-699a-507a-9028-4da1f7be30e1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "Có parkingLotId trong .local/fixtures-uc11-uc20.json; test không xác nhận thanh toán."
+    ]
+  },
+  {
+    "id": "TC_UC17_UI_102_DanhSachDatChoTaiLai",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Xem đặt chỗ đã lưu, tải lại vẫn ở trang tra cứu",
+    "role": "anonymous",
+    "route": "/reservations",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, GUI-21; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "GUI-21"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_102_DanhSachDatChoTaiLai",
+    "guid": "98b27f6a-8c02-596c-b59b-39e316a99dfe",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC17: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/reservations",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "74232b77-4a36-5b82-ba39-4900fb12bb79",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC17_API_016_GiuChoTamMuoiPhut",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Tạo đặt chỗ chờ thanh toán với thời hạn mười phút",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-07-01. App tự giải phóng khi hết hạn giữ thanh toán.",
+    "preconditions": [
+      "API local, bãi công khai còn sức chứa và đã cấu hình giá đặt chỗ."
+    ],
+    "testSteps": [
+      "Chọn khu đang nhận đặt chỗ và còn sức chứa cho xe QA.",
+      "Gửi đặt chỗ QA với chấp nhận chính sách.",
+      "Đọc lại đặt chỗ và hóa đơn bằng tài khoản sở hữu."
+    ],
+    "expectedResults": [
+      "Khu còn chỗ và có loại xe được hỗ trợ.",
+      "HTTP 201, có mã đặt chỗ và hóa đơn, trạng thái PENDING_PAYMENT.",
+      "Hạn thanh toán cách thời điểm gửi khoảng 600 giây, hóa đơn UNPAID và chưa có hạn vào bãi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_016_GiuChoTamMuoiPhut",
+    "guid": "d453103e-00ad-504b-bb02-f78aeb8856be"
+  },
+  {
+    "id": "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Thanh toán thử đúng hạn, giữ chỗ và ghi nhận vào",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-07-02, AC-07-04",
+    "preconditions": [
+      "Dùng profile local-sepay và backend mô phỏng loopback cổng 8082."
+    ],
+    "testSteps": [
+      "Tạo đặt chỗ và lệnh chuyển tiền giả.",
+      "Gửi kết quả thanh toán đã xác thực đến backend QA.",
+      "Đọc QR đặt chỗ và ghi nhận xe vào."
+    ],
+    "expectedResults": [
+      "Đặt chỗ PENDING_PAYMENT và hóa đơn UNPAID.",
+      "Đặt chỗ HELD và hạn vào bằng mốc thanh toán cộng một giờ.",
+      "Đặt chỗ CHECKED_IN; có phiên OPEN và sự kiện vào tại đúng bãi, khu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao",
+    "guid": "76f39687-cdf2-4808-88d0-b59179a1fb75",
+    "requiresLocalSepay": true
+  },
+  {
+    "id": "TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra",
+    "uc": "UC17",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Thanh toán thử đến muộn phải chuyển sang cần kiểm tra",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-07-03",
+    "preconditions": [
+      "Dùng profile local-sepay và backend mô phỏng loopback cổng 8082."
+    ],
+    "testSteps": [
+      "Tạo lệnh chuyển tiền, đưa mốc giữ của đặt chỗ QA về quá khứ.",
+      "Gửi kết quả thanh toán thử đến muộn rồi đọc lại đặt chỗ."
+    ],
+    "expectedResults": [
+      "Đặt chỗ của ca đã quá thời gian giữ.",
+      "PAYMENT_REVIEW và không cấp lại hạn vào bãi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/API/TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra",
+    "guid": "d5b22e51-8cf5-45c2-a8a0-d27c0c5ec7c0",
+    "requiresLocalSepay": true
+  },
+  {
+    "id": "TC_UC17_UI_004_ChanDatChoKhiChuaDongYQuyDinh",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Form đặt chỗ chặn xác nhận khi chưa đồng ý quy định",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-07-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "Điền biển số khi chưa chấp nhận quy định.",
+      "Đánh dấu đã đồng ý với quy định."
+    ],
+    "expectedResults": [
+      "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+      "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút.",
+      "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_004_ChanDatChoKhiChuaDongYQuyDinh",
+    "guid": "31c3ee32-7abe-498b-84a9-fa189532fd4b"
+  },
+  {
+    "id": "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+    "uc": "UC17",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Đặt chỗ hợp lệ hiển thị chờ thanh toán và đúng hạn giữ 10 phút",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-07-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local.",
+      "Frontend 5174 và backend SePay mô phỏng 8082 chạy loopback trong profile local-sepay-web."
+    ],
+    "testSteps": [
+      "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "Điền biển số khi chưa chấp nhận quy định.",
+      "Đánh dấu đã đồng ý với quy định.",
+      "Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị."
+    ],
+    "expectedResults": [
+      "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn.",
+      "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút.",
+      "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện.",
+      "UI hiển thị Chờ thanh toán và đúng hạn từ bản ghi QA. Hóa đơn UNPAID và giữ chờ 10 phút."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam",
+    "guid": "00cd618b-f3b5-4281-ae94-a1e303cfce6c"
   }
 ]

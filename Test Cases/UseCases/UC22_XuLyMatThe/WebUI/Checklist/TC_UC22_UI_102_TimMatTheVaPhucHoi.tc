@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm phiếu mất thẻ bằng dấu nháy rồi khôi phục | Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC22_UI_102_TimMatTheVaPhucHoi</name>
+   <tag>webui,checklist,uc22</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b46a5858-b248-54ac-ae68-b21b2ae846fb</testCaseGuid>
+</TestCaseEntity>

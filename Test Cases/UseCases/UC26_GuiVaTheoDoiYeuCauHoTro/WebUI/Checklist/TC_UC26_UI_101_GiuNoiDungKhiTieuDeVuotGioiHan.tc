@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở yêu cầu hỗ trợ, nhập 151 ký tự và kiểm tra chặn ở 150, giữ nội dung Unicode | Checklist Excel: GEN-13, GUI-06, GEN-14; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan</name>
+   <tag>webui,checklist,uc26</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ccdff14-a7e1-5331-b574-c17ab8c8730a</testCaseGuid>
+</TestCaseEntity>

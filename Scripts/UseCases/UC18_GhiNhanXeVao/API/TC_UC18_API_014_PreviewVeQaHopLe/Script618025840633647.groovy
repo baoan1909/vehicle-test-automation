@@ -27,16 +27,28 @@ def fixtures = nativeState.fixtures
 def f = fixtures
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
     Map s = UseCaseScenarios.activeOwnedSubscription()
+    CustomKeywords.'qa.StepTrace.passed'(1)
+    CustomKeywords.'qa.StepTrace.start'(2)
     def _native1 = NativeContext.request(findTestObject('API/Shared/' + 'POST'), UseCaseData.operatorRole(), 'POST', '/parking/parking-sessions/check-in/preview', ['subscriptionQrPayload' : UseCaseScenarios.qr(s.id.toString()), 'laneId' : UseCaseData.lane('IN').laneId, 'vehicleTypeId' : s.vehicle.data.vehicleTypeId, 'licensePlate' : s.vehicle.data.licensePlate], null, [:])
     'G\u1EEDi HTTP b\u1EB1ng keyword chu\u1EA9n; gi\u1EEF nguy\u00EAn vai tr\u00F2, URL v\u00E0 d\u1EEF li\u1EC7u.'
+    CustomKeywords.'qa.StepTrace.passed'(2)
+    CustomKeywords.'qa.StepTrace.start'(3)
     def _native2 = WS.sendRequest(_native1)
     def _native3 = NativeContext.wrap(_native2, '/parking/parking-sessions/check-in/preview')
     def _native5 = NativeContext.original(_native3)
+    CustomKeywords.'qa.StepTrace.passed'(3)
+    CustomKeywords.'qa.StepTrace.start'(4)
     WS.verifyResponseStatusCode(_native5, 200)
+    CustomKeywords.'qa.StepTrace.passed'(4)
     if (200 >= 200 && 200 < 300 && 200 != 204) {
+        CustomKeywords.'qa.StepTrace.start'(5)
         WS.verifyElementPropertyValue(_native5, 'success', true)
+        CustomKeywords.'qa.StepTrace.passed'(5)
+        CustomKeywords.'qa.StepTrace.start'(6)
         assert _native3.body.timestamp : 'Successful response must have timestamp.'
+        CustomKeywords.'qa.StepTrace.passed'(6)
     }
     if (200 == 401) {
         assert NativeContext.header(_native5, 'WWW-Authenticate')?.toLowerCase(Locale.ROOT)?.contains('bearer') : '401 must include a Bearer challenge.'
@@ -44,6 +56,7 @@ try {
         WS.verifyElementPropertyValue(_native5, 'success', false)
         assert _native3.body.message : 'Error response must have message.'
     }
+    CustomKeywords.'qa.StepTrace.start'(7)
     def _native4 = _native3.body.data
     Map preview = _native4
     def _native6 = !(!(preview.parkingLotId == s.data.parkingLotId))
@@ -55,6 +68,7 @@ try {
         _native7 = !(!(preview.trackingMode))
     }
     assert _native7 : 'Preview must resolve the correct lot and topology.'
+    CustomKeywords.'qa.StepTrace.passed'(7)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

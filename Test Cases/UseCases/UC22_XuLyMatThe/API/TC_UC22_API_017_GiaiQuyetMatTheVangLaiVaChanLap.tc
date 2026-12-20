@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giải quyết phiếu mất thẻ vãng lai và xác minh không xử lý lần hai</description>
+   <name>TC_UC22_API_017_GiaiQuyetMatTheVangLaiVaChanLap</name>
+   <tag>uc22,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3f755397-e047-4900-94f6-90912a97c18c</testCaseGuid>
+</TestCaseEntity>

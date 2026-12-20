@@ -1,0 +1,992 @@
+{
+  "TC_UC25_API_001_TongQuan_system_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.scope.",
+      "expected": "Có trường data.scope."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.totalRevenue.",
+      "expected": "Có trường data.totalRevenue."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.checkInCount.",
+      "expected": "Có trường data.checkInCount."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.checkOutCount.",
+      "expected": "Có trường data.checkOutCount."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.parkingLots.",
+      "expected": "Có trường data.parkingLots."
+    }
+  ],
+  "TC_UC25_API_002_TongQuan_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.scope.",
+      "expected": "Có trường data.scope."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.totalRevenue.",
+      "expected": "Có trường data.totalRevenue."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.checkInCount.",
+      "expected": "Có trường data.checkInCount."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.checkOutCount.",
+      "expected": "Có trường data.checkOutCount."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.parkingLots.",
+      "expected": "Có trường data.parkingLots."
+    }
+  ],
+  "TC_UC25_API_003_TongQuan_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.scope.",
+      "expected": "Có trường data.scope."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.totalRevenue.",
+      "expected": "Có trường data.totalRevenue."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.checkInCount.",
+      "expected": "Có trường data.checkInCount."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.checkOutCount.",
+      "expected": "Có trường data.checkOutCount."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.parkingLots.",
+      "expected": "Có trường data.parkingLots."
+    }
+  ],
+  "TC_UC25_API_004_Chan_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_005_Chan_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_006_Chan_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview.",
+      "expected": "Nhận được response từ GET /dashboard/overview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_007_KhoangNgayDao": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01 cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01 và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01.",
+      "expected": "Nhận được response từ GET /dashboard/overview?fromDate=2026-12-31&toDate=2026-01-01."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_008_KhoangQuaMotNam": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29 cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29 và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29.",
+      "expected": "Nhận được response từ GET /dashboard/overview?fromDate=2020-01-01&toDate=2026-11-29."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_009_NgaySai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?fromDate=bad cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?fromDate=bad và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?fromDate=bad.",
+      "expected": "Nhận được response từ GET /dashboard/overview?fromDate=bad."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_010_ScopeUUIDSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?parkingLotId=bad cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?parkingLotId=bad và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?parkingLotId=bad.",
+      "expected": "Nhận được response từ GET /dashboard/overview?parkingLotId=bad."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_011_BaiNgoaiPhamVi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?parkingLotId=${foreignLot}.",
+      "expected": "Nhận được response từ GET /dashboard/overview?parkingLotId=${foreignLot}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC25_API_012_KyKhongDuLieu": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01 cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01 và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01.",
+      "expected": "Nhận được response từ GET /dashboard/overview?fromDate=2099-01-01&toDate=2099-01-01."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.totalRevenue.value khớp Test Data.",
+      "expected": "Giá trị data.totalRevenue.value khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.checkInCount.value khớp Test Data.",
+      "expected": "Giá trị data.checkInCount.value khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.checkOutCount.value khớp Test Data.",
+      "expected": "Giá trị data.checkOutCount.value khớp Test Data."
+    }
+  ],
+  "TC_UC25_API_013_ChiSoVaPhamVi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /dashboard/overview?parkingLotId={UseCaseData.publicLot().parkingLotId} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /dashboard/overview?parkingLotId={UseCaseData.publicLot().parkingLotId} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /dashboard/overview?parkingLotId={UseCaseData.publicLot().parkingLotId}.",
+      "expected": "Nhận được response từ GET /dashboard/overview?parkingLotId={UseCaseData.publicLot().parkingLotId}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận dashboard scope must match the selected assigned lot.",
+      "expected": "Dashboard scope must match the selected assigned lot."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra các chỉ số checkInCount, checkOutCount, currentParkingCount và totalRevenue không âm.",
+      "expected": "Bốn chỉ số có value dạng số và value >= 0."
+    }
+  ],
+  "TC_UC25_UI_001_TongQuanPartner": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/dashboard.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/dashboard."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/dashboard.",
+      "expected": "URL hiện tại có path /admin/dashboard."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Biểu đồ doanh thu”.",
+      "expected": "Hiển thị “Biểu đồ doanh thu”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Tỷ lệ xe theo loại”.",
+      "expected": "Hiển thị “Tỷ lệ xe theo loại”."
+    }
+  ],
+  "TC_UC25_UI_002_TongQuanQuanLy": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/dashboard.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/dashboard."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/dashboard.",
+      "expected": "URL hiện tại có path /admin/dashboard."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Biểu đồ doanh thu”.",
+      "expected": "Hiển thị “Biểu đồ doanh thu”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Tình trạng thẻ”.",
+      "expected": "Hiển thị “Tình trạng thẻ”."
+    }
+  ],
+  "TC_UC25_UI_003_ChanCustomer": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/dashboard.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/dashboard."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/dashboard.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu” trên trang.",
+      "expected": "Nội dung “Biểu đồ doanh thu” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu”.",
+      "expected": "Hiển thị “Biểu đồ doanh thu”."
+    },
+    {
+      "number": 11,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu”.",
+      "expected": "Hiển thị “Biểu đồ doanh thu”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra số tiền và ngày trên dashboard không có NaN, Infinity, Invalid Date.",
+      "expected": "Đạt điều kiện: Kiểm tra số tiền và ngày trên dashboard không có NaN, Infinity, Invalid Date."
+    }
+  ],
+  "TC_UC25_UI_102_DieuHuongBanPhimBieuDo": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/dashboard.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu” trên trang.",
+      "expected": "Nội dung “Biểu đồ doanh thu” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Đưa focus vào ô nhập và nhấn SPACE.",
+      "expected": "Bàn phím thực hiện đúng thao tác SPACE."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra aria-expanded của button[aria-label=\"Chọn bãi xe cần xem\"].",
+      "expected": "aria-expanded = 'true'."
+    },
+    {
+      "number": 12,
+      "details": "Đưa focus vào ô nhập và nhấn ESCAPE.",
+      "expected": "Bàn phím thực hiện đúng thao tác ESCAPE."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra aria-expanded của button[aria-label=\"Chọn bãi xe cần xem\"].",
+      "expected": "aria-expanded = 'false'."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu”.",
+      "expected": "Hiển thị “Biểu đồ doanh thu”."
+    }
+  ],
+  "TC_UC25_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò partner_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò partner_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/dashboard.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Biểu đồ doanh thu” trên trang.",
+      "expected": "Nội dung “Biểu đồ doanh thu” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Biểu đồ doanh thu”, không lộ stack trace."
+    }
+  ],
+  "TC_UC25_API_014_DoiSoatChiSoBaiQa": [
+    {
+      "number": 1,
+      "details": "Tạo bãi QA và dữ liệu lượt vào, lượt ra, hóa đơn đã trả và chưa trả.",
+      "expected": "Bãi QA có hai lượt vào, một lượt ra, một xe còn gửi; hóa đơn PAID 30.000 và UNPAID 45.000 đồng."
+    },
+    {
+      "number": 2,
+      "details": "Đọc chỉ số của đúng bãi và đúng kỳ.",
+      "expected": "Số lượt vào 2, lượt ra 1 và xe còn gửi 1."
+    },
+    {
+      "number": 3,
+      "details": "Đối chiếu doanh thu từ API với giá trị của hóa đơn QA.",
+      "expected": "Tổng doanh thu đúng 30.000 đồng dù có hóa đơn 45.000 đồng chưa trả."
+    }
+  ]
+}

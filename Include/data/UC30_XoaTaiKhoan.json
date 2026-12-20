@@ -691,7 +691,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry.",
       "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
     ],
     "testSteps": [
@@ -726,7 +726,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry.",
       "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
     ],
     "testSteps": [
@@ -779,7 +779,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu.",
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry.",
       "Không gửi lệnh xóa lên năm tài khoản phân quyền; ca ghi chỉ chấp nhận account QA disposable đã pin ID."
     ],
     "testSteps": [
@@ -799,5 +799,78 @@
     "selectors": [
       "textarea[placeholder=\"Ví dụ: Xử lý ticket hỗ trợ #...\"]"
     ]
+  },
+  {
+    "id": "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở phân tích tác động xóa account rồi Quay lại, vẫn còn phiên hồ sơ",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-07, GUI-22, WIN-09, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-07",
+      "GUI-22",
+      "WIN-09",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+    "guid": "ecf7132a-9e4e-55f2-ba34-2af3fe0064c3",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC30_UI_102_AuditBatBuocLyDo",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tra cứu archive không có lý do phải được từ chối rõ ràng",
+    "role": "system_admin",
+    "route": "/admin/deletion-audit",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-01, GEN-02, SEC-05; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-01",
+      "GEN-02",
+      "SEC-05"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_102_AuditBatBuocLyDo",
+    "guid": "2f380684-c007-550a-8865-25345e35d0d7",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC30_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC30",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC30: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "248da3eb-9101-5374-9329-ff2ca9d46bd0",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
   }
 ]

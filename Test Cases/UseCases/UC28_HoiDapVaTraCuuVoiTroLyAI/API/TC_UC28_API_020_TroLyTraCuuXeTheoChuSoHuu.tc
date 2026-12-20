@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Trợ lý trả xe của đúng khách đang đăng nhập</description>
+   <name>TC_UC28_API_020_TroLyTraCuuXeTheoChuSoHuu</name>
+   <tag>uc28,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5ac60589-6513-4f36-ab9c-289ab365b872</testCaseGuid>
+</TestCaseEntity>

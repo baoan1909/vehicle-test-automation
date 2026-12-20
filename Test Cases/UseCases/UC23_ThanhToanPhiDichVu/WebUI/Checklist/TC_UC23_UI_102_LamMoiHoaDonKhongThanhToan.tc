@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Làm mới danh sách hóa đơn, giữ đúng màn hình và không mở thanh toán | Checklist Excel: GEN-28, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan</name>
+   <tag>webui,checklist,uc23</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>21b639d2-b5d7-5fcb-8d10-a953aeb850f8</testCaseGuid>
+</TestCaseEntity>

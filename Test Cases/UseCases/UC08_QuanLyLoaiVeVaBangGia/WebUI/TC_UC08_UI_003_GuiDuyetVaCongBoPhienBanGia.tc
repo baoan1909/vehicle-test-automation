@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Gửi duyệt và công bố đúng phiên bản quy tắc giá trên desktop</description>
+   <name>TC_UC08_UI_003_GuiDuyetVaCongBoPhienBanGia</name>
+   <tag>uc08,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7b4e4711-a0ac-4a22-acd4-42411f0d7ad6</testCaseGuid>
+</TestCaseEntity>

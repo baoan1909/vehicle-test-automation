@@ -707,7 +707,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -740,7 +740,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -773,7 +773,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -788,5 +788,130 @@
     "route": "/admin/card",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC21_UI_101_HuyCapTheMoi",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở cấp thẻ mới và hủy trước khi phát hành",
+    "role": "parking_manager",
+    "route": "/admin/card",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-09, GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-09",
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_101_HuyCapTheMoi",
+    "guid": "27b166af-5d7b-5d87-9bc8-44c7b263f234",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC21_UI_102_SoLuongTheVuotBien",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở cấp hàng loạt, nhập 0 và 101 để kiểm tra min/max rồi hủy",
+    "role": "parking_manager",
+    "route": "/admin/card",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-13, DAB-16, GEN-26; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-13",
+      "DAB-16",
+      "GEN-26"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_102_SoLuongTheVuotBien",
+    "guid": "92008a94-a664-5f8b-92ca-f38ebe4c9621",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC21: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "parking_manager",
+    "route": "/admin/card",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "53ada7a2-57c5-5ce1-87b2-a90b75096c87",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC21_API_021_ChanNgungTheDangGanPhienMo",
+    "uc": "UC21",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Thẻ có lượt gửi đang mở không thể ngưng sử dụng",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-20-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo thẻ QA và quét vào.",
+      "Gửi yêu cầu ngưng thẻ qua REST.",
+      "Đọc lại thẻ và phiên."
+    ],
+    "expectedResults": [
+      "Phiên mở dùng đúng thẻ vừa cấp.",
+      "API trả 400 và yêu cầu hoàn tất checkout vì thẻ đang có phiên gửi xe hoạt động.",
+      "Thẻ còn IN_USE và phiên vẫn OPEN."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/API/TC_UC21_API_021_ChanNgungTheDangGanPhienMo",
+    "guid": "35201ca1-0188-4faf-be3d-a6d8a162153b"
+  },
+  {
+    "id": "TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin",
+    "uc": "UC21",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Khóa thẻ trên Admin desktop và đối chiếu thông tin lưu",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-20-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo thẻ vãng lai mới trong bãi QA đang hoạt động.",
+      "Đăng nhập quản trị đối tác, mở danh sách thẻ và tìm mã vừa tạo.",
+      "Chọn khóa thẻ và nhập lý do trong hộp thoại.",
+      "Mở chi tiết thẻ bị khóa trên Admin desktop."
+    ],
+    "expectedResults": [
+      "Thẻ có mã riêng và ở trạng thái AVAILABLE.",
+      "Danh sách có đúng thẻ QA và menu thao tác của thẻ đó.",
+      "Thẻ chuyển BLOCKED và backend lưu trạng thái trước, người khóa, thời điểm, lý do.",
+      "Panel hiển thị lý do, trạng thái trước khóa và người thực hiện."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/TC_UC21_UI_004_KhoaTheVaDoiChieuThongTin",
+    "guid": "3cea7d6e-5ed8-4dc1-8aa7-239cc4934925"
   }
 ]

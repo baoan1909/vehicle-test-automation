@@ -1,0 +1,1220 @@
+{
+  "TC_UC04_API_001_DocVaiTro": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/roles cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/roles.",
+      "expected": "Nhận được response từ GET /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC04_API_002_DocDanhMucQuyen": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /permissions cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /permissions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /permissions.",
+      "expected": "Nhận được response từ GET /permissions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC04_API_003_TuChoiQuanLyVaiTro_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/roles cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/roles và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/roles.",
+      "expected": "Nhận được response từ GET /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_004_TuChoiQuanLyVaiTro_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/roles cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/roles và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/roles.",
+      "expected": "Nhận được response từ GET /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_005_TuChoiQuanLyVaiTro_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/roles cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/roles.",
+      "expected": "Nhận được response từ GET /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_006_TaoVaiTroThieuThongTin": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/roles cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/roles và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/roles.",
+      "expected": "Nhận được response từ POST /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_007_MaVaiTroSaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/roles cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/roles và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/roles.",
+      "expected": "Nhận được response từ POST /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_008_VaiTroKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/roles/${uuid} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles/${uuid} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/roles/${uuid}.",
+      "expected": "Nhận được response từ GET /iam/roles/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_009_DocQuyenCuaVaiTro": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /roles/${role}/permissions cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /roles/${role}/permissions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /roles/${role}/permissions.",
+      "expected": "Nhận được response từ GET /roles/${role}/permissions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.permissions.",
+      "expected": "Có trường data.permissions."
+    }
+  ],
+  "TC_UC04_API_010_DoiTacKhongDuocGanQuyen": [
+    {
+      "number": 1,
+      "details": "Tạo role QA riêng và chuẩn bị request gán quyền bằng Partner Admin.",
+      "expected": "Request dùng PUT, endpoint /roles/${role}/permissions và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /roles/${role}/permissions.",
+      "expected": "Nhận được response từ PUT /roles/${role}/permissions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC04_API_011_TaoSuaGanThuHoiQuyenVaNgungVaiTro": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /iam/roles cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/roles và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /iam/roles.",
+      "expected": "Nhận được response từ POST /iam/roles."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Đăng ký tài nguyên QA cần dọn sau TC.",
+      "expected": "Đăng ký tài nguyên QA cần dọn sau TC thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request GET /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi GET /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ GET /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận new role must persist and must not become a system role.",
+      "expected": "New role must persist and must not become a system role."
+    },
+    {
+      "number": 13,
+      "details": "Tạo request POST /iam/roles cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /iam/roles và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 14,
+      "details": "Gửi POST /iam/roles.",
+      "expected": "Nhận được response từ POST /iam/roles."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 17,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 18,
+      "details": "Tạo request PUT /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 19,
+      "details": "Gửi PUT /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ PUT /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 21,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 22,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 23,
+      "details": "Xác nhận role update must persist.",
+      "expected": "Role update must persist."
+    },
+    {
+      "number": 24,
+      "details": "Tạo request GET /permissions cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /permissions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 25,
+      "details": "Gửi GET /permissions.",
+      "expected": "Nhận được response từ GET /permissions."
+    },
+    {
+      "number": 26,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 28,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 29,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 30,
+      "details": "Kiểm tra tiền điều kiện: có permission dùng gán cho vai trò QA.",
+      "expected": "Không kích hoạt điều kiện chặn permission; có permission dùng gán cho vai trò QA."
+    },
+    {
+      "number": 31,
+      "details": "Tạo request PUT /roles/{role.roleId}/permissions cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /roles/{role.roleId}/permissions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 32,
+      "details": "Gửi PUT /roles/{role.roleId}/permissions.",
+      "expected": "Nhận được response từ PUT /roles/{role.roleId}/permissions."
+    },
+    {
+      "number": 33,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 34,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 35,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 36,
+      "details": "Tạo request GET /roles/{role.roleId}/permissions cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /roles/{role.roleId}/permissions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 37,
+      "details": "Gửi GET /roles/{role.roleId}/permissions.",
+      "expected": "Nhận được response từ GET /roles/{role.roleId}/permissions."
+    },
+    {
+      "number": 38,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 39,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 40,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 41,
+      "details": "Xác nhận role permission synchronization must persist exactly the selected permission.",
+      "expected": "Role permission synchronization must persist exactly the selected permission."
+    },
+    {
+      "number": 42,
+      "details": "Tạo request DELETE /roles/{role.roleId}/permissions/{permission.permissionId} cho vai trò system_admin.",
+      "expected": "Request dùng DELETE, endpoint /roles/{role.roleId}/permissions/{permission.permissionId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 43,
+      "details": "Gửi DELETE /roles/{role.roleId}/permissions/{permission.permissionId}.",
+      "expected": "Nhận được response từ DELETE /roles/{role.roleId}/permissions/{permission.permissionId}."
+    },
+    {
+      "number": 44,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 45,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 46,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 47,
+      "details": "Xác nhận revoked role permission must disappear.",
+      "expected": "Revoked role permission must disappear."
+    },
+    {
+      "number": 48,
+      "details": "Tạo request DELETE /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng DELETE, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 49,
+      "details": "Gửi DELETE /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ DELETE /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 50,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 51,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 52,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 53,
+      "details": "Tạo request GET /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 54,
+      "details": "Gửi GET /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ GET /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 55,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 56,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 57,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 58,
+      "details": "Xác nhận role deletion must deactivate the isolated role.",
+      "expected": "Role deletion must deactivate the isolated role."
+    }
+  ],
+  "TC_UC04_API_012_BaoVeVaiTroHeThong": [
+    {
+      "number": 1,
+      "details": "Tạo request PUT /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ PUT /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Tạo request DELETE /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng DELETE, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 7,
+      "details": "Gửi DELETE /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ DELETE /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 11,
+      "details": "Tạo request GET /iam/roles/{role.roleId} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/roles/{role.roleId} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 12,
+      "details": "Gửi GET /iam/roles/{role.roleId}.",
+      "expected": "Nhận được response từ GET /iam/roles/{role.roleId}."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận system role must remain unchanged.",
+      "expected": "System role must remain unchanged."
+    }
+  ],
+  "TC_UC04_UI_001_MoQuanLyVaiTro": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/role.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/role."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/role.",
+      "expected": "URL hiện tại có path /admin/role."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trang hiển thị “Phân quyền vai trò”.",
+      "expected": "Hiển thị “Phân quyền vai trò”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra Tìm vai trò... hiển thị trên trang.",
+      "expected": "Phần tử Tìm vai trò... hiển thị."
+    }
+  ],
+  "TC_UC04_UI_101_HuyRoleUnicode": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/role.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Phân quyền vai trò” trên trang.",
+      "expected": "Nội dung “Phân quyền vai trò” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút có nội dung “Tạo vai trò mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Tạo role tùy chỉnh”.",
+      "expected": "Hiển thị “Tạo role tùy chỉnh”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập 'QA_UI_${unique}' vào input[placeholder=\"VD: SUPERVISOR_CUSTOM\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Nhập 'QA Giám sát Đặng Ánh' vào input[placeholder=\"VD: Giám sát bãi xe\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Nhập 'QA Dòng thứ nhất\\nDòng thứ hai – tiếng Việt' vào textarea[placeholder=\"Mô tả phạm vi vận hành của role\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra value của input[placeholder=\"VD: Giám sát bãi xe\"].",
+      "expected": "value = 'QA Giám sát Đặng Ánh'."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/role.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Phân quyền vai trò” trên trang.",
+      "expected": "Nội dung “Phân quyền vai trò” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/role.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Phân quyền vai trò” trên trang.",
+      "expected": "Nội dung “Phân quyền vai trò” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút có nội dung “Tạo vai trò mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Tạo role tùy chỉnh”.",
+      "expected": "Hiển thị “Tạo role tùy chỉnh”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập 'QA_UI_${roleCode}' vào input[placeholder=\"VD: SUPERVISOR_CUSTOM\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Nhập 'QA Checklist ${unique}' vào input[placeholder=\"VD: Giám sát bãi xe\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Nhập 'QA role riêng; không sao chép quyền gốc' vào textarea[placeholder=\"Mô tả phạm vi vận hành của role\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Ghi nhận chuẩn bị gửi dữ liệu QA riêng để bảo đảm cleanup.",
+      "expected": "Cleanup chỉ áp dụng dữ liệu có marker QA và mã riêng."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn “Tạo role”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 18,
+      "details": "Nhập 'QA_UI_${roleCode}' vào input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra nội dung “QA Checklist ${unique}”.",
+      "expected": "Hiển thị “QA Checklist ${unique}”."
+    },
+    {
+      "number": 20,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 21,
+      "details": "Nhập 'QA_UI_${roleCode}' vào input[placeholder=\"Tìm vai trò...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra nội dung “QA Checklist ${unique}”.",
+      "expected": "Hiển thị “QA Checklist ${unique}”."
+    },
+    {
+      "number": 23,
+      "details": "Chọn đúng role QA vừa tạo.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 24,
+      "details": "Nhấn nút có nội dung “Ngừng dùng role”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 25,
+      "details": "Kiểm tra hiển thị [role=\"alertdialog\"].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 26,
+      "details": "Xác nhận ngưng dùng role QA riêng.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 27,
+      "details": "Kiểm tra [role=\"alertdialog\"] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC04_UI_104_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/role.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Phân quyền vai trò” trên trang.",
+      "expected": "Nội dung “Phân quyền vai trò” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Phân quyền vai trò”, không lộ stack trace."
+    }
+  ],
+  "TC_UC04_API_013_TruyVetGanVaThuHoiQuyen": [
+    {
+      "number": 1,
+      "details": "Tạo vai trò QA mới và tìm quyền chỉ đọc.",
+      "expected": "Vai trò chưa có quyền và isSystem bằng false."
+    },
+    {
+      "number": 2,
+      "details": "Gắn quyền vào vai trò QA rồi đọc danh sách quyền.",
+      "expected": "Quyền được lưu đúng mã và ID."
+    },
+    {
+      "number": 3,
+      "details": "Thu hồi quyền rồi đọc nhật ký thay đổi từ API.",
+      "expected": "Hai bản ghi xác định đúng người thao tác, thời điểm và quyền trước/sau."
+    }
+  ],
+  "TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong": [
+    {
+      "number": 1,
+      "details": "Gán nhân viên QA đã được cho phép vào vai trò thử mới và gửi yêu cầu bằng phiên đã mở.",
+      "expected": "Phiên nhận đúng vai trò QA. Đọc danh mục hỗ trợ bị từ chối khi chưa có quyền."
+    },
+    {
+      "number": 2,
+      "details": "Cấp quyền đọc danh mục hỗ trợ cho vai trò thử rồi gửi lại bằng chính phiên đó.",
+      "expected": "Quyền xuất hiện trong hồ sơ truy cập và API đọc danh mục hỗ trợ trả HTTP 200."
+    },
+    {
+      "number": 3,
+      "details": "Thu hồi quyền và xem nhật ký đối chiếu.",
+      "expected": "Phiên mất quyền, API trả HTTP 403 và nhật ký ghi đúng người, thời điểm và quyền thay đổi."
+    }
+  ]
+}

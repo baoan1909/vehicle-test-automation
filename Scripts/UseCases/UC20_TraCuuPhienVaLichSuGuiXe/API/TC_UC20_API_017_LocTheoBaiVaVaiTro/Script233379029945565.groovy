@@ -27,6 +27,7 @@ def fixtures = nativeState.fixtures
 def f = fixtures
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
     Map lot = UseCaseData.publicLot()
     ['employee', 'parking_manager', 'partner_admin'].each({ def role ->
     def _native1 = NativeContext.request(findTestObject('API/Shared/' + 'GET'), role, 'GET', '/parking/parking-sessions?parkingLotId=' + lot.parkingLotId, null, null, [:])
@@ -52,6 +53,7 @@ try {
     it.parkingLotId == lot.parkingLotId
     }) : 'Session filter leaked another parking lot.'
     })
+    CustomKeywords.'qa.StepTrace.passed'(1)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

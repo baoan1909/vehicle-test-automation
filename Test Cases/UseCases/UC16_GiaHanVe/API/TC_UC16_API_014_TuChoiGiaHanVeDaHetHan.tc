@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối báo giá và gia hạn vé đã hết hạn</description>
+   <name>TC_UC16_API_014_TuChoiGiaHanVeDaHetHan</name>
+   <tag>uc16,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9c5584db-a9a2-47c4-b11d-2c184c3e54cb</testCaseGuid>
+</TestCaseEntity>

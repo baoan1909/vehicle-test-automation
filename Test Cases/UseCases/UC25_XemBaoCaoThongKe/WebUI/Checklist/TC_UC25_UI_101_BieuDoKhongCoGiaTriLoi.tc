@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Làm mới dashboard và kiểm tra không hiển thị NaN/Infinity | Checklist Excel: GEN-30, GRD-14; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi</name>
+   <tag>webui,checklist,uc25</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed71f544-0d9d-5b66-b918-cc068fb2a6a4</testCaseGuid>
+</TestCaseEntity>

@@ -241,7 +241,7 @@
     "uc": "UC10",
     "type": "API",
     "kind": "workflow",
-    "title": "Sinh đủ 21 ca DRAFT, chặn trùng tuần, chặn duyệt thiếu người và mở ca DRAFT",
+    "title": "Sinh đủ 21 ca DRAFT, chặn trùng tuần, chặn duyệt tuần chưa đủ 21 ca và mở ca DRAFT",
     "role": "partner_admin",
     "basis": "Đặc tả use case và đối chiếu controller, policy, use case, UI tương ứng.",
     "priority": "P1",
@@ -265,5 +265,158 @@
     "selectors": [],
     "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/TC_UC10_UI_001_MoLichCaTruc",
     "guid": "a683ee21-705c-580e-a9b0-008543de3c56"
+  },
+  {
+    "id": "TC_UC10_UI_101_DieuHuongTuan",
+    "uc": "UC10",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Chuyển tuần sau rồi tuần trước và quay đúng khoảng tuần",
+    "role": "partner_admin",
+    "route": "/admin/shifts",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, FIL-02; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "FIL-02"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_101_DieuHuongTuan",
+    "guid": "240e7200-cd9e-5376-888b-89f2e2b9fd68",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC10_UI_102_TimCaKyTuDacBiet",
+    "uc": "UC10",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm ca trực bằng chuỗi không khớp và xóa tìm kiếm",
+    "role": "partner_admin",
+    "route": "/admin/shifts",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "FIL-04",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_102_TimCaKyTuDacBiet",
+    "guid": "435fe9f6-c90d-5dd9-8661-c2e6a9ef0ac1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC10",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC10: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/shifts",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "496921a0-0fd7-5a90-8098-d1eac8ca6c40",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC10_API_014_PhanCaTrungGioVaMoSom",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Phân ca đúng bãi, chặn ca trùng giờ và mở sớm",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-18-01, AC-18-02, AC-18-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Đọc danh sách bãi được phân công của nhân viên QA, tìm cổng vào.",
+      "Gắn nhân viên QA vào ca thứ nhất và đọc lại bản ghi.",
+      "Thử phân cùng người vào ca trùng giờ rồi đọc lại.",
+      "Duyệt ca thứ nhất rồi thử mở trước giờ đã lập."
+    ],
+    "expectedResults": [
+      "Có một bãi đang hoạt động với cổng vào và nhân viên QA được phép trực.",
+      "Bản ghi khớp ID nhân viên, ca và cổng của bãi đang chọn.",
+      "API từ chối và ca thứ hai không có bản phân công cho nhân viên QA.",
+      "Trả 409, ca giữ SCHEDULED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_014_PhanCaTrungGioVaMoSom",
+    "guid": "2769719e-a76f-49a1-95f3-dc3447c37cf4"
+  },
+  {
+    "id": "TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien",
+    "uc": "UC10",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Phân ca trên WebUI desktop và đối chiếu lịch của đúng nhân viên",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-18-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo ca tương lai cho bãi có cổng và nhân viên QA được phân công.",
+      "Chọn ca trên lịch desktop, chọn nhân viên và cổng rồi thêm phân công.",
+      "Đọc phân công qua API, duyệt ca và đọc lịch của nhân viên QA."
+    ],
+    "expectedResults": [
+      "Ca nháp thuộc đúng bãi.",
+      "Màn hình hiển thị nhân viên QA vừa được phân công.",
+      "Đúng nhân viên, ca, cổng và bãi. Lịch của nhân viên hiện ca đã duyệt."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/TC_UC10_UI_003_PhanCaQaVaXemLichNhanVien",
+    "guid": "4fbe27a6-3c22-43d1-a581-0ff9c7e36b32"
+  },
+  {
+    "id": "TC_UC10_API_015_MoCaDungGioVaChanCaMoTrung",
+    "uc": "UC10",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Mở ca đúng giờ và chặn nhân viên sai bãi hoặc ca thứ hai",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-18-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Lập hai ca đã duyệt tại bãi QA, mỗi ca có một nhân viên phụ trách.",
+      "Dùng nhân viên QA của bãi khác thử mở ca.",
+      "Nhân viên đúng phân công mở ca trong khung giờ đã lập.",
+      "Nhân viên thứ hai yêu cầu mở ca khác khi bãi đang có ca mở."
+    ],
+    "expectedResults": [
+      "Hai ca cùng bãi ở SCHEDULED, nhân viên thuộc phạm vi đã phân công.",
+      "API trả HTTP 403 và ca vẫn SCHEDULED.",
+      "API lưu OPEN, đúng người, bãi và thời điểm mở.",
+      "API trả HTTP 409 do bãi đã có ca mở. Ca thứ hai vẫn SCHEDULED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/API/TC_UC10_API_015_MoCaDungGioVaChanCaMoTrung",
+    "guid": "ce1e1971-0f2c-4b0a-9eb4-95235ae379cd"
   }
 ]

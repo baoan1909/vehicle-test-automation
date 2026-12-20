@@ -1,0 +1,998 @@
+{
+  "TC_UC19_API_001_GuestKhongTraCuuRa": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_002_CustomerKhongXeRa": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_003_ThieuMaThe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/open-by-card cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/open-by-card và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/open-by-card.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/open-by-card."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_004_TheKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique} cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique} và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_005_QRThieuBai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /parking/parking-sessions/open-by-subscription-qr cho vai trò employee.",
+      "expected": "Request dùng POST, endpoint /parking/parking-sessions/open-by-subscription-qr và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /parking/parking-sessions/open-by-subscription-qr.",
+      "expected": "Nhận được response từ POST /parking/parking-sessions/open-by-subscription-qr."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_006_QRKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /parking/parking-sessions/open-by-subscription-qr cho vai trò parking_manager.",
+      "expected": "Request dùng POST, endpoint /parking/parking-sessions/open-by-subscription-qr và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /parking/parking-sessions/open-by-subscription-qr.",
+      "expected": "Nhận được response từ POST /parking/parking-sessions/open-by-subscription-qr."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_007_HoaDonKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid} cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid} và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/check-out/by-invoice?invoiceId=${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_008_ThieuAnh": [
+    {
+      "number": 1,
+      "details": "Tạo request POST multipart/form-data /parking/parking-sessions/check-out cho vai trò employee.",
+      "expected": "Request dùng POST multipart/form-data, endpoint /parking/parking-sessions/check-out và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST multipart/form-data /parking/parking-sessions/check-out.",
+      "expected": "Nhận được response từ POST multipart/form-data /parking/parking-sessions/check-out."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_009_JSONHong": [
+    {
+      "number": 1,
+      "details": "Tạo request POST multipart/form-data /parking/parking-sessions/check-out cho vai trò employee.",
+      "expected": "Request dùng POST multipart/form-data, endpoint /parking/parking-sessions/check-out và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST multipart/form-data /parking/parking-sessions/check-out.",
+      "expected": "Nhận được response từ POST multipart/form-data /parking/parking-sessions/check-out."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_010_AnhRong": [
+    {
+      "number": 1,
+      "details": "Tạo request POST multipart/form-data /parking/parking-sessions/check-out cho vai trò employee.",
+      "expected": "Request dùng POST multipart/form-data, endpoint /parking/parking-sessions/check-out và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST multipart/form-data /parking/parking-sessions/check-out.",
+      "expected": "Nhận được response từ POST multipart/form-data /parking/parking-sessions/check-out."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_011_ThieuRequest": [
+    {
+      "number": 1,
+      "details": "Tạo request POST multipart/form-data /parking/parking-sessions/check-out cho vai trò employee.",
+      "expected": "Request dùng POST multipart/form-data, endpoint /parking/parking-sessions/check-out và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST multipart/form-data /parking/parking-sessions/check-out.",
+      "expected": "Nhận được response từ POST multipart/form-data /parking/parking-sessions/check-out."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC19_API_012_DongPhienGuiXe": [
+    {
+      "number": 1,
+      "details": "Ghi nhận xe QA vào bãi.",
+      "expected": "Ghi nhận xe QA vào bãi thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /parking/parking-sessions/open-by-subscription-qr cho vai trò UseCaseData.operatorRole().",
+      "expected": "Request dùng POST, endpoint /parking/parking-sessions/open-by-subscription-qr và thông tin xác thực của vai trò UseCaseData.operatorRole()."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /parking/parking-sessions/open-by-subscription-qr.",
+      "expected": "Nhận được response từ POST /parking/parking-sessions/open-by-subscription-qr."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận checkout lookup must resolve the just-created QA session.",
+      "expected": "Checkout lookup must resolve the just-created QA session."
+    },
+    {
+      "number": 8,
+      "details": "Ghi nhận xe QA ra khỏi bãi.",
+      "expected": "Ghi nhận xe QA ra khỏi bãi thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 9,
+      "details": "Đóng phiên gửi xe QA.",
+      "expected": "Đóng phiên gửi xe QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 10,
+      "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+      "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup."
+    }
+  ],
+  "TC_UC19_API_013_BienSoRaKhongKhop": [
+    {
+      "number": 1,
+      "details": "Ghi nhận xe QA vào bãi.",
+      "expected": "Ghi nhận xe QA vào bãi thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST multipart/form-data /parking/parking-sessions/check-out cho vai trò UseCaseData.operatorRole().",
+      "expected": "Request dùng POST multipart/form-data, endpoint /parking/parking-sessions/check-out và thông tin xác thực của vai trò UseCaseData.operatorRole()."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST multipart/form-data /parking/parking-sessions/check-out.",
+      "expected": "Nhận được response từ POST multipart/form-data /parking/parking-sessions/check-out."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 8,
+      "details": "Gửi GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận wrong-plate checkout must leave the original session open.",
+      "expected": "Wrong-plate checkout must leave the original session open."
+    }
+  ],
+  "TC_UC19_UI_001_MoManHinhXeRa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò employee từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò employee; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò employee vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò employee.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/swipe?mode=check-out.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/swipe?mode=check-out."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/swipe?mode=check-out.",
+      "expected": "URL hiện tại có path /admin/swipe?mode=check-out."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Vận hành vào / ra bãi”.",
+      "expected": "Hiển thị “Vận hành vào / ra bãi”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Check-out”.",
+      "expected": "Hiển thị “Check-out”."
+    }
+  ],
+  "TC_UC19_UI_002_ChuyenCheDoXeRa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò employee từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò employee; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò employee vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò employee.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/swipe/swipeout.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/swipe/swipeout."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/swipe/swipeout.",
+      "expected": "URL hiện tại có path /admin/swipe/swipeout."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Vận hành vào / ra bãi”.",
+      "expected": "Hiển thị “Vận hành vào / ra bãi”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Check-out”.",
+      "expected": "Hiển thị “Check-out”."
+    }
+  ],
+  "TC_UC19_UI_003_ChanCustomerXeRa": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/swipe?mode=check-out.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/swipe?mode=check-out."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC19_UI_101_ChuyenCheckOutCheckIn": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò employee.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò employee.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/swipe?mode=check-out.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vận hành vào / ra bãi” trên trang.",
+      "expected": "Nội dung “Vận hành vào / ra bãi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn nút có nội dung “Check-in”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Check-in”.",
+      "expected": "Hiển thị “Check-in”."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn nút có nội dung “Check-out”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra nội dung “Check-out”.",
+      "expected": "Hiển thị “Check-out”."
+    }
+  ],
+  "TC_UC19_UI_102_GhiChuCheckoutUnicode": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò employee.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò employee.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/swipe?mode=check-out.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vận hành vào / ra bãi” trên trang.",
+      "expected": "Nội dung “Vận hành vào / ra bãi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA Kiểm thử xe ra – Đặng Ánh\\nKhông thanh toán' vào textarea[placeholder=\"Nhập ghi chú nếu có...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của textarea[placeholder=\"Nhập ghi chú nếu có...\"].",
+      "expected": "value = 'QA Kiểm thử xe ra – Đặng Ánh\\nKhông thanh toán'."
+    },
+    {
+      "number": 12,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra value của textarea[placeholder=\"Nhập ghi chú nếu có...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC19_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò employee.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò employee.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/swipe?mode=check-out.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vận hành vào / ra bãi” trên trang.",
+      "expected": "Nội dung “Vận hành vào / ra bãi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Vận hành vào / ra bãi”, không lộ stack trace."
+    }
+  ],
+  "TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa": [
+    {
+      "number": 1,
+      "details": "Ghi nhận xe QA vào bãi và chuẩn bị lượt xe ra.",
+      "expected": "Nhận hóa đơn UNPAID trong khi phiên đang OPEN."
+    },
+    {
+      "number": 2,
+      "details": "Đọc tiến độ thanh toán và phiên qua API.",
+      "expected": "Phiên còn mở, hóa đơn chưa trả và chưa có sự kiện CHECK_OUT đã thực hiện."
+    },
+    {
+      "number": 3,
+      "details": "Đối chiếu trạng thái xe ra sau khi hóa đơn QA có một giao dịch thanh toán thất bại.",
+      "expected": "Hóa đơn vẫn UNPAID, phiên vẫn OPEN, cổng không mở và không ghi sự kiện CHECK_OUT."
+    }
+  ],
+  "TC_UC19_API_015_TraOThueBaoVaSuKienXeRa": [
+    {
+      "number": 1,
+      "details": "Ghi nhận xe vào bằng vé thuê bao QA.",
+      "expected": "Phiên mở đúng vé, đúng xe và chưa có sự kiện xe ra."
+    },
+    {
+      "number": 2,
+      "details": "Ghi nhận xe ra từ phiên thuê bao đang mở.",
+      "expected": "Phiên đóng, có một sự kiện xe ra kèm ảnh."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại phiên, vé và ô nếu phiên giữ ô cụ thể.",
+      "expected": "Phiên đóng, vé vẫn hoạt động và ô không còn bị chiếm bởi lượt gửi."
+    }
+  ],
+  "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay": [
+    {
+      "number": 1,
+      "details": "Tạo đặt chỗ SePay thử, ghi nhận xe vào và đặt mốc thanh toán trước 25 giờ cho dữ liệu QA.",
+      "expected": "Có phiên mở từ đặt chỗ đã trả trước và số tiền kỳ vọng xác định từ giá ngày, đêm."
+    },
+    {
+      "number": 2,
+      "details": "Chuẩn bị xe ra hai lần rồi đối chiếu phí sau cấn trừ tiền đặt chỗ.",
+      "expected": "Hai lần trả cùng hóa đơn UNPAID và cùng số tiền. Phiên chưa đóng, cổng không mở."
+    },
+    {
+      "number": 3,
+      "details": "Ghi nhận khoản còn lại và đối chiếu phiên, ảnh sự kiện và tài nguyên.",
+      "expected": "Đúng một sự kiện xe ra. Hóa đơn PAID, phiên CLOSED và thẻ cùng ô được trả đúng."
+    }
+  ],
+  "TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa": [
+    {
+      "number": 1,
+      "details": "Tạo lượt vãng lai và thanh toán trước 30 phút qua SePay mô phỏng.",
+      "expected": "Hóa đơn trả trước được ghi nhận PAID cho đúng lượt đang mở."
+    },
+    {
+      "number": 2,
+      "details": "Đặt mốc xe vào QA trước 25 giờ và tính số tiền còn phải trả theo bảng giá ngày, đêm.",
+      "expected": "Tiền còn lại bằng hai lượt giá ngày cộng giá đêm rồi trừ khoản đã trả."
+    },
+    {
+      "number": 3,
+      "details": "Mở màn hình xe ra trên desktop, chọn bãi và nhập UID thẻ QA.",
+      "expected": "Phí cần thu trên giao diện khớp với số tiền đã tính."
+    },
+    {
+      "number": 4,
+      "details": "Chuẩn bị xe ra và đọc lại hóa đơn cùng lượt gửi.",
+      "expected": "Hóa đơn UNPAID đúng số tiền, phiên còn OPEN và chưa phát sinh sự kiện xe ra."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xóa điều kiện tìm tài khoản bằng nút Xóa bộ lọc | Checklist Excel: GEN-11, FIL-04; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC03_UI_102_XoaBoLocBangNut</name>
+   <tag>webui,checklist,uc03</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e3c44c0f-b7d1-5bc0-98e3-39e79d46a246</testCaseGuid>
+</TestCaseEntity>

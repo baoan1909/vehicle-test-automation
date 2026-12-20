@@ -1,0 +1,1717 @@
+{
+  "source": "C:\\Users\\baoan\\Downloads\\Nhom01_A04c_WebAppTesting_TestCasesExampleForWeb.xlsx",
+  "sourceSha256": "a07c73d44f79f9071aa70e4b3be99a82f432a7e75bcb1bb53b66b12d9671c90b",
+  "principleCount": 187,
+  "newWebUICases": 92,
+  "newApiCases": 0,
+  "ucCount": 30,
+  "stepCount": 1383,
+  "sourceWorkbookUnchanged": true,
+  "cases": [
+    {
+      "uc": "UC01",
+      "id": "TC_UC01_UI_101_SuaEmailGiuDuLieu",
+      "path": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_101_SuaEmailGiuDuLieu",
+      "script": "Scripts/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_101_SuaEmailGiuDuLieu/Script100097384580664.groovy",
+      "title": "Sửa email sai sau validation, giữ nguyên họ tên và username",
+      "checklist": [
+        "GEN-02",
+        "GUI-10",
+        "GEN-14",
+        "MAI-02"
+      ],
+      "steps": 16,
+      "role": "anonymous",
+      "route": "/register",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC01",
+      "id": "TC_UC01_UI_102_MatKhauVaBanPhim",
+      "path": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_102_MatKhauVaBanPhim",
+      "script": "Scripts/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_102_MatKhauVaBanPhim/Script204436522760756.groovy",
+      "title": "Mật khẩu được che và Tab chuyển từ họ tên sang username",
+      "checklist": [
+        "SEC-21",
+        "GUI-13"
+      ],
+      "steps": 8,
+      "role": "anonymous",
+      "route": "/register",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC02",
+      "id": "TC_UC02_UI_101_MatKhauKhongLuuCookie",
+      "path": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_101_MatKhauKhongLuuCookie",
+      "script": "Scripts/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_101_MatKhauKhongLuuCookie/Script192285503457858.groovy",
+      "title": "Kiểm tra ô mật khẩu được che và không chứa mật khẩu trong cookie",
+      "checklist": [
+        "SEC-13",
+        "SEC-21"
+      ],
+      "steps": 9,
+      "role": "anonymous",
+      "route": "/login",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC02",
+      "id": "TC_UC02_UI_102_TruyCapSauLamMoi",
+      "path": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_102_TruyCapSauLamMoi",
+      "script": "Scripts/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_102_TruyCapSauLamMoi/Script278271385180522.groovy",
+      "title": "Đăng nhập, tải lại trang quản trị và giữ đúng phiên, đúng route",
+      "checklist": [
+        "SEC-25",
+        "SEC-11",
+        "GUI-21"
+      ],
+      "steps": 12,
+      "role": "system_admin",
+      "route": "/admin/account",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC03",
+      "id": "TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_101_BoLocKyTuDacBiet",
+      "script": "Scripts/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_101_BoLocKyTuDacBiet/Script326275723808087.groovy",
+      "title": "Nhập truy vấn có dấu nháy và xóa bộ lọc tài khoản",
+      "checklist": [
+        "SEC-01",
+        "SEC-03",
+        "FIL-01",
+        "FIL-04"
+      ],
+      "steps": 14,
+      "role": "system_admin",
+      "route": "/admin/account",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC03",
+      "id": "TC_UC03_UI_102_XoaBoLocBangNut",
+      "path": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_102_XoaBoLocBangNut",
+      "script": "Scripts/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_102_XoaBoLocBangNut/Script302753987935889.groovy",
+      "title": "Xóa điều kiện tìm tài khoản bằng nút Xóa bộ lọc",
+      "checklist": [
+        "GEN-11",
+        "FIL-04"
+      ],
+      "steps": 12,
+      "role": "system_admin",
+      "route": "/admin/account",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC04",
+      "id": "TC_UC04_UI_101_HuyRoleUnicode",
+      "path": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_101_HuyRoleUnicode",
+      "script": "Scripts/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_101_HuyRoleUnicode/Script278276908185025.groovy",
+      "title": "Mở tạo role mới, nhập tiếng Việt và hủy không lưu",
+      "checklist": [
+        "WIN-09",
+        "GEN-14",
+        "GUI-06"
+      ],
+      "steps": 17,
+      "role": "system_admin",
+      "route": "/admin/role",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC04",
+      "id": "TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+      "path": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+      "script": "Scripts/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc/Script415148605505401.groovy",
+      "title": "Tìm và xóa tìm kiếm role, giữ thao tác ở chế độ đọc",
+      "checklist": [
+        "FIL-01",
+        "SEC-25"
+      ],
+      "steps": 14,
+      "role": "system_admin",
+      "route": "/admin/role",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC05",
+      "id": "TC_UC05_UI_101_GiuHoSoSauLoi",
+      "path": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_101_GiuHoSoSauLoi",
+      "script": "Scripts/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_101_GiuHoSoSauLoi/Script167439822012706.groovy",
+      "title": "Đăng ký đối tác sai mật khẩu xác nhận vẫn giữ họ tên, mã và tên đơn vị",
+      "checklist": [
+        "GUI-10",
+        "GEN-02",
+        "GEN-14"
+      ],
+      "steps": 17,
+      "role": "anonymous",
+      "route": "/become-a-partner",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC05",
+      "id": "TC_UC05_UI_102_CheHaiOMatKhau",
+      "path": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_102_CheHaiOMatKhau",
+      "script": "Scripts/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_102_CheHaiOMatKhau/Script148558690468396.groovy",
+      "title": "Che cả mật khẩu và xác nhận khi nhập hồ sơ đối tác",
+      "checklist": [
+        "SEC-21",
+        "GUI-13"
+      ],
+      "steps": 9,
+      "role": "anonymous",
+      "route": "/become-a-partner",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC06",
+      "id": "TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+      "path": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+      "script": "Scripts/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai/Script128442196322603.groovy",
+      "title": "Mở duyệt onboarding từ danh sách tài khoản và quay lại danh sách",
+      "checklist": [
+        "GEN-28",
+        "FIL-02"
+      ],
+      "steps": 13,
+      "role": "system_admin",
+      "route": "/admin/account?tab=onboarding",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC06",
+      "id": "TC_UC06_UI_102_TaiLaiDungTabDuyet",
+      "path": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_102_TaiLaiDungTabDuyet",
+      "script": "Scripts/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_102_TaiLaiDungTabDuyet/Script170815689265450.groovy",
+      "title": "Tải lại URL tab onboarding vẫn giữ màn hình duyệt",
+      "checklist": [
+        "FIL-02",
+        "SEC-25"
+      ],
+      "steps": 12,
+      "role": "system_admin",
+      "route": "/admin/account?tab=onboarding",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC07",
+      "id": "TC_UC07_UI_101_MoWizardKhongTaoBai",
+      "path": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_101_MoWizardKhongTaoBai",
+      "script": "Scripts/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_101_MoWizardKhongTaoBai/Script208700802374045.groovy",
+      "title": "Mở wizard thêm bãi và đóng trước khi tạo dữ liệu",
+      "checklist": [
+        "WIN-05",
+        "WIN-09",
+        "GEN-28"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/parking-lots",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC07",
+      "id": "TC_UC07_UI_102_TimCauTrucVaXoa",
+      "path": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_102_TimCauTrucVaXoa",
+      "script": "Scripts/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_102_TimCauTrucVaXoa/Script105846430158761.groovy",
+      "title": "Tìm mã cấu trúc bằng ký tự đặc biệt rồi xóa tìm kiếm",
+      "checklist": [
+        "FIL-01",
+        "FIL-04",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/parking-structure",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC08",
+      "id": "TC_UC08_UI_101_MoHuyTaoKeHoach",
+      "path": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_101_MoHuyTaoKeHoach",
+      "script": "Scripts/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_101_MoHuyTaoKeHoach/Script310096029069213.groovy",
+      "title": "Mở tạo kế hoạch giá, kiểm tra bắt buộc và hủy bản nháp chưa lưu",
+      "checklist": [
+        "GEN-01",
+        "GEN-02",
+        "WIN-09"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/price-plans",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC08",
+      "id": "TC_UC08_UI_102_TimQuyTacVaXoa",
+      "path": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_102_TimQuyTacVaXoa",
+      "script": "Scripts/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_102_TimQuyTacVaXoa/Script502061101813566.groovy",
+      "title": "Tìm quy tắc giá với dấu nháy và phục hồi bộ lọc",
+      "checklist": [
+        "FIL-01",
+        "FIL-04",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "parking_manager",
+      "route": "/admin/price-rules",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC09",
+      "id": "TC_UC09_UI_101_HuySuaNhanVienQa",
+      "path": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_101_HuySuaNhanVienQa",
+      "script": "Scripts/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_101_HuySuaNhanVienQa/Script108987753045524.groovy",
+      "title": "Mở hồ sơ QA EMP 001, sửa mã nháp rồi hủy",
+      "checklist": [
+        "WIN-09",
+        "DAB-09",
+        "GUI-10"
+      ],
+      "steps": 19,
+      "role": "partner_admin",
+      "route": "/admin/employee",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC09",
+      "id": "TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+      "script": "Scripts/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_102_TimNhanVienKyTuDacBiet/Script274804632163906.groovy",
+      "title": "Nhập dấu nháy vào tìm nhân viên rồi khôi phục danh sách",
+      "checklist": [
+        "FIL-01",
+        "SEC-01",
+        "GEN-31",
+        "GEN-31"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/employee",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC10",
+      "id": "TC_UC10_UI_101_DieuHuongTuan",
+      "path": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_101_DieuHuongTuan",
+      "script": "Scripts/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_101_DieuHuongTuan/Script479272122626071.groovy",
+      "title": "Chuyển tuần sau rồi tuần trước và quay đúng khoảng tuần",
+      "checklist": [
+        "GEN-28",
+        "FIL-02"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/shifts",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC10",
+      "id": "TC_UC10_UI_102_TimCaKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_102_TimCaKyTuDacBiet",
+      "script": "Scripts/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_102_TimCaKyTuDacBiet/Script895562892729384.groovy",
+      "title": "Tìm ca trực bằng chuỗi không khớp và xóa tìm kiếm",
+      "checklist": [
+        "FIL-01",
+        "FIL-04",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/shifts",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC11",
+      "id": "TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+      "script": "Scripts/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_101_TimKhachHangKyTuDacBiet/Script247614512842987.groovy",
+      "title": "Tìm khách bằng dấu nháy rồi phục hồi danh sách",
+      "checklist": [
+        "FIL-01",
+        "FIL-04",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/customer",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC11",
+      "id": "TC_UC11_UI_102_HuyChinhSuaKhachHang",
+      "path": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_102_HuyChinhSuaKhachHang",
+      "script": "Scripts/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_102_HuyChinhSuaKhachHang/Script534479635141728.groovy",
+      "title": "Mở cập nhật khách đang chọn và hủy thay đổi chưa lưu",
+      "checklist": [
+        "WIN-09",
+        "DAB-09"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/customer",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC12",
+      "id": "TC_UC12_UI_101_BanKinhAmBiChan",
+      "path": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_101_BanKinhAmBiChan",
+      "script": "Scripts/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_101_BanKinhAmBiChan/Script112227171133294.groovy",
+      "title": "Chặn ký tự âm và bán kính 0/51 km; giữ thông báo validation đúng phạm vi 1–50",
+      "checklist": [
+        "GEN-13",
+        "GEN-25",
+        "GEN-26",
+        "FIL-05"
+      ],
+      "steps": 13,
+      "role": "anonymous",
+      "route": "/parking-lots/nearby",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC12",
+      "id": "TC_UC12_UI_102_BanKinhKhongNhanChu",
+      "path": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_102_BanKinhKhongNhanChu",
+      "script": "Scripts/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_102_BanKinhKhongNhanChu/Script183372527618505.groovy",
+      "title": "Ô bán kính không nhận chuỗi chữ và vẫn thao tác được bằng bàn phím",
+      "checklist": [
+        "GEN-25",
+        "GUI-13"
+      ],
+      "steps": 9,
+      "role": "anonymous",
+      "route": "/parking-lots/nearby",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC13",
+      "id": "TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+      "path": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+      "script": "Scripts/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_101_FormXeKhongNhanBienSoRong/Script890621233962717.groovy",
+      "title": "Giữ hãng xe Unicode khi biển số trống bị từ chối, sau đó hủy",
+      "checklist": [
+        "GEN-01",
+        "GUI-10",
+        "GEN-14"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/vehicles",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC13",
+      "id": "TC_UC13_UI_102_TimXeXssLiteral",
+      "path": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_102_TimXeXssLiteral",
+      "script": "Scripts/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_102_TimXeXssLiteral/Script241930193759156.groovy",
+      "title": "Tìm xe bằng chuỗi markup, không thực thi HTML rồi xóa lọc",
+      "checklist": [
+        "SEC-04",
+        "FIL-01"
+      ],
+      "steps": 13,
+      "role": "customer",
+      "route": "/customer/vehicles",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC14",
+      "id": "TC_UC14_UI_101_MoHuyDangKyVe",
+      "path": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_101_MoHuyDangKyVe",
+      "script": "Scripts/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_101_MoHuyDangKyVe/Script146729154298974.groovy",
+      "title": "Mở đăng ký vé, đóng và quay về danh sách mà không gửi yêu cầu",
+      "checklist": [
+        "WIN-09",
+        "GEN-28"
+      ],
+      "steps": 15,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC14",
+      "id": "TC_UC14_UI_102_TimVeKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_102_TimVeKyTuDacBiet",
+      "script": "Scripts/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_102_TimVeKyTuDacBiet/Script286390030376754.groovy",
+      "title": "Tìm vé theo chuỗi ký tự đặc biệt rồi xóa điều kiện",
+      "checklist": [
+        "FIL-01",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC15",
+      "id": "TC_UC15_UI_101_ChuyenPipelineBang",
+      "path": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_101_ChuyenPipelineBang",
+      "script": "Scripts/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_101_ChuyenPipelineBang/Script208606944503998.groovy",
+      "title": "Chuyển pipeline sang bảng và quay lại, giữ trang duyệt vé",
+      "checklist": [
+        "GRD-07",
+        "GEN-28"
+      ],
+      "steps": 13,
+      "role": "partner_admin",
+      "route": "/admin/subscription-approvals",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC15",
+      "id": "TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+      "path": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+      "script": "Scripts/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_102_TimDuyetVeVaXoaLoc/Script309896426291312.groovy",
+      "title": "Tìm đăng ký không khớp rồi dùng Xóa lọc khôi phục",
+      "checklist": [
+        "FIL-01",
+        "GEN-11"
+      ],
+      "steps": 13,
+      "role": "partner_admin",
+      "route": "/admin/subscription-approvals",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC16",
+      "id": "TC_UC16_UI_101_LocVeTruocGiaHan",
+      "path": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_101_LocVeTruocGiaHan",
+      "script": "Scripts/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_101_LocVeTruocGiaHan/Script201992242964881.groovy",
+      "title": "Tìm vé không khớp và phục hồi danh sách trước khi chọn gia hạn",
+      "checklist": [
+        "FIL-01",
+        "FIL-04",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC16",
+      "id": "TC_UC16_UI_102_TaiLaiVeGiuTrang",
+      "path": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_102_TaiLaiVeGiuTrang",
+      "script": "Scripts/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_102_TaiLaiVeGiuTrang/Script121479513758032.groovy",
+      "title": "Đi đến danh sách vé bằng UI, tải lại và kiểm tra lịch sử đăng ký",
+      "checklist": [
+        "GEN-28",
+        "GUI-21",
+        "SEC-25"
+      ],
+      "steps": 14,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC17",
+      "id": "TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+      "path": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_101_QuyDinhChuaDongYKhongDat",
+      "script": "Scripts/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_101_QuyDinhChuaDongYKhongDat/Script213757192195468.groovy",
+      "title": "Mở form đặt chỗ khách vãng lai và không cho xác nhận khi chưa đủ điều kiện",
+      "checklist": [
+        "GEN-01",
+        "GEN-28"
+      ],
+      "steps": 9,
+      "role": "anonymous",
+      "route": "@reserve",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC17",
+      "id": "TC_UC17_UI_102_DanhSachDatChoTaiLai",
+      "path": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_102_DanhSachDatChoTaiLai",
+      "script": "Scripts/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_102_DanhSachDatChoTaiLai/Script202969468507662.groovy",
+      "title": "Xem đặt chỗ đã lưu, tải lại vẫn ở trang tra cứu",
+      "checklist": [
+        "GEN-28",
+        "GUI-21"
+      ],
+      "steps": 8,
+      "role": "anonymous",
+      "route": "/reservations",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC18",
+      "id": "TC_UC18_UI_101_ChuyenCheckInCheckOut",
+      "path": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_101_ChuyenCheckInCheckOut",
+      "script": "Scripts/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_101_ChuyenCheckInCheckOut/Script384627591437942.groovy",
+      "title": "Từ màn xe vào chuyển xe ra rồi quay về xe vào",
+      "checklist": [
+        "GEN-28"
+      ],
+      "steps": 13,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-in",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC18",
+      "id": "TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+      "path": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+      "script": "Scripts/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien/Script121950068928701.groovy",
+      "title": "Lọc thẻ bằng UID QA không tồn tại, không chọn nhầm thẻ hoặc tạo phiên",
+      "checklist": [
+        "FIL-01",
+        "GEN-14"
+      ],
+      "steps": 16,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-in",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC19",
+      "id": "TC_UC19_UI_101_ChuyenCheckOutCheckIn",
+      "path": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_101_ChuyenCheckOutCheckIn",
+      "script": "Scripts/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_101_ChuyenCheckOutCheckIn/Script959853758564058.groovy",
+      "title": "Từ màn xe ra chuyển xe vào rồi quay về xe ra",
+      "checklist": [
+        "GEN-28"
+      ],
+      "steps": 13,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-out",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC19",
+      "id": "TC_UC19_UI_102_GhiChuCheckoutUnicode",
+      "path": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_102_GhiChuCheckoutUnicode",
+      "script": "Scripts/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_102_GhiChuCheckoutUnicode/Script181509324018324.groovy",
+      "title": "Nhập ghi chú Unicode chưa có phiên checkout và không phát sinh thanh toán",
+      "checklist": [
+        "GEN-14",
+        "GUI-06"
+      ],
+      "steps": 13,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-out",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC20",
+      "id": "TC_UC20_UI_101_TimLichSuVaXoaLoc",
+      "path": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_101_TimLichSuVaXoaLoc",
+      "script": "Scripts/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_101_TimLichSuVaXoaLoc/Script180912134607995.groovy",
+      "title": "Tìm lịch sử không khớp rồi Xóa lọc để phục hồi",
+      "checklist": [
+        "FIL-01",
+        "GEN-11"
+      ],
+      "steps": 13,
+      "role": "customer",
+      "route": "/customer/parking-history",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC20",
+      "id": "TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+      "script": "Scripts/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_102_TimLichSuKyTuDacBiet/Script202613523279270.groovy",
+      "title": "Tìm lịch sử bằng dấu nháy, kiểm tra không lộ stack trace",
+      "checklist": [
+        "SEC-01",
+        "SEC-03",
+        "FIL-01"
+      ],
+      "steps": 14,
+      "role": "customer",
+      "route": "/customer/parking-history",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC21",
+      "id": "TC_UC21_UI_101_HuyCapTheMoi",
+      "path": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_101_HuyCapTheMoi",
+      "script": "Scripts/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_101_HuyCapTheMoi/Script527610110792116.groovy",
+      "title": "Mở cấp thẻ mới và hủy trước khi phát hành",
+      "checklist": [
+        "WIN-09",
+        "GEN-28"
+      ],
+      "steps": 14,
+      "role": "parking_manager",
+      "route": "/admin/card",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC21",
+      "id": "TC_UC21_UI_102_SoLuongTheVuotBien",
+      "path": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_102_SoLuongTheVuotBien",
+      "script": "Scripts/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_102_SoLuongTheVuotBien/Script194070098134386.groovy",
+      "title": "Mở cấp hàng loạt, nhập 0 và 101 để kiểm tra min/max rồi hủy",
+      "checklist": [
+        "GEN-13",
+        "DAB-16",
+        "GEN-26"
+      ],
+      "steps": 17,
+      "role": "parking_manager",
+      "route": "/admin/card",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC22",
+      "id": "TC_UC22_UI_101_TraBienSoKhongTonTai",
+      "path": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_101_TraBienSoKhongTonTai",
+      "script": "Scripts/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_101_TraBienSoKhongTonTai/Script520699056443881.groovy",
+      "title": "Nhập biển số QA không tồn tại vào form báo mất, không tạo phiếu",
+      "checklist": [
+        "GEN-02",
+        "FIL-05"
+      ],
+      "steps": 15,
+      "role": "parking_manager",
+      "route": "/admin/lost/form",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "final-confirmation"
+    },
+    {
+      "uc": "UC22",
+      "id": "TC_UC22_UI_102_TimMatTheVaPhucHoi",
+      "path": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_102_TimMatTheVaPhucHoi",
+      "script": "Scripts/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_102_TimMatTheVaPhucHoi/Script239813214587588.groovy",
+      "title": "Tìm phiếu mất thẻ bằng dấu nháy rồi khôi phục",
+      "checklist": [
+        "FIL-01",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "parking_manager",
+      "route": "/admin/lost",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC23",
+      "id": "TC_UC23_UI_101_HoaDonTimKhongThuTien",
+      "path": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_101_HoaDonTimKhongThuTien",
+      "script": "Scripts/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_101_HoaDonTimKhongThuTien/Script135600828641431.groovy",
+      "title": "Tìm hóa đơn với chuỗi không hợp lệ, xóa tìm kiếm, không kích hoạt thu tiền",
+      "checklist": [
+        "FIL-01",
+        "SEC-01",
+        "GEN-31"
+      ],
+      "steps": 14,
+      "role": "parking_manager",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC23",
+      "id": "TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+      "path": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+      "script": "Scripts/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan/Script448106946806942.groovy",
+      "title": "Làm mới danh sách hóa đơn, giữ đúng màn hình và không mở thanh toán",
+      "checklist": [
+        "GEN-28",
+        "SEC-25"
+      ],
+      "steps": 13,
+      "role": "parking_manager",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC24",
+      "id": "TC_UC24_UI_101_XoaLocHoaDon",
+      "path": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_101_XoaLocHoaDon",
+      "script": "Scripts/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_101_XoaLocHoaDon/Script108929223396618.groovy",
+      "title": "Tìm hóa đơn rồi Xóa lọc xóa đúng điều kiện tìm kiếm",
+      "checklist": [
+        "GEN-11",
+        "FIL-04"
+      ],
+      "steps": 12,
+      "role": "partner_admin",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC24",
+      "id": "TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+      "path": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_102_HoaDonTaiLaiSauTim",
+      "script": "Scripts/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_102_HoaDonTaiLaiSauTim/Script652529021907644.groovy",
+      "title": "Tìm hóa đơn có ký tự đặc biệt rồi tải lại vẫn truy cập đúng trang",
+      "checklist": [
+        "FIL-01",
+        "SEC-01",
+        "GUI-21"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC25",
+      "id": "TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi",
+      "path": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi",
+      "script": "Scripts/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi/Script315618739128120.groovy",
+      "title": "Làm mới dashboard và kiểm tra không hiển thị NaN/Infinity",
+      "checklist": [
+        "GEN-30",
+        "GRD-14"
+      ],
+      "steps": 13,
+      "role": "partner_admin",
+      "route": "/admin/dashboard",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC25",
+      "id": "TC_UC25_UI_102_DieuHuongBanPhimBieuDo",
+      "path": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_102_DieuHuongBanPhimBieuDo",
+      "script": "Scripts/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_102_DieuHuongBanPhimBieuDo/Script199557476981377.groovy",
+      "title": "Dùng bàn phím mở và đóng bộ lọc bãi xe trên dashboard",
+      "checklist": [
+        "GUI-13",
+        "GUI-18"
+      ],
+      "steps": 14,
+      "role": "partner_admin",
+      "route": "/admin/dashboard",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC26",
+      "id": "TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+      "path": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan",
+      "script": "Scripts/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_101_GiuNoiDungKhiTieuDeVuotGioiHan/Script382879783889458.groovy",
+      "title": "Mở yêu cầu hỗ trợ, nhập 151 ký tự và kiểm tra chặn ở 150, giữ nội dung Unicode",
+      "checklist": [
+        "GEN-13",
+        "GUI-06",
+        "GEN-14"
+      ],
+      "steps": 17,
+      "role": "customer",
+      "route": "/customer/support",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC26",
+      "id": "TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+      "path": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_102_TimHoTroKyTuDacBiet",
+      "script": "Scripts/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_102_TimHoTroKyTuDacBiet/Script205337408474077.groovy",
+      "title": "Tìm yêu cầu hỗ trợ với dấu nháy rồi xóa tìm kiếm",
+      "checklist": [
+        "FIL-01",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "customer",
+      "route": "/customer/support",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC27",
+      "id": "TC_UC27_UI_101_LamMoiTicketQuanTri",
+      "path": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_101_LamMoiTicketQuanTri",
+      "script": "Scripts/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_101_LamMoiTicketQuanTri/Script206192089509927.groovy",
+      "title": "Làm mới danh sách hỗ trợ và dùng nút Xóa bộ lọc",
+      "checklist": [
+        "GEN-11",
+        "GEN-28",
+        "FIL-04"
+      ],
+      "steps": 14,
+      "role": "system_admin",
+      "route": "/admin/support-tickets",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC27",
+      "id": "TC_UC27_UI_102_TimHoiThoaiKhongMoNham",
+      "path": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_102_TimHoiThoaiKhongMoNham",
+      "script": "Scripts/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_102_TimHoiThoaiKhongMoNham/Script338687047951139.groovy",
+      "title": "Tìm hội thoại theo mã QA không tồn tại, xóa để phục hồi danh sách",
+      "checklist": [
+        "FIL-01",
+        "SEC-01"
+      ],
+      "steps": 14,
+      "role": "system_admin",
+      "route": "/admin/support-center",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC28",
+      "id": "TC_UC28_UI_101_SoanTinUnicodeKhongGui",
+      "path": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_101_SoanTinUnicodeKhongGui",
+      "script": "Scripts/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_101_SoanTinUnicodeKhongGui/Script164920635662123.groovy",
+      "title": "Soạn nháp Unicode và Shift+Enter trong đúng widget trợ lý, không gửi tin",
+      "checklist": [
+        "GEN-14",
+        "GUI-06",
+        "GUI-13"
+      ],
+      "steps": 20,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC28",
+      "id": "TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+      "path": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_102_TaiLaiHoiThoaiChat",
+      "script": "Scripts/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_102_TaiLaiHoiThoaiChat/Script100434724324178.groovy",
+      "title": "Hỏi trợ lý AI cách xem vé, đợi câu trả lời và mở lại để kiểm tra lịch sử",
+      "checklist": [
+        "GEN-28",
+        "DAB-01",
+        "GUI-10"
+      ],
+      "steps": 25,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC29",
+      "id": "TC_UC29_UI_101_MucTranAmVaVuot100",
+      "path": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_101_MucTranAmVaVuot100",
+      "script": "Scripts/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_101_MucTranAmVaVuot100/Script554407055722494.groovy",
+      "title": "Nhập mức trần -1 và 100.0001, nút Lưu phải bị khóa rồi hủy",
+      "checklist": [
+        "GEN-13",
+        "GEN-26",
+        "GEN-27",
+        "WIN-09"
+      ],
+      "steps": 17,
+      "role": "system_admin",
+      "route": "/admin/platform-fees",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC29",
+      "id": "TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+      "path": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+      "script": "Scripts/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_102_MucTranBien0Va100KhongLuu/Script144982641041203.groovy",
+      "title": "Giá trị biên 0 và 100 được nhận trên form, hủy giữ cấu hình gốc",
+      "checklist": [
+        "GEN-13",
+        "GEN-27",
+        "WIN-09",
+        "DAB-09"
+      ],
+      "steps": 22,
+      "role": "system_admin",
+      "route": "/admin/platform-fees",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC30",
+      "id": "TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+      "path": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_101_HuyHopThoaiXoaKhongGui",
+      "script": "Scripts/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_101_HuyHopThoaiXoaKhongGui/Script314980693071656.groovy",
+      "title": "Mở phân tích tác động xóa account rồi Quay lại, vẫn còn phiên hồ sơ",
+      "checklist": [
+        "GEN-07",
+        "GUI-22",
+        "WIN-09",
+        "SEC-25"
+      ],
+      "steps": 17,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC30",
+      "id": "TC_UC30_UI_102_AuditBatBuocLyDo",
+      "path": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_102_AuditBatBuocLyDo",
+      "script": "Scripts/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_102_AuditBatBuocLyDo/Script627646166379740.groovy",
+      "title": "Tra cứu archive không có lý do phải được từ chối rõ ràng",
+      "checklist": [
+        "GEN-01",
+        "GEN-02",
+        "SEC-05"
+      ],
+      "steps": 13,
+      "role": "system_admin",
+      "route": "/admin/deletion-audit",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC13",
+      "id": "TC_UC13_UI_103_TaoSuaNgungXeQa",
+      "path": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_103_TaoSuaNgungXeQa",
+      "script": "Scripts/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_103_TaoSuaNgungXeQa/Script207584600134974.groovy",
+      "title": "Tạo xe QA qua UI, tải lại xác nhận lưu, sửa màu rồi ngưng dùng",
+      "checklist": [
+        "DAB-01",
+        "DAB-15",
+        "DAB-18",
+        "GEN-14",
+        "GUI-10"
+      ],
+      "steps": 33,
+      "role": "customer",
+      "route": "/customer/vehicles",
+      "cleanup": "ownedVehicle",
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC04",
+      "id": "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc",
+      "path": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc",
+      "script": "Scripts/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc/Script225719795107893.groovy",
+      "title": "Tạo role QA không sao chép quyền, tải lại xác nhận và ngưng dùng",
+      "checklist": [
+        "DAB-01",
+        "DAB-09",
+        "GEN-07",
+        "GUI-22",
+        "SEC-25"
+      ],
+      "steps": 27,
+      "role": "system_admin",
+      "route": "/admin/role",
+      "cleanup": "ownedRole",
+      "executionStatus": "PASSED",
+      "verificationRun": "initial-full"
+    },
+    {
+      "uc": "UC01",
+      "id": "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_103_HienThiTaiLaiVaResponsive/Script675787480435982.groovy",
+      "title": "UC01: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 12,
+      "role": "anonymous",
+      "route": "/register",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC02",
+      "id": "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_103_HienThiTaiLaiVaResponsive/Script333044731764759.groovy",
+      "title": "UC02: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC03",
+      "id": "TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC03_QuanLyTaiKhoanNguoiDung/WebUI/Checklist/TC_UC03_UI_103_HienThiTaiLaiVaResponsive/Script114085209385954.groovy",
+      "title": "UC03: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/account",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC04",
+      "id": "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_104_HienThiTaiLaiVaResponsive/Script126539151850095.groovy",
+      "title": "UC04: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/role",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC05",
+      "id": "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_103_HienThiTaiLaiVaResponsive/Script303393915821651.groovy",
+      "title": "UC05: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 12,
+      "role": "anonymous",
+      "route": "/become-a-partner",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC06",
+      "id": "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_103_HienThiTaiLaiVaResponsive/Script247755416339599.groovy",
+      "title": "UC06: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/account?tab=onboarding",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC07",
+      "id": "TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC07_QuanLyBaiXeVaSoDoDoXe/WebUI/Checklist/TC_UC07_UI_103_HienThiTaiLaiVaResponsive/Script213942529063627.groovy",
+      "title": "UC07: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/parking-lots",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC08",
+      "id": "TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC08_QuanLyLoaiVeVaBangGia/WebUI/Checklist/TC_UC08_UI_103_HienThiTaiLaiVaResponsive/Script128042418336607.groovy",
+      "title": "UC08: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/price-plans",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC09",
+      "id": "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_103_HienThiTaiLaiVaResponsive/Script249228476790091.groovy",
+      "title": "UC09: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/employee",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC10",
+      "id": "TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC10_QuanLyCaTrucVaPhanCongNhanVien/WebUI/Checklist/TC_UC10_UI_103_HienThiTaiLaiVaResponsive/Script975795168633705.groovy",
+      "title": "UC10: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/shifts",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC11",
+      "id": "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_103_HienThiTaiLaiVaResponsive/Script336597473122151.groovy",
+      "title": "UC11: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/customer",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC12",
+      "id": "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_103_HienThiTaiLaiVaResponsive/Script271675522518944.groovy",
+      "title": "UC12: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 12,
+      "role": "anonymous",
+      "route": "/parking-lots/nearby",
+      "cleanup": null,
+      "executionStatus": "PASSED",
+      "verificationRun": "corrected-retest"
+    },
+    {
+      "uc": "UC13",
+      "id": "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_104_HienThiTaiLaiVaResponsive/Script402731429982502.groovy",
+      "title": "UC13: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/vehicles",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC14",
+      "id": "TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC14_DangKyVeThangHoacVeDaiHan/WebUI/Checklist/TC_UC14_UI_103_HienThiTaiLaiVaResponsive/Script329808181454119.groovy",
+      "title": "UC14: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC15",
+      "id": "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_103_HienThiTaiLaiVaResponsive/Script142319678891451.groovy",
+      "title": "UC15: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/subscription-approvals",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC16",
+      "id": "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_103_HienThiTaiLaiVaResponsive/Script193320718134556.groovy",
+      "title": "UC16: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/subscriptions",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC17",
+      "id": "TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC17_DatChoTruoc/WebUI/Checklist/TC_UC17_UI_103_HienThiTaiLaiVaResponsive/Script154373059495830.groovy",
+      "title": "UC17: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/reservations",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC18",
+      "id": "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_103_HienThiTaiLaiVaResponsive/Script155687752358349.groovy",
+      "title": "UC18: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-in",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC19",
+      "id": "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_103_HienThiTaiLaiVaResponsive/Script408257987309759.groovy",
+      "title": "UC19: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "employee",
+      "route": "/admin/swipe?mode=check-out",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC20",
+      "id": "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_103_HienThiTaiLaiVaResponsive/Script454337515124425.groovy",
+      "title": "UC20: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/parking-history",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC21",
+      "id": "TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC21_QuanLyTheXe/WebUI/Checklist/TC_UC21_UI_103_HienThiTaiLaiVaResponsive/Script111227591031204.groovy",
+      "title": "UC21: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "parking_manager",
+      "route": "/admin/card",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC22",
+      "id": "TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC22_XuLyMatThe/WebUI/Checklist/TC_UC22_UI_103_HienThiTaiLaiVaResponsive/Script248521164680623.groovy",
+      "title": "UC22: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "parking_manager",
+      "route": "/admin/lost",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC23",
+      "id": "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_103_HienThiTaiLaiVaResponsive/Script204891079543729.groovy",
+      "title": "UC23: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "parking_manager",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC24",
+      "id": "TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC24_TraCuuHoaDonVaLichSuThanhToan/WebUI/Checklist/TC_UC24_UI_103_HienThiTaiLaiVaResponsive/Script144453389175001.groovy",
+      "title": "UC24: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/invoices",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC25",
+      "id": "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_103_HienThiTaiLaiVaResponsive/Script304292636441662.groovy",
+      "title": "UC25: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "partner_admin",
+      "route": "/admin/dashboard",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC26",
+      "id": "TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC26_GuiVaTheoDoiYeuCauHoTro/WebUI/Checklist/TC_UC26_UI_103_HienThiTaiLaiVaResponsive/Script236392061453017.groovy",
+      "title": "UC26: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/support",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC27",
+      "id": "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_103_HienThiTaiLaiVaResponsive/Script154414000737942.groovy",
+      "title": "UC27: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/support-tickets",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC28",
+      "id": "TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC28_HoiDapVaTraCuuVoiTroLyAI/WebUI/Checklist/TC_UC28_UI_103_HienThiTaiLaiVaResponsive/Script127242060871947.groovy",
+      "title": "UC28: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 21,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC29",
+      "id": "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_103_HienThiTaiLaiVaResponsive/Script175134814783470.groovy",
+      "title": "UC29: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "system_admin",
+      "route": "/admin/platform-fees",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    },
+    {
+      "uc": "UC30",
+      "id": "TC_UC30_UI_103_HienThiTaiLaiVaResponsive",
+      "path": "Test Cases/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_103_HienThiTaiLaiVaResponsive",
+      "script": "Scripts/UseCases/UC30_XoaTaiKhoan/WebUI/Checklist/TC_UC30_UI_103_HienThiTaiLaiVaResponsive/Script485876464015708.groovy",
+      "title": "UC30: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+      "checklist": [
+        "GUI-04",
+        "GUI-19",
+        "GUI-21",
+        "SEC-03",
+        "PER-01"
+      ],
+      "steps": 16,
+      "role": "customer",
+      "route": "/customer/profile",
+      "cleanup": null,
+      "executionStatus": "NOT_EXECUTED",
+      "verificationRun": null
+    }
+  ],
+  "lastVerification": {
+    "date": "2026-12-03",
+    "report": "Reports/20261203_WebUI_Verified/TemplateReport",
+    "source": "Consolidated latest native results from All, Retest, Confirm",
+    "statusCounts": {
+      "Pass": 87,
+      "Fail": 5
+    },
+    "actualSmallViewportWidth": 502,
+    "requestedSmallViewportWidth": 390
+  }
+}

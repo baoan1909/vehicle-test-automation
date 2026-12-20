@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Kiểm tra ô mật khẩu được che và không chứa mật khẩu trong cookie | Checklist Excel: SEC-13, SEC-21; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC02_UI_101_MatKhauKhongLuuCookie</name>
+   <tag>webui,checklist,uc02</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>90a8d745-192a-55b2-9655-18b4a59dfadf</testCaseGuid>
+</TestCaseEntity>

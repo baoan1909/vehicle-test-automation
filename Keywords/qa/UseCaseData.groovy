@@ -37,23 +37,35 @@ class UseCaseData {
         row
     }
     static Map foreignVehicle() {
+        Map qaOwner = AcceptanceCustomerData.available()
+        if (qaOwner?.vehicleId) {
+            return (Map)Support.expect(Support.api(AcceptanceCustomerData.APPROVED, 'GET',
+                '/people/customer-vehicles/' + qaOwner.vehicleId), 200, 'Verify the local QA-owned fixture')
+        }
         Set own=Support.list('customer','/people/customer-vehicles/me').collect { it.customerVehicleId } as Set
         Map row=(Map)Support.list('system_admin','/people/customer-vehicles').find { !own.contains(it.customerVehicleId) }
         if(!row) throw new PreconditionMissing('No other-owner vehicle is available for an IDOR check.')
         row
     }
     static Map foreignSubscription() {
+        Map qaOwner = AcceptanceCustomerData.available()
+        if (qaOwner?.subscriptionId) {
+            return (Map)Support.expect(Support.api(AcceptanceCustomerData.APPROVED, 'GET',
+                '/access-control/subscriptions/' + qaOwner.subscriptionId), 200, 'Verify the local QA-owned fixture')
+        }
         Set own=Support.list('customer','/access-control/subscriptions/me').collect { it.subscriptionId } as Set
         Map row=(Map)Support.list('system_admin','/access-control/subscriptions').find { !own.contains(it.subscriptionId) }
         if(!row) throw new PreconditionMissing('No other-owner subscription is available for an IDOR check.')
         row
     }
-    static Map lane(String direction='IN') {
-        String lotId=publicLot().parkingLotId
-        Set zones=Support.list('partner_admin','/parking/zones').findAll { it.parkingLotId==lotId && it.status=='ACTIVE' }.collect { it.zoneId } as Set
+    static Map lane(String direction='IN', String lotId=null, String trackingMode=null) {
+        String selectedLotId=lotId ?: publicLot().parkingLotId
+        Set zones=Support.list('partner_admin','/parking/zones').findAll {
+            it.parkingLotId==selectedLotId && it.status=='ACTIVE' && (!trackingMode || it.trackingMode==trackingMode)
+        }.collect { it.zoneId } as Set
         Set gates=Support.list('partner_admin','/parking/gates').findAll { zones.contains(it.zoneId) && it.status=='ACTIVE' }.collect { it.gateId } as Set
         Map row=(Map)Support.list('parking_manager','/parking/lanes').find { gates.contains(it.gateId) && it.status=='ACTIVE' && it.direction==direction }
-        if(!row) throw new PreconditionMissing('No active '+direction+' lane in the scoped published lot.')
+        if(!row) throw new PreconditionMissing('No active '+direction+' lane in the scoped published lot'+(trackingMode ? ' for '+trackingMode : '')+'.')
         row
     }
     static String plate() {

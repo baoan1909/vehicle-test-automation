@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhập biển số QA không tồn tại vào form báo mất, không tạo phiếu | Checklist Excel: GEN-02, FIL-05; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC22_UI_101_TraBienSoKhongTonTai</name>
+   <tag>webui,checklist,uc22</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>272c4c8e-6c27-5e5f-8ca0-9d9eead930a2</testCaseGuid>
+</TestCaseEntity>

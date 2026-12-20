@@ -8,11 +8,24 @@ import java.util.concurrent.TimeUnit
 class FrontendRecovery {
     static boolean healthy() {
         try {
-            URI configured=URI.create(Support.web())
-            URI probe=configured.host=='localhost' ? new URI(configured.scheme,null,'127.0.0.1',configured.port,configured.path,null,null) : configured
-            def request=HttpRequest.newBuilder(probe).version(java.net.http.HttpClient.Version.HTTP_1_1).timeout(Duration.ofSeconds(5)).GET().build()
-            Support.HTTP.send(request,HttpResponse.BodyHandlers.discarding()).statusCode()==200
-        } catch(Exception ignored) { false }
+            URI configured = URI.create(Support.web())
+            List<URI> probes = configured.host == 'localhost' ?
+                    ['127.0.0.1', '::1'].collect { host ->
+                        new URI(configured.scheme, null, host, configured.port, configured.path, null, null)
+                    } : [configured]
+            return probes.any { URI probe ->
+                try {
+                    def request = HttpRequest.newBuilder(probe).version(java.net.http.HttpClient.Version.HTTP_1_1)
+                            .timeout(Duration.ofSeconds(5)).GET().build()
+                    Support.HTTP.send(request,HttpResponse.BodyHandlers.discarding()).statusCode() == 200
+                } catch (IOException ignored) { false }
+            }
+        } catch (InterruptedException ignored) {
+            Thread.currentThread().interrupt()
+            return false
+        } catch (Exception ignored) {
+            return false
+        }
     }
     static Map ensure(String caseId,String reason='preflight') {
         if(healthy()) return [:]

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối hồ sơ đối tác trên Admin và đối chiếu hai người nộp</description>
+   <name>TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop</name>
+   <tag>uc06,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11f4bd4e-5fae-4755-98f2-c66fc2a9d489</testCaseGuid>
+</TestCaseEntity>

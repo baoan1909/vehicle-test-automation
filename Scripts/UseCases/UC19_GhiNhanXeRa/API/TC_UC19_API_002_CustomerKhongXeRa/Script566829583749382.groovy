@@ -28,18 +28,32 @@ def f = fixtures
 def context = nativeState.context
 Throwable nativeFailure = null
 try {
+    CustomKeywords.'qa.StepTrace.start'(1)
     def path = Support.expand('/parking/parking-sessions/open-by-card?cardUid=QA_UNKNOWN', context).toString()
     def payload = Support.expand(null, context)
     def request = NativeContext.request(findTestObject('API/UC19/TC_UC19_API_002_CustomerKhongXeRa'), 'customer', 'GET', path, payload, null, Support.expand([:], context))
     'Gửi request bằng keyword Web Service của Katalon'
+    CustomKeywords.'qa.StepTrace.passed'(1)
+    CustomKeywords.'qa.StepTrace.start'(2)
     def response = WS.sendRequest(request)
     NativeContext.trackUnexpectedCreation(fixtures, response, spec, path)
     'Kiểm tra HTTP status theo hợp đồng test case'
+    CustomKeywords.'qa.StepTrace.passed'(2)
+    CustomKeywords.'qa.StepTrace.start'(3)
     WS.verifyResponseStatusCode(response, 403)
+    CustomKeywords.'qa.StepTrace.passed'(3)
+    CustomKeywords.'qa.StepTrace.start'(4)
     WS.verifyElementPropertyValue(response, 'success', false)
+    CustomKeywords.'qa.StepTrace.passed'(4)
+    CustomKeywords.'qa.StepTrace.start'(5)
     assert Support.parse(response.responseBodyContent).message : 'Response lỗi phải có message.'
+    CustomKeywords.'qa.StepTrace.passed'(5)
+    CustomKeywords.'qa.StepTrace.start'(6)
     assert NativeContext.header(response, 'Content-Type')?.contains('application/json') : 'API response phải là JSON.'
+    CustomKeywords.'qa.StepTrace.passed'(6)
+    CustomKeywords.'qa.StepTrace.start'(7)
     def data = NativeContext.data(response)
+    CustomKeywords.'qa.StepTrace.passed'(7)
 } catch (Throwable problem) {
     nativeFailure = problem
     throw NativeContext.failure(problem)

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Soạn nháp Unicode và Shift+Enter trong đúng widget trợ lý, không gửi tin | Checklist Excel: GEN-14, GUI-06, GUI-13; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC28_UI_101_SoanTinUnicodeKhongGui</name>
+   <tag>webui,checklist,uc28</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7c128f1f-023e-5781-a743-0fe6d2900634</testCaseGuid>
+</TestCaseEntity>

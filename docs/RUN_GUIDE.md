@@ -2,15 +2,18 @@
 
 ## 1. Nội dung đã được dựng
 
-Project có 144 test case gốc Katalon, gồm 118 ca API/nghiệp vụ và 26 ca Web UI. Ba test suite trong `Test Suites/UC01_UC10` chạy tuần tự và không dùng data binding ở cấp suite:
+Project có 144 test case gốc Katalon, gồm 118 ca API/nghiệp vụ và 26 ca Web UI. Bốn test suite tổng hợp trong `Test Suites/UC01_UC10` chạy tuần tự và không dùng data binding ở cấp suite:
 
 | Suite | Mục đích |
 | --- | --- |
 | `TS_UC01_UC10_Smoke` | 10 kiểm tra nhanh, đại diện cho 10 use case |
+| `TS_UC01_UC10_All` | Toàn bộ 144 TC thuộc UC01–UC10 (API và WebUI) |
 | `TS_UC01_UC10_API` | Toàn bộ 118 ca API, kiểm tra dữ liệu, phân quyền và vòng đời nghiệp vụ |
 | `TS_UC01_UC10_WebUI` | 26 ca trình duyệt: form, xác thực 5 vai trò, danh sách, tìm kiếm và trang quản trị |
 
 Một số ca nghiệp vụ gồm nhiều bước tạo/đọc/cập nhật và xác nhận dữ liệu được lưu. Danh sách chi tiết nằm trong [TEST_CASE_CATALOG.md](TEST_CASE_CATALOG.md); phạm vi và phần còn thiếu nằm trong [UC01_UC10_TEST_PLAN.md](UC01_UC10_TEST_PLAN.md).
+
+Mỗi UC01–UC10 còn có thư mục suite riêng ngay trong `Test Suites/UC01_UC10/UCxx_...`, giống nhóm UC11–UC30. Trong mỗi thư mục: `TS_UCxx_All` chạy tất cả TC của UC, `TS_UCxx_API` chỉ chạy API, `TS_UCxx_WebUI` chỉ chạy UI. Các suite mới tham chiếu đúng TC/Script hiện có; không sao chép TC. Sau khi cập nhật file, chọn **Project → Refresh (Ctrl+F5)** trong Studio.
 
 ## 2. Chuẩn bị dịch vụ local
 
@@ -140,10 +143,10 @@ Không suy ra toàn bộ use case đã được kiểm chứng chỉ từ việc
 
 Project có thêm `TemplateReportListener` để tạo báo cáo giữ bố cục phiếu test case của workbook được cung cấp. Sau suite, mở thư mục `TemplateReport` trong report của lần chạy. Xem [TEMPLATE_REPORT.md](TEMPLATE_REPORT.md) để cấu hình metadata, lấy CSV/PDF và xuất lại các kết quả đã có.
 
-Đây là bản xuất tùy chỉnh, có thể dùng cùng báo cáo chuẩn Katalon. Mức kết quả hiện là toàn TC; không tự gán kết quả cho từng thao tác khi chưa có log theo bước.
+Đây là bản xuất tùy chỉnh, có thể dùng cùng báo cáo chuẩn Katalon. Kết quả mới được ghi theo từng step: chỉ Pass mới đi tiếp; lỗi dừng TC hiện tại, suite tiếp tục các TC khác. Cleanup vẫn chạy. Xem [STEP_RESULTS.md](STEP_RESULTS.md).
 
 ## UC11 đến UC20 và tự phục hồi FE
 
-Xem [UC11_UC20_TEST_PLAN.md](UC11_UC20_TEST_PLAN.md) để chạy 182 TC mới và 34 suite (4 suite toàn nhóm, 3 suite cho từng UC). `qa.FrontendRecovery` áp dụng cho UI của cả UC01–UC10 và UC11–UC20: dò HTTP/1.1, phục hồi FE local bằng helper, giữ bằng chứng và chỉ retry khi xác nhận mất kết nối.
+Xem [UC11_UC20_TEST_PLAN.md](UC11_UC20_TEST_PLAN.md) để chạy 182 TC mới và 34 suite (4 suite toàn nhóm, 3 suite cho từng UC). `qa.FrontendRecovery` áp dụng cho UI của cả UC01–UC10 và UC11–UC20: dò HTTP/1.1, phục hồi FE local bằng helper, giữ bằng chứng; tiền kiểm có thể phục hồi FE trước TC mới, không retry TC đã có step không Pass.
 
 Sau chuyển đổi, chạy các suite trong Studio. Runner SDK metadata cũ `tools/Run-UseCaseTests.ps1` từ chối TC native để tránh báo kết quả từ dispatcher cũ thay cho Script mới.

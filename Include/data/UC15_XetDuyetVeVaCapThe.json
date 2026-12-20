@@ -454,7 +454,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -499,7 +499,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -524,5 +524,155 @@
     "finalTexts": [
       "Danh sách đăng ký vé tháng"
     ]
+  },
+  {
+    "id": "TC_UC15_UI_101_ChuyenPipelineBang",
+    "uc": "UC15",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Chuyển pipeline sang bảng và quay lại, giữ trang duyệt vé",
+    "role": "partner_admin",
+    "route": "/admin/subscription-approvals",
+    "priority": "P2",
+    "basis": "Checklist Excel: GRD-07, GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GRD-07",
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_101_ChuyenPipelineBang",
+    "guid": "0fb19fa4-ec43-5512-abb3-c23f612f4517",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+    "uc": "UC15",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm đăng ký không khớp rồi dùng Xóa lọc khôi phục",
+    "role": "partner_admin",
+    "route": "/admin/subscription-approvals",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, GEN-11; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "GEN-11"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_102_TimDuyetVeVaXoaLoc",
+    "guid": "e923e175-e71a-5c93-9c63-75b9ebaa169f",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC15",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC15: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/subscription-approvals",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/WebUI/Checklist/TC_UC15_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "6b11c5eb-8985-5cdb-a963-e007833eb609",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc",
+    "uc": "UC15",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Đối chiếu thẻ đã cấp và giao dịch tiền cọc",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-19-03 và hợp đồng cấp thẻ vật lý của CoParking.",
+    "preconditions": [
+      "Backend local, bãi có sơ đồ và dữ liệu giá hiệu lực. Vé của xe QA có thể tạo hoặc dùng lại."
+    ],
+    "testSteps": [
+      "Chuẩn bị vé, yêu cầu thẻ và ghi tiền cọc QA nếu chưa có.",
+      "Đọc lại thẻ vật lý trên vé QA qua tài khoản khách.",
+      "Đọc hóa đơn tiền cọc qua tài khoản quản trị đối tác.",
+      "Đối chiếu phương thức, mã hóa đơn và số tiền của giao dịch."
+    ],
+    "expectedResults": [
+      "Vé QA có thẻ được cấp và mã hóa đơn tiền cọc.",
+      "Vé có tình trạng ASSIGNED và đúng mã thẻ QA.",
+      "Hóa đơn PAID ghi đúng vé, bãi và có thời điểm thanh toán.",
+      "Một giao dịch CASH thành công đúng mã hóa đơn và đúng số tiền phải trả."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/API/TC_UC15_API_014_DoiChieuTheDaCapVaTienCoc",
+    "guid": "1fd4e05a-42ed-5052-b49f-460078c14a1d"
+  },
+  {
+    "id": "TC_UC15_API_015_ChiKichHoatVeSauThanhToanVaPhanBo",
+    "uc": "UC15",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Vé tháng chỉ hoạt động sau thanh toán và có vị trí phân bổ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-19-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo xe, chọn ô và duyệt vé tháng QA.",
+      "Thử xác nhận phân bổ khi chưa thanh toán.",
+      "Ghi nhận tiền mặt thử, xác nhận lại nếu cần và đọc phân bổ."
+    ],
+    "expectedResults": [
+      "Vé chờ thanh toán với hóa đơn UNPAID.",
+      "API từ chối và vé vẫn chờ thanh toán.",
+      "Hóa đơn PAID, vé ACTIVE và có phân bổ theo đúng ô đã giữ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/API/TC_UC15_API_015_ChiKichHoatVeSauThanhToanVaPhanBo",
+    "guid": "10e8ab54-72b7-4c3d-a139-a2c7cd213d3c"
+  },
+  {
+    "id": "TC_UC15_API_016_ChanKichHoatKhiKhongConO",
+    "uc": "UC15",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Không cấp ô hoặc kích hoạt vé khi ô cuối đang được giữ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-19-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi QA có một ô, tạo hai phương tiện cùng loại và giữ ô cho xe thứ nhất.",
+      "Yêu cầu giữ cùng ô và đăng ký vé cho xe thứ hai trong cùng thời gian.",
+      "Hủy giữ ô của xe thứ nhất rồi yêu cầu giữ lại cho xe thứ hai."
+    ],
+    "expectedResults": [
+      "Hai xe hợp lệ; hệ thống giữ đúng ô duy nhất cho yêu cầu thứ nhất.",
+      "Hệ thống từ chối giữ ô và từ chối đăng ký chồng lấn; xe thứ hai không có vé hiệu lực.",
+      "Ô khả dụng trở lại và chỉ nằm trong yêu cầu giữ của xe thứ hai."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC15_XetDuyetVeVaCapThe/API/TC_UC15_API_016_ChanKichHoatKhiKhongConO",
+    "guid": "daee3777-0058-40c2-8536-68fcc356f64c"
   }
 ]

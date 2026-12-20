@@ -67,8 +67,18 @@ scripts.sort { it.path }.each { File file ->
         assert source.count(keyword)==roundTrip.count(keyword) : 'Manual loses '+keyword+' in '+caseId
     }
     assert source.count('assert ')==roundTrip.count('assert ') : 'Manual loses an assertion in '+caseId
-    ['qa.Workflows','qa.UseCaseScenarios','qa.Fixtures','qa.LastFixtures','qa.PreconditionMissing','qa.FrontendRecovery'].each { String type ->
-        assert roundTrip.contains('import '+type) : 'Manual loses import '+type+' in '+caseId
+    ['qa.StepTrace.start','qa.StepTrace.passed'].each { String marker ->
+        assert source.count(marker)==roundTrip.count(marker) : 'Manual loses step marker '+marker+' in '+caseId
+    }
+    String uc=caseId.tokenize('_')[1]
+    Map plans=(Map)json.fromJson(new File(project,'Include/steps/'+uc+'.json').getText('UTF-8'),Map)
+    List<Map> plan=(List<Map>)plans[caseId]
+    assert plan && plan.size()==source.count('qa.StepTrace.start') && plan.size()==source.count('qa.StepTrace.passed') : 'Step plan/Script count mismatch: '+caseId
+    assert plan.withIndex().every { Map row,int index -> ((Number)row.number).intValue()==index+1 && row.details && row.expected } : 'Invalid step plan: '+caseId
+    assert plan.every { Map row -> !(row.details =~ /(?i)Thao tác kiểm thử bước|theo định nghĩa TC|nội dung, control|^Thực hiện /) } : 'Step must describe a concrete action: '+caseId
+
+    source.readLines().collect { it.trim() }.findAll { it.startsWith('import qa.') }.each { String statement ->
+        assert roundTrip.contains(statement.replaceFirst(/;$/, '')) : 'Manual loses import '+statement+' in '+caseId
     }
     results.add([id:caseId,script:project.toPath().relativize(file.toPath()).toString().replace('\\','/'),status:'PASSED'])
 }

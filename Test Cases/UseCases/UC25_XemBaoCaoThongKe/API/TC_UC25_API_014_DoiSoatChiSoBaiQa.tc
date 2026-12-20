@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đối soát số lượt xe và doanh thu với dữ liệu đã biết</description>
+   <name>TC_UC25_API_014_DoiSoatChiSoBaiQa</name>
+   <tag>uc25,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9c1c38b-4983-4d3c-8b1a-1c487b3ce65b</testCaseGuid>
+</TestCaseEntity>

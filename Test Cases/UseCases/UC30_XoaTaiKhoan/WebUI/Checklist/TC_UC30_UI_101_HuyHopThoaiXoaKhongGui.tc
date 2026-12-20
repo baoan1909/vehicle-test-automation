@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở phân tích tác động xóa account rồi Quay lại, vẫn còn phiên hồ sơ | Checklist Excel: GEN-07, GUI-22, WIN-09, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC30_UI_101_HuyHopThoaiXoaKhongGui</name>
+   <tag>webui,checklist,uc30</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ecf7132a-9e4e-55f2-ba34-2af3fe0064c3</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tạo đặt chỗ chờ thanh toán với thời hạn mười phút</description>
+   <name>TC_UC17_API_016_GiuChoTamMuoiPhut</name>
+   <tag>uc17,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d453103e-00ad-504b-bb02-f78aeb8856be</testCaseGuid>
+</TestCaseEntity>

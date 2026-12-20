@@ -662,7 +662,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -701,7 +701,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -737,7 +737,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -755,5 +755,102 @@
     "deniedSelectors": [
       "input[placeholder=\"Tìm tên, mã KH, biển số...\"]"
     ]
+  },
+  {
+    "id": "TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm khách bằng dấu nháy rồi phục hồi danh sách",
+    "role": "partner_admin",
+    "route": "/admin/customer",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "FIL-04",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_101_TimKhachHangKyTuDacBiet",
+    "guid": "ba48d20b-f472-5364-b6d5-227a1dbcb0de",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC11_UI_102_HuyChinhSuaKhachHang",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở cập nhật khách đang chọn và hủy thay đổi chưa lưu",
+    "role": "system_admin",
+    "route": "/admin/customer",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-09, DAB-09; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-09",
+      "DAB-09"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_102_HuyChinhSuaKhachHang",
+    "guid": "2835b40e-1485-5f7e-ac4f-97a48e0c4dfe",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC11",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC11: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/customer",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/WebUI/Checklist/TC_UC11_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "fd3a50b5-79d6-542f-b09a-05b7bb61cd37",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC11_API_019_ChanKichHoatKhachChoDuyet",
+    "uc": "UC11",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Từ chối kích hoạt khách QA đang chờ duyệt",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-28-03 và hợp đồng ứng dụng.",
+    "preconditions": [
+      "Chạy Prepare-QaPrerequisites với fixture AcceptanceCustomers trên local."
+    ],
+    "testSteps": [
+      "Đọc hồ sơ khách QA đang chờ qua tài khoản quản trị.",
+      "Yêu cầu kích hoạt chính khách QA đang chờ duyệt.",
+      "Đọc lại khách QA sau yêu cầu kích hoạt."
+    ],
+    "expectedResults": [
+      "Khách chưa ACTIVE và chưa được phê duyệt.",
+      "HTTP 400 nêu điều kiện hồ sơ phải được phê duyệt.",
+      "Trạng thái và kết quả duyệt giữ nguyên."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC11_QuanLyKhachHang/API/TC_UC11_API_019_ChanKichHoatKhachChoDuyet",
+    "guid": "5637166c-a81a-590d-9c89-cba4d78e65c6"
   }
 ]

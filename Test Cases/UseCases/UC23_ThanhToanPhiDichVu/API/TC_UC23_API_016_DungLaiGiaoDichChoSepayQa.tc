@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tạo và dùng lại giao dịch QR chờ của hóa đơn QA</description>
+   <name>TC_UC23_API_016_DungLaiGiaoDichChoSepayQa</name>
+   <tag>uc23,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7880ba95-2650-44ec-b4be-4a9f569e3164</testCaseGuid>
+</TestCaseEntity>

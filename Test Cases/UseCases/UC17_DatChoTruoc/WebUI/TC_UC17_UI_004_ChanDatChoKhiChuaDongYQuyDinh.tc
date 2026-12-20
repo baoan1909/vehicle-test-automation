@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Form đặt chỗ chặn xác nhận khi chưa đồng ý quy định</description>
+   <name>TC_UC17_UI_004_ChanDatChoKhiChuaDongYQuyDinh</name>
+   <tag>uc17,ui,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31c3ee32-7abe-498b-84a9-fa189532fd4b</testCaseGuid>
+</TestCaseEntity>

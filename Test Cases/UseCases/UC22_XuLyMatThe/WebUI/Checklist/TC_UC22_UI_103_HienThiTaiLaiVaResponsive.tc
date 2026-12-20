@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>UC22: kiểm tra tiêu đề, ảnh, viewport desktop và tải lại đúng màn hình | Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC22_UI_103_HienThiTaiLaiVaResponsive</name>
+   <tag>webui,checklist,uc22</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>baf76f6e-fc0e-513f-a48d-5e426a00e27c</testCaseGuid>
+</TestCaseEntity>

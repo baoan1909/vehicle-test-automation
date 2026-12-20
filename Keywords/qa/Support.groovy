@@ -87,6 +87,7 @@ class Support {
             .replaceAll('eyJ[A-Za-z0-9_\\-]+\\.[A-Za-z0-9_\\-]+\\.[A-Za-z0-9_\\-]+', '[TOKEN]')
     }
     static Map api(String role, String method, String path, Object body = null, String bearerOverride = null, Map extraHeaders = [:]) {
+        QaPrerequisites.protectRootPermissions(method,path)
         String token = bearerOverride != null ? bearerOverride : (role && role != 'anonymous' ? Authentication.token(role) : '')
         Map headers = ['Accept':'application/json']
         headers.putAll(extraHeaders)
@@ -135,9 +136,20 @@ class Support {
     }
     static Map foreignLot() {
         Set visible = list('parking_manager','/parking/parking-lots').collect { it.parkingLotId } as Set
-        def candidate = list('system_admin','/parking/parking-lots').find { !visible.contains(it.parkingLotId) }
-        if (!candidate) throw new PreconditionMissing('No parking lot outside the supplied parking_manager scope.')
-        (Map)candidate
+        def candidate = list('system_admin','/parking/parking-lots').find { it.parkingLotId && it.status != 'CLOSED' && !visible.contains(it.parkingLotId) }
+        if (candidate) return (Map)candidate
+
+        // Use an unassigned QA lot owned by the test, with the same cleanup as other lot fixtures.
+        Fixtures fixtures = (Fixtures)NativeContext.ACTIVE.get()?.fixtures
+        if (!fixtures || !(URI.create(api()).host in ['localhost','127.0.0.1'])) {
+            throw new PreconditionMissing('No unassigned parking lot is available for this local QA check.')
+        }
+        Map created = fixtures.newLot()
+        boolean assigned = list('parking_manager','/parking/parking-lots').any { it.parkingLotId==created.id }
+        if (assigned) {
+            throw new PreconditionMissing('The supplied parking manager can already see newly created lots in this organization.')
+        }
+        (Map)created.data
     }
     static Map employee(String role = 'partner_admin') {
         def rows = list(role,'/people/employees')

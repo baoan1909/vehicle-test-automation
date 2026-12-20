@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Làm mới danh sách hỗ trợ và dùng nút Xóa bộ lọc | Checklist Excel: GEN-11, GEN-28, FIL-04; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC27_UI_101_LamMoiTicketQuanTri</name>
+   <tag>webui,checklist,uc27</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9b1f26e6-155a-526f-a746-b62a7007b68b</testCaseGuid>
+</TestCaseEntity>

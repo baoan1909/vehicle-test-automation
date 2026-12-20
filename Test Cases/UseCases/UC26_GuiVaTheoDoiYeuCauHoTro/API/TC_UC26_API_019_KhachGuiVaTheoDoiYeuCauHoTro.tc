@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Khách gửi yêu cầu hỗ trợ và theo dõi bằng mã được cấp</description>
+   <name>TC_UC26_API_019_KhachGuiVaTheoDoiYeuCauHoTro</name>
+   <tag>uc26,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>758b5f79-fbad-4e72-a62b-cd1e48d2b138</testCaseGuid>
+</TestCaseEntity>

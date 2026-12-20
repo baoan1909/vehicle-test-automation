@@ -560,7 +560,7 @@
       "Hủy hold trước check-in."
     ],
     "expectedResults": [
-      "Hold HELD có ID; hủy thành công và giải phóng chỗ."
+      "Tạo hold mới HTTP 201, HELD có ID; hủy HTTP 200 và giải phóng chỗ."
     ],
     "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_016_GiuChoVaoVaHuy",
     "guid": "69cc9dbd-43b8-5e0e-8ac6-e4565753543a",
@@ -582,7 +582,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -617,7 +617,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -653,7 +653,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -668,5 +668,181 @@
     "route": "/admin/swipe?mode=check-in",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC18_UI_101_ChuyenCheckInCheckOut",
+    "uc": "UC18",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Từ màn xe vào chuyển xe ra rồi quay về xe vào",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-in",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_101_ChuyenCheckInCheckOut",
+    "guid": "1cefa86f-ed73-519e-b61f-886a9f868a2d",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+    "uc": "UC18",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Lọc thẻ bằng UID QA không tồn tại, không chọn nhầm thẻ hoặc tạo phiên",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-in",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, GEN-14; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "GEN-14"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_102_UidKhongTonTaiKhongTaoPhien",
+    "guid": "5bbeba9c-450f-5752-86da-2cb685be4b17",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC18",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC18: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-in",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/Checklist/TC_UC18_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "0bb66fe2-02f6-57d8-befb-c78dae841576",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC18_API_017_VangLaiGhiNhanAnhVaoVaRa",
+    "uc": "UC18",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Ghi nhận xe vãng lai vào, ra và ảnh của từng sự kiện",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-21-01, AC-22-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo thẻ vãng lai QA, quét vào với ảnh QA.",
+      "Quét xe ra, hoàn tất khoản thu thử rồi đọc kết quả.",
+      "Đọc lại thẻ sau khi xe ra."
+    ],
+    "expectedResults": [
+      "Một phiên OPEN và sự kiện CHECK_IN có ảnh gắn đúng phiên.",
+      "Phiên CLOSED, sự kiện CHECK_OUT có ảnh và cùng ID phiên.",
+      "Thẻ vãng lai trở về AVAILABLE."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_017_VangLaiGhiNhanAnhVaoVaRa",
+    "guid": "572625cc-a5da-4842-9112-7c929b47ec00"
+  },
+  {
+    "id": "TC_UC18_API_018_TuChoiBaiDayVaOChuyenTrangThai",
+    "uc": "UC18",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Xe vào bị từ chối khi hết suất hoặc ô đã thay đổi trạng thái",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-21-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi QA với khu một suất và khu một ô, rồi ghi nhận xe đầu tiên vào khu sức chứa.",
+      "Thử ghi nhận xe khác vào khu đã đủ suất.",
+      "Giữ ô cho xe QA rồi chuyển ô đó sang bảo trì trước khi xác nhận."
+    ],
+    "expectedResults": [
+      "Khu sức chứa có một lượt mở chiếm suất duy nhất.",
+      "API báo hết suất và không tạo thêm lượt mở.",
+      "API từ chối ô không còn hợp lệ và không mở lượt gửi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_018_TuChoiBaiDayVaOChuyenTrangThai",
+    "guid": "66d3e55a-e2bf-4c16-8c45-40082461fdba"
+  },
+  {
+    "id": "TC_UC18_API_019_QuyenNgoaiLeBienSoTheoVaiTroQa",
+    "uc": "UC18",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Chỉ vai trò có quyền ngoại lệ được xác nhận biển số",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-21-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo bãi và ca QA rồi cấp quyền xác nhận định dạng, ngoại lệ đối chiếu cho một trong hai nhân viên.",
+      "Gửi biển số chưa nhận dạng qua tài khoản thiếu quyền, sau đó gửi yêu cầu xác nhận và bỏ qua đối chiếu.",
+      "Dùng tài khoản được cấp quyền xác nhận biển số rồi đọc sự kiện xe vào."
+    ],
+    "expectedResults": [
+      "Hai nhân viên có cùng phạm vi vận hành. Chỉ một người có hai quyền xử lý biển số.",
+      "Dữ liệu chưa xác nhận nhận 400. Các yêu cầu đặc quyền nhận 403. Không phát sinh phiên xe vào.",
+      "Phiên đúng bãi và ghi người xác nhận, thời điểm, trạng thái cần rà soát cùng lý do QA."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/API/TC_UC18_API_019_QuyenNgoaiLeBienSoTheoVaiTroQa",
+    "guid": "3fc4182e-d1a8-43a6-a5b0-c02dabe269bf"
+  },
+  {
+    "id": "TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen",
+    "uc": "UC18",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Nhân viên xác nhận biển số OCR theo quyền trong cùng ca",
+    "role": "employee",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-21-04",
+    "preconditions": [
+      "Katalon chạy Chrome với profile local. Môi trường local có dịch vụ OCR và hai nhân viên QA dùng được.",
+      "Ảnh mặc định là xemay775.jpg từ bộ dữ liệu local. Có thể đặt biến QA_OCR_IMAGE để trỏ đến một bản thử khác."
+    ],
+    "testSteps": [
+      "Tạo bãi, làn, thẻ và ca QA chung. Gán quyền rà soát cho một trong hai nhân viên và nạp ảnh xemay775.jpg vào camera thử.",
+      "Đăng nhập bằng nhân viên thiếu quyền. Chờ OCR đọc biển số từ xemay775.jpg, sửa thành biển số QA cần rà soát và xác nhận check-in.",
+      "Mở phiên trình duyệt riêng bằng nhân viên có quyền. Lặp lại với ảnh xemay775.jpg, thẻ, làn và biển số của nhánh trước.",
+      "Đọc lại phiên và nhật ký xe vào."
+    ],
+    "expectedResults": [
+      "Ca mở, hai nhân viên cùng phạm vi làn xe và chỉ một người có quyền rà soát định dạng.",
+      "Giao diện báo không có quyền. Không có phiên xe vào cho biển số thử.",
+      "Giao diện báo check-in thành công.",
+      "Chỉ có một sự kiện đúng bãi, đúng nhân viên có quyền, có thời điểm, lý do và đủ ba ảnh."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC18_GhiNhanXeVao/WebUI/TC_UC18_UI_004_XacNhanBienSoOcrTheoQuyen",
+    "guid": "6cc75a40-d5bf-42aa-b318-07e545cc710a"
   }
 ]

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chặn đổi biển số của xe QA có phiên mở</description>
+   <name>TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo</name>
+   <tag>uc13,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9961460-e5c6-4c05-bf44-7d107b42530e</testCaseGuid>
+</TestCaseEntity>

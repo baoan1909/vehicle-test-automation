@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mật khẩu được che và Tab chuyển từ họ tên sang username | Checklist Excel: SEC-21, GUI-13; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC01_UI_102_MatKhauVaBanPhim</name>
+   <tag>webui,checklist,uc01</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f614de0-a601-5309-a90b-eb8361faf8aa</testCaseGuid>
+</TestCaseEntity>

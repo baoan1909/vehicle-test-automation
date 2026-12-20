@@ -1,0 +1,1182 @@
+{
+  "TC_UC02_API_001_PhienDangNhap_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.roleCode khớp Test Data.",
+      "expected": "Giá trị data.roleCode khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.accountStatus khớp Test Data.",
+      "expected": "Giá trị data.accountStatus khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.accessState khớp Test Data.",
+      "expected": "Giá trị data.accessState khớp Test Data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.accountId.",
+      "expected": "Có trường data.accountId."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.permissionCodes.",
+      "expected": "Có trường data.permissionCodes."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    }
+  ],
+  "TC_UC02_API_002_PhienDangNhap_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.roleCode khớp Test Data.",
+      "expected": "Giá trị data.roleCode khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.accountStatus khớp Test Data.",
+      "expected": "Giá trị data.accountStatus khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.accessState khớp Test Data.",
+      "expected": "Giá trị data.accessState khớp Test Data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.accountId.",
+      "expected": "Có trường data.accountId."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.permissionCodes.",
+      "expected": "Có trường data.permissionCodes."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    }
+  ],
+  "TC_UC02_API_003_PhienDangNhap_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.roleCode khớp Test Data.",
+      "expected": "Giá trị data.roleCode khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.accountStatus khớp Test Data.",
+      "expected": "Giá trị data.accountStatus khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.accessState khớp Test Data.",
+      "expected": "Giá trị data.accessState khớp Test Data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.accountId.",
+      "expected": "Có trường data.accountId."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.permissionCodes.",
+      "expected": "Có trường data.permissionCodes."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    }
+  ],
+  "TC_UC02_API_004_PhienDangNhap_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.roleCode khớp Test Data.",
+      "expected": "Giá trị data.roleCode khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.accountStatus khớp Test Data.",
+      "expected": "Giá trị data.accountStatus khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.accessState khớp Test Data.",
+      "expected": "Giá trị data.accessState khớp Test Data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.accountId.",
+      "expected": "Có trường data.accountId."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.permissionCodes.",
+      "expected": "Có trường data.permissionCodes."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    }
+  ],
+  "TC_UC02_API_005_PhienDangNhap_system_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận giá trị data.roleCode khớp Test Data.",
+      "expected": "Giá trị data.roleCode khớp Test Data."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận giá trị data.accountStatus khớp Test Data.",
+      "expected": "Giá trị data.accountStatus khớp Test Data."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận giá trị data.accessState khớp Test Data.",
+      "expected": "Giá trị data.accessState khớp Test Data."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.accountId.",
+      "expected": "Có trường data.accountId."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận có trường data.permissionCodes.",
+      "expected": "Có trường data.permissionCodes."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận có trường data.roleId.",
+      "expected": "Có trường data.roleId."
+    }
+  ],
+  "TC_UC02_API_006_TuChoiPhienChuaXacThuc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC02_API_007_TuChoiTokenKhongHopLe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC02_UI_001_DangNhapThanhCong": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận phiên đăng nhập chuyển đến portal của đúng vai trò.",
+      "expected": "Phiên đăng nhập chuyển đến portal của đúng vai trò."
+    },
+    {
+      "number": 10,
+      "details": "Đọc access token của phiên trình duyệt.",
+      "expected": "Đọc được access token không rỗng từ phiên đăng nhập."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận phiên trình duyệt có access token không rỗng.",
+      "expected": "Phiên trình duyệt có access token không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận envelope phải có timestamp.",
+      "expected": "Envelope phải có timestamp."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường data.roleCode trong response.",
+      "expected": "data.roleCode = CUSTOMER."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường data.accessState trong response.",
+      "expected": "data.accessState = ACTIVE."
+    }
+  ],
+  "TC_UC02_UI_002_DangNhapNhanVien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò employee từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò employee; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò employee vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò employee.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận phiên đăng nhập chuyển đến portal của đúng vai trò.",
+      "expected": "Phiên đăng nhập chuyển đến portal của đúng vai trò."
+    },
+    {
+      "number": 10,
+      "details": "Đọc access token của phiên trình duyệt.",
+      "expected": "Đọc được access token không rỗng từ phiên đăng nhập."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận phiên trình duyệt có access token không rỗng.",
+      "expected": "Phiên trình duyệt có access token không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận envelope phải có timestamp.",
+      "expected": "Envelope phải có timestamp."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường data.roleCode trong response.",
+      "expected": "data.roleCode = EMPLOYEE."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường data.accessState trong response.",
+      "expected": "data.accessState = ACTIVE."
+    }
+  ],
+  "TC_UC02_UI_003_DangNhapQuanLyBai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận phiên đăng nhập chuyển đến portal của đúng vai trò.",
+      "expected": "Phiên đăng nhập chuyển đến portal của đúng vai trò."
+    },
+    {
+      "number": 10,
+      "details": "Đọc access token của phiên trình duyệt.",
+      "expected": "Đọc được access token không rỗng từ phiên đăng nhập."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận phiên trình duyệt có access token không rỗng.",
+      "expected": "Phiên trình duyệt có access token không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận envelope phải có timestamp.",
+      "expected": "Envelope phải có timestamp."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường data.roleCode trong response.",
+      "expected": "data.roleCode = PARKING_MANAGER."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường data.accessState trong response.",
+      "expected": "data.accessState = ACTIVE."
+    }
+  ],
+  "TC_UC02_UI_004_DangNhapQuanTriDoiTac": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận phiên đăng nhập chuyển đến portal của đúng vai trò.",
+      "expected": "Phiên đăng nhập chuyển đến portal của đúng vai trò."
+    },
+    {
+      "number": 10,
+      "details": "Đọc access token của phiên trình duyệt.",
+      "expected": "Đọc được access token không rỗng từ phiên đăng nhập."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận phiên trình duyệt có access token không rỗng.",
+      "expected": "Phiên trình duyệt có access token không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận envelope phải có timestamp.",
+      "expected": "Envelope phải có timestamp."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường data.roleCode trong response.",
+      "expected": "data.roleCode = PARTNER_ADMIN."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường data.accessState trong response.",
+      "expected": "data.accessState = ACTIVE."
+    }
+  ],
+  "TC_UC02_UI_005_DangNhapQuanTriHeThong": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận phiên đăng nhập chuyển đến portal của đúng vai trò.",
+      "expected": "Phiên đăng nhập chuyển đến portal của đúng vai trò."
+    },
+    {
+      "number": 10,
+      "details": "Đọc access token của phiên trình duyệt.",
+      "expected": "Đọc được access token không rỗng từ phiên đăng nhập."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận phiên trình duyệt có access token không rỗng.",
+      "expected": "Phiên trình duyệt có access token không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request GET /iam/accounts/current-access cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /iam/accounts/current-access và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 13,
+      "details": "Gửi GET /iam/accounts/current-access.",
+      "expected": "Nhận được response từ GET /iam/accounts/current-access."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận envelope phải có timestamp.",
+      "expected": "Envelope phải có timestamp."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường data.roleCode trong response.",
+      "expected": "data.roleCode = SYSTEM_ADMIN."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra trường data.accessState trong response.",
+      "expected": "data.accessState = ACTIVE."
+    }
+  ],
+  "TC_UC02_UI_006_DangNhapSaiThongTin": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 4,
+      "details": "Nhập qa_nonexistent_' + context.unique.toString() vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra thông báo lỗi xác thực hiển thị trên trang.",
+      "expected": "Phần tử thông báo lỗi xác thực hiển thị."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra trang hiển thị “Email hoặc mật khẩu không đúng.”.",
+      "expected": "Hiển thị “Email hoặc mật khẩu không đúng.”."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận đăng nhập sai không tạo phiên ứng dụng.",
+      "expected": "Đăng nhập sai không tạo phiên ứng dụng."
+    }
+  ],
+  "TC_UC02_UI_007_BaoVeTrangQuanTri": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /admin/account.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/account."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra Email đăng nhập hiển thị trên trang.",
+      "expected": "Phần tử Email đăng nhập hiển thị."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận khách chưa đăng nhập phải về Keycloak.",
+      "expected": "Khách chưa đăng nhập phải về Keycloak."
+    }
+  ],
+  "TC_UC02_UI_101_MatKhauKhongLuuCookie": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /login.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đăng nhập” trên trang.",
+      "expected": "Nội dung “Đăng nhập” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra hiển thị #password.",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra type của #password.",
+      "expected": "type = 'password'."
+    },
+    {
+      "number": 8,
+      "details": "Nhập 'Qa!OnlyBrowser123' vào #password.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra cookie đọc được từ trang không chứa mật khẩu vừa nhập.",
+      "expected": "Đạt điều kiện: Kiểm tra cookie đọc được từ trang không chứa mật khẩu vừa nhập."
+    }
+  ],
+  "TC_UC02_UI_102_TruyCapSauLamMoi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/account.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản” trên trang.",
+      "expected": "Nội dung “Danh sách tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Danh sách tài khoản”.",
+      "expected": "Hiển thị “Danh sách tài khoản”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra URL sau thao tác.",
+      "expected": "Đường dẫn = /admin/account."
+    }
+  ],
+  "TC_UC02_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/profile.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Xóa tài khoản” trên trang.",
+      "expected": "Nội dung “Xóa tài khoản” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Xóa tài khoản”, không lộ stack trace."
+    }
+  ],
+  "TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet": [
+    {
+      "number": 1,
+      "details": "Đọc phiên của khách QA chưa có hồ sơ.",
+      "expected": "Tài khoản yêu cầu hoàn tất hồ sơ trước khi dùng nghiệp vụ."
+    },
+    {
+      "number": 2,
+      "details": "Mở danh sách xe bằng phiên của khách chưa có hồ sơ.",
+      "expected": "HTTP 403 và không trả dữ liệu phương tiện."
+    },
+    {
+      "number": 3,
+      "details": "Đọc hồ sơ khách QA đã gửi và đang chờ phê duyệt.",
+      "expected": "Hồ sơ của chính khách ở trạng thái PENDING."
+    },
+    {
+      "number": 4,
+      "details": "Mở danh sách xe bằng phiên của khách đang chờ duyệt.",
+      "expected": "HTTP 403 và không trả dữ liệu phương tiện."
+    }
+  ],
+  "TC_UC02_UI_008_KhachChuaHoanTatHoSo": [
+    {
+      "number": 1,
+      "details": "Mở Chrome desktop và trang đăng nhập local.",
+      "expected": "Form đăng nhập local hiển thị."
+    },
+    {
+      "number": 2,
+      "details": "Đăng nhập bằng tài khoản khách QA chưa hoàn tất hồ sơ.",
+      "expected": "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+      "expected": "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé."
+    },
+    {
+      "number": 4,
+      "details": "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.",
+      "expected": "Hồ sơ tiếp tục hiển thị đúng trạng thái: Cần hoàn tất hồ sơ."
+    }
+  ],
+  "TC_UC02_UI_009_KhachDangChoDuyet": [
+    {
+      "number": 1,
+      "details": "Mở Chrome desktop và trang đăng nhập local.",
+      "expected": "Form đăng nhập local hiển thị."
+    },
+    {
+      "number": 2,
+      "details": "Đăng nhập bằng tài khoản khách QA đang chờ duyệt.",
+      "expected": "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+      "expected": "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé."
+    },
+    {
+      "number": 4,
+      "details": "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé.",
+      "expected": "Hồ sơ tiếp tục hiển thị đúng trạng thái: Hồ sơ đang chờ duyệt."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm và xóa tìm kiếm role, giữ thao tác ở chế độ đọc | Checklist Excel: FIL-01, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc</name>
+   <tag>webui,checklist,uc04</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1f3b78a7-9599-5261-8ba4-ee6db4144603</testCaseGuid>
+</TestCaseEntity>

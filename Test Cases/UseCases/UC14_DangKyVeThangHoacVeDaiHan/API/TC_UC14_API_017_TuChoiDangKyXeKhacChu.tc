@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối đăng ký vé bằng xe thuộc khách QA khác</description>
+   <name>TC_UC14_API_017_TuChoiDangKyXeKhacChu</name>
+   <tag>uc14,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c772d1c0-4aa5-5276-a43c-a34c8f0b1ac5</testCaseGuid>
+</TestCaseEntity>

@@ -468,5 +468,76 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/TC_UC01_UI_005_ChuaDongYDieuKhoan",
     "guid": "9efec00e-d7ba-5141-bff1-1a1ba60f48ff"
+  },
+  {
+    "id": "TC_UC01_UI_101_SuaEmailGiuDuLieu",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Sửa email sai sau validation, giữ nguyên họ tên và username",
+    "role": "anonymous",
+    "route": "/register",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-02, GUI-10, GEN-14, MAI-02; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-02",
+      "GUI-10",
+      "GEN-14",
+      "MAI-02"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_101_SuaEmailGiuDuLieu",
+    "guid": "4b4e0e16-91a6-5b59-b79c-d1f933582392",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC01_UI_102_MatKhauVaBanPhim",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mật khẩu được che và Tab chuyển từ họ tên sang username",
+    "role": "anonymous",
+    "route": "/register",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-21, GUI-13; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-21",
+      "GUI-13"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_102_MatKhauVaBanPhim",
+    "guid": "0f614de0-a601-5309-a90b-eb8361faf8aa",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC01",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC01: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "anonymous",
+    "route": "/register",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC01_DangKyTaiKhoanKhachHang/WebUI/Checklist/TC_UC01_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "32d73185-af9e-50c2-829b-a20dc8173871",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
   }
 ]

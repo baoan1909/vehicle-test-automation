@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đi đến danh sách vé bằng UI, tải lại và kiểm tra lịch sử đăng ký | Checklist Excel: GEN-28, GUI-21, SEC-25; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC16_UI_102_TaiLaiVeGiuTrang</name>
+   <tag>webui,checklist,uc16</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5b641a73-0605-5498-a4ed-8805994a8a75</testCaseGuid>
+</TestCaseEntity>

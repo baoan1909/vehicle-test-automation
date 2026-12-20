@@ -602,7 +602,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -638,7 +638,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -673,7 +673,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -706,7 +706,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -722,5 +722,139 @@
     "texts": [
       "Phiên gửi xe"
     ]
+  },
+  {
+    "id": "TC_UC20_UI_101_TimLichSuVaXoaLoc",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm lịch sử không khớp rồi Xóa lọc để phục hồi",
+    "role": "customer",
+    "route": "/customer/parking-history",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, GEN-11; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "GEN-11"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_101_TimLichSuVaXoaLoc",
+    "guid": "881a68e4-5b75-5943-bcc9-79a76ea042b5",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm lịch sử bằng dấu nháy, kiểm tra không lộ stack trace",
+    "role": "customer",
+    "route": "/customer/parking-history",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-01, SEC-03, FIL-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-01",
+      "SEC-03",
+      "FIL-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_102_TimLichSuKyTuDacBiet",
+    "guid": "0f3e31cb-d087-5eb8-97e0-bf594c127df4",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC20: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/parking-history",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/Checklist/TC_UC20_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "222e38e5-87f4-50d4-b3f3-031622bf23e7",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi",
+    "uc": "UC20",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Lịch sử gửi xe trả đúng phạm vi của hai khách QA",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-08-01 và danh sách lịch sử cá nhân của CoParking.",
+    "preconditions": [
+      "Khởi tạo AcceptanceCustomers. Hai vé QA còn hiệu lực và bãi có làn IN, OUT hoạt động."
+    ],
+    "testSteps": [
+      "Đọc lại vé và xe đang hoạt động của hai khách QA.",
+      "Ghi nhận xe vào rồi ra theo vé của từng khách QA.",
+      "Đọc lịch sử mới của mỗi khách theo chính biển số của mình.",
+      "Tìm biển số của khách còn lại bằng phiên của từng tài khoản."
+    ],
+    "expectedResults": [
+      "Hai tài khoản sở hữu hai vé và hai biển số khác nhau.",
+      "Có hai phiên khác nhau đã kết thúc.",
+      "Mỗi tài khoản tìm được đúng phiên CLOSED của mình.",
+      "Cả hai API trả danh sách rỗng khi tìm xe khác chủ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/API/TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi",
+    "guid": "97ae3d19-cdbb-57c4-9810-f0593121e4b4"
+  },
+  {
+    "id": "TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe",
+    "uc": "UC20",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Hai khách QA lọc và đọc lịch sử gửi xe của riêng mình",
+    "role": "customer",
+    "basis": "AC-08-01",
+    "priority": "P1",
+    "category": "acceptance",
+    "preconditions": [
+      "Frontend, backend, Keycloak local và hai khách QA đã duyệt.",
+      "Ca tự mở và đóng hai phiên gửi xe trên xe QA."
+    ],
+    "testSteps": [
+      "Tạo và đóng một phiên gửi xe riêng cho từng khách QA.",
+      "Đăng nhập khách QA thứ nhất và mở Lịch sử gửi xe ở độ rộng desktop.",
+      "Nhập biển số của khách thứ nhất vào ô tìm kiếm.",
+      "Thay từ khóa bằng biển số của khách thứ hai.",
+      "Đăng nhập khách QA thứ hai bằng phiên Chrome mới và mở Lịch sử gửi xe.",
+      "Nhập biển số của khách thứ hai.",
+      "Thay từ khóa bằng biển số của khách thứ nhất."
+    ],
+    "expectedResults": [
+      "Hai khách có biển số khác nhau, mỗi biển số phát sinh một phiên QA đã đóng.",
+      "Form lọc lịch sử xuất hiện khi đăng nhập thành công.",
+      "Có phiên ứng với biển số đã nhập và trạng thái Đã hoàn tất.",
+      "Danh sách báo chưa có phiên phù hợp.",
+      "Form lọc xuất hiện với phiên đăng nhập của khách thứ hai.",
+      "Có phiên thuộc khách thứ hai và trạng thái Đã hoàn tất.",
+      "Danh sách báo chưa có phiên phù hợp."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC20_TraCuuPhienVaLichSuGuiXe/WebUI/TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe",
+    "guid": "32c435a8-4e76-4bb5-94e4-bd42eed30c0b"
   }
 ]

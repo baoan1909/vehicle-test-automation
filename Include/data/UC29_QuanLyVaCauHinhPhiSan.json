@@ -764,7 +764,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -800,7 +800,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -845,7 +845,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -860,5 +860,79 @@
     "route": "/admin/platform-fees",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC29_UI_101_MucTranAmVaVuot100",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Nhập mức trần -1 và 100.0001, nút Lưu phải bị khóa rồi hủy",
+    "role": "system_admin",
+    "route": "/admin/platform-fees",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-13, GEN-26, GEN-27, WIN-09; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-13",
+      "GEN-26",
+      "GEN-27",
+      "WIN-09"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_101_MucTranAmVaVuot100",
+    "guid": "29b57dd2-f0e9-5add-8e70-d8f0184a85b2",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Giá trị biên 0 và 100 được nhận trên form, hủy giữ cấu hình gốc",
+    "role": "system_admin",
+    "route": "/admin/platform-fees",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-13, GEN-27, WIN-09, DAB-09; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-13",
+      "GEN-27",
+      "WIN-09",
+      "DAB-09"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_102_MucTranBien0Va100KhongLuu",
+    "guid": "6d12a417-3fe2-5c48-a8bb-5cf30773ab2d",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC29",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC29: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "system_admin",
+    "route": "/admin/platform-fees",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC29_QuanLyVaCauHinhPhiSan/WebUI/Checklist/TC_UC29_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "83c1bd08-69b0-504e-8ebb-78849735e595",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
   }
 ]

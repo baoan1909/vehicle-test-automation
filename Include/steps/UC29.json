@@ -1,0 +1,1526 @@
+{
+  "TC_UC29_API_001_DocCauHinh": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.maxPartnerTotalRate.",
+      "expected": "Có trường data.maxPartnerTotalRate."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.version.",
+      "expected": "Có trường data.version."
+    }
+  ],
+  "TC_UC29_API_002_DanhSachPhanTrang": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees?size=5&page=0 cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees?size=5&page=0 và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees?size=5&page=0.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees?size=5&page=0."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.items.",
+      "expected": "Có trường data.items."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.page.",
+      "expected": "Có trường data.page."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận có trường data.size.",
+      "expected": "Có trường data.size."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận có trường data.totalElements.",
+      "expected": "Có trường data.totalElements."
+    }
+  ],
+  "TC_UC29_API_003_ChanDoc_anonymous": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_004_ChanDoc_customer": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_005_ChanDoc_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_006_ChanDoc_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_007_ChanDoc_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_008_ChanPartnerGhi": [
+    {
+      "number": 1,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò partner_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_009_ThieuVersion": [
+    {
+      "number": 1,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_010_CapAm": [
+    {
+      "number": 1,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_011_CapQuaMot": [
+    {
+      "number": 1,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_012_PreviewTienAm": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/admin/platform-fees/preview cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/preview và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/admin/platform-fees/preview.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/preview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_013_PreviewThieuLoaiGD": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/admin/platform-fees/preview cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/preview và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/admin/platform-fees/preview.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/preview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_014_PreviewKhongGhiTien": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/admin/platform-fees/preview cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/preview và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/admin/platform-fees/preview.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/preview."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là object.",
+      "expected": "Trường data của response là object."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận có trường data.configurationFound.",
+      "expected": "Có trường data.configurationFound."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận có trường data.totalFeeAmount.",
+      "expected": "Có trường data.totalFeeAmount."
+    }
+  ],
+  "TC_UC29_API_015_FeeKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees/${uuid} cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees/${uuid} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees/${uuid}.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_016_MaPhiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/admin/platform-fees cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_017_ChargedToSai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/admin/platform-fees cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC29_API_018_DraftSuaVaLuuTru": [
+    {
+      "number": 1,
+      "details": "Tạo cấu hình phí sàn QA.",
+      "expected": "Tạo cấu hình phí sàn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request PUT /billing/admin/platform-fees/{v.id} cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/{v.id} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi PUT /billing/admin/platform-fees/{v.id}.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/{v.id}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request POST /billing/admin/platform-fees cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi POST /billing/admin/platform-fees.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request DELETE /billing/admin/platform-fees/{v.id} cho vai trò system_admin.",
+      "expected": "Request dùng DELETE, endpoint /billing/admin/platform-fees/{v.id} và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 13,
+      "details": "Gửi DELETE /billing/admin/platform-fees/{v.id}.",
+      "expected": "Nhận được response từ DELETE /billing/admin/platform-fees/{v.id}."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Tạo request PATCH /billing/admin/platform-fees/{v.id}/activate cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /billing/admin/platform-fees/{v.id}/activate và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 18,
+      "details": "Gửi PATCH /billing/admin/platform-fees/{v.id}/activate.",
+      "expected": "Nhận được response từ PATCH /billing/admin/platform-fees/{v.id}/activate."
+    },
+    {
+      "number": 19,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 20,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 21,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 22,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC29_API_019_VersionTuongLaiKhongAnhHuongHienTai": [
+    {
+      "number": 1,
+      "details": "Tạo cấu hình phí sàn QA.",
+      "expected": "Tạo cấu hình phí sàn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo phiên bản phí sàn QA.",
+      "expected": "Tạo phiên bản phí sàn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Tạo request PATCH /billing/admin/platform-fees/{v.id}/versions/{ver.platformFeeRuleVersionId}/activate cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /billing/admin/platform-fees/{v.id}/versions/{ver.platformFeeRuleVersionId}/activate và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 4,
+      "details": "Gửi PATCH /billing/admin/platform-fees/{v.id}/versions/{ver.platformFeeRuleVersionId}/activate.",
+      "expected": "Nhận được response từ PATCH /billing/admin/platform-fees/{v.id}/versions/{ver.platformFeeRuleVersionId}/activate."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request PATCH /billing/admin/platform-fees/{v.id}/activate cho vai trò system_admin.",
+      "expected": "Request dùng PATCH, endpoint /billing/admin/platform-fees/{v.id}/activate và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 9,
+      "details": "Gửi PATCH /billing/admin/platform-fees/{v.id}/activate.",
+      "expected": "Nhận được response từ PATCH /billing/admin/platform-fees/{v.id}/activate."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Tạo request POST /billing/admin/platform-fees/preview cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/preview và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 14,
+      "details": "Gửi POST /billing/admin/platform-fees/preview.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/preview."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 17,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận a future fee must not affect transactions today.",
+      "expected": "A future fee must not affect transactions today."
+    }
+  ],
+  "TC_UC29_API_020_BienTyLeVaKyHieuLuc": [
+    {
+      "number": 1,
+      "details": "Tạo cấu hình phí sàn QA.",
+      "expected": "Tạo cấu hình phí sàn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /billing/admin/platform-fees/{v.id}/versions cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/{v.id}/versions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /billing/admin/platform-fees/{v.id}/versions.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/{v.id}/versions."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request POST /billing/admin/platform-fees/{v.id}/versions cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/{v.id}/versions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi POST /billing/admin/platform-fees/{v.id}/versions.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/{v.id}/versions."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request POST /billing/admin/platform-fees/{v.id}/versions cho vai trò system_admin.",
+      "expected": "Request dùng POST, endpoint /billing/admin/platform-fees/{v.id}/versions và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 13,
+      "details": "Gửi POST /billing/admin/platform-fees/{v.id}/versions.",
+      "expected": "Nhận được response từ POST /billing/admin/platform-fees/{v.id}/versions."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC29_API_021_CauHinhVaVersionCanhTranh": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng GET, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ GET /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 7,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận same-value update must preserve the cap and advance optimistic version.",
+      "expected": "Same-value update must preserve the cap and advance optimistic version."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request PUT /billing/admin/platform-fees/configuration cho vai trò system_admin.",
+      "expected": "Request dùng PUT, endpoint /billing/admin/platform-fees/configuration và thông tin xác thực của vai trò system_admin."
+    },
+    {
+      "number": 13,
+      "details": "Gửi PUT /billing/admin/platform-fees/configuration.",
+      "expected": "Nhận được response từ PUT /billing/admin/platform-fees/configuration."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC29_UI_001_QuanLyPhiSan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/platform-fees.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/platform-fees."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/platform-fees.",
+      "expected": "URL hiện tại có path /admin/platform-fees."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Quản lý phí sàn”.",
+      "expected": "Hiển thị “Quản lý phí sàn”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Tìm theo mã hoặc tên phí hiển thị trên trang.",
+      "expected": "Phần tử Tìm theo mã hoặc tên phí hiển thị."
+    }
+  ],
+  "TC_UC29_UI_002_MoCauHinhPhi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò system_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò system_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò system_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò system_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/platform-fees.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/platform-fees."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/platform-fees.",
+      "expected": "URL hiện tại có path /admin/platform-fees."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Quản lý phí sàn”.",
+      "expected": "Hiển thị “Quản lý phí sàn”."
+    },
+    {
+      "number": 13,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 14,
+      "details": "Nhấn nút Chỉnh sửa giới hạn phí sàn.",
+      "expected": "Thao tác nhấn nút Chỉnh sửa giới hạn phí sàn được thực hiện thành công."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trang hiển thị “Cấu hình giới hạn phí sàn”.",
+      "expected": "Hiển thị “Cấu hình giới hạn phí sàn”."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra Ví dụ: 30 hiển thị trên trang.",
+      "expected": "Phần tử Ví dụ: 30 hiển thị."
+    }
+  ],
+  "TC_UC29_UI_003_ChanPartner": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò partner_admin từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò partner_admin; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò partner_admin vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò partner_admin.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/platform-fees.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/platform-fees."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận không truy cập được route nằm ngoài quyền tài khoản.",
+      "expected": "Không truy cập được route nằm ngoài quyền tài khoản."
+    }
+  ],
+  "TC_UC29_UI_101_MucTranAmVaVuot100": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/platform-fees.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý phí sàn” trên trang.",
+      "expected": "Nội dung “Quản lý phí sàn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn button[aria-label=\"Chỉnh sửa giới hạn phí sàn\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Cấu hình giới hạn phí sàn”.",
+      "expected": "Hiển thị “Cấu hình giới hạn phí sàn”."
+    },
+    {
+      "number": 12,
+      "details": "Nhập '-1' vào input[aria-describedby=\"platform-fee-limit-help\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trạng thái nút //button[normalize-space(.)='Lưu mức trần'].",
+      "expected": "Nút bị khóa với dữ liệu không hợp lệ."
+    },
+    {
+      "number": 14,
+      "details": "Nhập '100.0001' vào input[aria-describedby=\"platform-fee-limit-help\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trạng thái nút //button[normalize-space(.)='Lưu mức trần'].",
+      "expected": "Nút bị khóa với dữ liệu không hợp lệ."
+    },
+    {
+      "number": 16,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC29_UI_102_MucTranBien0Va100KhongLuu": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/platform-fees.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý phí sàn” trên trang.",
+      "expected": "Nội dung “Quản lý phí sàn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn button[aria-label=\"Chỉnh sửa giới hạn phí sàn\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Cấu hình giới hạn phí sàn”.",
+      "expected": "Hiển thị “Cấu hình giới hạn phí sàn”."
+    },
+    {
+      "number": 12,
+      "details": "Ghi nhận giá trị trước thay đổi.",
+      "expected": "Lưu giá trị để đối chiếu việc hoàn tác."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '0' vào input[aria-describedby=\"platform-fee-limit-help\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trạng thái nút //button[normalize-space(.)='Lưu mức trần'].",
+      "expected": "Nút được phép thao tác trên form, chưa gửi thay đổi."
+    },
+    {
+      "number": 15,
+      "details": "Nhập '100' vào input[aria-describedby=\"platform-fee-limit-help\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra trạng thái nút //button[normalize-space(.)='Lưu mức trần'].",
+      "expected": "Nút được phép thao tác trên form, chưa gửi thay đổi."
+    },
+    {
+      "number": 17,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 18,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 19,
+      "details": "Nhấn button[aria-label=\"Chỉnh sửa giới hạn phí sàn\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 20,
+      "details": "Đối chiếu dữ liệu sau quay lại với trước thay đổi.",
+      "expected": "Dữ liệu bằng giá trị đã ghi nhận, không lưu bản nháp."
+    },
+    {
+      "number": 21,
+      "details": "Nhấn “Hủy”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 22,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    }
+  ],
+  "TC_UC29_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò system_admin.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò system_admin.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/platform-fees.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý phí sàn” trên trang.",
+      "expected": "Nội dung “Quản lý phí sàn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Quản lý phí sàn”, không lộ stack trace."
+    }
+  ]
+}

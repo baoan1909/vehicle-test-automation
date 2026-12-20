@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Ví thiếu số dư giữ nguyên hóa đơn và số dư khách QA
+API loopback.
+Ví của khách QA hoạt động, số dư dưới 10.000 VND và tài khoản đối tác được phép tạo hóa đơn QA.
+1. Đọc số dư của khách QA, sau đó lập hóa đơn QA chưa thanh toán 10.000 VND. Số dư nhỏ hơn số tiền trên hóa đơn QA.
+2. Thử thanh toán hóa đơn QA bằng ví qua API chính thức. HTTP 400 và lỗi thiếu số dư ví.
+3. Đọc lại ví, hóa đơn và danh sách giao dịch của hóa đơn. Ví giữ nguyên số dư, hóa đơn vẫn UNPAID và không có khoản thanh toán thành công.</description>
+   <name>TC_UC23_API_015_ViKhongDuSoDuGiuHoaDon</name>
+   <tag>uc23,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4e39d8c-be0a-5706-8a94-dec574e1455c</testCaseGuid>
+</TestCaseEntity>

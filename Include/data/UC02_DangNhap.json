@@ -267,5 +267,160 @@
     "route": "/admin/account",
     "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_007_BaoVeTrangQuanTri",
     "guid": "a3aae5a2-6753-579d-a7d1-3c3041b8fd51"
+  },
+  {
+    "id": "TC_UC02_UI_101_MatKhauKhongLuuCookie",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Kiểm tra ô mật khẩu được che và không chứa mật khẩu trong cookie",
+    "role": "anonymous",
+    "route": "/login",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-13, SEC-21; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-13",
+      "SEC-21"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_101_MatKhauKhongLuuCookie",
+    "guid": "90a8d745-192a-55b2-9655-18b4a59dfadf",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC02_UI_102_TruyCapSauLamMoi",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Đăng nhập, tải lại trang quản trị và giữ đúng phiên, đúng route",
+    "role": "system_admin",
+    "route": "/admin/account",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-25, SEC-11, GUI-21; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-25",
+      "SEC-11",
+      "GUI-21"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_102_TruyCapSauLamMoi",
+    "guid": "d1591e8c-f844-5eb9-ba4a-7015b27e81ee",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC02: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/profile",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/Checklist/TC_UC02_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "fa8e1509-43bc-5d18-aeff-8760a3c735dc",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet",
+    "uc": "UC02",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Giới hạn nghiệp vụ khi khách chưa hoàn tất hồ sơ hoặc đang chờ duyệt",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-02-03 và hợp đồng ứng dụng.",
+    "preconditions": [
+      "Chạy Prepare-QaPrerequisites với fixture AcceptanceCustomers trên local."
+    ],
+    "testSteps": [
+      "Đọc phiên của khách QA chưa có hồ sơ.",
+      "Mở danh sách xe bằng phiên của khách chưa có hồ sơ.",
+      "Đọc hồ sơ khách QA đã gửi và đang chờ phê duyệt.",
+      "Mở danh sách xe bằng phiên của khách đang chờ duyệt."
+    ],
+    "expectedResults": [
+      "Tài khoản yêu cầu hoàn tất hồ sơ trước khi dùng nghiệp vụ.",
+      "HTTP 403 và không trả dữ liệu phương tiện.",
+      "Hồ sơ của chính khách ở trạng thái PENDING.",
+      "HTTP 403 và không trả dữ liệu phương tiện."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/API/TC_UC02_API_012_GioiHanQuyenHoSoChuaDuyet",
+    "guid": "f02a4001-628a-5f6b-a24c-87480df86f45"
+  },
+  {
+    "id": "TC_UC02_UI_008_KhachChuaHoanTatHoSo",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "nativeAcceptance",
+    "title": "Điều hướng khách QA chưa hoàn tất hồ sơ",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-02-03 và hợp đồng ứng dụng.",
+    "preconditions": [
+      "Chạy Prepare-QaPrerequisites với fixture AcceptanceCustomers trên local."
+    ],
+    "testSteps": [
+      "Mở Chrome desktop và trang đăng nhập local.",
+      "Đăng nhập bằng tài khoản khách QA chưa hoàn tất hồ sơ.",
+      "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+      "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé."
+    ],
+    "expectedResults": [
+      "Form đăng nhập local hiển thị.",
+      "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ.",
+      "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé.",
+      "Hồ sơ tiếp tục hiển thị đúng trạng thái: Cần hoàn tất hồ sơ."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_008_KhachChuaHoanTatHoSo",
+    "guid": "4eede4ae-e7f8-563d-998b-95b834e09799"
+  },
+  {
+    "id": "TC_UC02_UI_009_KhachDangChoDuyet",
+    "uc": "UC02",
+    "type": "UI",
+    "kind": "nativeAcceptance",
+    "title": "Điều hướng khách QA đang chờ duyệt",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-02-03 và hợp đồng ứng dụng.",
+    "preconditions": [
+      "Chạy Prepare-QaPrerequisites với fixture AcceptanceCustomers trên local."
+    ],
+    "testSteps": [
+      "Mở Chrome desktop và trang đăng nhập local.",
+      "Đăng nhập bằng tài khoản khách QA đang chờ duyệt.",
+      "Truy cập trực tiếp màn hình đăng ký vé của khách.",
+      "Mở lại hồ sơ khách QA sau khi bị chặn đăng ký vé."
+    ],
+    "expectedResults": [
+      "Form đăng nhập local hiển thị.",
+      "Ứng dụng mở phiên khách và hiển thị đúng lời nhắc hồ sơ.",
+      "Ứng dụng chuyển về trang chủ và không mở màn hình đăng ký vé.",
+      "Hồ sơ tiếp tục hiển thị đúng trạng thái: Hồ sơ đang chờ duyệt."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC02_DangNhap/WebUI/TC_UC02_UI_009_KhachDangChoDuyet",
+    "guid": "14be2d63-d6a1-54f2-b8ea-942089f866f8"
   }
 ]

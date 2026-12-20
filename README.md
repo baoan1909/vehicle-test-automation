@@ -1,5 +1,8 @@
 # VehicleManagement Automation
 
+> TC **Fail / Not Executed / Suspended / Crashed** tự tạo một báo cáo Word theo mẫu, giữ đúng trạng thái. Xem [cách mở và cấu hình bug report](docs/BUG_REPORTS.md). Pass không tạo báo cáo.
+
+
 > Bộ 521 TC của 30 UC đã dùng từng keyword chuẩn trong Script/Manual. Xem [cách xem, sửa và chạy](docs/NATIVE_KEYWORD_MIGRATION.md) và [chứng cứ kiểm tra](docs/NATIVE_KEYWORD_VERIFICATION.md). Sau khi nhận cập nhật, chọn **Project → Refresh (Ctrl+F5)**. Mở rộng Try/For/If/Finally trong Manual để xem các bước.
 
 
@@ -322,14 +325,14 @@ Thông tin đăng nhập cục bộ, driver Chrome và kết quả riêng nằm 
 
 Xem [hướng dẫn báo cáo theo mẫu](docs/TEMPLATE_REPORT.md) để cấu hình người tạo/duyệt, tìm file hoặc xuất lại kết quả cũ. Có thể xuất lại bằng `tools/Export-TemplateReport.ps1`.
 
-CSV giữ dữ liệu và vị trí hàng/cột; PDF giữ bố cục và màu. Kết quả hiện ở mức toàn TC, chưa suy ra kết quả riêng cho từng thao tác.
+CSV giữ dữ liệu và vị trí hàng/cột; PDF giữ bố cục và màu. Kết quả lượt chạy mới được ghi theo từng step thực; lịch sử thiếu dữ liệu step giữ kết quả tổng hợp.
 <!-- template-report:end -->
 
 ## Bộ UC11 đến UC20
 
 Đã bổ sung 182 TC (153 API/nghiệp vụ và 29 WebUI), phân loại riêng từng UC. Xem [kế hoạch và cách chạy](docs/UC11_UC20_TEST_PLAN.md), [danh mục TC](docs/UC11_UC20_TEST_CASE_CATALOG.md), [đối chiếu nguồn](docs/UC11_UC20_TRACEABILITY.md) và [kết quả kiểm chứng](docs/UC11_UC20_VERIFICATION.md). Mở `Test Suites/UC11_UC20` để chạy toàn bộ hoặc chọn từng UC.
 
-PDF/CSV theo mẫu được xuất tại `Reports/Latest_TemplateReport.*`; báo cáo từng UC ở `Reports/Latest_ByUseCase/UCxx/`. UI tự phục hồi FE local khi mất kết nối, giữ lỗi lần đầu và chỉ retry một lần.
+PDF/CSV theo mẫu được xuất tại `Reports/Latest_TemplateReport.*`; báo cáo từng UC ở `Reports/Latest_ByUseCase/UCxx/`. UI kiểm tra/phục hồi FE ở tiền kiểm TC mới; step không Pass dừng TC hiện tại, suite tiếp tục TC khác.
 
 ## Bộ automation UC21–UC30
 
@@ -340,3 +343,9 @@ PDF/CSV theo mẫu được xuất tại `Reports/Latest_TemplateReport.*`; báo
 - [Kết quả kiểm chứng](docs/UC21_UC30_VERIFICATION.md) · [Phát hiện và giới hạn](docs/UC21_UC30_FINDINGS.md).
 - Báo cáo mẫu: `Reports/Latest_UC21_UC30.pdf`, `.csv` và `Reports/Latest_ByUseCase/UC21/…UC30/`.
 - Các ca thiếu phí sàn/thẻ vật lý/account QA disposable hoặc dịch vụ AI ghi BLOCKED, không biến thành Pass. Xóa account không tác động 5 tài khoản phân quyền đã cung cấp.
+
+### Kết quả theo từng step
+
+Các Script ghi kết quả từng step logic. Step Pass mới chạy tiếp; step khác Pass dừng luồng nghiệp vụ của TC đó, báo cáo không hiển thị các step phía sau; suite tiếp tục TC khác và cleanup vẫn chạy. CSV/PDF giữ layout, mở rộng thành một dòng cho từng step. Xem [docs/STEP_RESULTS.md](docs/STEP_RESULTS.md).
+
+Footer góc trái của PDF không còn tên suite/múi giờ; số trang góc phải vẫn giữ. Mẫu bug report và bộ xuất loại bỏ dòng ghi công getmarker ở footer. Các thay đổi áp dụng cho lần xuất mới; các báo cáo lịch sử thiếu trace không được suy diễn thành kết quả của từng hành động mới.

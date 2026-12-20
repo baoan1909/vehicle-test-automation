@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Nhập truy vấn có dấu nháy và xóa bộ lọc tài khoản | Checklist Excel: SEC-01, SEC-03, FIL-01, FIL-04; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC03_UI_101_BoLocKyTuDacBiet</name>
+   <tag>webui,checklist,uc03</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5766b2d-5bb4-5077-9fb3-bb5e15491eaa</testCaseGuid>
+</TestCaseEntity>

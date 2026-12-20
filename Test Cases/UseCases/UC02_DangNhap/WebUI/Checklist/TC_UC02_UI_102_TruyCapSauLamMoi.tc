@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đăng nhập, tải lại trang quản trị và giữ đúng phiên, đúng route | Checklist Excel: SEC-25, SEC-11, GUI-21; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC02_UI_102_TruyCapSauLamMoi</name>
+   <tag>webui,checklist,uc02</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1591e8c-f844-5eb9-ba4a-7015b27e81ee</testCaseGuid>
+</TestCaseEntity>

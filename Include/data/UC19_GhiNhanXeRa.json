@@ -469,7 +469,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -504,7 +504,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -540,7 +540,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -555,5 +555,180 @@
     "route": "/admin/swipe?mode=check-out",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC19_UI_101_ChuyenCheckOutCheckIn",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Từ màn xe ra chuyển xe vào rồi quay về xe ra",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-out",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_101_ChuyenCheckOutCheckIn",
+    "guid": "48361c67-c6ea-5b6a-b912-d16910f643ad",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC19_UI_102_GhiChuCheckoutUnicode",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Nhập ghi chú Unicode chưa có phiên checkout và không phát sinh thanh toán",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-out",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-14, GUI-06; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-14",
+      "GUI-06"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_102_GhiChuCheckoutUnicode",
+    "guid": "0da7be0f-711c-5a3e-adb8-e2fb8edbda46",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC19: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "employee",
+    "route": "/admin/swipe?mode=check-out",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/Checklist/TC_UC19_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "1eb6c348-b14f-57e2-943d-65422b6170e6",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản employee trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Hóa đơn chờ thanh toán không đóng phiên vãng lai",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-22-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Ghi nhận xe QA vào bãi và chuẩn bị lượt xe ra.",
+      "Đọc tiến độ thanh toán và phiên qua API.",
+      "Đối chiếu trạng thái xe ra sau khi hóa đơn QA có một giao dịch thanh toán thất bại."
+    ],
+    "expectedResults": [
+      "Nhận hóa đơn UNPAID trong khi phiên đang OPEN.",
+      "Phiên còn mở, hóa đơn chưa trả và chưa có sự kiện CHECK_OUT đã thực hiện.",
+      "Hóa đơn vẫn UNPAID, phiên vẫn OPEN, cổng không mở và không ghi sự kiện CHECK_OUT."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_014_HoaDonChuaTraKhongTuDongXeRa",
+    "guid": "2323dabf-cb0c-4870-a88d-17fe7b233fb7"
+  },
+  {
+    "id": "TC_UC19_API_015_TraOThueBaoVaSuKienXeRa",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Hoàn tất xe ra của thuê bao và đối chiếu tài nguyên giữ chỗ",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-22-01",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Ghi nhận xe vào bằng vé thuê bao QA.",
+      "Ghi nhận xe ra từ phiên thuê bao đang mở.",
+      "Đọc lại phiên, vé và ô nếu phiên giữ ô cụ thể."
+    ],
+    "expectedResults": [
+      "Phiên mở đúng vé, đúng xe và chưa có sự kiện xe ra.",
+      "Phiên đóng, có một sự kiện xe ra kèm ảnh.",
+      "Phiên đóng, vé vẫn hoạt động và ô không còn bị chiếm bởi lượt gửi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_015_TraOThueBaoVaSuKienXeRa",
+    "guid": "a6f32668-5fcd-43ea-96c3-7e62cfedf396"
+  },
+  {
+    "id": "TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay",
+    "uc": "UC19",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Đối soát tiền đặt chỗ qua ngày và hoàn tất lượt xe ra sau thanh toán",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-22-01, AC-22-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo đặt chỗ SePay thử, ghi nhận xe vào và đặt mốc thanh toán trước 25 giờ cho dữ liệu QA.",
+      "Chuẩn bị xe ra hai lần rồi đối chiếu phí sau cấn trừ tiền đặt chỗ.",
+      "Ghi nhận khoản còn lại và đối chiếu phiên, ảnh sự kiện và tài nguyên."
+    ],
+    "expectedResults": [
+      "Có phiên mở từ đặt chỗ đã trả trước và số tiền kỳ vọng xác định từ giá ngày, đêm.",
+      "Hai lần trả cùng hóa đơn UNPAID và cùng số tiền. Phiên chưa đóng, cổng không mở.",
+      "Đúng một sự kiện xe ra. Hóa đơn PAID, phiên CLOSED và thẻ cùng ô được trả đúng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/API/TC_UC19_API_016_DoiSoatTienDatChoKhiXeRaQuaNgay",
+    "guid": "cdf27089-50d2-4a8f-888b-89f24b74d10f"
+  },
+  {
+    "id": "TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa",
+    "uc": "UC19",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Đối soát khoản trả trước với phí cần thu hiển thị trên desktop",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-22-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Tạo lượt vãng lai và thanh toán trước 30 phút qua SePay mô phỏng.",
+      "Đặt mốc xe vào QA trước 25 giờ và tính số tiền còn phải trả theo bảng giá ngày, đêm.",
+      "Mở màn hình xe ra trên desktop, chọn bãi và nhập UID thẻ QA.",
+      "Chuẩn bị xe ra và đọc lại hóa đơn cùng lượt gửi."
+    ],
+    "expectedResults": [
+      "Hóa đơn trả trước được ghi nhận PAID cho đúng lượt đang mở.",
+      "Tiền còn lại bằng hai lượt giá ngày cộng giá đêm rồi trừ khoản đã trả.",
+      "Phí cần thu trên giao diện khớp với số tiền đã tính.",
+      "Hóa đơn UNPAID đúng số tiền, phiên còn OPEN và chưa phát sinh sự kiện xe ra."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC19_GhiNhanXeRa/WebUI/TC_UC19_UI_004_DoiSoatTraTruocKhiXeRa",
+    "guid": "57bcf637-c888-42e5-bcb5-a2b8b892234b"
   }
 ]

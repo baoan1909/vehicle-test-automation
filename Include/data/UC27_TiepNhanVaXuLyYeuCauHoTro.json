@@ -459,7 +459,7 @@
       "Resolve, đóng và thử reopen sai trạng thái."
     ],
     "expectedResults": [
-      "Assignee đúng; first reply chuyển IN_PROGRESS; note rỗng 400; CLOSED không reopen."
+      "Claim gán đúng admin và chuyển IN_PROGRESS; hội thoại có thẻ ticket và phản hồi; resolve không bắt buộc note trả 200 RESOLVED; CLOSED không reopen."
     ],
     "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/API/TC_UC27_API_013_TiepNhanTraLoiVaGiaiQuyet",
     "guid": "30881a09-bcff-598d-8953-d626b1e86d7d",
@@ -512,7 +512,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -546,7 +546,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -580,7 +580,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -595,5 +595,76 @@
     "route": "/admin/support-tickets",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC27_UI_101_LamMoiTicketQuanTri",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Làm mới danh sách hỗ trợ và dùng nút Xóa bộ lọc",
+    "role": "system_admin",
+    "route": "/admin/support-tickets",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-11, GEN-28, FIL-04; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-11",
+      "GEN-28",
+      "FIL-04"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_101_LamMoiTicketQuanTri",
+    "guid": "9b1f26e6-155a-526f-a746-b62a7007b68b",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC27_UI_102_TimHoiThoaiKhongMoNham",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm hội thoại theo mã QA không tồn tại, xóa để phục hồi danh sách",
+    "role": "system_admin",
+    "route": "/admin/support-center",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_102_TimHoiThoaiKhongMoNham",
+    "guid": "feccc0b3-bbe0-51ac-ba7e-06d694a306a1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC27",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC27: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "system_admin",
+    "route": "/admin/support-tickets",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC27_TiepNhanVaXuLyYeuCauHoTro/WebUI/Checklist/TC_UC27_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "742b0e06-6a37-57ef-a78e-6ebdfbb5dcca",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
   }
 ]

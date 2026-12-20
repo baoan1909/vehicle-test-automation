@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở cập nhật khách đang chọn và hủy thay đổi chưa lưu | Checklist Excel: WIN-09, DAB-09; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC11_UI_102_HuyChinhSuaKhachHang</name>
+   <tag>webui,checklist,uc11</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2835b40e-1485-5f7e-ac4f-97a48e0c4dfe</testCaseGuid>
+</TestCaseEntity>

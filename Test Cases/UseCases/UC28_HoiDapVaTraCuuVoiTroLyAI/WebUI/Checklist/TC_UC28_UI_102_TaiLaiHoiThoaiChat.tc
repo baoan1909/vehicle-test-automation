@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Hỏi trợ lý AI cách xem vé, đợi câu trả lời và mở lại để kiểm tra lịch sử | Checklist Excel: GEN-28, DAB-01, GUI-10; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC28_UI_102_TaiLaiHoiThoaiChat</name>
+   <tag>webui,checklist,uc28</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b8f0638-bc64-5da6-8fff-c4a5d4074790</testCaseGuid>
+</TestCaseEntity>

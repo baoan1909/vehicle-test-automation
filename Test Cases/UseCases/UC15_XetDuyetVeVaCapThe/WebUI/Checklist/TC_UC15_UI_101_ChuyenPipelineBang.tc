@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chuyển pipeline sang bảng và quay lại, giữ trang duyệt vé | Checklist Excel: GRD-07, GEN-28; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC15_UI_101_ChuyenPipelineBang</name>
+   <tag>webui,checklist,uc15</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0fb19fa4-ec43-5512-abb3-c23f612f4517</testCaseGuid>
+</TestCaseEntity>

@@ -187,5 +187,165 @@
     "selectors": [],
     "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/TC_UC06_UI_001_MoKhuVucDuyetOnboarding",
     "guid": "e5c7c0a9-3b56-56cb-acbe-f93952bb9808"
+  },
+  {
+    "id": "TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+    "uc": "UC06",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở duyệt onboarding từ danh sách tài khoản và quay lại danh sách",
+    "role": "system_admin",
+    "route": "/admin/account?tab=onboarding",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, FIL-02; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "FIL-02"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_101_ChuyenTabDuyetVaQuayLai",
+    "guid": "60a11134-276b-5788-aa9d-84295f53f9e1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC06_UI_102_TaiLaiDungTabDuyet",
+    "uc": "UC06",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tải lại URL tab onboarding vẫn giữ màn hình duyệt",
+    "role": "system_admin",
+    "route": "/admin/account?tab=onboarding",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-02, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-02",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_102_TaiLaiDungTabDuyet",
+    "guid": "8081e7b4-2887-5367-87fd-f2031bd5742c",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC06",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC06: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "system_admin",
+    "route": "/admin/account?tab=onboarding",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/Checklist/TC_UC06_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "ba63f520-1cf0-5167-9433-63cd0e26a82c",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC06_API_010_XetDuyetDungPhienBan",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Chặn quyết định trên phiên bản hồ sơ đối tác đã cũ",
+    "role": "system_admin",
+    "basis": "AC-27-03",
+    "priority": "P1",
+    "category": "acceptance",
+    "preconditions": [
+      "Backend, Keycloak local và quyền xét duyệt của tài khoản kiểm thử.",
+      "Cấu hình qaBackendEnvFile trong .local/config.json. Hồ sơ QA tự sinh."
+    ],
+    "testSteps": [
+      "Tạo hồ sơ đối tác QA và hoàn tất xác thực email.",
+      "Đọc hồ sơ từ tài khoản quản trị hệ thống.",
+      "Người nộp hoàn tất thông tin cá nhân và thông tin tổ chức.",
+      "Đọc chi tiết hồ sơ đã cập nhật từ phía quản trị hệ thống.",
+      "Duyệt hồ sơ bằng reviewRevision đã đọc trước khi người nộp cập nhật."
+    ],
+    "expectedResults": [
+      "Có ID hồ sơ và phiên đăng nhập độc lập của người nộp.",
+      "Hồ sơ PENDING và API trả reviewRevision ban đầu.",
+      "API onboarding trả 200.",
+      "Tên tổ chức thay đổi và reviewRevision tăng đúng một.",
+      "HTTP 409 và hồ sơ vẫn PENDING ở phiên bản mới."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_010_XetDuyetDungPhienBan",
+    "guid": "d8220979-4261-4703-96ef-e302baea3760"
+  },
+  {
+    "id": "TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+    "uc": "UC06",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Hai đối tác đọc trạng thái và lý do của hồ sơ mình",
+    "role": "system_admin",
+    "basis": "AC-13-03 và AC-27-02",
+    "priority": "P1",
+    "category": "acceptance",
+    "preconditions": [
+      "Backend, Keycloak local và quyền xét duyệt của tài khoản kiểm thử.",
+      "Cấu hình qaBackendEnvFile trong .local/config.json. Hồ sơ QA tự sinh."
+    ],
+    "testSteps": [
+      "Tạo và xác thực hai người nộp hồ sơ QA.",
+      "Quản trị hệ thống từ chối hồ sơ của người thứ nhất với lý do cụ thể.",
+      "Người thứ nhất đọc hồ sơ cá nhân.",
+      "Người thứ hai đọc hồ sơ cá nhân."
+    ],
+    "expectedResults": [
+      "Hai hồ sơ và hai phiên đăng nhập khác nhau.",
+      "HTTP 200 cho quyết định từ chối.",
+      "ID khớp hồ sơ thứ nhất, trạng thái REJECTED và đúng lý do.",
+      "ID khớp hồ sơ thứ hai, trạng thái PENDING và không có lý do của người thứ nhất."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/API/TC_UC06_API_011_HaiNguoiNopDocTrangThaiRieng",
+    "guid": "3964df98-c64b-4cea-ac89-542edb8969b8"
+  },
+  {
+    "id": "TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop",
+    "uc": "UC06",
+    "type": "UI",
+    "kind": "uiWorkflow",
+    "title": "Từ chối hồ sơ đối tác trên Admin và đối chiếu hai người nộp",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-13-03, AC-27-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo hai hồ sơ đối tác QA và xác thực email.",
+      "Đăng nhập quản trị hệ thống và mở nhóm xét duyệt Đối tác.",
+      "Tìm đúng mã tổ chức QA và gửi quyết định từ chối kèm lý do trên desktop.",
+      "Đăng nhập người nộp thứ nhất và đọc hồ sơ.",
+      "Đăng nhập người nộp thứ hai bằng phiên mới rồi đọc hồ sơ."
+    ],
+    "expectedResults": [
+      "Có hai mã tổ chức khác nhau và hai danh tính QA có thể đăng nhập.",
+      "Hiển thị danh sách hồ sơ đối tác trên Admin desktop.",
+      "Máy chủ ghi trạng thái REJECTED cho đúng ID và đúng lý do đã nhập.",
+      "Hồ sơ hiển thị trạng thái cần bổ sung và đúng lý do vừa lưu.",
+      "Trạng thái vẫn chờ duyệt và không hiển thị lý do của người thứ nhất."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC06_XetDuyetDangKyDoiTac/WebUI/TC_UC06_UI_002_TuChoiHoSoDoiTacVaDoiChieuNguoiNop",
+    "guid": "11f4bd4e-5fae-4755-98f2-c66fc2a9d489"
   }
 ]

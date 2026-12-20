@@ -91,49 +91,63 @@ class UseCaseScenarios {
         Support.check(current.status=='ACTIVE','Paid QA subscription must become ACTIVE after space confirmation.')
         current
     }
-    static Map activeOwnedSubscription() {
+    static Map activeOwnedSubscription(boolean recoverMissing = false) {
         File checkpoint=new File(Support.projectDir(),'.local/fixtures-uc11-uc20.json')
         Map state=checkpoint.exists() ? Support.readJson(checkpoint) : [:]
         if(state.subscriptionId) {
             Map read=Support.api('customer','GET','/access-control/subscriptions/'+state.subscriptionId)
-            Support.check(read.status==200,'Saved QA subscription is no longer readable by the configured customer; review the private fixture checkpoint.')
-            Map car=expect('customer','GET','/people/customer-vehicles/'+state.customerVehicleId)
-            Support.check(car.brand?.toString()?.startsWith('QA Automation UC11-UC20 '),'Saved vehicle is not a dedicated QA fixture.')
-            Map current=(Map)read.body.data
-            if(current.status=='PENDING') {
-                expect('partner_admin','PATCH','/access-control/subscriptions/'+state.subscriptionId+'/approve')
-                current=ownSubscription(state.subscriptionId.toString())
+            if (read.status == 404 && recoverMissing && state.ownership == 'QA_ONLY') {
+                Support.check(URI.create(Support.api()).host in ['localhost','127.0.0.1'],
+                    'Replacement of a missing QA fixture is allowed on loopback only.')
+            } else {
+                return resumeOwnedQaSubscription(state, read)
             }
-            if(current.status=='PENDING_PAYMENT') {
-                requireFees('SUBSCRIPTION_PURCHASE')
-                String invoiceId=purchaseInvoice(state.subscriptionId.toString());QA_INVOICES.add(invoiceId)
-                recordQaCash(invoiceId,'reusable QA subscription')
-            }
-            current=activateSelection(state.subscriptionId.toString())
-            return [id:state.subscriptionId,data:current,vehicle:[id:state.customerVehicleId,data:car,payload:[licensePlate:car.licensePlate,vehicleTypeId:car.vehicleTypeId]]]
         }
+        return createOwnedQaSubscription(checkpoint)
+    }
+
+    private static Map resumeOwnedQaSubscription(Map state, Map read) {
+        Support.check(read.status==200,'Saved QA subscription is no longer readable by the configured customer; review the private fixture checkpoint.')
+        Map car=expect('customer','GET','/people/customer-vehicles/'+state.customerVehicleId)
+        Support.check(car.brand?.toString()?.startsWith('QA Automation UC11-UC20 '),'Saved vehicle is not a dedicated QA fixture.')
+        Map current=(Map)read.body.data
+        if(current.status=='PENDING') {
+            expect('partner_admin','PATCH','/access-control/subscriptions/'+state.subscriptionId+'/approve')
+            current=ownSubscription(state.subscriptionId.toString())
+        }
+        if(current.status=='PENDING_PAYMENT') {
+            requireFees('SUBSCRIPTION_PURCHASE')
+            String invoiceId=purchaseInvoice(state.subscriptionId.toString());QA_INVOICES.add(invoiceId)
+            recordQaCash(invoiceId,'reusable QA subscription')
+        }
+        current=activateSelection(state.subscriptionId.toString())
+        return [id:state.subscriptionId,data:current,vehicle:[id:state.customerVehicleId,data:car,payload:[licensePlate:car.licensePlate,vehicleTypeId:car.vehicleTypeId]]]
+    }
+
+    private static Map createOwnedQaSubscription(File checkpoint) {
         Fixtures setup=new Fixtures()
         try {
             Map created=subscription(setup,[today:true,ticketCode:'FREE'])
-            state=[ownership:'QA_ONLY',createdAt:Instant.now().toString(),subscriptionId:created.id,
+            Map state=[ownership:'QA_ONLY',createdAt:Instant.now().toString(),subscriptionId:created.id,
                 customerVehicleId:created.vehicle.id,parkingLotId:created.payload.parkingLotId,
                 purpose:'One reusable FREE local QA subscription for quote, QR admission and history tests; no purchase payment is sent.']
-            checkpoint.parentFile.mkdirs();checkpoint.setText(Support.JSON.toJson(state),'UTF-8')
-            // This is one intentional reusable dataset, not a fresh paid subscription per TC.
+            checkpoint.parentFile.mkdirs()
+            checkpoint.setText(Support.JSON.toJson(state),'UTF-8')
+            // Reuse this deliberately isolated dataset across cases.
             setup.resources.clear()
             return activeOwnedSubscription()
         } finally { setup.close() }
     }
-    static String qr(String id) {
-        Map value=expect('customer','POST','/access-control/subscriptions/me/'+id+'/qr')
+    static String qr(String id, String customerRole='customer') {
+        Map value=expect(customerRole,'POST','/access-control/subscriptions/me/'+id+'/qr')
         String payload=(value.qrPayload ?: value.payload)?.toString()
         Support.check(payload,'QR issue must return a payload.')
         payload
     }
-    static Map admission(Fixtures f) {
-        Map sub=activeOwnedSubscription()
-        String payload=qr(sub.id.toString())
-        Map body=[subscriptionQrPayload:payload,laneId:UseCaseData.lane('IN').laneId,
+    static Map admission(Fixtures f, Map providedSubscription=null, String customerRole='customer') {
+        Map sub=providedSubscription ?: activeOwnedSubscription()
+        String payload=qr(sub.id.toString(), customerRole)
+        Map body=[subscriptionQrPayload:payload,laneId:UseCaseData.lane('IN',sub.data.parkingLotId.toString()).laneId,
             vehicleTypeId:sub.vehicle.data.vehicleTypeId,licensePlate:sub.vehicle.data.licensePlate]
         Map preview=expect(UseCaseData.operatorRole(),'POST','/parking/parking-sessions/check-in/preview',body)
         Map request=new LinkedHashMap(body)
@@ -142,7 +156,7 @@ class UseCaseScenarios {
             Map response=Support.api(UseCaseData.operatorRole(),'POST','/parking/parking-sessions/check-in/space-holds',body+[requestId:Support.nonexistent()])
             if(response.status==409 && response.body?.message?.toString()?.contains('Allocated parking space is no longer eligible'))
                 throw new PreconditionMissing('BUG-UC18-HOLD: valid allocated QA space is rejected by check-in hold. See the dedicated hold test; dependent check-in/check-out/history scenario cannot proceed.')
-            Map hold=(Map)Support.expect(response,200,'Prepare a QA admission hold')
+            Map hold=(Map)Support.expect(response,201,'Prepare a QA admission hold')
             Support.check(hold.holdId,'SPACE check-in must return a hold ID.')
             holdId=hold.holdId.toString();request.spaceHoldId=holdId
             f.track('spaceHold',holdId,UseCaseData.operatorRole())
@@ -158,7 +172,7 @@ class UseCaseScenarios {
         context
     }
     static Map checkout(Map context,String plate=null) {
-        Map request=[laneId:UseCaseData.lane('OUT').laneId,subscriptionQrPayload:context.qr,
+        Map request=[laneId:UseCaseData.lane('OUT',context.subscription.data.parkingLotId.toString()).laneId,subscriptionQrPayload:context.qr,
             licensePlate:plate ?: context.subscription.vehicle.data.licensePlate,note:'QA AUTOMATION UC11-UC20 CHECKOUT']
         Map response=MultipartApi.send(UseCaseData.operatorRole(),'/parking/parking-sessions/check-out',request)
         (Map)Support.expect(response,200,'Complete isolated QA subscription session')
@@ -371,14 +385,20 @@ class UseCaseScenarios {
                 break
             case 'checkInDuplicate':
                 Map context=admission(f)
-                Support.expect(MultipartApi.send(UseCaseData.operatorRole(),'/parking/parking-sessions/check-in',context.request+[note:'QA DUPLICATE ATTEMPT']),409,'An already open plate must not create another session')
+                Map replayResponse=MultipartApi.send(UseCaseData.operatorRole(),'/parking/parking-sessions/check-in',context.request+[note:'QA DUPLICATE ATTEMPT'])
+                if(context.request.spaceHoldId) {
+                    Map replay=(Map)Support.expect(replayResponse,201,'Replay consumed hold')
+                    Support.check((replay.parkingSessionId ?: replay.parkingSession?.parkingSessionId)==context.id,'Replay must return the original session.')
+                    Map freshHold=context.request.findAll { key,value -> key!='spaceHoldId' }+[requestId:Support.nonexistent()]
+                    Support.expect(Support.api(UseCaseData.operatorRole(),'POST','/parking/parking-sessions/check-in/space-holds',freshHold),409,'Open subscription cannot acquire a new admission hold')
+                } else Support.expect(replayResponse,409,'An already open plate must not create another session')
                 Support.check(Support.list('customer','/parking/parking-sessions/me?keyword='+Support.encode(context.subscription.vehicle.data.licensePlate)).count { it.status=='OPEN' }==1,'Exactly one open session must exist.')
                 break
             case 'checkInHoldCancel':
                 Map s=activeOwnedSubscription()
                 Map request=[subscriptionQrPayload:qr(s.id.toString()),laneId:UseCaseData.lane('IN').laneId,
                     vehicleTypeId:s.vehicle.data.vehicleTypeId,licensePlate:s.vehicle.data.licensePlate,requestId:Support.nonexistent()]
-                Map hold=expect(UseCaseData.operatorRole(),'POST','/parking/parking-sessions/check-in/space-holds',request)
+                Map hold=expect(UseCaseData.operatorRole(),'POST','/parking/parking-sessions/check-in/space-holds',request,201)
                 f.track('spaceHold',hold.holdId,UseCaseData.operatorRole())
                 Support.check(hold.holdId && hold.status=='HELD','Admission hold must be short-lived and HELD.')
                 expect(UseCaseData.operatorRole(),'DELETE','/parking/parking-sessions/check-in/space-holds/'+hold.holdId)
@@ -394,7 +414,7 @@ class UseCaseScenarios {
                 break
             case 'checkOutMismatch':
                 Map context=admission(f)
-                Map request=[laneId:UseCaseData.lane('OUT').laneId,subscriptionQrPayload:context.qr,
+                Map request=[laneId:UseCaseData.lane('OUT',context.subscription.data.parkingLotId.toString()).laneId,subscriptionQrPayload:context.qr,
                     licensePlate:UseCaseData.plate(),note:'QA WRONG PLATE']
                 Support.expect(MultipartApi.send(UseCaseData.operatorRole(),'/parking/parking-sessions/check-out',request),409,'Mismatched plate must be rejected before closure')
                 List rows=Support.list('customer','/parking/parking-sessions/me?keyword='+Support.encode(context.subscription.vehicle.data.licensePlate))

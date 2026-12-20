@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Thanh toán thử đúng hạn, giữ chỗ và ghi nhận vào</description>
+   <name>TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao</name>
+   <tag>uc17,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>76f39687-cdf2-4808-88d0-b59179a1fb75</testCaseGuid>
+</TestCaseEntity>

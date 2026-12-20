@@ -213,5 +213,113 @@
     "selectors": [],
     "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/TC_UC09_UI_001_MoDanhSachNhanVien",
     "guid": "e523de77-68d4-5864-9eb6-1769412b0f27"
+  },
+  {
+    "id": "TC_UC09_UI_002_ChuanBiHoSoNhanVienQa",
+    "uc": "UC09",
+    "type": "UI",
+    "kind": "uiSetupEmployee",
+    "title": "Chuẩn bị mã nhân viên QA bằng UI và xác nhận bằng API",
+    "role": "partner_admin",
+    "route": "/admin/employee",
+    "priority": "P1",
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/TC_UC09_UI_002_ChuanBiHoSoNhanVienQa",
+    "guid": "15ef77aa-45b0-541a-b32d-30b08a3eed71",
+    "preconditions": [
+      "Đã chạy Prepare-QaPrerequisites.ps1 để pin 3 tài khoản QA được cung cấp."
+    ],
+    "testSteps": [
+      "Mở Chrome với phiên riêng.",
+      "Mở trang đăng nhập.",
+      "Nhập tài khoản Partner Admin.",
+      "Nhập mật khẩu Partner Admin.",
+      "Nhấn Đăng nhập.",
+      "Mở trang quản lý nhân viên.",
+      "Tìm nhân viên QA EMP 001.",
+      "Chọn hồ sơ QA EMP 001.",
+      "Nhấn Cập nhật.",
+      "Đặt mã nhân viên QA_EMP_001.",
+      "Lưu thay đổi hồ sơ QA.",
+      "Đọc lại nhân viên bằng API."
+    ],
+    "expectedResults": [
+      "Hồ sơ QA_EMP_001 được lưu; UC09 API có readyEmployeeId dùng lại."
+    ]
+  },
+  {
+    "id": "TC_UC09_UI_101_HuySuaNhanVienQa",
+    "uc": "UC09",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở hồ sơ QA EMP 001, sửa mã nháp rồi hủy",
+    "role": "partner_admin",
+    "route": "/admin/employee",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-09, DAB-09, GUI-10; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-09",
+      "DAB-09",
+      "GUI-10"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_101_HuySuaNhanVienQa",
+    "guid": "51fe4718-686f-51da-ab9b-6a222c87d6b8",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "QA EMP 001 tồn tại, employeeCode QA_EMP_001 như suite QA_Setup đã chuẩn bị."
+    ]
+  },
+  {
+    "id": "TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+    "uc": "UC09",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Nhập dấu nháy vào tìm nhân viên rồi khôi phục danh sách",
+    "role": "partner_admin",
+    "route": "/admin/employee",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01, GEN-31, GEN-31; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01",
+      "GEN-31",
+      "GEN-31"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_102_TimNhanVienKyTuDacBiet",
+    "guid": "cebd726e-3435-5afc-a60e-0bc0c806f0de",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "QA EMP 001 tồn tại, employeeCode QA_EMP_001 như suite QA_Setup đã chuẩn bị."
+    ]
+  },
+  {
+    "id": "TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC09",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC09: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/employee",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC09_QuanLyNhanVien/WebUI/Checklist/TC_UC09_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "bb7fa89c-eb76-51a2-acbf-ca37356f75a5",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "QA EMP 001 tồn tại, employeeCode QA_EMP_001 như suite QA_Setup đã chuẩn bị."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
   }
 ]

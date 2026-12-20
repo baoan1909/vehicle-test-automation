@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm quy tắc giá với dấu nháy và phục hồi bộ lọc | Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC08_UI_102_TimQuyTacVaXoa</name>
+   <tag>webui,checklist,uc08</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25c55858-6797-5aa0-b974-1f51afeae022</testCaseGuid>
+</TestCaseEntity>

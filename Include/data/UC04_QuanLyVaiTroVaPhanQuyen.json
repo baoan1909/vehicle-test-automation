@@ -242,5 +242,154 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/TC_UC04_UI_001_MoQuanLyVaiTro",
     "guid": "970095b0-6d8d-569a-9a36-7284ba25ef84"
+  },
+  {
+    "id": "TC_UC04_UI_101_HuyRoleUnicode",
+    "uc": "UC04",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Mở tạo role mới, nhập tiếng Việt và hủy không lưu",
+    "role": "system_admin",
+    "route": "/admin/role",
+    "priority": "P2",
+    "basis": "Checklist Excel: WIN-09, GEN-14, GUI-06; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "WIN-09",
+      "GEN-14",
+      "GUI-06"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_101_HuyRoleUnicode",
+    "guid": "d15a2edb-164c-5d7c-9945-9f14ca432a11",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+    "uc": "UC04",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm và xóa tìm kiếm role, giữ thao tác ở chế độ đọc",
+    "role": "system_admin",
+    "route": "/admin/role",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_102_TimRoleKhongGhiQuyenGoc",
+    "guid": "1f3b78a7-9599-5261-8ba4-ee6db4144603",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc",
+    "uc": "UC04",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tạo role QA không sao chép quyền, tải lại xác nhận và ngưng dùng",
+    "role": "system_admin",
+    "route": "/admin/role",
+    "priority": "P1",
+    "basis": "Checklist Excel: DAB-01, DAB-09, GEN-07, GUI-22, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "DAB-01",
+      "DAB-09",
+      "GEN-07",
+      "GUI-22",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_103_TaoRoleQaKhongQuyenGoc",
+    "guid": "a9d00d1e-5263-5cf1-85a4-c871899c5a9a",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "Luồng tạo dữ liệu QA riêng; cleanup bằng WebUI trong finally, không gọi API."
+    ]
+  },
+  {
+    "id": "TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+    "uc": "UC04",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC04: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "system_admin",
+    "route": "/admin/role",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/WebUI/Checklist/TC_UC04_UI_104_HienThiTaiLaiVaResponsive",
+    "guid": "5f328ddd-fd66-5dcb-9742-545df15f9c55",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản system_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC04_API_013_TruyVetGanVaThuHoiQuyen",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Đối chiếu bản ghi audit gắn và thu hồi quyền vai trò QA",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-26-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo vai trò QA mới và tìm quyền chỉ đọc.",
+      "Gắn quyền vào vai trò QA rồi đọc danh sách quyền.",
+      "Thu hồi quyền rồi đọc nhật ký thay đổi từ API."
+    ],
+    "expectedResults": [
+      "Vai trò chưa có quyền và isSystem bằng false.",
+      "Quyền được lưu đúng mã và ID.",
+      "Hai bản ghi xác định đúng người thao tác, thời điểm và quyền trước/sau."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_013_TruyVetGanVaThuHoiQuyen",
+    "guid": "33a1d283-319f-41f2-9e8a-0b2e577f890a"
+  },
+  {
+    "id": "TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong",
+    "uc": "UC04",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Quyền cấp và thu hồi có hiệu lực trong cùng phiên đăng nhập QA",
+    "role": "system_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-26-03",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy local."
+    ],
+    "testSteps": [
+      "Gán nhân viên QA đã được cho phép vào vai trò thử mới và gửi yêu cầu bằng phiên đã mở.",
+      "Cấp quyền đọc danh mục hỗ trợ cho vai trò thử rồi gửi lại bằng chính phiên đó.",
+      "Thu hồi quyền và xem nhật ký đối chiếu."
+    ],
+    "expectedResults": [
+      "Phiên nhận đúng vai trò QA. Đọc danh mục hỗ trợ bị từ chối khi chưa có quyền.",
+      "Quyền xuất hiện trong hồ sơ truy cập và API đọc danh mục hỗ trợ trả HTTP 200.",
+      "Phiên mất quyền, API trả HTTP 403 và nhật ký ghi đúng người, thời điểm và quyền thay đổi."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC04_QuanLyVaiTroVaPhanQuyen/API/TC_UC04_API_014_CapNhatQuyenCuaPhienDangHoatDong",
+    "guid": "31edb9f2-1564-49b9-9d43-2d4e1319c80f"
   }
 ]

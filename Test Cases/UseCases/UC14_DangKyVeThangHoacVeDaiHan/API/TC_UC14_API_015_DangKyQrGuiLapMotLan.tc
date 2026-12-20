@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Đăng ký vé QR và gửi lặp với cùng mã chống trùng
+API local và tài khoản khách hàng QA đã duyệt.
+Có bãi công khai và loại vé tháng phù hợp.
+1. Tạo phương tiện QA và chuẩn bị đăng ký chỉ dùng QR. Yêu cầu có xe thuộc khách, bãi, kỳ hạn và physicalCardRequested = false.
+2. Gửi đăng ký lần đầu với Idempotency-Key mới. HTTP 201 và một vé PENDING được trả về.
+3. Gửi lặp năm lần bằng cùng nội dung và cùng mã chống trùng. Các phản hồi dùng cùng subscriptionId.
+4. Đọc lại yêu cầu và danh sách vé của khách. Vé thuộc xe QA, giữ lựa chọn QR và không có yêu cầu thứ hai cho xe QA.</description>
+   <name>TC_UC14_API_015_DangKyQrGuiLapMotLan</name>
+   <tag>uc14,api,acceptance</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>daafe50a-e045-5626-a36b-2ec18f5aca4b</testCaseGuid>
+</TestCaseEntity>

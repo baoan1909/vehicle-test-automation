@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Giá trị biên 0 và 100 được nhận trên form, hủy giữ cấu hình gốc | Checklist Excel: GEN-13, GEN-27, WIN-09, DAB-09; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC29_UI_102_MucTranBien0Va100KhongLuu</name>
+   <tag>webui,checklist,uc29</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6d12a417-3fe2-5c48-a8bb-5cf30773ab2d</testCaseGuid>
+</TestCaseEntity>

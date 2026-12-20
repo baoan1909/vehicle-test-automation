@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tự chọn, giữ và nhả ô cho đăng ký vé tháng</description>
+   <name>TC_UC14_API_016_GiuVaNhaChoDangKyVeThang</name>
+   <tag>uc14,api,happy_path,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e1973abd-ee64-573e-a340-5020579c9add</testCaseGuid>
+</TestCaseEntity>

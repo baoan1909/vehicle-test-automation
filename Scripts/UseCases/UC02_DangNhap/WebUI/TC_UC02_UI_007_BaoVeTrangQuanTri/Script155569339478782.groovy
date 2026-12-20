@@ -28,25 +28,31 @@ def f = fixtures
 def context = nativeState.context
 Throwable nativeFailure = null
 try {
-    for (int nativeAttempt = 1; nativeAttempt <= 2; nativeAttempt++) {
+    for (int nativeAttempt = 1; nativeAttempt <= 1; nativeAttempt++) {
         boolean nativeBrowserOpened = false
         try {
+            CustomKeywords.'qa.StepTrace.start'(1)
             NativeContext.frontend(spec.id.toString())
+            CustomKeywords.'qa.StepTrace.passed'(1)
+            CustomKeywords.'qa.StepTrace.start'(2)
             NativeContext.configureDriver()
             WebUI.openBrowser('')
             nativeBrowserOpened = true
-            if (nativeAttempt > 1) { NativeContext.frontend(spec.id.toString()) }
+            CustomKeywords.'qa.StepTrace.passed'(2)
+            CustomKeywords.'qa.StepTrace.start'(3)
             WebUI.navigateToUrl(Support.web() + '/admin/account')
+            CustomKeywords.'qa.StepTrace.passed'(3)
+            CustomKeywords.'qa.StepTrace.start'(4)
             WebUI.waitForElementVisible(findTestObject('WebUI/UC02/admin_account/input_EmailDangNhap'), Support.timeout())
             WebUI.verifyElementVisible(findTestObject('WebUI/UC02/admin_account/input_EmailDangNhap'))
+            CustomKeywords.'qa.StepTrace.passed'(4)
+            CustomKeywords.'qa.StepTrace.start'(5)
             assert WebUI.getUrl().startsWith(Support.authority()) : 'Khách chưa đăng nhập phải về Keycloak.'
+            CustomKeywords.'qa.StepTrace.passed'(5)
             break
         } catch (Throwable attemptFailure) {
+            qa.StepTrace.failed(nativeState, attemptFailure)
             NativeContext.attempt(nativeState, nativeAttempt, attemptFailure)
-            if (nativeAttempt == 1 && !FrontendRecovery.healthy()) {
-                NativeContext.frontend(spec.id.toString())
-                continue
-            }
             throw attemptFailure
         } finally {
             if (nativeBrowserOpened) { WebUI.closeBrowser() }

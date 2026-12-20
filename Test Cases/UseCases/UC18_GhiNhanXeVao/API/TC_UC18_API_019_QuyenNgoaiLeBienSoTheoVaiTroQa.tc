@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Chỉ vai trò có quyền ngoại lệ được xác nhận biển số</description>
+   <name>TC_UC18_API_019_QuyenNgoaiLeBienSoTheoVaiTroQa</name>
+   <tag>uc18,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3fc4182e-d1a8-43a6-a5b0-c02dabe269bf</testCaseGuid>
+</TestCaseEntity>

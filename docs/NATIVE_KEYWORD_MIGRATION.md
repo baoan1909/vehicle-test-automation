@@ -7,7 +7,7 @@ Các test giữ nguyên tên, TC ID, GUID, thư mục UC và các suite nghiệp
 1. Mở đúng project `C:\DiskD\test_automation\VehicleManagement_Automation`.
 2. Chọn **Project → Refresh (Ctrl+F5)** sau khi cập nhật file từ bên ngoài Studio. Lệnh này nạp và biên dịch lại Keywords; F5 riêng Tests Explorer có thể chỉ nạp lại danh sách file.
 3. Mở TC dưới `Test Cases/UseCases/UCxx.../API` hoặc `WebUI`.
-4. Trong **Script**, xem các lệnh `WebUI...`, `WS...` và `assert`. Chuyển sang **Manual**, mở rộng các nhóm `Try`, `For`, `If`, `Finally` để thấy các dòng tương ứng. Các nhóm điều khiển giữ retry, kiểm tra điều kiện và cleanup.
+4. Trong **Script**, xem các lệnh `WebUI...`, `WS...` và `assert`. Chuyển sang **Manual**, mở rộng các nhóm `Try`, `For`, `If`, `Finally` để thấy các dòng tương ứng. Các nhóm điều khiển giữ kiểm tra điều kiện và cleanup; step không Pass dừng TC hiện tại.
 5. Chọn profile `local`, chạy một TC hoặc suite hiện có bằng Chrome. Mỗi TC UI mở trình duyệt riêng và đóng trong `finally`; mặc định cấu hình local chạy headless. Suite chạy tuần tự.
 6. Suite kỹ thuật `Test Suites/NativeMigration/TS_NativeMigration_Pilot` kiểm tra các dạng bước tiêu biểu. `TS_NativeMigration_All` chạy toàn bộ 521 TC.
 
@@ -23,7 +23,7 @@ Các test giữ nguyên tên, TC ID, GUID, thư mục UC và các suite nghiệp
 ## Quy tắc giữ tính đúng đắn
 
 - Giữ assertion và mã HTTP mong đợi. Lỗi sản phẩm tiếp tục là Failed; thiếu fixture vẫn là Blocked/Suspended trong báo cáo template.
-- Chỉ chạy lại UI khi lần đầu thất bại và FE thật sự không còn khỏe; không tự retry lỗi assertion khi FE vẫn hoạt động.
+- Tiền kiểm được phép phục hồi FE trước TC mới. Không retry TC đã có step không Pass; suite tiếp tục các TC khác.
 - Dữ liệu tạo ra dùng tiền tố QA và cleanup trong `finally`. Không xóa các account người dùng cung cấp; UC30 chỉ chấp nhận tài khoản disposable theo điều kiện an toàn sẵn có.
 - Giữ tài khoản/mật khẩu ở `.local` hoặc biến môi trường, không đặt trong Script, `.rs`, Git hay tài liệu.
 - Dùng import tường minh. Bộ chuyển đổi Manual của Studio bỏ import wildcard; closure dùng tham số tường minh. Ép kiểu Groovy dùng `?.asType(Map/List)` khi cần để tránh lỗi cú pháp của bộ phân tích Studio.

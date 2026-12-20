@@ -1,0 +1,999 @@
+{
+  "TC_UC23_API_001_GuestKhongGhiNhan": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/invoices/${uuid}/payments cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/${uuid}/payments và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/invoices/${uuid}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/${uuid}/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_002_HoaDonKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/invoices/${uuid}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/${uuid}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/invoices/${uuid}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/${uuid}/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_003_UUIDSai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/invoices/bad/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/bad/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/invoices/bad/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/bad/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_004_PhuongThucSai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/invoices/${uuid}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/${uuid}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/invoices/${uuid}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/${uuid}/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_005_GuestWallet": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /billing/wallets/me/payments cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /billing/wallets/me/payments và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /billing/wallets/me/payments.",
+      "expected": "Nhận được response từ POST /billing/wallets/me/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_006_CustomerKhongDocTatCa": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /billing/payments và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments.",
+      "expected": "Nhận được response từ GET /billing/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_007_DocThanhToan_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /billing/payments và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments.",
+      "expected": "Nhận được response từ GET /billing/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC23_API_008_DocThanhToan_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /billing/payments và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments.",
+      "expected": "Nhận được response từ GET /billing/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC23_API_009_DocThanhToan_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /billing/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments.",
+      "expected": "Nhận được response từ GET /billing/payments."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC23_API_010_LocPhuongThucSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments?paymentMethod=INVALID cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /billing/payments?paymentMethod=INVALID và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments?paymentMethod=INVALID.",
+      "expected": "Nhận được response từ GET /billing/payments?paymentMethod=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_011_LocTrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments?status=INVALID cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /billing/payments?status=INVALID và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments?status=INVALID.",
+      "expected": "Nhận được response từ GET /billing/payments?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC23_API_012_TimKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /billing/payments?keyword=QA_ABSENT_${unique} cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /billing/payments?keyword=QA_ABSENT_${unique} và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /billing/payments?keyword=QA_ABSENT_${unique}.",
+      "expected": "Nhận được response từ GET /billing/payments?keyword=QA_ABSENT_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC23_API_013_DungSoTienVaHoaDonConHieuLuc": [
+    {
+      "number": 1,
+      "details": "Tạo hóa đơn QA.",
+      "expected": "Tạo hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /billing/invoices/{v.invoiceId}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/{v.invoiceId}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /billing/invoices/{v.invoiceId}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/{v.invoiceId}/payments."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Tạo request PATCH /billing/invoices/{v.invoiceId}/cancel cho vai trò partner_admin.",
+      "expected": "Request dùng PATCH, endpoint /billing/invoices/{v.invoiceId}/cancel và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 8,
+      "details": "Gửi PATCH /billing/invoices/{v.invoiceId}/cancel.",
+      "expected": "Nhận được response từ PATCH /billing/invoices/{v.invoiceId}/cancel."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 12,
+      "details": "Tạo request POST /billing/invoices/{v.invoiceId}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/{v.invoiceId}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 13,
+      "details": "Gửi POST /billing/invoices/{v.invoiceId}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/{v.invoiceId}/payments."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 17,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC23_API_014_GhiNhanCashVaChanThuTrung": [
+    {
+      "number": 1,
+      "details": "Kiểm tra cấu hình phí bắt buộc đã tồn tại.",
+      "expected": "Kiểm tra cấu hình phí bắt buộc đã tồn tại thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo hóa đơn QA.",
+      "expected": "Tạo hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Tạo request POST /billing/invoices/{v.invoiceId}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/{v.invoiceId}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 4,
+      "details": "Gửi POST /billing/invoices/{v.invoiceId}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/{v.invoiceId}/payments."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra HTTP status của response bằng 201.",
+      "expected": "HTTP status = 201."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 8,
+      "details": "Tạo request GET /billing/invoices/{v.invoiceId} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /billing/invoices/{v.invoiceId} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 9,
+      "details": "Gửi GET /billing/invoices/{v.invoiceId}.",
+      "expected": "Nhận được response từ GET /billing/invoices/{v.invoiceId}."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 12,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 13,
+      "details": "Xác nhận confirmed local QA payment must mark invoice PAID.",
+      "expected": "Confirmed local QA payment must mark invoice PAID."
+    },
+    {
+      "number": 14,
+      "details": "Tạo request POST /billing/invoices/{v.invoiceId}/payments cho vai trò partner_admin.",
+      "expected": "Request dùng POST, endpoint /billing/invoices/{v.invoiceId}/payments và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 15,
+      "details": "Gửi POST /billing/invoices/{v.invoiceId}/payments.",
+      "expected": "Nhận được response từ POST /billing/invoices/{v.invoiceId}/payments."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 18,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 19,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC23_UI_001_ThongTinThuTien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/invoices.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/invoices."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/invoices.",
+      "expected": "URL hiện tại có path /admin/invoices."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Quản lý hóa đơn”.",
+      "expected": "Hiển thị “Quản lý hóa đơn”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Mã hóa đơn, khách hàng, biển số... hiển thị trên trang.",
+      "expected": "Phần tử Mã hóa đơn, khách hàng, biển số... hiển thị."
+    }
+  ],
+  "TC_UC23_UI_002_KetQuaVnpayKhongDuLieu": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /payment/vnpay-return.",
+      "expected": "Trình duyệt nhận điều hướng đến /payment/vnpay-return."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /payment/vnpay-return.",
+      "expected": "URL hiện tại có path /payment/vnpay-return."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra Tìm biển số hoặc mã vé hiển thị trên trang.",
+      "expected": "Phần tử Tìm biển số hoặc mã vé hiển thị."
+    }
+  ],
+  "TC_UC23_UI_101_HoaDonTimKhongThuTien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/invoices.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý hóa đơn” trên trang.",
+      "expected": "Nội dung “Quản lý hóa đơn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Mã hóa đơn, khách hàng, biển số...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/invoices.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý hóa đơn” trên trang.",
+      "expected": "Nội dung “Quản lý hóa đơn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn “Làm mới”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Quản lý hóa đơn”.",
+      "expected": "Hiển thị “Quản lý hóa đơn”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra //h2[contains(normalize-space(.),'Xác nhận thanh toán')] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    }
+  ],
+  "TC_UC23_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1280 × 900.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò parking_manager.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò parking_manager.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /admin/invoices.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Quản lý hóa đơn” trên trang.",
+      "expected": "Nội dung “Quản lý hóa đơn” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Đặt viewport desktop ở 1280 × 900 và giữ màn hình nghiệp vụ.",
+      "expected": "Viewport CSS thực tế là 1280 × 900, trang nghiệp vụ vẫn truy cập được."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra chiều rộng tài liệu tại viewport desktop 1280 × 900.",
+      "expected": "Chiều rộng tài liệu không vượt viewport quá 2 px. Bảng rộng cuộn trong vùng chứa."
+    },
+    {
+      "number": 15,
+      "details": "Tải lại trang ở viewport desktop 1280 × 900.",
+      "expected": "Phiên đăng nhập và route nghiệp vụ được giữ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Quản lý hóa đơn”, không lộ stack trace."
+    }
+  ],
+  "TC_UC23_API_015_ViKhongDuSoDuGiuHoaDon": [
+    {
+      "number": 1,
+      "details": "Đọc số dư của khách QA, sau đó lập hóa đơn QA chưa thanh toán 10.000 VND.",
+      "expected": "Số dư nhỏ hơn số tiền trên hóa đơn QA."
+    },
+    {
+      "number": 2,
+      "details": "Thử thanh toán hóa đơn QA bằng ví qua API chính thức.",
+      "expected": "HTTP 400 và lỗi thiếu số dư ví."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại ví, hóa đơn và danh sách giao dịch của hóa đơn.",
+      "expected": "Ví giữ nguyên số dư, hóa đơn vẫn UNPAID và không có khoản thanh toán thành công."
+    }
+  ],
+  "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa": [
+    {
+      "number": 1,
+      "details": "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.",
+      "expected": "Hóa đơn UNPAID và phiên OPEN."
+    },
+    {
+      "number": 2,
+      "details": "Yêu cầu tạo QR hai lần cho cùng hóa đơn.",
+      "expected": "Có mã QR, cùng ID giao dịch và đúng mã hóa đơn."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại trạng thái hóa đơn và phiên.",
+      "expected": "UNPAID và OPEN vẫn được giữ, chưa có lệnh mở rào."
+    }
+  ]
+}

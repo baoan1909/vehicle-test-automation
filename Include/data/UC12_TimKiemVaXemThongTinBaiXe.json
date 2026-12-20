@@ -624,7 +624,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt chưa đăng nhập.",
@@ -661,7 +661,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt chưa đăng nhập.",
@@ -709,7 +709,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt chưa đăng nhập.",
@@ -725,5 +725,100 @@
     "texts": [
       "Bảng giá"
     ]
+  },
+  {
+    "id": "TC_UC12_UI_101_BanKinhAmBiChan",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Chặn ký tự âm và bán kính 0/51 km; giữ thông báo validation đúng phạm vi 1–50",
+    "role": "anonymous",
+    "route": "/parking-lots/nearby",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-13, GEN-25, GEN-26, FIL-05; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-13",
+      "GEN-25",
+      "GEN-26",
+      "FIL-05"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_101_BanKinhAmBiChan",
+    "guid": "00d82444-731f-5155-9623-32f1178a6f70",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC12_UI_102_BanKinhKhongNhanChu",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Ô bán kính không nhận chuỗi chữ và vẫn thao tác được bằng bàn phím",
+    "role": "anonymous",
+    "route": "/parking-lots/nearby",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-25, GUI-13; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-25",
+      "GUI-13"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_102_BanKinhKhongNhanChu",
+    "guid": "89f443a2-13a8-588f-ab0f-5865910ef927",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC12",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC12: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "anonymous",
+    "route": "/parking-lots/nearby",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/WebUI/Checklist/TC_UC12_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "cc62cd69-ee54-5f45-8511-d1b6cb353a80",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC12_API_018_VungKhongCoBaiCongKhai",
+    "uc": "UC12",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Kết quả tìm bãi rỗng tại vùng ngoài dữ liệu QA",
+    "role": "anonymous",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "Mục 6.1 và Bảng 3.2 của báo cáo CoParking.",
+    "preconditions": [
+      "API local hoạt động. Dữ liệu bãi QA nằm trong Việt Nam."
+    ],
+    "testSteps": [
+      "Gửi yêu cầu tìm bãi hợp lệ trong bán kính 1 km tại tọa độ ngoài phạm vi dữ liệu bãi QA.",
+      "Kiểm tra mã HTTP và kết quả tìm kiếm."
+    ],
+    "expectedResults": [
+      "API trả phản hồi cho tham số hợp lệ.",
+      "HTTP 200, success = true và data là danh sách rỗng."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC12_TimKiemVaXemThongTinBaiXe/API/TC_UC12_API_018_VungKhongCoBaiCongKhai",
+    "guid": "4c04c945-80fb-5153-b784-3a6c058b1691"
   }
 ]

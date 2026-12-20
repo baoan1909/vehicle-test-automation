@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Xem đặt chỗ đã lưu, tải lại vẫn ở trang tra cứu | Checklist Excel: GEN-28, GUI-21; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC17_UI_102_DanhSachDatChoTaiLai</name>
+   <tag>webui,checklist,uc17</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>98b27f6a-8c02-596c-b59b-39e316a99dfe</testCaseGuid>
+</TestCaseEntity>

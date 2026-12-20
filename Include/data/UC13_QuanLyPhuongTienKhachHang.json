@@ -661,7 +661,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -698,7 +698,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -733,7 +733,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -766,5 +766,156 @@
     "finalTexts": [
       "Vui lòng nhập biển số xe."
     ]
+  },
+  {
+    "id": "TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Giữ hãng xe Unicode khi biển số trống bị từ chối, sau đó hủy",
+    "role": "customer",
+    "route": "/customer/vehicles",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-01, GUI-10, GEN-14; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-01",
+      "GUI-10",
+      "GEN-14"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_101_FormXeKhongNhanBienSoRong",
+    "guid": "4300bdb4-8859-5d27-bbd3-0c9698cb6cbd",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC13_UI_102_TimXeXssLiteral",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm xe bằng chuỗi markup, không thực thi HTML rồi xóa lọc",
+    "role": "customer",
+    "route": "/customer/vehicles",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-04, FIL-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-04",
+      "FIL-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_102_TimXeXssLiteral",
+    "guid": "b6020f7a-62e3-5a2f-8806-b34221e4cac0",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC13_UI_103_TaoSuaNgungXeQa",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tạo xe QA qua UI, tải lại xác nhận lưu, sửa màu rồi ngưng dùng",
+    "role": "customer",
+    "route": "/customer/vehicles",
+    "priority": "P1",
+    "basis": "Checklist Excel: DAB-01, DAB-15, DAB-18, GEN-14, GUI-10; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "DAB-01",
+      "DAB-15",
+      "DAB-18",
+      "GEN-14",
+      "GUI-10"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_103_TaoSuaNgungXeQa",
+    "guid": "0f9def18-ea76-5ca8-ac67-85b600e7eee1",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc.",
+      "Luồng tạo dữ liệu QA riêng; cleanup bằng WebUI trong finally, không gọi API."
+    ]
+  },
+  {
+    "id": "TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+    "uc": "UC13",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC13: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/vehicles",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/WebUI/Checklist/TC_UC13_UI_104_HienThiTaiLaiVaResponsive",
+    "guid": "1e4c5340-aac8-5389-baf8-af7d45f73b3d",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Giữ nguyên biển số của xe có vé hoạt động",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "AC-04-02 và chính sách cập nhật phương tiện hiện hành.",
+    "preconditions": [
+      "Bãi local đã công khai, có sơ đồ, ô trống và vé FREE hiệu lực."
+    ],
+    "testSteps": [
+      "Mở lại vé FREE của xe QA hoặc tự đăng ký và kích hoạt nếu chưa có.",
+      "Đọc lại xe QA theo tài khoản sở hữu.",
+      "Gửi yêu cầu đổi biển số của xe đang có vé hoạt động.",
+      "Đọc lại biển số và liên kết vé của xe QA."
+    ],
+    "expectedResults": [
+      "Vé ACTIVE thuộc xe QA vừa tạo.",
+      "API trả biển số hiện tại của xe thuộc khách QA.",
+      "HTTP 409 với lý do xe có vé đang hoạt động.",
+      "Biển số và liên kết xe giữ nguyên. Vé vẫn ACTIVE."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_019_KhoaBienSoKhiCoVeHieuLuc",
+    "guid": "e462e2cc-e6de-5527-90d5-ac9a0e6b1e6f"
+  },
+  {
+    "id": "TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo",
+    "uc": "UC13",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Chặn đổi biển số của xe QA có phiên mở",
+    "role": "customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-04-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo xe QA mới và phiên OPEN gắn với xe.",
+      "Gửi yêu cầu thay biển số trên xe đang gửi.",
+      "Đọc lại xe trước khi dọn fixture."
+    ],
+    "expectedResults": [
+      "Xe có phiên đang mở và chưa phát sinh vé thuê bao.",
+      "HTTP 409 với nguyên nhân chính xác là phiên đang mở.",
+      "Biển số ban đầu vẫn được lưu."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC13_QuanLyPhuongTienKhachHang/API/TC_UC13_API_020_ChanDoiBienSoKhiCoPhienMo",
+    "guid": "d9961460-e5c6-4c05-bf44-7d107b42530e"
   }
 ]

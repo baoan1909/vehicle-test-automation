@@ -10,9 +10,9 @@ Mỗi lượt xuất tạo:
 
 | File | Nội dung |
 | --- | --- |
-| `TestCases.csv` | CSV tổng hợp có đủ 15 cột tương ứng nội dung mẫu; một dòng cho mỗi lần thực thi TC |
+| `TestCases.csv` | CSV tổng hợp có đủ 15 cột tương ứng nội dung mẫu; mỗi dòng là một step của TC; lặp metadata TC để dễ lọc |
 | `TestCases.pdf` | Phiếu báo cáo cho từng TC giữ bố cục các khối theo mẫu; dùng xanh/xám dễ đọc và màu trạng thái riêng; bắt đầu mỗi TC ở một trang mới |
-| `csv/TC_UCxx_UI_001.csv` | CSV riêng cho từng TC, giữ vị trí các khối dữ liệu theo lưới 23 hàng × 11 cột của mẫu |
+| `csv/TC_UCxx_UI_001.csv` | CSV riêng cho từng TC, giữ vị trí các khối dữ liệu theo lưới 11 cột của mẫu; số hàng đúng bằng các step được hiển thị, kết thúc ở step đầu tiên không Pass |
 | `manifest.json` | Suite, thời điểm xuất, số ca, thống kê trạng thái và danh sách file |
 | `details/*.txt` | Log lỗi đầy đủ của TC; PDF/CSV chỉ hiển thị thông báo ngắn để giữ phiếu dễ đọc |
 
@@ -105,12 +105,21 @@ PDF nhúng font Arial để giữ tiếng Việt. Nếu máy dùng đường d�
 | ERROR | Crashed |
 | SKIPPED, INCOMPLETE, chưa chạy | Not Executed |
 
-Bộ test hiện ghi kết quả theo toàn TC. Vì vậy bảng Test Scenario đang có **một dòng kịch bản tổng hợp cho mỗi TC**, kèm mô tả thao tác và các kết quả mong đợi từ JSON, cùng kết quả thực tế của TC từ Katalon. Các hàng trống còn lại được giữ giống mẫu.
+Mỗi thao tác nghiệp vụ đã được chia thành một **step logic** trong Script. Mỗi step có dòng riêng gồm Step Details, Expected Results, Actual Results và trạng thái.
 
-Không suy ra từng thao tác click/nhập liệu đều đạt từ một kết quả chung. Muốn mỗi thao tác có Actual Results và trạng thái riêng, cần bổ sung ghi kết quả từng bước trong code kiểm thử. Báo cáo hiện tại ghi rõ mức toàn TC để tránh nhầm lẫn.
+- Step Pass: Actual Results chỉ ghi **Như mong đợi**; chạy step kế tiếp.
+- Step Fail / Suspended / Crashed: ghi lý do ngắn và đường dẫn log đầy đủ. Dừng các step nghiệp vụ sau của TC; báo cáo kết thúc tại dòng không Pass và không hiển thị các step phía sau. Full evidence vẫn giữ kế hoạch chưa chạy để truy vết.
+- Cleanup trong `finally` vẫn chạy. Nếu mọi step nghiệp vụ đều Pass nhưng cleanup lỗi, báo cáo thêm một dòng lỗi hoàn tất/dọn QA riêng.
+- Suite **tiếp tục TC khác**. Không retry TC đã lỗi; FE chỉ được kiểm tra/phục hồi ở tiền kiểm trước khi TC mới bắt đầu.
 
-Ngày giờ được hiển thị theo Asia/Saigon. Khi xuất lại từ JUnit, Date Tested lấy từ thời điểm suite trong report; không tự coi thời điểm xuất lại là một lần chạy test mới.
+`Include/steps/UC01.json` … `UC30.json` lưu mô tả và mong đợi theo UC. Script đặt các mốc `qa.StepTrace.start(n)` / `passed(n)` quanh các thao tác và assertion thực. Kết quả của lần chạy được listener lưu vào `TemplateReport/execution-results.json`, đưa vào manifest và dùng lại khi xuất từ JUnit cùng thư mục lượt chạy.
+
+Nhật ký cũ chỉ có kết quả toàn TC vẫn được xuất thành một dòng tổng hợp. Không thể khôi phục kết quả từng step nếu lượt chạy đó chưa ghi dữ liệu step. Xem [STEP_RESULTS.md](STEP_RESULTS.md) để biết cách chạy và bảo trì.
 
 ## Báo cáo riêng từng UC từ bộ mở rộng
 
-Bộ xuất hiện tạo thêm `TemplateReport/ByUseCase/UCxx/TestCases.pdf` và `TestCases.csv`, với cùng phiếu/layout đã chọn. Bản dễ mở nằm tại `Reports/Latest_ByUseCase/UCxx/`; có cả CSV từng phiếu và log chi tiết liên quan. Báo cáo ghi nguồn thực thi Studio hoặc SDK; một dòng Actual Results biểu diễn kết quả toàn TC, không suy ra kết quả từng thao tác.
+Bộ xuất hiện tạo thêm `TemplateReport/ByUseCase/UCxx/TestCases.pdf` và `TestCases.csv`, với cùng phiếu/layout đã chọn. Bản dễ mở nằm tại `Reports/Latest_ByUseCase/UCxx/`; có cả CSV từng phiếu và log chi tiết liên quan. Báo cáo ghi nguồn thực thi Studio hoặc SDK; mỗi dòng Actual Results biểu diễn kết quả step thực tế trong lượt chạy mới; lịch sử thiếu dữ liệu step giữ nguyên kết quả tổng hợp.
+
+Footer góc trái của PDF không còn tên suite/múi giờ; số trang góc phải vẫn giữ. Mẫu bug report và bộ xuất loại bỏ dòng ghi công getmarker ở footer. Các thay đổi áp dụng cho lần xuất mới; các báo cáo lịch sử thiếu trace không được suy diễn thành kết quả của từng hành động mới.
+
+Báo cáo Word trong `TemplateReport/BugReports` được tạo cho TC Fail, Not Executed, Suspended và Crashed. Mỗi file có ô Test Case Status đúng với kết quả nguồn; Pass không tạo báo cáo. Xem [BUG_REPORTS.md](BUG_REPORTS.md).

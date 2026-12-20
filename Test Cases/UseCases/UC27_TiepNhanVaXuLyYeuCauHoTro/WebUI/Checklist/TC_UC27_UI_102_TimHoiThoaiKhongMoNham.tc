@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm hội thoại theo mã QA không tồn tại, xóa để phục hồi danh sách | Checklist Excel: FIL-01, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC27_UI_102_TimHoiThoaiKhongMoNham</name>
+   <tag>webui,checklist,uc27</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>feccc0b3-bbe0-51ac-ba7e-06d694a306a1</testCaseGuid>
+</TestCaseEntity>

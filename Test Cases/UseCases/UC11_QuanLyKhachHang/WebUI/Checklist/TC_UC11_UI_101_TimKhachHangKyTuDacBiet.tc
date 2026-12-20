@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm khách bằng dấu nháy rồi phục hồi danh sách | Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC11_UI_101_TimKhachHangKyTuDacBiet</name>
+   <tag>webui,checklist,uc11</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba48d20b-f472-5364-b6d5-227a1dbcb0de</testCaseGuid>
+</TestCaseEntity>

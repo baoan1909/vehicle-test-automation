@@ -431,7 +431,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -466,7 +466,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng tài khoản đúng vai trò; chỉ thay đổi tài nguyên QA do bộ test tạo.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -499,5 +499,131 @@
     "finalSelectors": [
       "button[aria-label=\"Loại vé gia hạn\"]"
     ]
+  },
+  {
+    "id": "TC_UC16_UI_101_LocVeTruocGiaHan",
+    "uc": "UC16",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm vé không khớp và phục hồi danh sách trước khi chọn gia hạn",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, FIL-04, SEC-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "FIL-04",
+      "SEC-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_101_LocVeTruocGiaHan",
+    "guid": "97f64a7a-205a-5e13-86ad-238e9a3a8d89",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC16_UI_102_TaiLaiVeGiuTrang",
+    "uc": "UC16",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Đi đến danh sách vé bằng UI, tải lại và kiểm tra lịch sử đăng ký",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, GUI-21, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "GUI-21",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_102_TaiLaiVeGiuTrang",
+    "guid": "5b641a73-0605-5498-a4ed-8805994a8a75",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC16",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC16: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "customer",
+    "route": "/customer/subscriptions",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/WebUI/Checklist/TC_UC16_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "9170374b-4a25-560a-a620-bcf443dacada",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản customer trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "CUSTOMER_MOBILE"
+  },
+  {
+    "id": "TC_UC16_API_013_GiaHanLapMotHoaDon",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Gửi lặp gia hạn giữ nguyên yêu cầu, hóa đơn và hiệu lực vé",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "Mục 6.1 và Bảng 3.2 của báo cáo CoParking.",
+    "preconditions": [
+      "Chỉ chạy trên API local.",
+      "Có cấu hình phí và bảng giá gia hạn cho vé QA.",
+      "Có thể duyệt vé FREE và hoàn tất chọn chỗ mà không thanh toán thật."
+    ],
+    "testSteps": [
+      "Chuẩn bị vé FREE QA mới, duyệt, chọn chỗ nếu cần và đọc hiệu lực.",
+      "Xác nhận gia hạn lần đầu với mã chống trùng mới.",
+      "Gửi lặp năm lần bằng cùng mã và nội dung.",
+      "Đọc lại hóa đơn và thời hạn vé."
+    ],
+    "expectedResults": [
+      "Vé riêng của lần chạy ở trạng thái ACTIVE, bảng giá gia hạn có hiệu lực.",
+      "HTTP 201, có renewalId và invoiceId liên kết.",
+      "Giữ nguyên renewalId và invoiceId.",
+      "Hóa đơn còn UNPAID và vé chưa gia tăng thời hạn."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_013_GiaHanLapMotHoaDon",
+    "guid": "44fe372e-f6d9-5152-afe5-8cfd89ebca5a"
+  },
+  {
+    "id": "TC_UC16_API_014_TuChoiGiaHanVeDaHetHan",
+    "uc": "UC16",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Từ chối báo giá và gia hạn vé đã hết hạn",
+    "role": "customer",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-06-04",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo xe QA và vé đã EXPIRED của chính khách.",
+      "Gửi lần lượt yêu cầu báo giá và tạo gia hạn cho vé hết hạn."
+    ],
+    "expectedResults": [
+      "Khách được đọc vé mang đúng trạng thái EXPIRED.",
+      "Cả hai yêu cầu bị từ chối, vé vẫn EXPIRED."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC16_GiaHanVe/API/TC_UC16_API_014_TuChoiGiaHanVeDaHetHan",
+    "guid": "9c5584db-a9a2-47c4-b11d-2c184c3e54cb"
   }
 ]

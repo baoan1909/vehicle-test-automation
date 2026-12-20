@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở cấp hàng loạt, nhập 0 và 101 để kiểm tra min/max rồi hủy | Checklist Excel: GEN-13, DAB-16, GEN-26; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC21_UI_102_SoLuongTheVuotBien</name>
+   <tag>webui,checklist,uc21</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>92008a94-a664-5f8b-92ca-f38ebe4c9621</testCaseGuid>
+</TestCaseEntity>

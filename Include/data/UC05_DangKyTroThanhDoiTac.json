@@ -286,5 +286,75 @@
     ],
     "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/TC_UC05_UI_004_MatKhauDoiTacKhongKhop",
     "guid": "19ff6d83-c103-55ea-835a-fb471d5d72e6"
+  },
+  {
+    "id": "TC_UC05_UI_101_GiuHoSoSauLoi",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Đăng ký đối tác sai mật khẩu xác nhận vẫn giữ họ tên, mã và tên đơn vị",
+    "role": "anonymous",
+    "route": "/become-a-partner",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-10, GEN-02, GEN-14; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-10",
+      "GEN-02",
+      "GEN-14"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_101_GiuHoSoSauLoi",
+    "guid": "7df7bc99-0200-5696-aa6a-1b4b735d50a0",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC05_UI_102_CheHaiOMatKhau",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Che cả mật khẩu và xác nhận khi nhập hồ sơ đối tác",
+    "role": "anonymous",
+    "route": "/become-a-partner",
+    "priority": "P2",
+    "basis": "Checklist Excel: SEC-21, GUI-13; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "SEC-21",
+      "GUI-13"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_102_CheHaiOMatKhau",
+    "guid": "0b2d22e4-ddbc-5fb3-bd5a-e403d143be9a",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC05",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC05: kiểm tra tiêu đề, ảnh, viewport nhỏ và tải lại đúng màn hình",
+    "role": "anonymous",
+    "route": "/become-a-partner",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC05_DangKyTroThanhDoiTac/WebUI/Checklist/TC_UC05_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "e43f8af1-2d87-518c-9a36-51496d16cfae",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Chưa đăng nhập.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
   }
 ]

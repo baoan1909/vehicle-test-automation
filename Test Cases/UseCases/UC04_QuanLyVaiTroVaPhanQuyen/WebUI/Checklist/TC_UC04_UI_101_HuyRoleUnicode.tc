@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Mở tạo role mới, nhập tiếng Việt và hủy không lưu | Checklist Excel: WIN-09, GEN-14, GUI-06; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC04_UI_101_HuyRoleUnicode</name>
+   <tag>webui,checklist,uc04</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d15a2edb-164c-5d7c-9945-9f14ca432a11</testCaseGuid>
+</TestCaseEntity>

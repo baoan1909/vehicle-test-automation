@@ -1,0 +1,934 @@
+{
+  "TC_UC17_API_001_LuaChonCongKhai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}.",
+      "expected": "Nhận được response từ GET /public/parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC17_API_002_LuaChonKhachHang": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}.",
+      "expected": "Nhận được response từ GET /parking/reservations/options?parkingLotId=${publicLot}&vehicleTypeId=${vehicleType}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC17_API_003_DatChoCuaToi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/reservations/mine cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/reservations/mine và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/reservations/mine.",
+      "expected": "Nhận được response từ GET /parking/reservations/mine."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC17_API_004_GuestKhongDocMine": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/reservations/mine cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /parking/reservations/mine và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/reservations/mine.",
+      "expected": "Nhận được response từ GET /parking/reservations/mine."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_005_NhanVienKhongDocMine": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/reservations/mine cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/reservations/mine và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/reservations/mine.",
+      "expected": "Nhận được response từ GET /parking/reservations/mine."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_006_ThieuLoaiXe": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking/reservations/options?parkingLotId=${publicLot} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking/reservations/options?parkingLotId=${publicLot} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking/reservations/options?parkingLotId=${publicLot}.",
+      "expected": "Nhận được response từ GET /public/parking/reservations/options?parkingLotId=${publicLot}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_007_BaiKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType}.",
+      "expected": "Nhận được response từ GET /public/parking/reservations/options?parkingLotId=${uuid}&vehicleTypeId=${vehicleType}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_008_ChuaChapNhanChinhSach": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/parking/reservations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/parking/reservations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/parking/reservations.",
+      "expected": "Nhận được response từ POST /public/parking/reservations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_009_DatChoThieuBai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /public/parking/reservations cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /public/parking/reservations và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /public/parking/reservations.",
+      "expected": "Nhận được response từ POST /public/parking/reservations."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_010_DatChoKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/reservations/${uuid} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/reservations/${uuid} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/reservations/${uuid}.",
+      "expected": "Nhận được response từ GET /parking/reservations/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_011_TokenGuestBatBuoc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking/reservations/${uuid} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking/reservations/${uuid} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking/reservations/${uuid}.",
+      "expected": "Nhận được response từ GET /public/parking/reservations/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_012_TraCuuThieuBienSo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /public/parking/reservations/lookup cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /public/parking/reservations/lookup và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /public/parking/reservations/lookup.",
+      "expected": "Nhận được response từ GET /public/parking/reservations/lookup."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC17_API_013_DatChoKhachHangThanhToanVaHuy": [
+    {
+      "number": 1,
+      "details": "Tạo đặt chỗ QA.",
+      "expected": "Tạo đặt chỗ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Đọc đặt chỗ trước thanh toán, đối chiếu hạn chờ với thời điểm gửi yêu cầu.",
+      "expected": "Trạng thái PENDING_PAYMENT; hạn chờ 10 phút, tính trong khoảng thời gian gửi và nhận yêu cầu."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 4,
+      "details": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA.",
+      "expected": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 5,
+      "details": "Đọc đặt chỗ sau thanh toán và đối chiếu hạn vào bãi.",
+      "expected": "Trạng thái HELD; hạn vào bãi đúng 60 phút sau thời điểm thanh toán."
+    },
+    {
+      "number": 6,
+      "details": "Hủy đặt chỗ QA chưa sử dụng.",
+      "expected": "Hủy đặt chỗ QA chưa sử dụng thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 7,
+      "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+      "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup."
+    }
+  ],
+  "TC_UC17_API_014_DatChoGuestBaoVeToken": [
+    {
+      "number": 1,
+      "details": "Tạo đặt chỗ QA.",
+      "expected": "Tạo đặt chỗ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Xác nhận reservation must be retrievable before payment.",
+      "expected": "Reservation must be retrievable before payment."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /public/parking/reservations/, /parking/reservations/, /cancel.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 4,
+      "details": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA.",
+      "expected": "Ghi nhận thanh toán tiền mặt cho hóa đơn QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận payment must hold the chosen space.",
+      "expected": "Payment must hold the chosen space."
+    },
+    {
+      "number": 6,
+      "details": "Hủy đặt chỗ QA chưa sử dụng.",
+      "expected": "Hủy đặt chỗ QA chưa sử dụng thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 7,
+      "details": "Bỏ theo dõi tài nguyên QA đã được hủy.",
+      "expected": "Tài nguyên đã hủy không còn trong danh sách cần cleanup."
+    }
+  ],
+  "TC_UC17_API_015_KhongDatTrungBienSo": [
+    {
+      "number": 1,
+      "details": "Tạo đặt chỗ QA.",
+      "expected": "Tạo đặt chỗ QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /parking/reservations cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /parking/reservations và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /parking/reservations.",
+      "expected": "Nhận được response từ POST /parking/reservations."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC17_UI_001_MoDatChoCuaToi": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/reservations.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/reservations."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/reservations.",
+      "expected": "URL hiện tại có path /customer/reservations."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Đặt chỗ”.",
+      "expected": "Hiển thị “Đặt chỗ”."
+    }
+  ],
+  "TC_UC17_UI_002_FormDatChoGuest": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /parking-lots/${publicLot}/reserve.",
+      "expected": "Trình duyệt nhận điều hướng đến /parking-lots/${publicLot}/reserve."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra URL hiện tại đúng trang /parking-lots/${publicLot}/reserve.",
+      "expected": "URL hiện tại có path /parking-lots/${publicLot}/reserve."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Đặt chỗ trước”.",
+      "expected": "Hiển thị “Đặt chỗ trước”."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra Loại xe đặt chỗ hiển thị trên trang.",
+      "expected": "Phần tử Loại xe đặt chỗ hiển thị."
+    }
+  ],
+  "TC_UC17_UI_003_DatChoDaLuu": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập trang /reservations.",
+      "expected": "Trình duyệt nhận điều hướng đến /reservations."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra URL hiện tại đúng trang /reservations.",
+      "expected": "URL hiện tại có path /reservations."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra trang hiển thị “Đặt chỗ”.",
+      "expected": "Hiển thị “Đặt chỗ”."
+    }
+  ],
+  "TC_UC17_UI_101_QuyDinhChuaDongYKhongDat": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /parking-lots/{bãi QA}/reserve.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đặt chỗ trước” trên trang.",
+      "expected": "Nội dung “Đặt chỗ trước” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra hiển thị //label[contains(normalize-space(.),'Biển số')]//input.",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 7,
+      "details": "Nhập 'QA-DRAFT-17' vào //label[contains(normalize-space(.),'Biển số')]//input.",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra trạng thái nút //button[contains(normalize-space(.),'Xác nhận và thanh toán')].",
+      "expected": "Nút bị khóa với dữ liệu không hợp lệ."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra type của //input[@type='checkbox'].",
+      "expected": "type = 'checkbox'."
+    }
+  ],
+  "TC_UC17_UI_102_DanhSachDatChoTaiLai": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Truy cập /reservations.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 4,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra nội dung “Đặt chỗ” trên trang.",
+      "expected": "Nội dung “Đặt chỗ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 6,
+      "details": "Tải lại trang bằng trình duyệt.",
+      "expected": "Trang được tải lại bằng phiên hiện tại."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra nội dung “Đặt chỗ”.",
+      "expected": "Hiển thị “Đặt chỗ”."
+    },
+    {
+      "number": 8,
+      "details": "Kiểm tra URL sau thao tác.",
+      "expected": "Đường dẫn = /reservations."
+    }
+  ],
+  "TC_UC17_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/reservations.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Đặt chỗ” trên trang.",
+      "expected": "Nội dung “Đặt chỗ” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Đặt chỗ”, không lộ stack trace."
+    }
+  ],
+  "TC_UC17_API_016_GiuChoTamMuoiPhut": [
+    {
+      "number": 1,
+      "details": "Chọn khu đang nhận đặt chỗ và còn sức chứa cho xe QA.",
+      "expected": "Khu còn chỗ và có loại xe được hỗ trợ."
+    },
+    {
+      "number": 2,
+      "details": "Gửi đặt chỗ QA với chấp nhận chính sách.",
+      "expected": "HTTP 201, có mã đặt chỗ và hóa đơn, trạng thái PENDING_PAYMENT."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại đặt chỗ và hóa đơn bằng tài khoản sở hữu.",
+      "expected": "Hạn thanh toán cách thời điểm gửi khoảng 600 giây, hóa đơn UNPAID và chưa có hạn vào bãi."
+    }
+  ],
+  "TC_UC17_API_017_XacNhanThanhToanThuVaGhiNhanXeVao": [
+    {
+      "number": 1,
+      "details": "Tạo đặt chỗ và lệnh chuyển tiền giả.",
+      "expected": "Đặt chỗ PENDING_PAYMENT và hóa đơn UNPAID."
+    },
+    {
+      "number": 2,
+      "details": "Gửi kết quả thanh toán đã xác thực đến backend QA.",
+      "expected": "Đặt chỗ HELD và hạn vào bằng mốc thanh toán cộng một giờ."
+    },
+    {
+      "number": 3,
+      "details": "Đọc QR đặt chỗ và ghi nhận xe vào.",
+      "expected": "Đặt chỗ CHECKED_IN; có phiên OPEN và sự kiện vào tại đúng bãi, khu."
+    }
+  ],
+  "TC_UC17_API_018_ThanhToanThuDenMuonCanKiemTra": [
+    {
+      "number": 1,
+      "details": "Tạo lệnh chuyển tiền, đưa mốc giữ của đặt chỗ QA về quá khứ.",
+      "expected": "Đặt chỗ của ca đã quá thời gian giữ."
+    },
+    {
+      "number": 2,
+      "details": "Gửi kết quả thanh toán thử đến muộn rồi đọc lại đặt chỗ.",
+      "expected": "PAYMENT_REVIEW và không cấp lại hạn vào bãi."
+    }
+  ],
+  "TC_UC17_UI_004_ChanDatChoKhiChuaDongYQuyDinh": [
+    {
+      "number": 1,
+      "details": "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "expected": "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn."
+    },
+    {
+      "number": 2,
+      "details": "Điền biển số khi chưa chấp nhận quy định.",
+      "expected": "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút."
+    },
+    {
+      "number": 3,
+      "details": "Đánh dấu đã đồng ý với quy định.",
+      "expected": "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện."
+    }
+  ],
+  "TC_UC17_UI_005_HienChoThanhToanVaHanGiuTam": [
+    {
+      "number": 1,
+      "details": "Mở trang đặt chỗ, chọn loại xe, khu vực và vị trí còn trống nếu khu giữ theo từng ô.",
+      "expected": "Bãi công khai cho chọn đúng loại xe và khu vực còn suất. Khu sơ đồ giữ đúng vị trí đã chọn."
+    },
+    {
+      "number": 2,
+      "details": "Điền biển số khi chưa chấp nhận quy định.",
+      "expected": "Nút xác nhận bị vô hiệu và quy định hiển thị thời hạn thanh toán 10 phút."
+    },
+    {
+      "number": 3,
+      "details": "Đánh dấu đã đồng ý với quy định.",
+      "expected": "Nút xác nhận có thể thao tác khi biểu mẫu đủ điều kiện."
+    },
+    {
+      "number": 4,
+      "details": "Bấm xác nhận và đối chiếu trạng thái chờ cùng mốc thanh toán hiển thị.",
+      "expected": "UI hiển thị Chờ thanh toán và đúng hạn từ bản ghi QA. Hóa đơn UNPAID và giữ chờ 10 phút."
+    }
+  ]
+}

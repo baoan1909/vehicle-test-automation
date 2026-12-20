@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Từ chối đăng ký loại vé của bãi khác</description>
+   <name>TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac</name>
+   <tag>uc14,api,khkt,p1</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c1c5b452-e57c-458d-a3c5-d5bb5fb7403c</testCaseGuid>
+</TestCaseEntity>

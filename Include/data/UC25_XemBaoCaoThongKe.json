@@ -481,7 +481,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -516,7 +516,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -551,7 +551,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -566,5 +566,101 @@
     "route": "/admin/dashboard",
     "texts": [],
     "expectDenied": true
+  },
+  {
+    "id": "TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Làm mới dashboard và kiểm tra không hiển thị NaN/Infinity",
+    "role": "partner_admin",
+    "route": "/admin/dashboard",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-30, GRD-14; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-30",
+      "GRD-14"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_101_BieuDoKhongCoGiaTriLoi",
+    "guid": "ed71f544-0d9d-5b66-b918-cc068fb2a6a4",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC25_UI_102_DieuHuongBanPhimBieuDo",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Dùng bàn phím mở và đóng bộ lọc bãi xe trên dashboard",
+    "role": "partner_admin",
+    "route": "/admin/dashboard",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-13, GUI-18; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-13",
+      "GUI-18"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_102_DieuHuongBanPhimBieuDo",
+    "guid": "96215f3e-f660-5ad2-95f6-8b9c0b2099f4",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC25",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC25: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "partner_admin",
+    "route": "/admin/dashboard",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/WebUI/Checklist/TC_UC25_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "e4eca14a-2ad6-5b7e-979e-657a514eefcd",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản partner_admin trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC25_API_014_DoiSoatChiSoBaiQa",
+    "uc": "UC25",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Đối soát số lượt xe và doanh thu với dữ liệu đã biết",
+    "role": "partner_admin",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-17-01, AC-17-02",
+    "preconditions": [
+      "Ứng dụng và các dịch vụ QA chạy trên local."
+    ],
+    "testSteps": [
+      "Tạo bãi QA và dữ liệu lượt vào, lượt ra, hóa đơn đã trả và chưa trả.",
+      "Đọc chỉ số của đúng bãi và đúng kỳ.",
+      "Đối chiếu doanh thu từ API với giá trị của hóa đơn QA."
+    ],
+    "expectedResults": [
+      "Bãi QA có hai lượt vào, một lượt ra, một xe còn gửi; hóa đơn PAID 30.000 và UNPAID 45.000 đồng.",
+      "Số lượt vào 2, lượt ra 1 và xe còn gửi 1.",
+      "Tổng doanh thu đúng 30.000 đồng dù có hóa đơn 45.000 đồng chưa trả."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC25_XemBaoCaoThongKe/API/TC_UC25_API_014_DoiSoatChiSoBaiQa",
+    "guid": "f9c1c38b-4983-4d3c-8b1a-1c487b3ce65b"
   }
 ]

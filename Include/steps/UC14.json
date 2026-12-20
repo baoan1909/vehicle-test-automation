@@ -1,0 +1,1065 @@
+{
+  "TC_UC14_API_001_VeCuaToi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions/me cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách không được lộ approvedBy",
+      "expected": "Danh sách không được lộ approvedBy"
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận danh sách không được lộ rejectedBy",
+      "expected": "Danh sách không được lộ rejectedBy"
+    },
+    {
+      "number": 10,
+      "details": "Xác nhận danh sách không được lộ createdBy",
+      "expected": "Danh sách không được lộ createdBy"
+    },
+    {
+      "number": 11,
+      "details": "Xác nhận danh sách không được lộ updatedBy",
+      "expected": "Danh sách không được lộ updatedBy"
+    }
+  ],
+  "TC_UC14_API_002_GuestKhongDangKy": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò anonymous.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_003_NhanVienKhongDangKyOwn": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò employee.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_004_ThieuDuLieu": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_005_XeKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_006_BaiKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_007_IDVechuaDangNhap": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions/${uuid} cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/${uuid} và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions/${uuid}.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_008_KhongDocVeNguoiKhac": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions/${foreignSubscription} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/${foreignSubscription} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions/${foreignSubscription}.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/${foreignSubscription}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_009_KhongLocKhachKhac": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions?customerId=${scopedCustomer} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions?customerId=${scopedCustomer} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions?customerId=${scopedCustomer}.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions?customerId=${scopedCustomer}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_010_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions?status=INVALID cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions?status=INVALID và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions?status=INVALID.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions?status=INVALID."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_011_MaVeSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions/not-a-uuid cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/not-a-uuid và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions/not-a-uuid.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/not-a-uuid."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_012_VeKhongTonTai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /access-control/subscriptions/${uuid} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /access-control/subscriptions/${uuid} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /access-control/subscriptions/${uuid}.",
+      "expected": "Nhận được response từ GET /access-control/subscriptions/${uuid}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 404.",
+      "expected": "HTTP status = 404."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC14_API_013_DangKyTheoDoiVaHuy": [
+    {
+      "number": 1,
+      "details": "Tạo vé QA.",
+      "expected": "Tạo vé QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo vé thuộc tài khoản kiểm thử.",
+      "expected": "Tạo vé thuộc tài khoản kiểm thử thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Xác nhận own request must be readable and pending.",
+      "expected": "Own request must be readable and pending."
+    },
+    {
+      "number": 4,
+      "details": "Tạo request PATCH /access-control/subscriptions/{s.id}/cancel cho vai trò customer.",
+      "expected": "Request dùng PATCH, endpoint /access-control/subscriptions/{s.id}/cancel và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 5,
+      "details": "Gửi PATCH /access-control/subscriptions/{s.id}/cancel.",
+      "expected": "Nhận được response từ PATCH /access-control/subscriptions/{s.id}/cancel."
+    },
+    {
+      "number": 6,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 7,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận unapproved request must be cancellable.",
+      "expected": "Unapproved request must be cancellable."
+    }
+  ],
+  "TC_UC14_API_014_ChanVeTrungThoiGian": [
+    {
+      "number": 1,
+      "details": "Tạo vé QA.",
+      "expected": "Tạo vé QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request POST /access-control/subscriptions/me cho vai trò customer.",
+      "expected": "Request dùng POST, endpoint /access-control/subscriptions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi POST /access-control/subscriptions/me.",
+      "expected": "Nhận được response từ POST /access-control/subscriptions/me."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 409.",
+      "expected": "HTTP status = 409."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được giá trị data từ response đã nhận."
+    }
+  ],
+  "TC_UC14_UI_001_MoVeThang": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/subscriptions.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/subscriptions."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/subscriptions.",
+      "expected": "URL hiện tại có path /customer/subscriptions."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Vé tháng của tôi”.",
+      "expected": "Hiển thị “Vé tháng của tôi”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra trang hiển thị “Lịch sử đăng ký”.",
+      "expected": "Hiển thị “Lịch sử đăng ký”."
+    }
+  ],
+  "TC_UC14_UI_002_FormDangKyVe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/subscriptions.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/subscriptions."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/subscriptions.",
+      "expected": "URL hiện tại có path /customer/subscriptions."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Vé tháng của tôi”.",
+      "expected": "Hiển thị “Vé tháng của tôi”."
+    },
+    {
+      "number": 13,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 14,
+      "details": "Nhấn nút Đăng ký vé.",
+      "expected": "Thao tác nhấn nút Đăng ký vé được thực hiện thành công."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra Chọn bãi xe hiển thị trên trang.",
+      "expected": "Phần tử Chọn bãi xe hiển thị."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra Chọn xe đăng ký vé hiển thị trên trang.",
+      "expected": "Phần tử Chọn xe đăng ký vé hiển thị."
+    },
+    {
+      "number": 17,
+      "details": "Kiểm tra Chọn loại vé hiển thị trên trang.",
+      "expected": "Phần tử Chọn loại vé hiển thị."
+    }
+  ],
+  "TC_UC14_UI_003_TimVeKhongCo": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/subscriptions.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/subscriptions."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/subscriptions.",
+      "expected": "URL hiện tại có path /customer/subscriptions."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Lịch sử đăng ký”.",
+      "expected": "Hiển thị “Lịch sử đăng ký”."
+    },
+    {
+      "number": 13,
+      "details": "Nhập qa_no_results_' + context.unique.toString() vào ô Tìm biển số hoặc mã vé.",
+      "expected": "Ô Tìm biển số hoặc mã vé nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang hiển thị “Chưa có vé phù hợp với bộ lọc.”.",
+      "expected": "Hiển thị “Chưa có vé phù hợp với bộ lọc.”."
+    }
+  ],
+  "TC_UC14_UI_101_MoHuyDangKyVe": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/subscriptions.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vé tháng của tôi” trên trang.",
+      "expected": "Nội dung “Vé tháng của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhấn button[data-user-guide-anchor=\"CUSTOMER.SUBSCRIPTION.OPEN_REGISTER\"].",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Đăng ký vé mới”.",
+      "expected": "Hiển thị “Đăng ký vé mới”."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra hiển thị .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'].",
+      "expected": "Phần tử hiển thị và có thể quan sát."
+    },
+    {
+      "number": 13,
+      "details": "Nhấn nút đóng hộp thoại đang mở.",
+      "expected": "Hộp thoại đóng mà không lưu dữ liệu."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra .vm-shared-modal-layer[role='dialog'], [role='dialog'][aria-labelledby='role-editor-title'] đã đóng.",
+      "expected": "Phần tử không còn trên trang."
+    },
+    {
+      "number": 15,
+      "details": "Kiểm tra nội dung “Vé tháng của tôi”.",
+      "expected": "Hiển thị “Vé tháng của tôi”."
+    }
+  ],
+  "TC_UC14_UI_102_TimVeKyTuDacBiet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/subscriptions.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vé tháng của tôi” trên trang.",
+      "expected": "Nội dung “Vé tháng của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[aria-label=\"Tìm biển số hoặc mã vé\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[aria-label=\"Tìm biển số hoặc mã vé\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[aria-label=\"Tìm biển số hoặc mã vé\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[aria-label=\"Tìm biển số hoặc mã vé\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC14_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/subscriptions.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Vé tháng của tôi” trên trang.",
+      "expected": "Nội dung “Vé tháng của tôi” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Vé tháng của tôi”, không lộ stack trace."
+    }
+  ],
+  "TC_UC14_API_015_DangKyQrGuiLapMotLan": [
+    {
+      "number": 1,
+      "details": "Tạo phương tiện QA và chuẩn bị đăng ký chỉ dùng QR.",
+      "expected": "Yêu cầu có xe thuộc khách, bãi, kỳ hạn và physicalCardRequested = false."
+    },
+    {
+      "number": 2,
+      "details": "Gửi đăng ký lần đầu với Idempotency-Key mới.",
+      "expected": "HTTP 201 và một vé PENDING được trả về."
+    },
+    {
+      "number": 3,
+      "details": "Gửi lặp năm lần bằng cùng nội dung và cùng mã chống trùng.",
+      "expected": "Các phản hồi dùng cùng subscriptionId."
+    },
+    {
+      "number": 4,
+      "details": "Đọc lại yêu cầu và danh sách vé của khách.",
+      "expected": "Vé thuộc xe QA, giữ lựa chọn QR và không có yêu cầu thứ hai cho xe QA."
+    }
+  ],
+  "TC_UC14_API_016_GiuVaNhaChoDangKyVeThang": [
+    {
+      "number": 1,
+      "details": "Tạo phương tiện QA thuộc khách và chọn bãi có vé tháng cùng ô còn trống.",
+      "expected": "Có đúng bãi đối tác, sơ đồ và quy tắc giá công bố."
+    },
+    {
+      "number": 2,
+      "details": "Yêu cầu tự chọn và giữ ô bằng định danh form đăng ký mới.",
+      "expected": "API trả mã giữ chỗ, mã ô và thời điểm hết hạn ở tương lai."
+    },
+    {
+      "number": 3,
+      "details": "Gửi lại yêu cầu của cùng form để kiểm tra tính nhất quán.",
+      "expected": "Cùng mã giữ chỗ và cùng mã ô."
+    },
+    {
+      "number": 4,
+      "details": "Đóng form bằng cách hủy lượt giữ rồi đọc lại sơ đồ đăng ký.",
+      "expected": "API hủy trả HTTP 204; ô vừa giữ xuất hiện lại ở trạng thái có thể chọn."
+    }
+  ],
+  "TC_UC14_API_017_TuChoiDangKyXeKhacChu": [
+    {
+      "number": 1,
+      "details": "Xác nhận xe QA khác tồn tại, và đọc danh sách vé của khách đang đăng nhập.",
+      "expected": "Xe đọc được bằng phiên của chủ sở hữu và chưa có vé gắn xe đó trong danh sách của khách thử."
+    },
+    {
+      "number": 2,
+      "details": "Gửi biểu mẫu đăng ký hợp lệ về bãi và loại vé, dùng xe của khách QA khác.",
+      "expected": "API từ chối vì xe không thuộc người gửi yêu cầu."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại danh sách vé của khách vừa gửi yêu cầu.",
+      "expected": "Tập ID vé giữ nguyên và không có vé gắn với xe của khách QA khác."
+    }
+  ],
+  "TC_UC14_API_018_TuChoiLoaiVeCuaBaiKhac": [
+    {
+      "number": 1,
+      "details": "Chuẩn bị cặp bãi khác danh mục loại vé và tạo xe QA. Nếu danh mục giống nhau, tạm ẩn vé năm tại bãi đích rồi hoàn nguyên sau ca.",
+      "expected": "Loại vé xuất hiện ở bãi thứ nhất nhưng không có trong danh mục của bãi thứ hai."
+    },
+    {
+      "number": 2,
+      "details": "Đăng ký xe QA vào bãi thứ hai bằng loại vé của bãi thứ nhất.",
+      "expected": "Phản hồi 400 hoặc 409 vì bãi không cung cấp loại vé hoặc không thuộc đối tác của loại vé."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lại danh sách vé của khách.",
+      "expected": "Không có vé mới gắn với xe QA."
+    }
+  ]
+}

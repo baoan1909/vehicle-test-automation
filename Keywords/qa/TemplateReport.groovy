@@ -24,6 +24,7 @@ import javax.xml.parsers.DocumentBuilderFactory
 
 /** Exports actual run results into the supplied testcase-card report structure. */
 class TemplateReport {
+    static final String ACCEPTANCE_SUITE = 'Test Suites/TheoKeHoach/Smoke/TS_KHKT_96AC_TongHop'
     static final List<String> HEADERS = ['Test Case ID', 'Test Case Description', 'Created By', 'Reviewed By',
         'Version', "Tester's Name", 'Date Tested', 'Test Case (Pass/Fail/Not Executed/Suspended/Crashed)',
         'Prerequisites:', 'Test Data', 'Step #', 'Step Details', 'Expected Results', 'Actual Results',
@@ -75,6 +76,11 @@ class TemplateReport {
                 durationMs:new BigDecimal(tc.getAttribute('time') ?: '0').multiply(1000).longValue(),
                 source:'Katalon JUnit_Report.xml'])
         }
+        // Only the sidecar beside this exact Katalon run may supply real step results.
+        File sidecar=new File(junit.parentFile,'TemplateReport/execution-results.json')
+        if(sidecar.isFile()) {
+            attachStepEvidence(results,Support.readJson(sidecar))
+        }
         // Include planned cases omitted by an aborted execution as Not Executed.
         File entity=new File(Support.projectDir(),suiteId+'.ts')
         if(entity.isFile()) {
@@ -94,6 +100,22 @@ class TemplateReport {
         }
         exportResults(suiteId,results,output)
     }
+    static void attachStepEvidence(List<Map> results,Map evidence) {
+        Map capturedByPath=((List<Map>)(evidence.cases ?: [])).groupBy { Map row -> row.testCaseId }
+        Map<String,Integer> occurrence=[:]
+        results.each { Map result ->
+            int index=occurrence[result.testCaseId] ?: 0
+            occurrence[result.testCaseId]=index+1
+            List<Map> matches=(List<Map>)(capturedByPath[result.testCaseId] ?: [])
+            Map captured=index<matches.size() ? matches[index] : null
+            if(captured && (status(captured.status)==status(result.status) || (status(captured.status)=='Suspended' && status(result.status)=='Fail'))) {
+                result.steps=captured.steps ?: []
+                result.detail=result.detail ?: captured.detail
+                result.observedDetail=captured.observedDetail
+                result.observedStatus=captured.observedStatus
+            }
+        }
+    }
     static Map exportResults(String suiteId,List<Map> results,File output,boolean classify=true) {
         Map config=settings()
         if(config.enabled == false) return [disabled:true]
@@ -108,6 +130,7 @@ class TemplateReport {
             if(count>1) item.fileStem=base+'_'+count
         }
         output.mkdirs()
+        new File(output,'execution-results.json').setText(Support.JSON.toJson([suiteId:suiteId,cases:results]),'UTF-8')
         File perCase=new File(output,'csv');perCase.mkdirs()
         File diagnostics=new File(output,'details')
         File summary=new File(output,'TestCases.csv')
@@ -118,21 +141,27 @@ class TemplateReport {
                 item.detailFile='details/'+item.fileStem+'.txt'
                 new File(output,item.detailFile).setText(item.fullDetail,'UTF-8')
                 item.actual+='\nLog đầy đủ: '+item.detailFile
+                item.steps.findAll { Map row -> row.status in ['Fail','Suspended','Crashed'] }.each { Map row -> row.actual+='\nLog đầy đủ: '+item.detailFile }
             }
-            flat.add([item.id,item.title,item.createdBy,item.reviewedBy,item.version,item.tester,item.date,item.status,
-                item.prerequisites.join('\n'),item.data.join('\n'),'1',item.step,item.expected,item.actual,item.status])
+            item.steps.each { Map row ->
+                flat.add([item.id,item.title,item.createdBy,item.reviewedBy,item.version,item.tester,item.date,item.status,
+                    item.prerequisites.join('\n'),item.data.join('\n'),row.number,row.details,row.expected,row.actual,row.status])
+            }
             writeCsv(new File(perCase,item.fileStem+'.csv'),grid(item))
         }
         writeCsv(summary,flat)
+        List<Map> coverage=suiteId == ACCEPTANCE_SUITE ? acceptanceCoverage(results) : []
         File pdf=new File(output,'TestCases.pdf')
-        writePdf(pdf,suiteId,cards,config)
+        writePdf(pdf,suiteId,cards,config,coverage)
         Map manifest=[suiteId:suiteId,generatedAt:Instant.now().toString(),timezone:'Asia/Saigon',
             source:System.getProperty('qa.executionSource','Katalon Studio execution results'),testCases:cards.size(),
             statusCounts:cards.countBy { it.status },
             useCases:results.groupBy { it.uc ?: (it.id.toString() =~ /TC_(UC\d{2})_/)[0][1] }.collectEntries { uc,rows -> [(uc):rows.size()] },
-            granularity:'One integrated scenario row per TC; individual action outcomes are not inferred from the overall result.',
+            granularity:'One concrete action per row; end report at first non-Pass. Continue other TCs; retain full evidence separately.',
+            stepStatusCounts:cards.collectMany { it.steps }.countBy { it.status },
             files:[csv:summary.name,pdf:pdf.name,perCaseCsv:'csv/'],
-            cases:cards.collect { [id:it.id,status:it.status,csv:'csv/'+it.fileStem+'.csv',detail:it.detailFile] }]
+            cases:cards.collect { [id:it.id,status:it.status,csv:'csv/'+it.fileStem+'.csv',detail:it.detailFile,steps:it.steps] }]
+        if(coverage) manifest.acceptanceCriteria=coverage
         new File(output,'manifest.json').setText(Support.JSON.toJson(manifest),'UTF-8')
         Map byUseCase=[:]
         if(classify) {
@@ -159,6 +188,8 @@ class TemplateReport {
             }
         }
         Map latest=classify ? publishLatest(summary,pdf,output,manifest) : [:]
+        // Per-case bug documents are independent of the CSV/PDF testcase layout.
+        if(classify) BugReport.exportResults(suiteId,results,new File(output,'BugReports'))
         [csv:summary.absolutePath,pdf:pdf.absolutePath,perCaseCsv:perCase.absolutePath,
             count:cards.size(),statusCounts:manifest.statusCounts,byUseCase:byUseCase]+latest
     }
@@ -187,7 +218,7 @@ class TemplateReport {
     static String failureSummary(Object value) {
         List<String> lines=clean(value).readLines().collect { it.trim() }.findAll { it }
         String selected=lines.find { it.contains('BLOCKED:') } ?:
-            lines.find { it.contains('expected HTTP') } ?:
+            lines.find { it.contains('expected HTTP') || it.contains('Expected status code') } ?:
             lines.find { it.contains('AssertionError:') } ?:
             lines.find { it.startsWith('Caused by:') } ?:
             lines.find { !it.startsWith('at ') && it!='Reason:' } ?: ''
@@ -260,21 +291,33 @@ class TemplateReport {
         if(spec.testSteps) steps=spec.testSteps.withIndex().collect { text,index -> (index+1)+'. '+text }.join('\n')
         if(spec.expectedResults) expectations=(List<String>)spec.expectedResults
         if(expectations.isEmpty()) expectations.add(spec.title ?: 'Đạt các điều kiện kiểm tra trong TC.')
-        String actual=verdict=='Pass' ? 'Bộ chạy ghi nhận PASSED: các phép kiểm tra của toàn bộ TC đã đạt.' : failureSummary(result.detail) ?: 'Bộ chạy ghi nhận trạng thái '+result.status+'.'
-        if(result.source) actual+='\nNguồn thực thi: '+clean(result.source)+'.'
-        if(result.frontendRecoveries) actual+='\nSố lần phục hồi FE: '+result.frontendRecoveries.size()+'. Lỗi lần đầu được giữ trong log.'
-        actual+='\nThời gian thực thi: '+new BigDecimal((result.durationMs ?: 0).toString()).divide(1000).stripTrailingZeros().toPlainString()+' giây.'
-        actual+='\nBáo cáo tổng hợp kết quả ở mức TC; chi tiết từng keyword xem trong log của bộ chạy.'
+        String actual=verdict=='Pass' ? 'Như mong đợi' : (failureSummary(result.detail) ?: 'Chưa ghi nhận nguyên nhân.')
         [id:id,title:clean(spec.title ?: result.title ?: id),createdBy:clean(config.createdBy) ?: 'Chưa khai báo',
             reviewedBy:clean(config.reviewedBy) ?: 'Chưa khai báo',version:clean(config.version ?: '1.0'),
             tester:clean(config.testerName ?: 'Katalon Studio'),date:testedDate(result.finishedAt),status:verdict,
             prerequisites:prerequisites.collect { clean(it) },data:data.collect { clean(it) },
             step:clean(steps),expected:clean(expectations.join('\n')),actual:actual,
+            steps:scenarioRows(result,spec,steps,expectations.join('\n'),verdict,actual),
             fullDetail:verdict=='Pass' ? '' : clean(result.detail),
             fileStem:id.tokenize('_').take(4).join('_').replaceAll('[^A-Za-z0-9_-]','_')]
     }
+    static List<Map> scenarioRows(Map result,Map spec,String details,String expected,String verdict,String actual) {
+        if(result.steps instanceof List && !result.steps.isEmpty()) {
+            List<Map> visible=[]
+            for(Map row in (List<Map>)result.steps) {
+                String outcome=status(row.status,row.actual)
+                visible.add([number:row.number,plannedNumber:row.plannedNumber,details:clean(row.details),expected:clean(row.expected),status:outcome,
+                    actual:outcome=='Pass' ? 'Như mong đợi' : outcome=='Not Executed' ? clean(row.actual ?: 'Chưa thực hiện.') : (failureSummary(row.actual) ?: 'Chưa ghi nhận nguyên nhân.'),
+                    durationMs:row.durationMs])
+                if(outcome!='Pass') break
+            }
+            return visible
+        }
+        // Legacy runs contain only a TC verdict. Preserve that evidence, never fabricate step outcomes.
+        [[number:1,details:clean(details),expected:clean(expected),status:verdict,actual:actual]]
+    }
     static List<List> grid(Map item) {
-        List<List> rows=(0..<23).collect { (0..<11).collect { '' } }
+        List<List> rows=(0..<(17+item.steps.size())).collect { (0..<11).collect { '' } }
         def put={int row,int col,Object value -> rows[row-1][col-1]=value}
         put(1,1,'Test Case ID');put(1,3,item.id);put(1,4,'Test Case Description');put(1,6,item.title)
         put(2,1,'Created By');put(2,3,item.createdBy);put(2,4,'Reviewed By');put(2,6,item.reviewedBy);put(2,8,'Version');put(2,10,item.version)
@@ -287,8 +330,13 @@ class TemplateReport {
             put(9+i,7,i<3 ? (i<item.data.size() ? item.data[i] : '') : item.data.drop(3).join('\n'))
         }
         put(14,1,'Test Scenario');put(16,1,'Step #');put(16,2,'Step Details');put(16,4,'Expected Results');put(16,6,'Actual Results');put(16,9,HEADERS[14])
-        put(18,1,'1');put(18,2,item.step);put(18,4,item.expected);put(18,6,item.actual);put(18,9,item.status)
-        (2..4).each { number -> put(17+number,1,number) }
+        (0..<item.steps.size()).each { int index ->
+            put(18+index,1,index+1)
+            if(index<item.steps.size()) {
+                Map step=item.steps[index]
+                put(18+index,2,step.details);put(18+index,4,step.expected);put(18+index,6,step.actual);put(18+index,9,step.status)
+            }
+        }
         rows
     }
     static void writeCsv(File file,List<List> rows) {
@@ -333,7 +381,52 @@ class TemplateReport {
         // CSV cards and the per-UC JSON retain the complete test data.
         text.size()>600 ? text.take(600)+'… [PDF rút gọn; đầy đủ '+text.size()+' ký tự trong Test Data CSV/JSON TC.]' : text
     }
-    static void writePdf(File file,String suiteId,List<Map> cards,Map config) {
+    static List<Map> acceptanceCoverage(List<Map> results) {
+        Map<String,Map> observed=results.collectEntries { result -> [(result.id.toString()):result] }
+        File matrix=new File(Support.projectDir(),'Include/traceability/acceptance-criteria.json')
+        List criteria=Support.readJson(matrix).criteria
+        return criteria.collect { row ->
+            List cases=row.cases.collect { id ->
+                Map result=observed[id] ?: [:]
+                String verdict=status(result.status,result.detail)
+                int executedSteps=(result.steps ?: []).count { step ->
+                    status(step.status,step.actual) in ['Pass','Fail','Crashed']
+                }
+                [id:id,verdict:verdict,executedSteps:executedSteps,resultPresent:!result.isEmpty()]
+            }
+            boolean complete=cases.every { it.executedSteps > 0 && it.verdict in ['Pass','Fail','Crashed'] }
+            boolean passing=complete && cases.every { it.verdict == 'Pass' }
+            [ac:row.ac,expected:row.expected,cases:cases,complete:complete,passing:passing]
+        }
+    }
+
+    static void writeAcceptanceIndex(Document document,List<Map> coverage,Font normal,Font strong) {
+        section(document,'Truy vết kết quả kiểm thử theo tiêu chí chấp nhận',strong)
+        int completed=coverage.count { it.complete }
+        int passed=coverage.count { it.passing }
+        int testCount=coverage.collectMany { row -> row.cases.collect { it.id } }.toSet().size()
+        Paragraph summary=new Paragraph(
+            "Tiêu chí có kết quả thực thi: ${completed}/${coverage.size()}. Tiêu chí có tất cả ca Pass: ${passed}/${coverage.size()}. " +
+            "Tổng số test case API và WebUI: ${testCount}. Báo cáo sử dụng kết quả của cùng một lượt chạy Katalon.",normal)
+        summary.setSpacingAfter(8f)
+        document.add(summary)
+        PdfPTable index=table(4)
+        index.setWidths([11f,29f,47f,13f] as float[])
+        ['Tiêu chí','Kết quả mong đợi','Test case và kết quả','Đối chiếu'].each { title ->
+            index.addCell(cell(title,strong,LABEL))
+        }
+        index.setHeaderRows(1)
+        coverage.each { Map row ->
+            index.addCell(cell(row.ac.toString(),strong))
+            index.addCell(cell(row.expected?.toString() ?: '',normal))
+            index.addCell(cell(row.cases.collect { tc -> tc.id+' ['+tc.verdict+']' }.join('\n'),normal))
+            String verdict=row.passing ? 'Pass' : row.complete ? 'Fail' : 'Not Executed'
+            index.addCell(verdictCell(verdict,strong))
+        }
+        document.add(index)
+    }
+
+    static void writePdf(File file,String suiteId,List<Map> cards,Map config,List<Map> coverage=[]) {
         String regular=(config.fontPath ?: 'C:/Windows/Fonts/arial.ttf').toString()
         String bold=(config.boldFontPath ?: 'C:/Windows/Fonts/arialbd.ttf').toString()
         Support.check(new File(regular).isFile() && new File(bold).isFile(),'PDF font not found. Set fontPath and boldFontPath in report-template.json.')
@@ -350,8 +443,9 @@ class TemplateReport {
             document.addAuthor(config.createdBy ?: 'Katalon Studio')
             document.open()
             try {
+                if(coverage) writeAcceptanceIndex(document,coverage,normal,strong)
                 cards.eachWithIndex { Map item,int index ->
-                    if(index>0) document.newPage()
+                    if(index>0 || coverage) document.newPage()
                     PdfPTable metadata=table(12)
                     metadata.addCell(cell('Test Case ID',strong,LABEL,2));metadata.addCell(cell(item.id,normal,null,4))
                     metadata.addCell(cell('Test Case Description',strong,LABEL,2));metadata.addCell(cell(item.title,normal,null,4))
@@ -379,11 +473,11 @@ class TemplateReport {
                     scenario.setWidths([5f,27f,25f,30f,13f] as float[])
                     ['Step #','Step Details','Expected Results','Actual Results',HEADERS[14]].each { text ->scenario.addCell(cell(text,strong,LABEL)) }
                     scenario.setHeaderRows(1)
-                    scenario.addCell(cell('1',normal));scenario.addCell(cell(item.step,normal));scenario.addCell(cell(item.expected,normal))
-                    scenario.addCell(cell(item.actual,normal,ACTUAL));scenario.addCell(verdictCell(item.status,strong))
-                    (2..4).each { number ->
-                        scenario.addCell(cell(number.toString(),normal));scenario.addCell(cell('',normal));scenario.addCell(cell('',normal))
-                        scenario.addCell(cell('',normal,ACTUAL));scenario.addCell(cell('',normal,ACTUAL))
+                    scenario.setSplitRows(true);scenario.setSplitLate(true)
+                    (0..<item.steps.size()).each { int number ->
+                        Map step=number<item.steps.size() ? item.steps[number] : [:]
+                        scenario.addCell(cell((number+1).toString(),normal));scenario.addCell(cell(step.details ?: '',normal));scenario.addCell(cell(step.expected ?: '',normal))
+                        scenario.addCell(cell(step.actual ?: '',normal,ACTUAL));scenario.addCell(step.status ? verdictCell(step.status,strong) : cell('',normal,ACTUAL))
                     }
                     document.add(scenario)
                 }
@@ -398,8 +492,6 @@ class TemplateReportPageEvent extends PdfPageEventHelper {
     TemplateReportPageEvent(Font font,String suite) { this.font=font;this.suite=suite }
     @Override
     void onEndPage(PdfWriter writer,Document document) {
-        ColumnText.showTextAligned(writer.getDirectContent(),Element.ALIGN_LEFT,
-            new Phrase(suite+' | Asia/Saigon',font),document.left(),14f,0f)
         ColumnText.showTextAligned(writer.getDirectContent(),Element.ALIGN_RIGHT,
             new Phrase('Trang '+writer.pageNumber,font),document.right(),14f,0f)
     }

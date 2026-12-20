@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TestCaseEntity>
+   <description>Tìm đăng ký không khớp rồi dùng Xóa lọc khôi phục | Checklist Excel: FIL-01, GEN-11; đối chiếu source FE và luồng WebUI.</description>
+   <name>TC_UC15_UI_102_TimDuyetVeVaXoaLoc</name>
+   <tag>webui,checklist,uc15</tag>
+   <comment />
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e923e175-e71a-5c93-9c63-75b9ebaa169f</testCaseGuid>
+</TestCaseEntity>

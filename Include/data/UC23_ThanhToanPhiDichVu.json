@@ -541,7 +541,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -580,7 +580,7 @@
     "preconditions": [
       "API local và Keycloak hoạt động.",
       "Dùng đúng tài khoản kiểm thử; chỉ ghi tài nguyên QA hoặc cập nhật cùng giá trị cap có kiểm tra version.",
-      "FE local hoạt động; tự khởi động lại và thử lại một lần khi mất kết nối, giữ lỗi lần đầu."
+      "FE local hoạt động; tiền kiểm được phép phục hồi trước TC mới. Step không Pass dừng TC hiện tại, không retry."
     ],
     "testSteps": [
       "Mở trình duyệt riêng; đăng nhập đúng vai trò.",
@@ -598,5 +598,130 @@
     "finalSelectors": [
       "input[aria-label=\"Tìm biển số hoặc mã vé\"]"
     ]
+  },
+  {
+    "id": "TC_UC23_UI_101_HoaDonTimKhongThuTien",
+    "uc": "UC23",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Tìm hóa đơn với chuỗi không hợp lệ, xóa tìm kiếm, không kích hoạt thu tiền",
+    "role": "parking_manager",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: FIL-01, SEC-01, GEN-31; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "FIL-01",
+      "SEC-01",
+      "GEN-31"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_101_HoaDonTimKhongThuTien",
+    "guid": "6603c506-e48d-593b-aa48-17c1e269fd76",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+    "uc": "UC23",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "Làm mới danh sách hóa đơn, giữ đúng màn hình và không mở thanh toán",
+    "role": "parking_manager",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: GEN-28, SEC-25; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GEN-28",
+      "SEC-25"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_102_LamMoiHoaDonKhongThanhToan",
+    "guid": "21b639d2-b5d7-5fcb-8d10-a953aeb850f8",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ]
+  },
+  {
+    "id": "TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+    "uc": "UC23",
+    "type": "UI",
+    "kind": "uiChecklist",
+    "title": "UC23: kiểm tra tiêu đề, ảnh, viewport desktop 1280 × 900 và tải lại đúng màn hình",
+    "role": "parking_manager",
+    "route": "/admin/invoices",
+    "priority": "P2",
+    "basis": "Checklist Excel: GUI-04, GUI-19, GUI-21, SEC-03, PER-01; đối chiếu source FE và luồng WebUI.",
+    "checklist": [
+      "GUI-04",
+      "GUI-19",
+      "GUI-21",
+      "SEC-03",
+      "PER-01"
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/WebUI/Checklist/TC_UC23_UI_103_HienThiTaiLaiVaResponsive",
+    "guid": "0f6a0f03-f80b-5bc9-aa73-62084e394d25",
+    "preconditions": [
+      "FE, backend và Keycloak local đang hoạt động.",
+      "Tài khoản parking_manager trong .local/accounts.json đăng nhập được và có quyền mở trang.",
+      "Chỉ dùng dữ liệu QA cho thao tác ghi; không thay đổi permission mapping role gốc."
+    ],
+    "uiViewportPolicy": "DESKTOP_1280_900"
+  },
+  {
+    "id": "TC_UC23_API_015_ViKhongDuSoDuGiuHoaDon",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "nativeAcceptance",
+    "title": "Ví thiếu số dư giữ nguyên hóa đơn và số dư khách QA",
+    "role": "customer",
+    "priority": "P1",
+    "category": "ACCEPTANCE",
+    "basis": "Mục 6.1 và Bảng 3.2 của báo cáo CoParking.",
+    "preconditions": [
+      "API loopback.",
+      "Ví của khách QA hoạt động, số dư dưới 10.000 VND và tài khoản đối tác được phép tạo hóa đơn QA."
+    ],
+    "testSteps": [
+      "Đọc số dư của khách QA, sau đó lập hóa đơn QA chưa thanh toán 10.000 VND.",
+      "Thử thanh toán hóa đơn QA bằng ví qua API chính thức.",
+      "Đọc lại ví, hóa đơn và danh sách giao dịch của hóa đơn."
+    ],
+    "expectedResults": [
+      "Số dư nhỏ hơn số tiền trên hóa đơn QA.",
+      "HTTP 400 và lỗi thiếu số dư ví.",
+      "Ví giữ nguyên số dư, hóa đơn vẫn UNPAID và không có khoản thanh toán thành công."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_015_ViKhongDuSoDuGiuHoaDon",
+    "guid": "f4e39d8c-be0a-5706-8a94-dec574e1455c"
+  },
+  {
+    "id": "TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+    "uc": "UC23",
+    "type": "API",
+    "kind": "apiWorkflow",
+    "title": "Tạo và dùng lại giao dịch QR chờ của hóa đơn QA",
+    "role": "parking_manager",
+    "priority": "P1",
+    "category": "acceptance",
+    "basis": "AC-09-01",
+    "preconditions": [
+      "Dùng profile local-sepay và backend mô phỏng loopback cổng 8082."
+    ],
+    "testSteps": [
+      "Tạo lượt gửi vãng lai QA và hóa đơn chờ lúc xe ra.",
+      "Yêu cầu tạo QR hai lần cho cùng hóa đơn.",
+      "Đọc lại trạng thái hóa đơn và phiên."
+    ],
+    "expectedResults": [
+      "Hóa đơn UNPAID và phiên OPEN.",
+      "Có mã QR, cùng ID giao dịch và đúng mã hóa đơn.",
+      "UNPAID và OPEN vẫn được giữ, chưa có lệnh mở rào."
+    ],
+    "testCaseId": "Test Cases/UseCases/UC23_ThanhToanPhiDichVu/API/TC_UC23_API_016_DungLaiGiaoDichChoSepayQa",
+    "guid": "7880ba95-2650-44ec-b4be-4a9f569e3164",
+    "requiresLocalSepay": true
   }
 ]

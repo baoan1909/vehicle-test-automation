@@ -1,0 +1,1224 @@
+{
+  "TC_UC20_API_001_LichSuCuaToi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách không được lộ createdBy",
+      "expected": "Danh sách không được lộ createdBy"
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận danh sách không được lộ updatedBy",
+      "expected": "Danh sách không được lộ updatedBy"
+    }
+  ],
+  "TC_UC20_API_002_PhienTrongPhamVi_employee": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC20_API_003_PhienTrongPhamVi_parking_manager": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC20_API_004_PhienTrongPhamVi_partner_admin": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions cho vai trò partner_admin.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions và thông tin xác thực của vai trò partner_admin."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC20_API_005_GuestKhongDocLichSu": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me cho vai trò anonymous.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me và thông tin xác thực của vai trò anonymous."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 401.",
+      "expected": "HTTP status = 401."
+    },
+    {
+      "number": 4,
+      "details": "Xác nhận response HTTP 401 có header WWW-Authenticate chứa Bearer.",
+      "expected": "Response HTTP 401 có header WWW-Authenticate chứa Bearer."
+    },
+    {
+      "number": 5,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_006_CustomerKhongDocQuanTri": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_007_NhanVienKhongDungHistoryOwn": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_008_TimLichSuKhongCo": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me?keyword=qa_unknown_${unique} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?keyword=qa_unknown_${unique} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me?keyword=qa_unknown_${unique}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?keyword=qa_unknown_${unique}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận danh sách data không có phần tử.",
+      "expected": "Danh sách data không có phần tử."
+    }
+  ],
+  "TC_UC20_API_009_LocPhienOpen": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions?status=OPEN cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions?status=OPEN và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions?status=OPEN.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions?status=OPEN."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC20_API_010_LocPhienClosed": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me?status=CLOSED cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?status=CLOSED và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me?status=CLOSED.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?status=CLOSED."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận kiểm tra từng dòng cần danh sách.",
+      "expected": "Kiểm tra từng dòng cần danh sách."
+    },
+    {
+      "number": 9,
+      "details": "Xác nhận sai phạm vi/giá trị lọc status",
+      "expected": "Sai phạm vi/giá trị lọc status"
+    }
+  ],
+  "TC_UC20_API_011_TrangThaiSai": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions?status=UNKNOWN cho vai trò employee.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions?status=UNKNOWN và thông tin xác thực của vai trò employee."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions?status=UNKNOWN.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions?status=UNKNOWN."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_012_NgaySaiDinhDang": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me?fromDate=2026-99-99 cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?fromDate=2026-99-99 và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me?fromDate=2026-99-99.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?fromDate=2026-99-99."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_013_KhoangNgayNguoc": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01 cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01 và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?fromDate=2026-12-31&toDate=2026-01-01."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 400.",
+      "expected": "HTTP status = 400."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_014_GioiHanBang0": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions/me?limit=0 cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?limit=0 và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions/me?limit=0.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?limit=0."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận vượt limit.",
+      "expected": "Vượt limit."
+    }
+  ],
+  "TC_UC20_API_015_BaiNgoaiPhamVi": [
+    {
+      "number": 1,
+      "details": "Tạo request GET /parking/parking-sessions?parkingLotId=${foreignLot} cho vai trò parking_manager.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions?parkingLotId=${foreignLot} và thông tin xác thực của vai trò parking_manager."
+    },
+    {
+      "number": 2,
+      "details": "Gửi GET /parking/parking-sessions?parkingLotId=${foreignLot}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions?parkingLotId=${foreignLot}."
+    },
+    {
+      "number": 3,
+      "details": "Kiểm tra HTTP status của response bằng 403.",
+      "expected": "HTTP status = 403."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = false."
+    },
+    {
+      "number": 5,
+      "details": "Xác nhận response lỗi có trường message không rỗng.",
+      "expected": "Response lỗi có trường message không rỗng."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận header Content-Type của response chứa application/json.",
+      "expected": "Header Content-Type của response chứa application/json."
+    },
+    {
+      "number": 7,
+      "details": "Đọc trường data của response.",
+      "expected": "Đọc được trường data theo response API."
+    }
+  ],
+  "TC_UC20_API_016_LichSuOpenSangClosed": [
+    {
+      "number": 1,
+      "details": "Ghi nhận xe QA vào bãi.",
+      "expected": "Ghi nhận xe QA vào bãi thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 2,
+      "details": "Tạo request GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 3,
+      "details": "Gửi GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}."
+    },
+    {
+      "number": 4,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 5,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 6,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 7,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 8,
+      "details": "Xác nhận own history must show the open QA session.",
+      "expected": "Own history must show the open QA session."
+    },
+    {
+      "number": 9,
+      "details": "Ghi nhận xe QA ra khỏi bãi.",
+      "expected": "Ghi nhận xe QA ra khỏi bãi thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 10,
+      "details": "Đóng phiên gửi xe QA.",
+      "expected": "Đóng phiên gửi xe QA thành công; dữ liệu trả về sẵn sàng cho TC."
+    },
+    {
+      "number": 11,
+      "details": "Tạo request GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} cho vai trò customer.",
+      "expected": "Request dùng GET, endpoint /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)} và thông tin xác thực của vai trò customer."
+    },
+    {
+      "number": 12,
+      "details": "Gửi GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}.",
+      "expected": "Nhận được response từ GET /parking/parking-sessions/me?keyword={Support.encode(context.subscription.vehicle.data.licensePlate)}."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra HTTP status của response bằng 200.",
+      "expected": "HTTP status = 200."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trường success trong response.",
+      "expected": "success = true."
+    },
+    {
+      "number": 15,
+      "details": "Xác nhận response thành công có timestamp không rỗng.",
+      "expected": "Response thành công có timestamp không rỗng."
+    },
+    {
+      "number": 16,
+      "details": "Xác nhận trường data của response là danh sách.",
+      "expected": "Trường data của response là danh sách."
+    },
+    {
+      "number": 17,
+      "details": "Xác nhận own history must show the closed QA session.",
+      "expected": "Own history must show the closed QA session."
+    }
+  ],
+  "TC_UC20_API_017_LocTheoBaiVaVaiTro": [
+    {
+      "number": 1,
+      "details": "Kiểm tra quyền và dữ liệu trả về tại /parking/parking-sessions?parkingLotId=.",
+      "expected": "Response thành công có timestamp không rỗng.; Response HTTP 401 có header WWW-Authenticate chứa Bearer.; Response lỗi có trường message không rỗng.; Trường data của response là danh sách."
+    }
+  ],
+  "TC_UC20_UI_001_LichSuKhachHang": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/parking-history.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/parking-history."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/parking-history.",
+      "expected": "URL hiện tại có path /customer/parking-history."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Lịch sử gửi xe”.",
+      "expected": "Hiển thị “Lịch sử gửi xe”."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra Biển số, mã phiên, thẻ... hiển thị trên trang.",
+      "expected": "Phần tử Biển số, mã phiên, thẻ... hiển thị."
+    }
+  ],
+  "TC_UC20_UI_002_TimLichSuKhongCo": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò customer từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò customer; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò customer vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò customer.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /customer/parking-history.",
+      "expected": "Trình duyệt nhận điều hướng đến /customer/parking-history."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /customer/parking-history.",
+      "expected": "URL hiện tại có path /customer/parking-history."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Lịch sử gửi xe”.",
+      "expected": "Hiển thị “Lịch sử gửi xe”."
+    },
+    {
+      "number": 13,
+      "details": "Nhập qa_no_results_' + context.unique.toString() vào ô Biển số, mã phiên, thẻ....",
+      "expected": "Ô Biển số, mã phiên, thẻ... nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang hiển thị “Chưa có phiên gửi xe phù hợp với bộ lọc.”.",
+      "expected": "Hiển thị “Chưa có phiên gửi xe phù hợp với bộ lọc.”."
+    }
+  ],
+  "TC_UC20_UI_003_PhienGuiXeNhanVien": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò employee từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò employee; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò employee vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò employee.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/swipe/sessions.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/swipe/sessions."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/swipe/sessions.",
+      "expected": "URL hiện tại có path /admin/swipe/sessions."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Phiên gửi xe”.",
+      "expected": "Hiển thị “Phiên gửi xe”."
+    }
+  ],
+  "TC_UC20_UI_004_PhienGuiXeQuanLy": [
+    {
+      "number": 1,
+      "details": "Kiểm tra frontend local đang hoạt động.",
+      "expected": "Frontend local trả lời và sẵn sàng nhận thao tác trình duyệt."
+    },
+    {
+      "number": 2,
+      "details": "Mở trình duyệt Chrome.",
+      "expected": "Chrome khởi động với phiên riêng cho TC."
+    },
+    {
+      "number": 3,
+      "details": "Đọc thông tin tài khoản vai trò parking_manager từ cấu hình cục bộ.",
+      "expected": "Có username và mật khẩu cấu hình cho vai trò parking_manager; không ghi mật khẩu vào báo cáo."
+    },
+    {
+      "number": 4,
+      "details": "Truy cập trang /login.",
+      "expected": "Trình duyệt nhận điều hướng đến /login."
+    },
+    {
+      "number": 5,
+      "details": "Nhập username của vai trò parking_manager vào ô Email đăng nhập.",
+      "expected": "Ô Email đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 6,
+      "details": "Nhập mật khẩu đã cấu hình vào ô Mật khẩu đăng nhập.",
+      "expected": "Ô Mật khẩu đăng nhập nhận dữ liệu nhập của TC."
+    },
+    {
+      "number": 7,
+      "details": "Nhấn nút Đăng nhập.",
+      "expected": "Thao tác nhấn nút Đăng nhập được thực hiện thành công."
+    },
+    {
+      "number": 8,
+      "details": "Chờ hoàn tất đăng nhập vai trò parking_manager.",
+      "expected": "Ứng dụng có phiên OIDC của người dùng và thoát khỏi trang /login trong thời gian chờ."
+    },
+    {
+      "number": 9,
+      "details": "Truy cập trang /admin/swipe/sessions.",
+      "expected": "Trình duyệt nhận điều hướng đến /admin/swipe/sessions."
+    },
+    {
+      "number": 10,
+      "details": "Đóng hướng dẫn sử dụng nếu đang hiển thị.",
+      "expected": "Hướng dẫn không che nội dung trang."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra URL hiện tại đúng trang /admin/swipe/sessions.",
+      "expected": "URL hiện tại có path /admin/swipe/sessions."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang hiển thị “Phiên gửi xe”.",
+      "expected": "Hiển thị “Phiên gửi xe”."
+    }
+  ],
+  "TC_UC20_UI_101_TimLichSuVaXoaLoc": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/parking-history.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Lịch sử gửi xe” trên trang.",
+      "expected": "Nội dung “Lịch sử gửi xe” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH' vào input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra nội dung “Chưa có phiên gửi xe”.",
+      "expected": "Hiển thị “Chưa có phiên gửi xe”."
+    },
+    {
+      "number": 12,
+      "details": "Nhấn “Xóa lọc”.",
+      "expected": "Điều khiển nhận thao tác nhấn."
+    },
+    {
+      "number": 13,
+      "details": "Kiểm tra value của input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC20_UI_102_TimLichSuKyTuDacBiet": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/parking-history.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Lịch sử gửi xe” trên trang.",
+      "expected": "Nội dung “Lịch sử gửi xe” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Nhập 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1' vào input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra value của input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "value = 'QA_NO_MATCH_\\' OR \\'1\\'=\\'1'."
+    },
+    {
+      "number": 12,
+      "details": "Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend.",
+      "expected": "Đạt điều kiện: Kiểm tra trang không hiển thị stack trace hoặc thông tin nội bộ backend."
+    },
+    {
+      "number": 13,
+      "details": "Nhập '' vào input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "Ô nhập nhận đúng dữ liệu; phát sinh sự kiện bàn phím React."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra value của input[placeholder=\"Biển số, mã phiên, thẻ...\"].",
+      "expected": "value = ''."
+    }
+  ],
+  "TC_UC20_UI_103_HienThiTaiLaiVaResponsive": [
+    {
+      "number": 1,
+      "details": "Kiểm tra FE local sẵn sàng trước khi mở trình duyệt.",
+      "expected": "FE đáp ứng trước khi bắt đầu luồng."
+    },
+    {
+      "number": 2,
+      "details": "Mở Chrome riêng và đặt kích thước viewport 1440 × 1000.",
+      "expected": "Có một cửa sổ trình duyệt riêng; viewport sẵn sàng."
+    },
+    {
+      "number": 3,
+      "details": "Mở trang đăng nhập.",
+      "expected": "Hiển thị trang xác thực Keycloak."
+    },
+    {
+      "number": 4,
+      "details": "Nhập username của vai trò customer.",
+      "expected": "Username được nhập từ cấu hình riêng, không hard-code credential."
+    },
+    {
+      "number": 5,
+      "details": "Nhập mật khẩu của vai trò customer.",
+      "expected": "Mật khẩu được nhập vào ô xác thực đã che."
+    },
+    {
+      "number": 6,
+      "details": "Nhấn Đăng nhập và đợi phiên ứng dụng.",
+      "expected": "Trở về ứng dụng với OIDC session, không còn ở trang login."
+    },
+    {
+      "number": 7,
+      "details": "Truy cập /customer/parking-history.",
+      "expected": "Hiển thị đúng route nghiệp vụ được kiểm thử."
+    },
+    {
+      "number": 8,
+      "details": "Đóng hướng dẫn đầu trang nếu xuất hiện.",
+      "expected": "Màn hình nghiệp vụ sẵn sàng thao tác."
+    },
+    {
+      "number": 9,
+      "details": "Kiểm tra nội dung “Lịch sử gửi xe” trên trang.",
+      "expected": "Nội dung “Lịch sử gửi xe” hiển thị sau khi dữ liệu tải xong."
+    },
+    {
+      "number": 10,
+      "details": "Kiểm tra thời gian tới nội dung nghiệp vụ hiển thị.",
+      "expected": "Thời gian trong ngưỡng local cấu hình webUiPageBudgetMs (mặc định 20 giây)."
+    },
+    {
+      "number": 11,
+      "details": "Kiểm tra tiêu đề tab không rỗng.",
+      "expected": "Trang có tiêu đề người dùng đọc được."
+    },
+    {
+      "number": 12,
+      "details": "Đợi tối đa 10 giây và kiểm tra các ảnh đang hiển thị tải thành công.",
+      "expected": "Không có ảnh hiển thị bị hỏng hoặc chưa tải xong."
+    },
+    {
+      "number": 13,
+      "details": "Thu viewport về 390 × 844 để kiểm tra hiển thị di động.",
+      "expected": "Trang vẫn truy cập được ở viewport nhỏ."
+    },
+    {
+      "number": 14,
+      "details": "Kiểm tra trang không tràn ngang toàn document ở viewport nhỏ.",
+      "expected": "Chiều rộng document không vượt viewport quá 2 px; bảng được cuộn bên trong container."
+    },
+    {
+      "number": 15,
+      "details": "Khôi phục viewport desktop và tải lại trang.",
+      "expected": "Giữ phiên đăng nhập và route nghiệp vụ."
+    },
+    {
+      "number": 16,
+      "details": "Kiểm tra nội dung nghiệp vụ sau tải lại.",
+      "expected": "Vẫn hiển thị “Lịch sử gửi xe”, không lộ stack trace."
+    }
+  ],
+  "TC_UC20_API_018_LichSuHaiKhachQaTachPhamVi": [
+    {
+      "number": 1,
+      "details": "Đọc lại vé và xe đang hoạt động của hai khách QA.",
+      "expected": "Hai tài khoản sở hữu hai vé và hai biển số khác nhau."
+    },
+    {
+      "number": 2,
+      "details": "Ghi nhận xe vào rồi ra theo vé của từng khách QA.",
+      "expected": "Có hai phiên khác nhau đã kết thúc."
+    },
+    {
+      "number": 3,
+      "details": "Đọc lịch sử mới của mỗi khách theo chính biển số của mình.",
+      "expected": "Mỗi tài khoản tìm được đúng phiên CLOSED của mình."
+    },
+    {
+      "number": 4,
+      "details": "Tìm biển số của khách còn lại bằng phiên của từng tài khoản.",
+      "expected": "Cả hai API trả danh sách rỗng khi tìm xe khác chủ."
+    }
+  ],
+  "TC_UC20_UI_005_HaiKhachQaLocLichSuGuiXe": [
+    {
+      "number": 1,
+      "details": "Tạo và đóng một phiên gửi xe riêng cho từng khách QA.",
+      "expected": "Hai khách có biển số khác nhau, mỗi biển số phát sinh một phiên QA đã đóng."
+    },
+    {
+      "number": 2,
+      "details": "Đăng nhập khách QA thứ nhất và mở Lịch sử gửi xe ở độ rộng desktop.",
+      "expected": "Form lọc lịch sử xuất hiện khi đăng nhập thành công."
+    },
+    {
+      "number": 3,
+      "details": "Nhập biển số của khách thứ nhất vào ô tìm kiếm.",
+      "expected": "Có phiên ứng với biển số đã nhập và trạng thái Đã hoàn tất."
+    },
+    {
+      "number": 4,
+      "details": "Thay từ khóa bằng biển số của khách thứ hai.",
+      "expected": "Danh sách báo chưa có phiên phù hợp."
+    },
+    {
+      "number": 5,
+      "details": "Đăng nhập khách QA thứ hai bằng phiên Chrome mới và mở Lịch sử gửi xe.",
+      "expected": "Form lọc xuất hiện với phiên đăng nhập của khách thứ hai."
+    },
+    {
+      "number": 6,
+      "details": "Nhập biển số của khách thứ hai.",
+      "expected": "Có phiên thuộc khách thứ hai và trạng thái Đã hoàn tất."
+    },
+    {
+      "number": 7,
+      "details": "Thay từ khóa bằng biển số của khách thứ nhất.",
+      "expected": "Danh sách báo chưa có phiên phù hợp."
+    }
+  ]
+}
